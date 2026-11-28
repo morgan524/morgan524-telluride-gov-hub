@@ -1,5 +1,17 @@
 [
   {
+    "title": "Telluride Rewind",
+    "source": "Telluride Times",
+    "date": "November 28, 2026",
+    "firstSeen": "2026-11-28",
+    "newsTopic": "community",
+    "copy": "Back in 1966, Telluride's 14 snowmobile owners were organizing the town's second Snow Carnival, planning races for January 1967. By 1981, a local was writing about the gap between luxury and real prosperity after a decade here. And in 1986, a new computer-controlled Doppelmayr lift opened without a hitch on the mountain.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news/article_9065bcb3-45df-4911-bcf5-de27248740e6.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/8/d0/8d042745-c9de-4184-b1f2-5ea72101c7fa/6b098312533be.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "'Give something with a story' by shopping handmade and locally",
     "source": "Telluride Times",
     "date": "November 27, 2026",
@@ -788,24 +800,6 @@
     "img": ""
   },
   {
-    "title": "Sign Up for the 2026 Turkey Trot!",
-    "source": "San Miguel County",
-    "date": "November 5, 2026",
-    "newsTopic": "community",
-    "copy": "",
-    "href": "https://www.sanmiguelcountyco.gov/CivicAlerts.aspx?aid=1424",
-    "img": "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=14909"
-  },
-  {
-    "title": "Black Bear and Imogene Passes Closed for the Winter",
-    "source": "San Miguel County",
-    "date": "November 3, 2026",
-    "newsTopic": "community",
-    "copy": "",
-    "href": "https://www.sanmiguelcountyco.gov/CivicAlerts.aspx?aid=1423",
-    "img": "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=14906"
-  },
-  {
     "title": "Treasurer's Office Closed Weds 11/25 - Fri 11/27",
     "source": "San Miguel County",
     "date": "November 24, 2026",
@@ -813,15 +807,6 @@
     "copy": "The Treasurer's office will be closed Weds 11/25 - Fri 11/27.",
     "href": "https://www.sanmiguelcountyco.gov/AlertCenter.aspx?AID=553",
     "img": ""
-  },
-  {
-    "title": "Black Bear and Imogene Passes Closed for the Winter",
-    "source": "San Miguel County",
-    "date": "November 3, 2026",
-    "newsTopic": "community",
-    "copy": "Due to changing weather conditions and the onset of winter, Imogene and Black Bear Passes are now officially closed for the season.",
-    "href": "https://www.sanmiguelcountyco.gov/AlertCenter.aspx?AID=551",
-    "img": "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=14906"
   },
   {
     "title": "Town Reminds Residents and Businesses about Snow Removal Rules",
