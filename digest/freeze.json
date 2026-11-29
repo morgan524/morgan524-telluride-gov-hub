@@ -1,0 +1,6 @@
+{
+  "frozenAt": "2026-11-29T19:02:36Z",
+  "until": "2026-12-01T15:00:00Z",
+  "weekStart": "2026-11-30",
+  "reason": "Sunday review (digest-sunday-review.yml): the bot will not re-render the digests until this time. Review Desk edits still save."
+}
