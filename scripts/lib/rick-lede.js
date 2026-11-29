@@ -88,7 +88,12 @@ function ledePrompt({ meetings, events }) {
   // Each meeting now carries its published "time" (when the body posts one),
   // and same-day ordering and time-of-day words must follow it.
   const timing = ' Each meeting may carry a "time" (its published start time). When two or more meetings fall on the same day, mention them in start-time order, earliest first, and use the "time" fields as given. Use words like "morning", "afternoon", "evening", "opens", "then" or "follows" ONLY when the "time" fields support them; a meeting with no "time" gets no time-of-day at all. Do not put an item\'s own timing (e.g. "the afternoon brings a hearing") on the meeting as a whole.';
-  const spec = 'a plain-prose intro that orients a busy local (120-220 words), written DAY BY DAY in date order: one short paragraph per day that has a meeting worth mentioning, each opening with that day (e.g. "Monday, …"). Give the major meetings the most weight within their days and name the minor meetings briefly on theirs. Aim to name most of the meetings. Do NOT mention community events, concerts, films, festivals, or anything "on the lighter side" — public meetings only.' + importance + timing + style + byDay;
+  // 2026-11-29: the Nov 30 intro turned a request for a capital-improvement
+  // EXCEPTION (a $160,000 roof that is 57% of the purchase price) into a
+  // "proposed resale" at 57%, and a single appeal argued on two grounds into
+  // "two related appeals". The body cards were right; the intro recast them.
+  const fidelity = ' Describe each item exactly as its "summary" does — the kind of action (an exception request, an appeal, a hearing, a work session) and how many there are. Never recast a figure as a sale price, a resale, a vote, or a dispute the summary does not state, and never change the count of items (one appeal on two grounds is one appeal).';
+  const spec = 'a plain-prose intro that orients a busy local (120-220 words), written DAY BY DAY in date order: one short paragraph per day that has a meeting worth mentioning, each opening with that day (e.g. "Monday, …"). Give the major meetings the most weight within their days and name the minor meetings briefly on theirs. Aim to name most of the meetings. Do NOT mention community events, concerts, films, festivals, or anything "on the lighter side" — public meetings only.' + importance + fidelity + timing + style + byDay;
   const parts = [
     RICK_VOICE,
     '',

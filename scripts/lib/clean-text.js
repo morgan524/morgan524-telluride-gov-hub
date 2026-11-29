@@ -32,7 +32,11 @@ function isPlaceholderSummary(s) {
   // "agenda … hasn't been posted yet" tolerates intervening words ("The
   // agenda for this July 29 joint work session hasn't been posted yet") but
   // stays within one sentence ([^.]{0,140}) so a real summary can't match.
-  return /agenda[^.]{0,140}?\b(?:hasn'?t|has not)\s+been posted yet|agenda not yet available|no agenda(?:\s+text)?\s+available|agenda\s+(?:details\s+)?(?:tbd|pending|forthcoming|to be (?:determined|announced|posted))|meeting information unavailable|meeting scheduled for|list of past meetings|agenda content for this/i.test(s);
+  // The verb-first form "hasn't posted an agenda yet" (Dec 3 2026 P&Z stub)
+  // is the same message; without it Gov-Hub showed an agenda button on a card
+  // whose text said there was none.
+  // Both apostrophes: weekly-email.js writes its stub with a curly ’.
+  return /agenda[^.]{0,140}?\b(?:hasn['’]?t|has not)\s+been posted yet|(?:hasn['’]?t|has not)\s+posted\s+(?:an?|its|the)\s+agenda|agenda not yet available|no agenda(?:\s+text)?\s+available|agenda\s+(?:details\s+)?(?:tbd|pending|forthcoming|to be (?:determined|announced|posted))|meeting information unavailable|meeting scheduled for|list of past meetings|agenda content for this/i.test(s);
 }
 
 // Fingerprint of the ONLY two inputs a meeting summary is derived from. Stored

@@ -31,7 +31,7 @@ const MANUAL = G('MANUAL_SUMMARIES') || {};
 const PREVIEWS = G('MEETING_PREVIEWS') || {};
 
 // Same weakness test the digest uses, so this audit agrees with what subscribers see.
-const isWeak = (s) => !s || s.length < 32 || /agenda (tbd|not available|not yet|not posted)|hasn.t been posted|isn.t available|not available yet|no agenda|list of past meetings|meeting scheduled for|^regular meeting agenda/i.test(s);
+const isWeak = (s) => !s || s.length < 32 || /agenda (tbd|not available|not yet|not posted)|hasn.t been posted|hasn.t posted (?:an? |its |the )?agenda|isn.t available|not available yet|no agenda|list of past meetings|meeting scheduled for|^regular meeting agenda/i.test(s);
 const GENERIC_AGENDA_PAGE = /agenda-?center|agendaminutes|meeting-?list|\/(agendas?|meetings?|agendas-and-minutes)\/?(?:[?#].*)?$/i;
 function isGenericAgendaUrl(u) {
   if (!u) return true;
@@ -72,7 +72,7 @@ for (const fn of MEETING_FNS) {
     // Same two-signal test the digest uses: the scraper's own "agenda hasn't
     // been posted yet" wording beats any URL, and an index/portal-root URL is
     // not an agenda.
-    const agendaPending = /not posted|hasn['’]?t been posted|not available|not yet/i.test(sm);
+    const agendaPending = /not posted|hasn['’]?t been posted|hasn['’]?t posted (?:an? |its |the )?agenda|not available|not yet/i.test(sm);
     const rawAgenda = m.agendaLink || (m.hasAgenda ? m.link : '') || '';
     const AGENDA_DOC_URL = /\.(?:pdf|docx?)(?:[?#]|$)|\/(?:files?|documents?|assets)\//i;
     const agendaUnverified = isWeak(sm) && !AGENDA_DOC_URL.test(rawAgenda);
