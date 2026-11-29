@@ -13,7 +13,9 @@
           "check": "link",
           "where": "https://events.ourayridgwayevents.com/event/ridgway-film-club-8555",
           "url": "https://events.ourayridgwayevents.com/event/ridgway-film-club-8555",
-          "problem": "Link is broken (404)."
+          "problem": "Link is broken (404).",
+          "resolved": false,
+          "resolution": "needs Morgan: event no longer on the Ouray/Ridgway calendar (404); the card sits in the approved, locked week.html — removing it means re-approving on the Review Desk"
         },
         {
           "check": "editorial",
@@ -25,7 +27,9 @@
           "fix": {
             "find": "a high-stakes deed-restriction dispute over a Colorado Avenue unit at Gold Run — the proposed resale sits at 57% of the original $279,200 purchase price, nearly double the hard 30% absolute appreciation cap written into the older restriction, testing how strictly the town will enforce the rules that keep scarce workforce housing permanently affordable.",
             "replace": "a request for an exception to the permitted capital improvement limits under a deed restriction at Gold Run — the proposed $160,000 roof replacement equals 57% of the original $279,200 purchase price, well beyond the 30% absolute cap written into the older restriction, testing how strictly the town will enforce the rules that keep scarce workforce housing permanently affordable."
-          }
+          },
+          "resolved": false,
+          "resolution": "real error (the item is a capital-improvement exception, not a resale), in the approved locked intro; source rule added in lib/rick-lede.js so the lede keeps the summary’s framing. Review Desk edit for Morgan"
         },
         {
           "check": "editorial",
@@ -37,7 +41,9 @@
           "fix": {
             "find": "This Special Meeting — rescheduled from the cancelled November 5 meeting — hasn't posted an agenda yet.",
             "replace": "This Special Meeting — rescheduled from the cancelled November 5 meeting."
-          }
+          },
+          "resolved": true,
+          "resolution": "real: the stub “hasn’t posted an agenda yet” slipped past the agenda-pending wording test; fixed in weekly-email.js, audit-meeting-summaries.js, lib/clean-text.js + new test. Link in the approved email goes to the empty CivicWeb meeting page — harmless, left as approved"
         },
         {
           "check": "editorial",
@@ -49,7 +55,9 @@
           "fix": {
             "find": "A special BOCC session with two distinct parts. First, budget adjustments for 2027: the board will work through potential amendments including clarifying the wildfire mitigation budget, a $50,000 seed-money request for establishing a Telluride-area Chamber of Commerce, and an additional cost contribution tied to a Youth Hangout project.",
             "replace": "A special BOCC session covering budget adjustments for 2027: the board will work through potential amendments including clarifying the wildfire mitigation budget, a $50,000 seed-money request for establishing a Telluride-area Chamber of Commerce, and an additional cost contribution tied to a Youth Hangout project."
-          }
+          },
+          "resolved": false,
+          "resolution": "real: the ~520-char card cut the summary after “First,”; summary prompt in content-refresh.js now requires a stand-alone opening. Email text is in the locked draft — optional Review Desk edit for Morgan"
         },
         {
           "check": "editorial",
@@ -57,7 +65,9 @@
           "where": "Intro paragraph — Telluride Special Town Council description",
           "quote": "two related appeals over a building HARC approved",
           "problem": "The intro says 'two related appeals' but the body describes 'a challenge' (singular) — a single-item public hearing — creating an inconsistency about how many appeals are before the Council.",
-          "suggestion": "Align the intro and body: if there are two appeals, the body should say so; if there is one, the intro should say 'an appeal' rather than 'two related appeals'."
+          "suggestion": "Align the intro and body: if there are two appeals, the body should say so; if there is one, the intro should say 'an appeal' rather than 'two related appeals'.",
+          "resolved": false,
+          "resolution": "real: the packet lists ONE appeal (Villiger, 208 S Fir); the bot summary said “both appeals” and the intro inflated it. Summary fixed in gov-helpers.js, counting rule added to the summary and lede prompts. Intro is in the locked draft — Review Desk edit for Morgan"
         },
         {
           "check": "editorial",
@@ -65,7 +75,9 @@
           "where": "THU, DEC 3 · 10:00 AM — San Miguel County Board of County Commissioners Special Meeting (intro paragraph)",
           "quote": "Also at 10:00 AM, the San Miguel County Board of County Commissioners Special Meeting takes up 2027 budget adjustments",
           "problem": "The intro paragraph says the BOCC meeting is 'also at 10:00 AM,' implying it overlaps with the Town Council Retreat at 9:00 AM, which is accurate, but the BOCC meeting starts at 10:00 AM while the retreat starts at 9:00 AM — 'also at 10:00 AM' could mislead readers into thinking both start simultaneously at 10:00 AM. However, the Mountain Village DRB also starts at 10:00 AM, so the 'also' is ambiguous at best.",
-          "suggestion": "Clarify timing in the intro to avoid implying the Council Retreat and BOCC meeting start at the same time."
+          "suggestion": "Clarify timing in the intro to avoid implying the Council Retreat and BOCC meeting start at the same time.",
+          "resolved": true,
+          "resolution": "not an error: “Also at 10:00 AM” follows the 9:00 AM retreat sentence and reads as “also on Thursday”; the BOCC does start at 10:00"
         },
         {
           "check": "editorial",
@@ -73,7 +85,9 @@
           "where": "THU, DEC 3 · 9:00 AM — Town of Telluride Town Council Retreat",
           "quote": "Finance staff Zach Cartya",
           "problem": "'Cartya' appears to be a misspelling of a staff member's surname (unusual letter combination); likely 'Carta' or another name.",
-          "suggestion": "Verify and correct the spelling of 'Cartya'."
+          "suggestion": "Verify and correct the spelling of 'Cartya'.",
+          "resolved": true,
+          "resolution": "not an error: the agenda packet spells it “Zach Cartya”"
         },
         {
           "check": "editorial",
@@ -85,7 +99,9 @@
           "fix": {
             "find": "those with questions or interest in attending can reach out to:",
             "replace": "those with questions or interest in attending can reach out to the venue directly."
-          }
+          },
+          "resolved": false,
+          "resolution": "real: the source text ends “reach out directly to the venue for more information”; the dangling colon came in with the hand edits to the locked draft — Review Desk edit for Morgan"
         }
       ],
       "note": "Approved on the Review Desk — nothing was changed; apply any fix there and re-approve."
