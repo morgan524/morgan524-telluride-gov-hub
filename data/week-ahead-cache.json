@@ -1,6 +1,6 @@
 {
-  "hash": "f5cd3f3e952252fca1648e7d7f7278cff8ff6602",
-  "lede": "The biggest thing on the board this week is Thursday's special Town Council hearing on the appeal of a new three-story construction project at 208 S Fir Street — a neighbor challenge that puts Council in the appellate seat over a HARC approval, and those decisions shape what gets built in this town for a long time. Meanwhile, TMVOA votes to adopt its 2027 budget and an IGA tied to gondola funding on Wednesday, the Ecology Commission takes up a proposed ordinance to phase out gas-powered lawn equipment, and the County commissioners hold a special session to work through 2027 budget adjustments. And if you need a breather from all of it, the ski resort opens Saturday.",
+  "hash": "8c7d39a8fb9595f5948d08d8d8c0b1c8fd5cc65c",
+  "lede": "Town Council sits as an appellate body Thursday in a public hearing on a contested new construction at 208 S Fir Street — a three-story addition that a neighboring property owner challenged after HARC approved it in September, and the outcome could set a tone for how the Town handles similar appeals going forward. Alongside that, TMVOA votes to adopt its 2027 budget and approve a gondola-funding IGA on Wednesday, the County holds a special budget session, and the Ecology Commission takes up a proposed ordinance to phase out gas-powered lawn equipment townwide. And if you can surface for air, the ski resort opens Saturday.",
   "notable": [
     {
       "id": 0,
@@ -8,7 +8,7 @@
     },
     {
       "id": 1,
-      "stake": "Board decides whether to allow a $160,000 deed-restricted capital improvement exception."
+      "stake": "Board votes on $160,000 deed-restricted capital improvement exception — sets precedent."
     },
     {
       "id": 2,
@@ -16,15 +16,15 @@
     },
     {
       "id": 4,
-      "stake": "TMVOA adopts 2027 budget and votes on gondola-linked IGA by resolution."
+      "stake": "TMVOA adopts 2027 budget and votes on gondola-funding IGA by resolution."
     },
     {
       "id": 8,
-      "stake": "County board amends 2027 budget, including wildfire mitigation and Chamber seed funding."
+      "stake": "County board amends 2027 budget, including wildfire mitigation and Chamber seed money."
     },
     {
       "id": 9,
-      "stake": "Council rules on neighbor appeal of approved three-story construction at 208 S Fir Street."
+      "stake": "Council public hearing on appeal of approved three-story addition at 208 S Fir Street."
     }
   ]
 }

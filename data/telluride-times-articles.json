@@ -1,5 +1,17 @@
 [
   {
+    "title": "There's nothing like Noel Night",
+    "source": "Telluride Times",
+    "date": "November 29, 2026",
+    "firstSeen": "2026-11-29",
+    "newsTopic": "recreation",
+    "copy": "Noel Night in Telluride has expanded beyond evening hours, with many downtown shops running all-day discounts on the first Saturday of December. Deals range from 20% off at Dirt Dawg and Cashmere Red to 50% off everything at Second Chance Humane Society's Sit, Stay, Shop. The evening wraps up with Santa at Alpine Bank and the lighting of the ski-pole tree at Elks Park around 5:30.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news/article_8dca8b7a-d1e9-469f-8477-7cfe3edacbb9.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/32/d326d20d-0ae2-4603-b2b1-60c1d9b1f8b1/6b09b4eda7e5d.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "The SpongeBob Musical: ‘If nautical nonsense is something you wish’",
     "source": "Telluride Times",
     "date": "November 28, 2026",
@@ -145,6 +157,31 @@
     "imgHiRes": true
   },
   {
+    "title": "Thrive receives funding to expand mental health, substance use care",
+    "source": "Telluride Times",
+    "date": "November 26, 2026",
+    "firstSeen": "2026-11-26",
+    "newsTopic": "health",
+    "copy": "Thrive Community Health Network received a $160,000 grant from the Katz Amsterdam Foundation to expand bilingual mental health and substance use care here. Local surveys show 74% of adults say substance use has directly affected their life — well above the 47% national figure. Funding flows through San Miguel Resource Center, Communities that Care, and Telluride Regional Medical Center.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news_release/article_717feead-a266-4fc2-a488-cfd8df460a68.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    "imgHiRes": true
+  },
+  {
+    "title": "Two towns, one healthcare community, a shared future",
+    "source": "Telluride Times",
+    "date": "November 26, 2026",
+    "firstSeen": "2026-11-26",
+    "newsTopic": "public-safety",
+    "copy": "A long-time regional resident and Mountain Village homeowner makes the case that Telluride and Mountain Village already function as one healthcare community, and that a coordinated approach — local urgent care in both towns connected to emergency services at Society Turn — reflects that reality. The piece notes a 2014 plan for a Mountain Village medical center that never materialized, and flags the real costs of traveling for care, especially for parents, older residents, and workers without easy transportation. The call is for distributed, connected services rather than competing facilities.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/opinion/columnists/article_24a6bb5c-f30a-40ea-a4a4-92c5cacd057c.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/e/d1/ed1fbfe6-3e31-4f5e-963c-e14c04875ff3/6b02fe8077b26.image.jpg",
+    "isLetter": true,
+    "imgHiRes": true
+  },
+  {
     "title": "Letters to the Editor",
     "source": "Telluride Times",
     "date": "November 26, 2026",
@@ -218,31 +255,6 @@
     "claudeSummary": true,
     "href": "https://www.telluridenews.com/opinion/columnists/article_1f589efb-8da5-4927-adad-6fb2f347ba73.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/2/ee/2ee46764-3b19-4c5c-a04a-b969a1c403ee/6afedb7843f93.image.jpg",
-    "isLetter": true,
-    "imgHiRes": true
-  },
-  {
-    "title": "Thrive receives funding to expand mental health, substance use care",
-    "source": "Telluride Times",
-    "date": "November 26, 2026",
-    "firstSeen": "2026-11-26",
-    "newsTopic": "health",
-    "copy": "Thrive Community Health Network received a $160,000 grant from the Katz Amsterdam Foundation to expand bilingual mental health and substance use care here. Local surveys show 74% of adults say substance use has directly affected their life — well above the 47% national figure. Funding flows through San Miguel Resource Center, Communities that Care, and Telluride Regional Medical Center.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/news_release/article_717feead-a266-4fc2-a488-cfd8df460a68.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
-    "imgHiRes": true
-  },
-  {
-    "title": "Two towns, one healthcare community, a shared future",
-    "source": "Telluride Times",
-    "date": "November 26, 2026",
-    "firstSeen": "2026-11-26",
-    "newsTopic": "public-safety",
-    "copy": "A long-time regional resident and Mountain Village homeowner makes the case that Telluride and Mountain Village already function as one healthcare community, and that a coordinated approach — local urgent care in both towns connected to emergency services at Society Turn — reflects that reality. The piece notes a 2014 plan for a Mountain Village medical center that never materialized, and flags the real costs of traveling for care, especially for parents, older residents, and workers without easy transportation. The call is for distributed, connected services rather than competing facilities.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/opinion/columnists/article_24a6bb5c-f30a-40ea-a4a4-92c5cacd057c.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/e/d1/ed1fbfe6-3e31-4f5e-963c-e14c04875ff3/6b02fe8077b26.image.jpg",
     "isLetter": true,
     "imgHiRes": true
   },
