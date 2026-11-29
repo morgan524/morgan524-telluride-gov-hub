@@ -48,17 +48,6 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/36321/couch_1600x900.800x533.webp"
   },
   {
-    "title": "DJ Phoenix",
-    "link": "https://www.telluride.com/event/dj-phoenix/",
-    "description": "DJ Phoenix is a 30 year veteran of the Colorado house music scene and no stranger to Telluride party culture. Long time …",
-    "pubDate": "2026-11-27",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64408/screenshot_2026-11-19_at_2_36_47_pm.800x533.webp"
-  },
-  {
     "title": "Will Ski 4 Food",
     "link": "https://www.telluride.com/event/will-ski-4-food/",
     "description": "After an unforgettable world premiere at Snowbasin Resort, Will Ski 4 Food is headed to Telluride. Come spend an …",
@@ -524,5 +513,16 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/63805/screenshot_2026-10-13_at_4_07_42_pm.800x533.webp"
+  },
+  {
+    "title": "Chill With Chamber Music",
+    "link": "https://www.telluride.com/event/chill-with-chamber-music/",
+    "description": "This winter, Telluride Chamber Music is once again bringing music to the West End of our county with Community Concerts …",
+    "pubDate": "2027-01-28",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/58269/ezgif-community-concert-6.800x533.webp"
   }
 ]
