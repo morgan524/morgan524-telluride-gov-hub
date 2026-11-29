@@ -415,7 +415,12 @@ function bodyDesc(name, src) {
   if (/housing/.test(n)) return 'The regional housing authority — deed-restricted housing and applications.';
   return 'Regular public meeting. The agenda hasn’t been posted yet — details will follow closer to the meeting.';
 }
-const isWeak = (s) => !s || s.length < 32 || /agenda (tbd|not available|not yet|not posted)|hasn.t been posted|isn.t available|not available yet|no agenda|list of past meetings|meeting scheduled for|^regular meeting agenda/i.test(s);
+// "hasn't posted an agenda yet" (2026-11-29): the AI stub for the Dec 3 P&Z
+// special meeting put the verb before the noun, so neither this test nor
+// agendaPending below saw it and the card carried a "View agenda" link next to
+// "hasn't posted an agenda yet". Mirrored in scripts/audit-meeting-summaries.js
+// and pinned by test/agenda-pending-wording.test.js.
+const isWeak = (s) => !s || s.length < 32 || /agenda (tbd|not available|not yet|not posted)|hasn.t been posted|hasn.t posted (?:an? |its |the )?agenda|isn.t available|not available yet|no agenda|list of past meetings|meeting scheduled for|^regular meeting agenda/i.test(s);
 // URLs that are an agenda *index*, not an agenda: CivicPlus AgendaCenter, a
 // bare /agendas or /meetings path, a portal meeting list. See the agenda
 // resolution in the meeting-collect loop below.
@@ -514,7 +519,9 @@ for (const fn of MEETING_FNS) {
     // few days before). Fall back to the body description PLUS a clear pending
     // note, so the card reads as "details coming" rather than looking empty — it
     // fills in on its own once the agenda posts (the digest re-renders daily).
-    const agendaPending = /not posted|hasn['’]?t been posted|not available|not yet/i.test(sm);
+    // Keep this literal identical to the one in audit-meeting-summaries.js (the
+    // parity test compares them character for character).
+    const agendaPending = /not posted|hasn['’]?t been posted|hasn['’]?t posted (?:an? |its |the )?agenda|not available|not yet/i.test(sm);
     // Captured BEFORE sm is overwritten by the bodyDesc fallback: true means we
     // hold no agenda-derived content for this meeting at all.
     const noAgendaContent = isWeak(sm);

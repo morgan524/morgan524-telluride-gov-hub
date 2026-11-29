@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "Calling in a consultant — good idea or just more process?",
+    "body": "The town is seeking outside consulting services to do a comprehensive review of Telluride's employee rental housing policies. Planning & Zoning held a special meeting just to talk about the scope of that review. Nothing's been decided yet — this is still at the shape-of-the-question stage.\n\nSome folks will say independent eyes are overdue — these policies affect who can live here, and a fresh look is healthy. Others will wonder whether bringing in a consultant adds time and cost when the town already knows what the problems are.\n\nSo — does hiring outside help move things forward, or slow them down?",
+    "choices": [
+      "Fresh eyes are worth it",
+      "We already know the issues",
+      "Depends what they're asked",
+      "It's complicated"
+    ],
+    "sourceUrl": "/gov-hub.html",
+    "topics": [
+      "meeting"
+    ]
+  },
+  {
     "date": "2026-11-28",
     "title": "Should someone outside town hall review how housing gets handed out?",
     "body": "The Housing Authority Subcommittee is weighing a request for proposals to bring in outside consultants for a comprehensive review of the town's employee rental housing policies. On one hand, an independent look might surface blind spots that insiders miss — who gets a unit, how long they keep it, what the rules actually say versus what happens in practice. On the other hand, some will wonder whether hiring consultants is just a way to delay hard decisions the town already has the authority to make. Is outside expertise the right call here, or is this one the town should work out itself?",
@@ -420,21 +435,6 @@
       "Best time to bend the rules",
       "Sets a bad precedent",
       "Depends on the project"
-    ],
-    "sourceUrl": "/gov-hub.html",
-    "topics": [
-      "meeting"
-    ]
-  },
-  {
-    "date": "2026-10-30",
-    "title": "Should an outside consultant rewrite the housing rules?",
-    "body": "The Telluride Housing Authority Subcommittee is set to discuss a request for proposals to hire outside consulting services for a comprehensive review of the town's employee rental housing policies. That means fresh eyes — but also outside hands — on rules that shape who gets to live up here and under what terms.\n\nSome will see it as overdue: policies calcify, and an independent review could surface fixes insiders are too close to see. Others will wonder whether handing that work to consultants risks losing the local knowledge — and accountability — that should drive housing decisions.\n\nSo: is outside expertise the right tool for this, or should the community be leading its own review?",
-    "choices": [
-      "Bring in the outside experts",
-      "Keep it local and in-house",
-      "Depends on who they hire",
-      "It's complicated"
     ],
     "sourceUrl": "/gov-hub.html",
     "topics": [

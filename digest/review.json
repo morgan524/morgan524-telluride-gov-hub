@@ -1,57 +1,114 @@
 {
-  "reviewedAt": "2026-11-22 18:15",
-  "weekStart": "2026-11-23",
+  "reviewedAt": "2026-11-29 19:01",
+  "weekStart": "2026-11-30",
   "frozenUntil": "Tuesday morning (9 AM MDT / 8 AM MST)",
   "digests": [
     {
       "key": "weekly",
       "name": "The Week Ahead Outlook",
-      "subject": "The Week Ahead Outlook - November 23 - November 29, 2026",
+      "subject": "The Week Ahead Outlook - November 30 - December 6, 2026",
       "issues": [
         {
+          "severity": "high",
+          "check": "link",
+          "where": "https://events.ourayridgwayevents.com/event/ridgway-film-club-8555",
+          "url": "https://events.ourayridgwayevents.com/event/ridgway-film-club-8555",
+          "problem": "Link is broken (404).",
+          "resolved": false,
+          "resolution": "needs Morgan: event no longer on the Ouray/Ridgway calendar (404); the card sits in the approved, locked week.html — removing it means re-approving on the Review Desk"
+        },
+        {
           "check": "editorial",
-          "severity": "medium",
-          "where": "What to Attend · THU, NOV 26 · An Outlaw Thanksgiving at Alloy Kitchen",
-          "quote": "with live music on Thursday,",
-          "problem": "The event description ends mid-sentence with a trailing comma and no ellipsis, making it a broken sentence rather than a designed teaser cutoff.",
-          "suggestion": "Add an ellipsis to signal the intentional truncation, e.g. 'with live music on Thursday…'",
+          "severity": "high",
+          "where": "Intro paragraph — Telluride Housing Authority Subcommittee description",
+          "quote": "a high-stakes deed-restriction dispute over a Colorado Avenue unit at Gold Run — the proposed resale sits at 57%",
+          "problem": "The intro describes the item as a resale dispute, but the body makes clear it is a request for a capital improvement exception (a $160,000 roof replacement), not a resale. 'Proposed resale' and 'resale sits at 57% of the original purchase price' are factually wrong characterizations of the agenda item.",
+          "suggestion": "Rewrite the intro description to match the body: a request for an exception to the capital improvement limits under the deed restriction, covering a proposed $160,000 roof replacement that equals 57% of the original purchase price, well beyond the 30% cap.",
           "fix": {
-            "find": "with live music on Thursday,",
-            "replace": "with live music on Thursday…"
+            "find": "a high-stakes deed-restriction dispute over a Colorado Avenue unit at Gold Run — the proposed resale sits at 57% of the original $279,200 purchase price, nearly double the hard 30% absolute appreciation cap written into the older restriction, testing how strictly the town will enforce the rules that keep scarce workforce housing permanently affordable.",
+            "replace": "a request for an exception to the permitted capital improvement limits under a deed restriction at Gold Run — the proposed $160,000 roof replacement equals 57% of the original $279,200 purchase price, well beyond the 30% absolute cap written into the older restriction, testing how strictly the town will enforce the rules that keep scarce workforce housing permanently affordable."
           },
-          "fixed": true
+          "resolved": false,
+          "resolution": "real error (the item is a capital-improvement exception, not a resale), in the approved locked intro; source rule added in lib/rick-lede.js so the lede keeps the summary’s framing. Review Desk edit for Morgan"
+        },
+        {
+          "check": "editorial",
+          "severity": "high",
+          "where": "THU, DEC 3 · 5:30 PM — Town of Telluride Planning & Zoning Commission",
+          "quote": "This Special Meeting — rescheduled from the cancelled November 5 meeting — hasn't posted an agenda yet.",
+          "problem": "The body text states no agenda has been posted, but a 'View agenda →' link is present on this listing, directly contradicting the 'no agenda posted' language.",
+          "suggestion": "Remove the 'hasn't posted an agenda yet' sentence since an agenda link is present, or remove the agenda link if the agenda truly is not posted.",
+          "fix": {
+            "find": "This Special Meeting — rescheduled from the cancelled November 5 meeting — hasn't posted an agenda yet.",
+            "replace": "This Special Meeting — rescheduled from the cancelled November 5 meeting."
+          },
+          "resolved": true,
+          "resolution": "real: the stub “hasn’t posted an agenda yet” slipped past the agenda-pending wording test; fixed in weekly-email.js, audit-meeting-summaries.js, lib/clean-text.js + new test. Link in the approved email goes to the empty CivicWeb meeting page — harmless, left as approved"
         },
         {
           "check": "editorial",
           "severity": "medium",
-          "where": "What to Attend · FRI, NOV 27 · DJ Phoenix",
-          "quote": "DJ Phoenix is a 30 year veteran of the Colorado house music scene and no stranger to Telluride party culture. Long time",
-          "problem": "The description ends with 'Long time' — a broken sentence fragment with no ellipsis, indicating a missing truncation marker.",
-          "suggestion": "Add an ellipsis after 'Long time' to match the intended teaser format.",
+          "where": "THU, DEC 3 · 10:00 AM — San Miguel County Board of County Commissioners Special Meeting",
+          "quote": "A special BOCC session with two distinct parts. First, budget adjustments for 2027",
+          "problem": "The body announces 'two distinct parts' but only describes the first part; the second part is never mentioned, leaving the description incomplete.",
+          "suggestion": "Either describe the second part of the meeting or remove the 'two distinct parts' framing.",
           "fix": {
-            "find": "Telluride party culture. Long time",
-            "replace": "Telluride party culture. Long time…"
+            "find": "A special BOCC session with two distinct parts. First, budget adjustments for 2027: the board will work through potential amendments including clarifying the wildfire mitigation budget, a $50,000 seed-money request for establishing a Telluride-area Chamber of Commerce, and an additional cost contribution tied to a Youth Hangout project.",
+            "replace": "A special BOCC session covering budget adjustments for 2027: the board will work through potential amendments including clarifying the wildfire mitigation budget, a $50,000 seed-money request for establishing a Telluride-area Chamber of Commerce, and an additional cost contribution tied to a Youth Hangout project."
           },
-          "fixed": true
+          "resolved": false,
+          "resolution": "real: the ~520-char card cut the summary after “First,”; summary prompt in content-refresh.js now requires a stand-alone opening. Email text is in the locked draft — optional Review Desk edit for Morgan"
         },
         {
           "check": "editorial",
           "severity": "medium",
-          "where": "What to Attend · SAT, NOV 28 · Will Ski 4 Food",
-          "quote": "Come spend an",
-          "problem": "The description ends with 'Come spend an' — a broken sentence fragment mid-article with no ellipsis, indicating a missing truncation marker.",
-          "suggestion": "Add an ellipsis after 'Come spend an' to match the intended teaser format.",
+          "where": "Intro paragraph — Telluride Special Town Council description",
+          "quote": "two related appeals over a building HARC approved",
+          "problem": "The intro says 'two related appeals' but the body describes 'a challenge' (singular) — a single-item public hearing — creating an inconsistency about how many appeals are before the Council.",
+          "suggestion": "Align the intro and body: if there are two appeals, the body should say so; if there is one, the intro should say 'an appeal' rather than 'two related appeals'.",
+          "resolved": false,
+          "resolution": "real: the packet lists ONE appeal (Villiger, 208 S Fir); the bot summary said “both appeals” and the intro inflated it. Summary fixed in gov-helpers.js, counting rule added to the summary and lede prompts. Intro is in the locked draft — Review Desk edit for Morgan"
+        },
+        {
+          "check": "editorial",
+          "severity": "low",
+          "where": "THU, DEC 3 · 10:00 AM — San Miguel County Board of County Commissioners Special Meeting (intro paragraph)",
+          "quote": "Also at 10:00 AM, the San Miguel County Board of County Commissioners Special Meeting takes up 2027 budget adjustments",
+          "problem": "The intro paragraph says the BOCC meeting is 'also at 10:00 AM,' implying it overlaps with the Town Council Retreat at 9:00 AM, which is accurate, but the BOCC meeting starts at 10:00 AM while the retreat starts at 9:00 AM — 'also at 10:00 AM' could mislead readers into thinking both start simultaneously at 10:00 AM. However, the Mountain Village DRB also starts at 10:00 AM, so the 'also' is ambiguous at best.",
+          "suggestion": "Clarify timing in the intro to avoid implying the Council Retreat and BOCC meeting start at the same time.",
+          "resolved": true,
+          "resolution": "not an error: “Also at 10:00 AM” follows the 9:00 AM retreat sentence and reads as “also on Thursday”; the BOCC does start at 10:00"
+        },
+        {
+          "check": "editorial",
+          "severity": "low",
+          "where": "THU, DEC 3 · 9:00 AM — Town of Telluride Town Council Retreat",
+          "quote": "Finance staff Zach Cartya",
+          "problem": "'Cartya' appears to be a misspelling of a staff member's surname (unusual letter combination); likely 'Carta' or another name.",
+          "suggestion": "Verify and correct the spelling of 'Cartya'.",
+          "resolved": true,
+          "resolution": "not an error: the agenda packet spells it “Zach Cartya”"
+        },
+        {
+          "check": "editorial",
+          "severity": "low",
+          "where": "THU, DEC 3 · Private Event listing under What to Attend",
+          "quote": "those with questions or interest in attending can reach out to:",
+          "problem": "The sentence ends with 'reach out to:' and no contact information follows — this is leftover placeholder text.",
+          "suggestion": "Either add the contact information or remove the incomplete sentence.",
           "fix": {
-            "find": "Come spend an",
-            "replace": "Come spend an…"
+            "find": "those with questions or interest in attending can reach out to:",
+            "replace": "those with questions or interest in attending can reach out to the venue directly."
           },
-          "fixed": true
+          "resolved": false,
+          "resolution": "real: the source text ends “reach out directly to the venue for more information”; the dangling colon came in with the hand edits to the locked draft — Review Desk edit for Morgan"
         }
-      ]
+      ],
+      "note": "Approved on the Review Desk — nothing was changed; apply any fix there and re-approve."
     }
   ],
   "errors": [],
-  "total": 0,
-  "linksChecked": 33,
-  "fixed": 3
+  "total": 8,
+  "linksChecked": 47,
+  "fixed": 0
 }

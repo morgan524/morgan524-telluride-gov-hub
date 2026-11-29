@@ -654,6 +654,14 @@ CONTENT RULES:
   about the absence — the absence is the message, no further philosophy
   needed. Topics array should be empty in this case.
 - Never hallucinate names, vote counts, or decisions not in the source text.
+- Count items the way the agenda lists them. One appeal argued on two grounds is ONE
+  appeal; never promote arguments, sub-points, or packet attachments into extra items.
+  (2026-11-29: the Dec 4 Special Town Council summary ended "Council will hear both
+  appeals" for a single appeal, and the digest intro then promised "two related appeals".)
+- The digest card shows only the first two or three sentences (~520 characters), so the
+  opening must stand on its own. Never open with "two parts. First, …" or any framing
+  that only makes sense once a later "Second" or "Then" arrives — lead with the items.
+  (2026-11-29: the Dec 3 BOCC card announced "two distinct parts" and showed only the first.)
 - CONTINUED / TABLED ITEMS: an item introduced by "The following will be continued
   without discussion to…", "continued to…", or "Applicant requests to table…" is NOT
   being heard at this meeting, even when its full project description follows. Never
