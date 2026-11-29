@@ -1,5 +1,17 @@
 [
   {
+    "title": "The SpongeBob Musical: ‘If nautical nonsense is something you wish’",
+    "source": "Telluride Times",
+    "date": "November 28, 2026",
+    "firstSeen": "2026-11-28",
+    "newsTopic": "arts-culture",
+    "copy": "Telluride's Young People's Theater brings \"The SpongeBob Musical\" to the Sheridan Opera House Dec. 4–6, with a 6th-through-8th-grade cast of about 30 kids. The show features music originally written for Broadway by David Bowie, Cyndi Lauper, Aerosmith, and others.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/arts_and_entertainment/article_0927284d-7412-412d-95fb-95a4772e2e0a.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/e/7f/e7f638c6-b679-44a6-98e0-efc648da90b6/6b08137de24c0.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "Telluride Rewind",
     "source": "Telluride Times",
     "date": "November 28, 2026",
@@ -800,6 +812,24 @@
     "img": ""
   },
   {
+    "title": "Sign Up for the 2026 Turkey Trot!",
+    "source": "San Miguel County",
+    "date": "November 5, 2026",
+    "newsTopic": "community",
+    "copy": "",
+    "href": "https://www.sanmiguelcountyco.gov/CivicAlerts.aspx?aid=1424",
+    "img": "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=14909"
+  },
+  {
+    "title": "Black Bear and Imogene Passes Closed for the Winter",
+    "source": "San Miguel County",
+    "date": "November 3, 2026",
+    "newsTopic": "community",
+    "copy": "",
+    "href": "https://www.sanmiguelcountyco.gov/CivicAlerts.aspx?aid=1423",
+    "img": "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=14906"
+  },
+  {
     "title": "Treasurer's Office Closed Weds 11/25 - Fri 11/27",
     "source": "San Miguel County",
     "date": "November 24, 2026",
@@ -807,6 +837,15 @@
     "copy": "The Treasurer's office will be closed Weds 11/25 - Fri 11/27.",
     "href": "https://www.sanmiguelcountyco.gov/AlertCenter.aspx?AID=553",
     "img": ""
+  },
+  {
+    "title": "Black Bear and Imogene Passes Closed for the Winter",
+    "source": "San Miguel County",
+    "date": "November 3, 2026",
+    "newsTopic": "community",
+    "copy": "Due to changing weather conditions and the onset of winter, Imogene and Black Bear Passes are now officially closed for the season.",
+    "href": "https://www.sanmiguelcountyco.gov/AlertCenter.aspx?AID=551",
+    "img": "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=14906"
   },
   {
     "title": "Town Reminds Residents and Businesses about Snow Removal Rules",
