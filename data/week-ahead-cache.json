@@ -1,30 +1,30 @@
 {
-  "hash": "72b6674f47260e143a497a7232d9dde37df06861",
-  "lede": "The biggest thing on the calendar this week is Thursday's special Town Council session, where Council sits as an appellate body on a contested HARC approval for a three-story addition at 208 S Fir Street — an adjacent neighbor filed the appeal and this is the hearing. Alongside that, the Ecology Commission takes up a proposed ordinance to phase out gas-powered lawn equipment townwide, TMVOA moves to adopt its 2027 budget and vote on a gondola-related IGA, and the County holds a special BOCC session touching budget amendments including wildfire mitigation funding and a Chamber seed-money request. Oh, and the ski resort opens Saturday.",
+  "hash": "de36697ce2a84da876070bf6abd3d55502d465c2",
+  "lede": "The biggest thing on the government calendar this week is Thursday's Special Town Council meeting, where Council sits as an appellate body on a contested HARC approval for a three-story addition at 208 S Fir Street — a neighbor challenge that could reshape how that block looks for decades. Alongside that, the Ecology Commission takes up a proposed ordinance to phase out gas-powered lawn equipment townwide, TMVOA votes to adopt its 2027 budget and approve a gondola-tied IGA, and the County holds a special BOCC session touching wildfire mitigation funding and a Chamber seed-money request. Oh, and the ski resort opens Saturday.",
   "notable": [
-    {
-      "id": 9,
-      "stake": "Council hears appeal of approved 3-story addition at 208 S Fir Street."
-    },
-    {
-      "id": 2,
-      "stake": "Proposed ordinance would ban gas lawn equipment townwide starting 2028."
-    },
-    {
-      "id": 4,
-      "stake": "TMVOA votes to adopt 2027 budget and approve gondola-linked SMART IGA."
-    },
-    {
-      "id": 8,
-      "stake": "County amends 2027 budget; wildfire mitigation and Chamber funding on table."
-    },
     {
       "id": 0,
       "stake": "Public hearing on expanded street closure for 2027 Skijoring event footprint."
     },
     {
       "id": 1,
-      "stake": "Housing authority decides on $160,000 deed-restricted capital improvement exception."
+      "stake": "Vote on $160,000 deed-restriction exception — sets precedent for housing program limits."
+    },
+    {
+      "id": 2,
+      "stake": "Proposed ordinance would ban gas lawn equipment townwide by 2028–2030."
+    },
+    {
+      "id": 4,
+      "stake": "TMVOA votes to adopt 2027 budget and approve gondola-funding IGA."
+    },
+    {
+      "id": 8,
+      "stake": "County budget amendments include wildfire mitigation funds and Chamber seed money."
+    },
+    {
+      "id": 9,
+      "stake": "Council hears appeal of approved three-story addition at 208 S Fir Street."
     }
   ]
 }

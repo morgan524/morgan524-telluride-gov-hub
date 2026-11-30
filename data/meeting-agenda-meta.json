@@ -500,7 +500,7 @@
   "telluride|2026-12-11|Telluride Housing Authority Subcommittee Special Meeting - Dec 11 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8365",
     "sv": 4,
-    "ph": "a1510f31cbcea7db"
+    "ph": "635fc2db9b080013"
   },
   "telluride|2026-12-08|Telluride Housing Authority Subcommittee Special Meeting - Dec 08 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8364",
@@ -539,7 +539,7 @@
   "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
     "sv": 4,
-    "ph": "a9cbc18b4b321503"
+    "ph": "17e4f9dd2ee65452"
   },
   "telluride|2026-12-17|Planning & Zoning Commission Chair - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8109",
@@ -570,7 +570,7 @@
   "telluride|2026-12-15|Special Joint Planning & Zoning Commission - Dec 15 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8368",
     "sv": 4,
-    "ph": "48c342c8e69c52ee"
+    "ph": "42ee0641b5a0c681"
   },
   "norwood|2026-12-21|Planning and Zoning Commission Meeting": {
     "sv": 4,
@@ -592,6 +592,9 @@
     "meetingId": "886 4762 0336",
     "passcode": "118664",
     "phone": "719-359-4580",
+    "sv": 4
+  },
+  "county|2026-12-08|Historical Commission": {
     "sv": 4
   }
 }

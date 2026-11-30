@@ -1,27 +1,5 @@
 [
   {
-    "title": "Strings and Keys",
-    "link": "https://koto.org/event/strings-and-keys/",
-    "description": "Annie Foxen and pianist, Oliver Henry (both WPL staff members). Perfect for reading, relaxing, or simply listening. Free and open to the public. All ages are welcome.",
-    "pubDate": "2026-11-30T12:00:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Wilkinson Public Library, Telluride",
-    "imageUrl": ""
-  },
-  {
-    "title": "Desserts and Docs-The Colorado Experience",
-    "link": "https://koto.org/event/desserts-and-docs-the-colorado-experience-2/",
-    "description": "Join us for this 4 part series as we watch episodes from RMPBS Flagship history series, explores the people, places. and events that has shaped Colorado's rich heritage. August: \"The Original Coloradans\" An incredible look at the Ute Nation, their history before colonization, and their interactions with early trappers. September: \" October: November: \"The Games That Never Happened\". The fascinating modern-history story of how Denver became the only city in the world to win the Winter Olympics and then vote to give them back!",
-    "pubDate": "2026-11-30T13:30:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Wilkinson Public Library, Telluride",
-    "imageUrl": ""
-  },
-  {
     "title": "Trivia Night at The Stronghouse Brew Pub",
     "link": "https://koto.org/event/trivia-night-at-the-stronghouse-brew-pub/",
     "description": "Gather together your smartest friends and come on down to the Stronghouse Brew Pub for a thrilling night of Library Trivia! Top three teams will get a gift card to the Stronghouse ($75, $50, $25) and we'll do additional raffles for people who have a library card and/or a Friends of the Library membership. There will be staff members on hand to help you get a library card and/or a FOL membership if you don't have one already. Please keep your teams to a max of 6 and get ready for a night of brain-teasing fun! Get there early to grab your seat and a bite to eat!",
@@ -31,6 +9,17 @@
     "category": "Community Event",
     "location": "Stronghouse Brewpub, Telluride",
     "imageUrl": "https://koto.org/wp-content/uploads/2026/10/dec-Trivia-2.png"
+  },
+  {
+    "title": "A Sacred Pause Free Film Screening",
+    "link": "https://koto.org/event/a-sacred-pause-free-film-screening/",
+    "description": "Please join Thrive Community Health Network on Tuesday, December 1st from 6:30-8:30pm at the Telluride Science and Innovation Center for a free screening of the award-winning documentary about the Selah Carefarm in Sedona, AZ. A Sacred Pause documents real stories of deep grief and how people have found solace at the Selah Carefarm. For those of us who are grieving this holiday season, the film may provide some validation that the pain from grief is real and there are others in our community who understand. This film is recommended for ages 16 and up, as it explores intense, raw experiences of grief and loss.",
+    "pubDate": "2026-12-01T18:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Telluride Science &#038; Innovation Center, TELLURIDE",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/A-Sacred-Pause.png"
   },
   {
     "title": "Bardic Trails Online Poetry Night",
@@ -53,6 +42,17 @@
     "category": "Community Event",
     "location": "",
     "imageUrl": "https://koto.org/wp-content/uploads/2025/12/Screenshot-2025-11-10-at-2.54.42-PM.png"
+  },
+  {
+    "title": "Family Workshop – S.T.E.A.M Activity Stations",
+    "link": "https://koto.org/event/family-workshop-s-t-e-a-m-activity-stations/",
+    "description": "Join Bright Futures and the Wilkinson Public Library for a fun night of STEAM Exploration. Stations will be set up for children and adults to enjoy Science, Technology, Engineering, Art and Math. Únete a Bright Futures y a la Biblioteca Pública Wilkinson para una noche divertida de exploración STEAM. Se instalarán estaciones para que niños y adultos disfruten de la ciencia, la tecnología, la ingeniería, el arte y las matemáticas.",
+    "pubDate": "2026-12-03T17:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/PAT-Workshops-26-27-4.pdf-1800-x-900-px.png"
   },
   {
     "title": "Up-Off Gymnastics, Dance, and Spanish",
@@ -308,6 +308,17 @@
     "imageUrl": ""
   },
   {
+    "title": "Telluride Choral Society's WinterSing 2026 Concert",
+    "link": "https://koto.org/event/telluride-choral-societys-wintersing-2026-concert/2026-12-11/",
+    "description": "The Telluride Choral Society presents WinterSing 2026 concerts! Friday, December 11th at 7:00 pm and Sunday, December 13th at 4:00 pm. Both at Christ Church, 434 W. Columbia. Tickets at the door.",
+    "pubDate": "2026-12-11T19:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Christ Church Telluride, TELLURIDE",
+    "imageUrl": ""
+  },
+  {
     "title": "The Sherbino Presents: Before Words There Were Birds: An Old Caw Medicine Show with Poetry, Storytelling, Music & More",
     "link": "https://koto.org/event/the-sherbino-presents-before-words-there-were-birds-an-old-caw-medicine-show-with-poetry-storytelling-music-more/",
     "description": "December 12 @ 6:00 pm – 7:30 pm Seated Show. Doors at 5:30, show at 6:00 || $20 general admission, $18 seniors/students (under 18 or over 65) in advance. Prices go up the day of the show. Before Words There Were Birds: an Old Caw Medicine Show with Poetry, Storytelling, Music and more, featuring consummate performers and poets Rosemerry Wahtola Trommer, Wendy Videlock, Ellen Metrick and Daiva Chesonis. Before we named the rivers or drew boundaries across the land, there were birds. They were among our first musicians, our first messengers, and perhaps our first poets. The evening takes its inspiration from ravens and crows, owls and hawks, songbirds and migrating flocks—and from the ancient human impulse to listen closely to the more-than-human world. Poems and stories will mingle with breath, rhythm, flute song, humor, silence, and the ancient rhythm of the frame drum. …",
@@ -350,6 +361,17 @@
     "category": "Community Event",
     "location": "Wilkinson Public Library, Telluride",
     "imageUrl": "https://koto.org/wp-content/uploads/2025/04/tea-1.jpg"
+  },
+  {
+    "title": "Telluride Choral Society's WinterSing 2026 Concert",
+    "link": "https://koto.org/event/telluride-choral-societys-wintersing-2026-concert/2026-12-13/",
+    "description": "The Telluride Choral Society presents WinterSing 2026 concerts! Friday, December 11th at 7:00 pm and Sunday, December 13th at 4:00 pm. Both at Christ Church, 434 W. Columbia. Tickets at the door.",
+    "pubDate": "2026-12-13T16:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Christ Church Telluride, TELLURIDE",
+    "imageUrl": ""
   },
   {
     "title": "Sunday Live Music in the Lounge at Mountain Lodge Telluride",
@@ -407,6 +429,17 @@
     "imageUrl": ""
   },
   {
+    "title": "Elf – The Musical",
+    "link": "https://koto.org/event/elf-the-musical/2026-12-17/",
+    "description": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
+    "pubDate": "2026-12-17T18:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Sheridan Opera House, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
+  },
+  {
     "title": "Up-Off Gymnastics, Dance, and Spanish",
     "link": "https://koto.org/event/up-off-gymnastics-dance-and-spanish/2026-12-18/",
     "description": "We are a MOBILE family business offering non-competitive Gymnastics, Preschool Spanish, & Dance classes to the San Miguel County area. Tia Uphoff was a competitive gymnast and an instructor for 20+ years, helping children develop balance, flexibility, strength and proper tumbling techniques while using positive reinforcement and encouragement for success. Infant to Age 5 — Padres & Pequenos Class – $10.00 per class This class invites adults & kids to participate in Educational songs, in English & Spanish, with intro to gymnastics. Sign up at any time and get started weekly. Fridays — 11:15-11:40 am @ Lone Cone Library Norwood K to 3rd Grade week Session 8 Week Winter Session $150 for the 8 sessions. Thursdays – 430-530 pm @ Lone Cone Library Norwood For more information and to register: Contact Tia @ liv2danz247@gmail.com or find us on Facebook!",
@@ -429,6 +462,17 @@
     "imageUrl": ""
   },
   {
+    "title": "Elf – The Musical",
+    "link": "https://koto.org/event/elf-the-musical/2026-12-18/",
+    "description": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
+    "pubDate": "2026-12-18T18:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Sheridan Opera House, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
+  },
+  {
     "title": "Mind Blown Telluride",
     "link": "https://koto.org/event/mind-blown-telluride/2026-12-18/",
     "description": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
@@ -449,27 +493,5 @@
     "category": "Community Event",
     "location": "Mountain Lodge Telluride, Mountain Village",
     "imageUrl": ""
-  },
-  {
-    "title": "Craig Childs’ Dark Night 2026: ON FIRE, A Night of Storytelling, Visual Media and Poetry",
-    "link": "https://koto.org/event/craig-childs-dark-night-2026-on-fire-a-night-of-storytelling-visual-media-and-poetry/",
-    "description": "Doors at 6:30 PM || Event Starts at 7 PM || Seated Event Reserved Section — $29 advance Reserved seats may be selected from the seating chart and will be assigned to you after purchase. Your name will be placed on the chair(s) you purchase. General Admission — $22 advance GA seating is located behind the reserved section and is not assigned. Author and storyteller Craig Childs brings his 2026 Dark Night show, ON FIRE, to The Sherbino this December. CRAIG CHILDS has published more than a dozen critically acclaimed books, including Tracing Time: Seasons of Rock Art on the Colorado Plateau, The Secret Knowledge of Water, Atlas of a Lost World, and The Wild Dark: Finding the Night Sky in the Age of Light (Torrey House Press, May 2025). He was awarded the 2026 John Burroughs Medal for distinguished nature writing. …",
-    "pubDate": "2026-12-19T18:30:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "The Sherbino, Ridgway",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/Craig-childs-Dec-19.png"
-  },
-  {
-    "title": "Mind Blown Telluride",
-    "link": "https://koto.org/event/mind-blown-telluride/2026-12-19/",
-    "description": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
-    "pubDate": "2026-12-19T19:30:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
   }
 ]

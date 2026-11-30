@@ -1,15 +1,15 @@
 [
   {
-    "title": "Desserts and Docs-The Colorado Experience",
-    "href": "https://koto.org/event/desserts-and-docs-the-colorado-experience-2/",
+    "title": "Desserts and Docs: The Colorado Experience",
+    "href": "https://telluridelibrary.libcal.com/event/17162469?hs=a",
     "date": "2026-11-30",
     "time": "1:30 PM",
-    "location": "Wilkinson Public Library, Telluride",
+    "location": "Program Room",
     "town": "Telluride",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-3.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Join us for this 4 part series as we watch episodes from RMPBS Flagship history series, explores the people, places. and events that has shaped Colorado's rich heritage. August: \"The Original Coloradans\" An incredible look at the Ute…",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_07_09_16_24_04.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "1:30 PM – 2:30 PM · Join us for this 4 part series as we watch episodes from RMPBS Flagship history series, explores the people, places. and events that has shaped Colorado s rich heritage. August: \"The Original Coloradans\" An incredible…",
     "type": "Community"
   },
   {
@@ -37,19 +37,6 @@
     "source": "Wilkinson Public Library",
     "desc": "10:30 AM – 11:30 AM · Music, Movement, and Joyful Learning for Kids! This program will be in the program room. M sica, Movimiento, y Aprendizaje Alegre para ni os! Este programa ser en la sala de programas.",
     "type": "Family & Kids"
-  },
-  {
-    "title": "Strings and Keys",
-    "href": "https://koto.org/event/strings-and-keys/",
-    "date": "2026-11-30",
-    "time": "12:00 PM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-8.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Annie Foxen and pianist, Oliver Henry (both WPL staff members). Perfect for reading, relaxing, or simply listening. Free and open to the public. All ages are welcome.",
-    "type": "Talks & Classes"
   },
   {
     "title": "Strings and Keys with Annie and Oliver",
@@ -156,7 +143,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours…",
     "type": "Community",
-    "endDate": "2027-01-28"
+    "endDate": "2027-01-29"
   },
   {
     "title": "Mamas & Caregivers Connect - Prenatal, Postpartum, and Beyond",
@@ -200,6 +187,32 @@
     "type": "Music"
   },
   {
+    "title": "Ouray Public Library Volunteer and Patron Appreciation Night",
+    "href": "https://events.ourayridgwayevents.com/event/ouray-public-library-volunteer-and-patron-appreciation-night",
+    "date": "2026-12-01",
+    "time": "4:00 PM",
+    "location": "Ouray Public Library",
+    "town": "Ouray",
+    "img": "https://localist-images.azureedge.net/photos/54568643722384/huge/fdc3ca4617ba044ffe2a3ad4d5885363b8639889.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "A community open house at the Ouray Public Library honoring the volunteers and patrons who support the library throughout the year. The celebration includes snacks and a festive atmosphere.",
+    "type": "Community"
+  },
+  {
+    "title": "Ridgway HS Basketball vs. Montrose",
+    "href": "https://events.ourayridgwayevents.com/event/ridgway-hs-basketball-vs-montrose",
+    "date": "2026-12-01",
+    "time": "4:00 PM",
+    "location": "Ridgway Secondary School",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54656352151565/huge/e77ec2af666d532e7a34b0cf3c052768a483c927.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Ridgway High School hosts Montrose for a home basketball doubleheader at the Ridgway Secondary School gym, featuring girls varsity and boys JV and varsity matchups. Admission proceeds support the athletic program, and concessions will be…",
+    "type": "Outdoors & Sports"
+  },
+  {
     "title": "Open Studio Live Figure Drawing",
     "href": "https://events.ourayridgwayevents.com/event/open-studio-live-figure-drawing",
     "date": "2026-12-01",
@@ -211,6 +224,20 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "✍️ Open Studio Figure Drawing (Clothed) 🎨 Take a break from screens and spend the evening drawing the human figure Join us for a relaxed, uninstructed open studio figure drawing session featuring a live, clothed model. Whether you're an…",
     "type": "Arts & Film"
+  },
+  {
+    "title": "Singer Songwriter Night",
+    "href": "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
+    "date": "2026-12-01",
+    "time": "5:30 AM",
+    "location": "The Adobe Inn",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54598024244665/huge/700b24ef8a9d8d38ff0de4ff40a0b473ff7c7b12.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "A recurring Singer Songwriter Night at The Adobe Inn brings together local and traveling artists for an evening of original music. The event is part of an ongoing winter series celebrating the singer-songwriter format.",
+    "type": "Music",
+    "endDate": "2027-01-27"
   },
   {
     "title": "Trivia Night at The Stronghouse Brew Pub",
@@ -253,6 +280,19 @@
     "endDate": "2027-01-06"
   },
   {
+    "title": "A Sacred Pause Free Film Screening",
+    "href": "https://koto.org/event/a-sacred-pause-free-film-screening/",
+    "date": "2026-12-01",
+    "time": "6:30 PM",
+    "location": "Telluride Science &#038; Innovation Center, TELLURIDE",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/11/A-Sacred-Pause.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Please join Thrive Community Health Network on Tuesday, December 1st from 6:30-8:30pm at the Telluride Science and Innovation Center for a free screening of the award-winning documentary about the Selah Carefarm in Sedona, AZ. A Sacred…",
+    "type": "Arts & Film"
+  },
+  {
     "title": "Bardic Trails Online Poetry Night",
     "href": "https://koto.org/event/bardic-trails-online-poetry-night-3/2026-12-01/",
     "date": "2026-12-01",
@@ -277,6 +317,20 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Welcome to Ridgway's functional strength and mobility training for women. Functional means we focus on movements that mimic everyday activities and improve overall mobility, strength and fitness. Exercises often work multiple muscle groups…",
     "type": "Talks & Classes",
+    "endDate": "2026-12-31"
+  },
+  {
+    "title": "Cimarron Gathering Place",
+    "href": "https://events.ourayridgwayevents.com/event/cimarron-gathering-place-5106",
+    "date": "2026-12-01",
+    "time": "9:00 AM",
+    "location": "Ouray County Fairgrounds and 4H Events Center",
+    "town": "Ouray",
+    "img": "https://localist-images.azureedge.net/photos/54648998656681/huge/89c79a2aa89293241476f235d9a5e6e52fea06af.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "To see the calendar for each day's detailed schedule of events go to www.gotorocc.org/cimarron-gathering-place . Scheduled activities include: tai chi, Qi Gong, games, crafts, discussion groups, talks and more. All are welcome!!",
+    "type": "Wellness",
     "endDate": "2026-12-31"
   },
   {
@@ -416,6 +470,20 @@
     "endDate": "2026-12-30"
   },
   {
+    "title": "Boys & Girls Basketball San Juan Mountain Madness",
+    "href": "https://events.ourayridgwayevents.com/event/san-juan-mountain-madness",
+    "date": "2026-12-03",
+    "time": "2:00 PM",
+    "location": "Ridgway Secondary School",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54656640207004/huge/75c4d6bfcbeac0212b02f54c2173184f36e98d14.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "",
+    "type": "Outdoors & Sports",
+    "endDate": "2026-12-05"
+  },
+  {
     "title": "Art Walk Telluride",
     "href": "https://koto.org/event/art-walk-telluride/2026-12-03/",
     "date": "2026-12-03",
@@ -427,6 +495,19 @@
     "source": "KOTO Community Calendar",
     "desc": "Join us the first Thursday of every month for Telluride's Art Walk. It will be an evening filled with inspiring exhibits, engaging receptions, and the chance to meet local and visiting artists. From 5–7 pm, participating venues will open…",
     "type": "Arts & Film"
+  },
+  {
+    "title": "Family Workshop – S.T.E.A.M Activity Stations",
+    "href": "https://koto.org/event/family-workshop-s-t-e-a-m-activity-stations/",
+    "date": "2026-12-03",
+    "time": "5:00 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/11/PAT-Workshops-26-27-4.pdf-1800-x-900-px.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Join Bright Futures and the Wilkinson Public Library for a fun night of STEAM Exploration. Stations will be set up for children and adults to enjoy Science, Technology, Engineering, Art and Math. Únete a Bright Futures y a la Biblioteca…",
+    "type": "Family & Kids"
   },
   {
     "title": "Private Event",
@@ -1020,6 +1101,20 @@
     "type": "Music"
   },
   {
+    "title": "Ridgway Film Club - Film Screening and Discussion",
+    "href": "https://events.ourayridgwayevents.com/event/ridgway-film-club-8555",
+    "date": "2026-12-06",
+    "time": "7:00 PM",
+    "location": "Decker Community Room",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54631484321427/huge/ead006a763940115d29134649c759de0692fc3ab.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Free film screening with discussion afterwards. For movie details, sign up here (movie names released via email the week prior) www.ridgwayfilmclub.wordpress.com Sponsored by Ridgway Public Library.",
+    "type": "Arts & Film",
+    "endDate": "2027-01-10"
+  },
+  {
     "title": "Monthly Karate in Ouray County",
     "href": "https://events.ourayridgwayevents.com/event/monthly-karate-in-ouray-county",
     "date": "2026-12-07",
@@ -1244,6 +1339,19 @@
     "endDate": "2027-05-28"
   },
   {
+    "title": "Noel Night Party at The Alibi!",
+    "href": "https://www.telluride.com/event/noel-night-party-at-the-alibi/",
+    "date": "2026-12-09",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/64515/dsc_0781.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Moon Bear Jewels, Tim's Naturals, Roaming a Rock Creative, July 5, Telluride Theater, and Telluride Wheelhouse are …",
+    "type": "Arts & Film"
+  },
+  {
     "title": "Ouray Public Library Art Opening Reception for Sunny Wick",
     "href": "https://events.ourayridgwayevents.com/event/ouray-public-library-art-opening-reception-for-sunny-wick",
     "date": "2026-12-09",
@@ -1337,6 +1445,19 @@
     "type": "Food & Drink"
   },
   {
+    "title": "Brews for the Backcountry • ROCC Pint Night with Flannel Feedback",
+    "href": "https://events.ourayridgwayevents.com/event/brews-for-the-backcountry-rocc-pint-night-with-flannel-feedback",
+    "date": "2026-12-10",
+    "time": "5:00 PM",
+    "location": "Floating Lotus Brewery",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54650348419772/huge/48d03b16ae48ec43b383a71fc7a51e04714659b6.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Break out the flannel and bring your trail crew. On Thursday, December 10, from 5–9 PM, Flannel Feedback brings live ’90s rock and grunge covers to Floating Lotus Brewery & Taproom, 144 Campbell Lane, Ridgway, CO. We’re teaming up with the…",
+    "type": "Outdoors & Sports"
+  },
+  {
     "title": "The Creative Exchange at Telluride Arts HQ",
     "href": "https://koto.org/event/the-creative-exchange-at-telluride-arts-hq-2/2026-12-10/",
     "date": "2026-12-10",
@@ -1361,6 +1482,20 @@
     "source": "KOTO Community Calendar",
     "desc": "Join the Telluride Mountain Club and PI Avy Fund for our first Backcountry Chat of the season! We will cover several important topics to help backcountry users get dialed before heading into the mountains this season. Colorado Avalanche…",
     "type": "Community"
+  },
+  {
+    "title": "Community Meditation",
+    "href": "https://events.ourayridgwayevents.com/event/community-meditation-1981",
+    "date": "2026-12-10",
+    "time": "6:30 PM",
+    "location": "Decker Community Room",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54631467293880/huge/1cc72a138254347665e87c2462345214a7784cfa.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Join us for a peer-led meditation series at the Decker Community Room. We will focus on practices for navigating Ridgway's quiet winter solitude! Free and open to the public!",
+    "type": "Wellness",
+    "endDate": "2027-01-29"
   },
   {
     "title": "Clothing Swap",
@@ -1535,6 +1670,19 @@
     "type": "Community"
   },
   {
+    "title": "Telluride Choral Society's WinterSing 2026 Concert",
+    "href": "https://koto.org/event/telluride-choral-societys-wintersing-2026-concert/2026-12-11/",
+    "date": "2026-12-11",
+    "time": "7:00 PM",
+    "location": "Christ Church Telluride, TELLURIDE",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "The Telluride Choral Society presents WinterSing 2026 concerts! Friday, December 11th at 7:00 pm and Sunday, December 13th at 4:00 pm. Both at Christ Church, 434 W. Columbia. Tickets at the door.",
+    "type": "Music"
+  },
+  {
     "title": "Easy Jim Residency Night 1",
     "href": "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency",
     "date": "2026-12-11",
@@ -1707,6 +1855,19 @@
     "type": "Community"
   },
   {
+    "title": "Après at 9,545 with SUBSHIFT with Snuffy",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/apres-at-9-545/",
+    "date": "2026-12-12",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/50245/apres-at-9545-dec12-2160x1080.jpg",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "An après-ski gathering at Mountain Lodge in Mountain Village, held on the pool deck at 9,545 feet, featuring a performance by SUBSHIFT with Snuffy. The event is part of a Saturday winter series running throughout the season.",
+    "type": "Community"
+  },
+  {
     "title": "Palm Arts Dance Presents: Neverland",
     "href": "https://koto.org/event/palm-arts-dance-presents-neverland/2026-12-13/",
     "date": "2026-12-13",
@@ -1731,6 +1892,19 @@
     "source": "KOTO Community Calendar",
     "desc": "Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective in the Telluride Room. Seating is limited; please sign up at telluridelibrary.org in advance.",
     "type": "Community"
+  },
+  {
+    "title": "Telluride Choral Society's WinterSing 2026 Concert",
+    "href": "https://koto.org/event/telluride-choral-societys-wintersing-2026-concert/2026-12-13/",
+    "date": "2026-12-13",
+    "time": "4:00 PM",
+    "location": "Christ Church Telluride, TELLURIDE",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "The Telluride Choral Society presents WinterSing 2026 concerts! Friday, December 11th at 7:00 pm and Sunday, December 13th at 4:00 pm. Both at Christ Church, 434 W. Columbia. Tickets at the door.",
+    "type": "Music"
   },
   {
     "title": "Sunday Live Music in the Lounge at Mountain Lodge Telluride",
@@ -1851,20 +2025,6 @@
     "type": "Family & Kids"
   },
   {
-    "title": "Elf the Musical",
-    "href": "https://www.telluride.com/event/elf-the-musical/",
-    "date": "2026-12-17",
-    "time": "5:00 PM",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/63709/elf_instagram.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "Buddy, an orphan, mistakenly crawls into Santa’s bag and is transported to the North Pole. To find his father, Buddy …",
-    "type": "Arts & Film",
-    "endDate": "2026-12-25"
-  },
-  {
     "title": "Salon Night at Telluride Arts HQ",
     "href": "https://koto.org/event/salon-night-at-telluride-arts-hq/2026-12-17/",
     "date": "2026-12-17",
@@ -1889,6 +2049,19 @@
     "source": "KOTO Community Calendar",
     "desc": "The Telluride Gold Kings kick off their Thursday evening winter residency with a live music show at the Sheridan Historic Bar. This marks the start of what promises to be a regular series of performances at one of Telluride's most storied…",
     "type": "Music"
+  },
+  {
+    "title": "Elf – The Musical",
+    "href": "https://koto.org/event/elf-the-musical/2026-12-17/",
+    "date": "2026-12-17",
+    "time": "6:00 PM",
+    "location": "Sheridan Opera House, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts…",
+    "type": "Arts & Film"
   },
   {
     "title": "Wild Love Tigress",
@@ -1995,6 +2168,19 @@
     "type": "Food & Drink"
   },
   {
+    "title": "Elf – The Musical",
+    "href": "https://koto.org/event/elf-the-musical/2026-12-18/",
+    "date": "2026-12-18",
+    "time": "6:00 PM",
+    "location": "Sheridan Opera House, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts…",
+    "type": "Arts & Film"
+  },
+  {
     "title": "Gin & Gingerbread House Decorating (Ages 21+)",
     "href": "https://events.ourayridgwayevents.com/event/gin-gingerbreadhouse-decorating-ages-21",
     "date": "2026-12-18",
@@ -2060,32 +2246,6 @@
     "type": "Community"
   },
   {
-    "title": "Craig Childs’ Dark Night 2026: ON FIRE, A Night of Storytelling, Visual Media and Poetry",
-    "href": "https://koto.org/event/craig-childs-dark-night-2026-on-fire-a-night-of-storytelling-visual-media-and-poetry/",
-    "date": "2026-12-19",
-    "time": "6:30 PM",
-    "location": "The Sherbino, Ridgway",
-    "town": "Ridgway",
-    "img": "https://koto.org/wp-content/uploads/2026/11/Craig-childs-Dec-19.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Doors at 6:30 PM || Event Starts at 7 PM || Seated Event Reserved Section — $29 advance Reserved seats may be selected from the seating chart and will be assigned to you after purchase. Your name will be placed on the chair(s) you…",
-    "type": "Community"
-  },
-  {
-    "title": "Mind Blown Telluride",
-    "href": "https://koto.org/event/mind-blown-telluride/2026-12-19/",
-    "date": "2026-12-19",
-    "time": "7:30 PM",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "town": "Mountain Village",
-    "img": "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing…",
-    "type": "Community"
-  },
-  {
     "title": "Joint Point",
     "href": "https://www.alibitelluride.com/calendar#eca-event=joint-point",
     "date": "2026-12-19",
@@ -2097,6 +2257,19 @@
     "source": "The Alibi",
     "desc": "Joint Point is an original jam band from Colorado known for blending adventurous rock with improvisational, genre-spanning musicianship. The group performs at The Alibi in Telluride, bringing their signature live sound to an intimate…",
     "type": "Arts & Film"
+  },
+  {
+    "title": "SOLD OUT – Craig Childs' Dark Night 2026: ON FIRE, A Night of Storytelling, Visual Media and Poetry, with Musician Emily Scott Robinson",
+    "href": "https://sherbino.org/event/craig-childs-dark-night-on-fire/",
+    "date": "2026-12-19",
+    "time": "",
+    "location": "The Sherbino, Ridgway",
+    "town": "Ridgway",
+    "img": "https://sherbino.org/wp-content/uploads/2026/09/childs-dark-night-26.png",
+    "category": "",
+    "source": "Sherbino Theater",
+    "desc": "",
+    "type": "Community"
   },
   {
     "title": "Movies Under the Stars",
@@ -2702,6 +2875,20 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "The Ridgway High School boys basketball team hosts Telluride at Ridgway Secondary School in a league matchup. Admission fees support the athletic program, with concessions available at the gym.",
     "type": "Outdoors & Sports"
+  },
+  {
+    "title": "Tips Up Fri-Yay",
+    "href": "https://www.telluride.com/event/tips-up-fri-yay/",
+    "date": "2027-01-15",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/61382/visittelluridebanner.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Head to Mountain Village for Tips-Up FriYAY, an après ski music series held every Friday in Heritage Plaza. Think live …",
+    "type": "Community",
+    "endDate": "2027-03-26"
   },
   {
     "title": "Coffee House Nights",
