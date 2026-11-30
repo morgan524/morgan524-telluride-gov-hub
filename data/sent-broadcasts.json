@@ -1,5 +1,13 @@
 [
   {
+    "date": "Nov 30, 2026",
+    "subject": "The Week Ahead Outlook - November 30 - December 6, 2026",
+    "key": "weekly",
+    "href": "https://livabletelluride.org/digest/archive/2026-11-30-weekly.html",
+    "excerpt": "@media only screen and (max-width:480px){ /* Event cards: stack image on top, text below, for easier mobile reading. */ .ev-img-cell{display:block !important;width:100% !important;padding:0 0 10px 0 !important;} .ev-img-cell img{width:160px !important;height:160px !important;} .ev-text-cell{display:block !important;width:100% !important;} /* Festival hero: stack the logo above the text on phones. ",
+    "sentAt": "2026-11-30T14:01:04.513Z"
+  },
+  {
     "date": "Nov 7, 2026",
     "subject": "Past Meetings - October 30 - November 5, 2026",
     "key": "past",
