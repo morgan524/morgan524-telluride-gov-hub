@@ -414,7 +414,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"a12dfd2ce826475e"},
 
   "telluride|2026-12-11|Telluride Housing Authority Subcommittee Special Meeting - Dec 11 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8365","sv":4,"ph":"a1510f31cbcea7db"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8365","sv":4,"ph":"635fc2db9b080013"},
 
   "telluride|2026-12-08|Telluride Housing Authority Subcommittee Special Meeting - Dec 08 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8364","sv":4,"ph":"2f3612d70d8225e4"},
@@ -435,7 +435,7 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8123","sv":4,"ph":"e8c092d7dc733b1f"},
 
   "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110","sv":4,"ph":"a9cbc18b4b321503"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110","sv":4,"ph":"17e4f9dd2ee65452"},
 
   "telluride|2026-12-17|Planning & Zoning Commission Chair - Dec 17 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8109","sv":4,"ph":"0454c5807aedf511"},
@@ -453,7 +453,7 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8367","sv":4,"ph":"6f777296adfe6d4b"},
 
   "telluride|2026-12-15|Special Joint Planning & Zoning Commission - Dec 15 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8368","sv":4,"ph":"48c342c8e69c52ee"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8368","sv":4,"ph":"42ee0641b5a0c681"},
 
   "norwood|2026-12-21|Planning and Zoning Commission Meeting":
     {"sv":4,"ph":"b858cb282617fb09"},
@@ -465,7 +465,10 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8369","zoomUrl":"https://us06web.zoom.us/j/84372531870?pwd=Dzpb3SzCKOLJejMu5DGalEWqJghGlM.1","phone":"970-728-2496","sv":4},
 
   "county|2026-12-03|Board of County Commissioner meeting -Special":
-    {"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/1120/files/agenda/2082","zoomUrl":"https://us02web.zoom.us/meeting/register/ZX_PyCyTS0Oj4fzOTO9w2g","meetingId":"886 4762 0336","passcode":"118664","phone":"719-359-4580","sv":4}
+    {"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/1120/files/agenda/2082","zoomUrl":"https://us02web.zoom.us/meeting/register/ZX_PyCyTS0Oj4fzOTO9w2g","meetingId":"886 4762 0336","passcode":"118664","phone":"719-359-4580","sv":4},
+
+  "county|2026-12-08|Historical Commission":
+    {"sv":4}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -810,7 +813,10 @@ const MEETING_PREVIEWS = {
     "Board will consider agenda items at a special meeting on December 3, 2026 in Telluride. Related public notices include requests for proposals for a Multi-Jurisdictional All-Hazard Mitigation Plan Update and a Housing Action Plan, along with several foreclosure sales and other county matters.",
 
   "tmvoa|2026-12-03|TMVOA Board of Directors Budget Meeting #3":
-    "Board will consider adopting the 2027 budget and approving a SMART Intergovernmental Agreement. Members will also review the 2027 proposed meeting calendar, hear public comment, and approve minutes from the November 19 meeting."
+    "Board will consider adopting the 2027 budget and approving a SMART Intergovernmental Agreement. Members will also review the 2027 proposed meeting calendar, hear public comment, and approve minutes from the November 19 meeting.",
+
+  "county|2026-12-08|Historical Commission":
+    "The Historical Commission is expected to meet on December 8, 2026, though no specific agenda items are detailed in the available notices. Related county activity includes requests for proposals on hazard mitigation planning and a housing action plan, which may inform future commission discussions."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -1017,8 +1023,8 @@ const ENGAGE_MEETINGS = [
     dateUrl: "https://engagetelluride.org/facilities-master-plan/widgets/99345/key_dates#43153"
   }
 ];         // Engage Telluride project key dates
-const MANUAL_SUMMARIES_CACHE_DATE = '2026-11-29';
-const LEGAL_NOTICES_CACHE_DATE = '2026-11-29';
+const MANUAL_SUMMARIES_CACHE_DATE = '2026-11-30';
+const LEGAL_NOTICES_CACHE_DATE = '2026-12-01';
 
 const MANUAL_SUMMARIES = {
   "telluride|2026-11-04|Ecology Commission - Nov 04 2026":
@@ -1328,7 +1334,7 @@ const MANUAL_SUMMARIES = {
     "The December 15, 2026 Special Joint Historic & Architectural Review Commission agenda hasn't been posted yet.",
 
   "telluride|2026-12-15|Special Joint Planning & Zoning Commission - Dec 15 2026":
-    "The December 15, 2026 Special Joint Planning & Zoning Commission agenda hasn't been posted yet.",
+    "The December 15 Special Joint Planning & Zoning Commission agenda hasn't been posted yet.",
 
   "norwood|2026-12-21|Planning and Zoning Commission Meeting":
     "The December 21, 2026 Norwood Planning and Zoning Commission Meeting agenda hasn't been posted yet.",
@@ -1340,7 +1346,10 @@ const MANUAL_SUMMARIES = {
     "The Ecology Commission takes up a proposed ordinance that would phase out combustion-powered lawn and garden equipment townwide — first for leaf blowers by January 1, 2028, then for all other covered equipment (mowers, trimmers, edgers, and the like) by January 1, 2030. The draft ordinance would also immediately bar the Town from purchasing any new gas-powered lawn equipment. Snow removal gear, chainsaws, portable generators, and wildfire/defensible-space work are carved out. Enforcement would run complaint-based, with a written warning on a first offense; commercial operators can be cited both individually and as a business entity. Colorado's HB23-1161 point-of-sale discount and San Miguel Power Association rebates together could offset roughly half the cost of replacement equipment. This is a work session — no vote is on the table yet — with the path forward likely running through a Town Council agenda item after today's discussion.",
 
   "county|2026-12-03|Board of County Commissioner meeting -Special":
-    "A special BOCC session with two distinct parts. First, budget adjustments for 2027: the board will work through potential amendments including clarifying the wildfire mitigation budget, a $50,000 seed-money request from the Chamber of Commerce, and an additional cost contribution tied to a Youth Hangout project. The consent agenda covers routine items — a planning commission reappointment, surplus declaration for three aging Road and Bridge trucks, the annual HUTF mileage sheet, an amended deed restriction in Two Rivers Subdivision, and a Proposition 123 MOU with the City of Montrose. Then, starting around 11:05, the commissioners move into closed executive sessions for personnel reviews of the County Manager and County Attorney, both of whom requested the closed meetings."
+    "A special BOCC session with two distinct parts. First, budget adjustments for 2027: the board will work through potential amendments including clarifying the wildfire mitigation budget, a $50,000 seed-money request from the Chamber of Commerce, and an additional cost contribution tied to a Youth Hangout project. The consent agenda covers routine items — a planning commission reappointment, surplus declaration for three aging Road and Bridge trucks, the annual HUTF mileage sheet, an amended deed restriction in Two Rivers Subdivision, and a Proposition 123 MOU with the City of Montrose. Then, starting around 11:05, the commissioners move into closed executive sessions for personnel reviews of the County Manager and County Attorney, both of whom requested the closed meetings.",
+
+  "county|2026-12-08|Historical Commission":
+    "The San Miguel County Historical Commission meets December 8, but no agenda has been posted yet."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -2778,6 +2787,18 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "'Before Words, There Were Birds'",
+    source: "Telluride Times",
+    date: "November 30, 2026",
+    firstSeen: "2026-11-30",
+    newsTopic: "arts-culture",
+    copy: "Four regional poets — Daiva Chesonis, Ellen Metrick, Rosemerry Wahtola Trommer, and Wendy Videlock — perform \"Before Words, There Were Birds\" at Ridgway's Sherbino Theater on Dec. 12. The show weaves original poetry with flute, frame drum, and humor across four themes: deep time, migration, birds and the human heart, and birds and the human listener.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/arts_and_entertainment/article_1005a694-83df-4373-9399-93aefa8368cf.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/1/bd/1bd1d934-6658-43b5-95bc-08e63d229f6e/6b0a079738f45.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "Where the west rises: At Fringe Gallery, photographer Brett Schreckengost’s new show celebrates western culture",
     source: "Telluride Times",
     date: "November 29, 2026",
@@ -3521,30 +3542,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "Telluride Ski Resort revises winter season opening date",
-    source: "Telluride Times",
-    date: "November 17, 2026",
-    firstSeen: "2026-11-18",
-    newsTopic: "recreation",
-    copy: "Telluride Ski Resort pushed its opening day back to Saturday, Dec. 5, citing warm high pressure that's made low-elevation snowmaking difficult despite solid snowpack up high. The mountain stays closed to all activity until then. The town-to-Mountain Village gondola reopens Nov. 20; the Chondola stays closed until ski season opens.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news_release/article_05e05805-a6de-4272-82a4-f6c0b39a61f7.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/6a/96aa3c9e-d835-4391-ba92-098813f855b9/6afcb2ef2655a.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Shake it up: Sneak peek at Telluride Bluegrass Festival's 2027 lineup",
-    source: "Telluride Times",
-    date: "November 17, 2026",
-    firstSeen: "2026-11-17",
-    newsTopic: "arts-culture",
-    copy: "Planet Bluegrass gave the Times an early look at the 2027 Telluride Bluegrass Festival lineup ahead of the official Dec. 1 announcement. It's the 54th fest, with heavy turnover — only five and a half acts returning from 2026 — alongside bluegrass hall-of-famers Sam Bush, Del McCoury, Bela Fleck, and Jerry Douglas. Tickets go on sale Dec. 10.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/arts_and_entertainment/article_9a01e184-c8a3-4137-8716-ef6fa0427e7d.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/a/d0/ad092fe3-f24b-4a56-ba84-131a206cf435/6afa91c013d65.image.jpg",
-    imgHiRes: true
-  },
-  {
     title: "Redvale couple killed last week in crash on Highway 141",
     source: "Telluride Times",
     date: "November 23, 2026",
@@ -3564,33 +3561,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
     href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
     img: ""
-  },
-  {
-    title: "Sign Up for the 2026 Turkey Trot!",
-    source: "San Miguel County",
-    date: "November 5, 2026",
-    newsTopic: "community",
-    copy: "",
-    href: "https://www.sanmiguelcountyco.gov/CivicAlerts.aspx?aid=1424",
-    img: "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=14909"
-  },
-  {
-    title: "Black Bear and Imogene Passes Closed for the Winter",
-    source: "San Miguel County",
-    date: "November 3, 2026",
-    newsTopic: "community",
-    copy: "",
-    href: "https://www.sanmiguelcountyco.gov/CivicAlerts.aspx?aid=1423",
-    img: "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=14906"
-  },
-  {
-    title: "Black Bear and Imogene Passes Closed for the Winter",
-    source: "San Miguel County",
-    date: "November 3, 2026",
-    newsTopic: "community",
-    copy: "Due to changing weather conditions and the onset of winter, Imogene and Black Bear Passes are now officially closed for the season.",
-    href: "https://www.sanmiguelcountyco.gov/AlertCenter.aspx?AID=551",
-    img: "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=14906"
   },
   {
     title: "Town Reminds Residents and Businesses about Snow Removal Rules",
@@ -3733,14 +3703,6 @@ const KOTO_NEWSCASTS = [
     newsTopic: "housing",
     copy: "Telluride Approves its 2027 Budget; Hospital District Considers Partnership with CommonSpirit; County Examines Housing Mitigation Fee",
     href: "https://koto.org/news/newscast-11-18-26/"
-  },
-  {
-    title: "Newscast 11-16-26",
-    source: "KOTO Community Radio",
-    date: "November 17, 2026",
-    newsTopic: "housing",
-    copy: "Telski Delays Opening Day; Local Communities Grapple with Affordable Housing Requirements; Coming Up Next, Telluride",
-    href: "https://koto.org/news/newscast-11-16-26/"
   }
 ];
 
@@ -4344,28 +4306,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 
 const KOTO_COMMUNITY_EVENTS = [
   {
-    title: "Strings and Keys",
-    link: "https://koto.org/event/strings-and-keys/",
-    description: "Annie Foxen and pianist, Oliver Henry (both WPL staff members). Perfect for reading, relaxing, or simply listening. Free and open to the public. All ages are welcome.",
-    pubDate: "2026-11-30T12:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: ""
-  },
-  {
-    title: "Desserts and Docs-The Colorado Experience",
-    link: "https://koto.org/event/desserts-and-docs-the-colorado-experience-2/",
-    description: "Join us for this 4 part series as we watch episodes from RMPBS Flagship history series, explores the people, places. and events that has shaped Colorado's rich heritage. August: \"The Original Coloradans\" An incredible look at the Ute Nation, their history before colonization, and their interactions with early trappers. September: \" October: November: \"The Games That Never Happened\". The fascinating modern-history story of how Denver became the only city in the world to win the Winter Olympics and then vote to give them back!",
-    pubDate: "2026-11-30T13:30:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: ""
-  },
-  {
     title: "Trivia Night at The Stronghouse Brew Pub",
     link: "https://koto.org/event/trivia-night-at-the-stronghouse-brew-pub/",
     description: "Gather together your smartest friends and come on down to the Stronghouse Brew Pub for a thrilling night of Library Trivia! Top three teams will get a gift card to the Stronghouse ($75, $50, $25) and we'll do additional raffles for people who have a library card and/or a Friends of the Library membership. There will be staff members on hand to help you get a library card and/or a FOL membership if you don't have one already. Please keep your teams to a max of 6 and get ready for a night of brain-teasing fun! Get there early to grab your seat and a bite to eat!",
@@ -4375,6 +4315,17 @@ const KOTO_COMMUNITY_EVENTS = [
     category: "Community Event",
     location: "Stronghouse Brewpub, Telluride",
     imageUrl: "https://koto.org/wp-content/uploads/2026/10/dec-Trivia-2.png"
+  },
+  {
+    title: "A Sacred Pause Free Film Screening",
+    link: "https://koto.org/event/a-sacred-pause-free-film-screening/",
+    description: "Please join Thrive Community Health Network on Tuesday, December 1st from 6:30-8:30pm at the Telluride Science and Innovation Center for a free screening of the award-winning documentary about the Selah Carefarm in Sedona, AZ. A Sacred Pause documents real stories of deep grief and how people have found solace at the Selah Carefarm. For those of us who are grieving this holiday season, the film may provide some validation that the pain from grief is real and there are others in our community who understand. This film is recommended for ages 16 and up, as it explores intense, raw experiences of grief and loss.",
+    pubDate: "2026-12-01T18:30:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Telluride Science &#038; Innovation Center, TELLURIDE",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/11/A-Sacred-Pause.png"
   },
   {
     title: "Bardic Trails Online Poetry Night",
@@ -4397,6 +4348,17 @@ const KOTO_COMMUNITY_EVENTS = [
     category: "Community Event",
     location: "",
     imageUrl: "https://koto.org/wp-content/uploads/2025/12/Screenshot-2025-11-10-at-2.54.42-PM.png"
+  },
+  {
+    title: "Family Workshop – S.T.E.A.M Activity Stations",
+    link: "https://koto.org/event/family-workshop-s-t-e-a-m-activity-stations/",
+    description: "Join Bright Futures and the Wilkinson Public Library for a fun night of STEAM Exploration. Stations will be set up for children and adults to enjoy Science, Technology, Engineering, Art and Math. Únete a Bright Futures y a la Biblioteca Pública Wilkinson para una noche divertida de exploración STEAM. Se instalarán estaciones para que niños y adultos disfruten de la ciencia, la tecnología, la ingeniería, el arte y las matemáticas.",
+    pubDate: "2026-12-03T17:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Wilkinson Public Library, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/11/PAT-Workshops-26-27-4.pdf-1800-x-900-px.png"
   },
   {
     title: "Up-Off Gymnastics, Dance, and Spanish",
@@ -4652,6 +4614,17 @@ const KOTO_COMMUNITY_EVENTS = [
     imageUrl: ""
   },
   {
+    title: "Telluride Choral Society's WinterSing 2026 Concert",
+    link: "https://koto.org/event/telluride-choral-societys-wintersing-2026-concert/2026-12-11/",
+    description: "The Telluride Choral Society presents WinterSing 2026 concerts! Friday, December 11th at 7:00 pm and Sunday, December 13th at 4:00 pm. Both at Christ Church, 434 W. Columbia. Tickets at the door.",
+    pubDate: "2026-12-11T19:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Christ Church Telluride, TELLURIDE",
+    imageUrl: ""
+  },
+  {
     title: "The Sherbino Presents: Before Words There Were Birds: An Old Caw Medicine Show with Poetry, Storytelling, Music & More",
     link: "https://koto.org/event/the-sherbino-presents-before-words-there-were-birds-an-old-caw-medicine-show-with-poetry-storytelling-music-more/",
     description: "December 12 @ 6:00 pm – 7:30 pm Seated Show. Doors at 5:30, show at 6:00 || $20 general admission, $18 seniors/students (under 18 or over 65) in advance. Prices go up the day of the show. Before Words There Were Birds: an Old Caw Medicine Show with Poetry, Storytelling, Music and more, featuring consummate performers and poets Rosemerry Wahtola Trommer, Wendy Videlock, Ellen Metrick and Daiva Chesonis. Before we named the rivers or drew boundaries across the land, there were birds. They were among our first musicians, our first messengers, and perhaps our first poets. The evening takes its inspiration from ravens and crows, owls and hawks, songbirds and migrating flocks—and from the ancient human impulse to listen closely to the more-than-human world. Poems and stories will mingle with breath, rhythm, flute song, humor, silence, and the ancient rhythm of the frame drum. …",
@@ -4694,6 +4667,17 @@ const KOTO_COMMUNITY_EVENTS = [
     category: "Community Event",
     location: "Wilkinson Public Library, Telluride",
     imageUrl: "https://koto.org/wp-content/uploads/2025/04/tea-1.jpg"
+  },
+  {
+    title: "Telluride Choral Society's WinterSing 2026 Concert",
+    link: "https://koto.org/event/telluride-choral-societys-wintersing-2026-concert/2026-12-13/",
+    description: "The Telluride Choral Society presents WinterSing 2026 concerts! Friday, December 11th at 7:00 pm and Sunday, December 13th at 4:00 pm. Both at Christ Church, 434 W. Columbia. Tickets at the door.",
+    pubDate: "2026-12-13T16:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Christ Church Telluride, TELLURIDE",
+    imageUrl: ""
   },
   {
     title: "Sunday Live Music in the Lounge at Mountain Lodge Telluride",
@@ -4751,6 +4735,17 @@ const KOTO_COMMUNITY_EVENTS = [
     imageUrl: ""
   },
   {
+    title: "Elf – The Musical",
+    link: "https://koto.org/event/elf-the-musical/2026-12-17/",
+    description: "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
+    pubDate: "2026-12-17T18:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Sheridan Opera House, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
+  },
+  {
     title: "Up-Off Gymnastics, Dance, and Spanish",
     link: "https://koto.org/event/up-off-gymnastics-dance-and-spanish/2026-12-18/",
     description: "We are a MOBILE family business offering non-competitive Gymnastics, Preschool Spanish, & Dance classes to the San Miguel County area. Tia Uphoff was a competitive gymnast and an instructor for 20+ years, helping children develop balance, flexibility, strength and proper tumbling techniques while using positive reinforcement and encouragement for success. Infant to Age 5 — Padres & Pequenos Class – $10.00 per class This class invites adults & kids to participate in Educational songs, in English & Spanish, with intro to gymnastics. Sign up at any time and get started weekly. Fridays — 11:15-11:40 am @ Lone Cone Library Norwood K to 3rd Grade week Session 8 Week Winter Session $150 for the 8 sessions. Thursdays – 430-530 pm @ Lone Cone Library Norwood For more information and to register: Contact Tia @ liv2danz247@gmail.com or find us on Facebook!",
@@ -4773,6 +4768,17 @@ const KOTO_COMMUNITY_EVENTS = [
     imageUrl: ""
   },
   {
+    title: "Elf – The Musical",
+    link: "https://koto.org/event/elf-the-musical/2026-12-18/",
+    description: "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
+    pubDate: "2026-12-18T18:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Sheridan Opera House, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
+  },
+  {
     title: "Mind Blown Telluride",
     link: "https://koto.org/event/mind-blown-telluride/2026-12-18/",
     description: "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
@@ -4793,28 +4799,6 @@ const KOTO_COMMUNITY_EVENTS = [
     category: "Community Event",
     location: "Mountain Lodge Telluride, Mountain Village",
     imageUrl: ""
-  },
-  {
-    title: "Craig Childs’ Dark Night 2026: ON FIRE, A Night of Storytelling, Visual Media and Poetry",
-    link: "https://koto.org/event/craig-childs-dark-night-2026-on-fire-a-night-of-storytelling-visual-media-and-poetry/",
-    description: "Doors at 6:30 PM || Event Starts at 7 PM || Seated Event Reserved Section — $29 advance Reserved seats may be selected from the seating chart and will be assigned to you after purchase. Your name will be placed on the chair(s) you purchase. General Admission — $22 advance GA seating is located behind the reserved section and is not assigned. Author and storyteller Craig Childs brings his 2026 Dark Night show, ON FIRE, to The Sherbino this December. CRAIG CHILDS has published more than a dozen critically acclaimed books, including Tracing Time: Seasons of Rock Art on the Colorado Plateau, The Secret Knowledge of Water, Atlas of a Lost World, and The Wild Dark: Finding the Night Sky in the Age of Light (Torrey House Press, May 2025). He was awarded the 2026 John Burroughs Medal for distinguished nature writing. …",
-    pubDate: "2026-12-19T18:30:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "The Sherbino, Ridgway",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/11/Craig-childs-Dec-19.png"
-  },
-  {
-    title: "Mind Blown Telluride",
-    link: "https://koto.org/event/mind-blown-telluride/2026-12-19/",
-    description: "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
-    pubDate: "2026-12-19T19:30:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Mountain Lodge Telluride, Mountain Village",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
   }
 ];
 
@@ -5150,12 +5134,12 @@ const SHERBINO_EVENTS = [
     description: "An adults-only holiday event at The Sherbino in Ridgway hosted by Weehawken Creative Arts, featuring gingerbread house decorating with a festive gin component. It's a creative, seasonal evening for grown-ups who want to get into the holiday spirit with frosting, candy, and cocktails."
   },
   {
-    title: "Craig Childs' Dark Night 2026: ON FIRE, A Night of Storytelling, Visual Media and Poetry, with Musician Emily Scott Robinson",
+    title: "SOLD OUT – Craig Childs' Dark Night 2026: ON FIRE, A Night of Storytelling, Visual Media and Poetry, with Musician Emily Scott Robinson",
     href: "https://sherbino.org/event/craig-childs-dark-night-on-fire/",
     date: "2026-12-19 19:00:00",
     endDate: "2026-12-19 21:00:00",
     location: "The Sherbino, Ridgway",
-    copy: "Craig Childs brings his 2026 Dark Night program, ON FIRE, to The Sherbino on Saturday, December 19. @ Doors at 6:30 PM || Event Starts at 7 PM || Seated Event Reserved Section — $29 advanceReserved seats may be selected from the seating chart and will be assigned to you after purchase. Your name will be placed on the chair(s) you purchase. General Admission — $22 advanceGA seating is located behind the reserved section and is not assigned. Author and storyteller Craig Childs brings his 2026 Dark Night show, ON FIRE, to The Sherbino this December. CRAIG CHILDS has published more than a dozen critically acclaimed books, including Tracing Time: Seasons of Rock Art on the Colorado Plateau, The Secret Knowledge of Water, Atlas of a Lost World, and The Wild Dark: Finding the Night Sky in the Age of Light (Torrey House Press, May 2025). …",
+    copy: "Craig Childs brings his 2026 Dark Night program, ON FIRE, to The Sherbino on Saturday, December 19. @ Doors at 6:30 PM || Event Starts at 7 PM || Seated Event || This Event is Sold Out Reserved Section — $29 advanceReserved seats may be selected from the seating chart and will be assigned to you after purchase. Your name will be placed on the chair(s) you purchase. General Admission — $22 advanceGA seating is located behind the reserved section and is not assigned. Author and storyteller Craig Childs brings his 2026 Dark Night show, ON FIRE, to The Sherbino this December. …",
     imageUrl: "https://sherbino.org/wp-content/uploads/2026/09/childs-dark-night-26.png"
   }
 ];
@@ -5719,6 +5703,18 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54472722974882/huge/75812f0dd549dfd8b3d96bcdbbbdbf4949f9ff80.jpg"
   },
   {
+    title: "Singer Songwriter Night",
+    link: "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
+    description: "A recurring Singer Songwriter Night at The Adobe Inn brings together local and traveling artists for an evening of original music. The event is part of an ongoing winter series celebrating the singer-songwriter format.",
+    pubDate: "2026-12-01T12:30:00.000Z",
+    endDate: "2027-01-27",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "The Adobe Inn",
+    imageUrl: "https://localist-images.azureedge.net/photos/54598024244665/huge/700b24ef8a9d8d38ff0de4ff40a0b473ff7c7b12.jpg"
+  },
+  {
     title: "Functional Fitness - Strength & Mobility Training For Women",
     link: "https://events.ourayridgwayevents.com/event/functional-fitness-strength-mobility-training-for-women-8391",
     description: "Welcome to Ridgway's functional strength and mobility training for women. Functional means we focus on movements that mimic everyday activities and improve overall mobility, strength and fitness. Exercises often work multiple muscle groups simultaneously, improving coordination and stability. I love the female group setting because we get a chance to really connect and not only get stronger physically but build real community. Come for a drop in and get a taste or commit long term to transformation, vitality and longevity. All levels are welcome. Let's do hard things together! Every Tuesday & Thursday 8:15-9:15 am / Please check the website for dates and sign up! Location: 1075 Sherman St, Suite 201 / Weehawken Dance Studio (RIGS Building on the corner of Sherman and Amelia) Parking and entrance to the building are on N. Amelia St. …",
@@ -5729,6 +5725,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Weehawken Ridgway (Old Schoolhouse)",
     imageUrl: "https://localist-images.azureedge.net/photos/54236057466628/huge/10f1882bcc97fe1b7ad4209e2431edd0781a413f.jpg"
+  },
+  {
+    title: "Cimarron Gathering Place",
+    link: "https://events.ourayridgwayevents.com/event/cimarron-gathering-place-5106",
+    description: "To see the calendar for each day's detailed schedule of events go to www.gotorocc.org/cimarron-gathering-place . Scheduled activities include: tai chi, Qi Gong, games, crafts, discussion groups, talks and more. All are welcome!!",
+    pubDate: "2026-12-01T16:00:00.000Z",
+    endDate: "2026-12-31",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray County Fairgrounds and 4H Events Center",
+    imageUrl: "https://localist-images.azureedge.net/photos/54648998656681/huge/89c79a2aa89293241476f235d9a5e6e52fea06af.jpg"
   },
   {
     title: "Mamas & Caregivers Connect - Prenatal, Postpartum, and Beyond",
@@ -5747,7 +5755,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
     description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
     pubDate: "2026-12-01T20:30:00.000Z",
-    endDate: "2027-01-28",
+    endDate: "2027-01-29",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -5776,6 +5784,28 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "687 N Cora Street, Ridgway, CO 81432",
     imageUrl: "https://localist-images.azureedge.net/photos/52577810192311/huge/0773d8a866e30d9392f3bfb00a66acb1613d8a4b.jpg"
+  },
+  {
+    title: "Ouray Public Library Volunteer and Patron Appreciation Night",
+    link: "https://events.ourayridgwayevents.com/event/ouray-public-library-volunteer-and-patron-appreciation-night",
+    description: "A community open house at the Ouray Public Library honoring the volunteers and patrons who support the library throughout the year. The celebration includes snacks and a festive atmosphere.",
+    pubDate: "2026-12-01T23:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray Public Library",
+    imageUrl: "https://localist-images.azureedge.net/photos/54568643722384/huge/fdc3ca4617ba044ffe2a3ad4d5885363b8639889.jpg"
+  },
+  {
+    title: "Ridgway HS Basketball vs. Montrose",
+    link: "https://events.ourayridgwayevents.com/event/ridgway-hs-basketball-vs-montrose",
+    description: "Ridgway High School hosts Montrose for a home basketball doubleheader at the Ridgway Secondary School gym, featuring girls varsity and boys JV and varsity matchups. Admission proceeds support the athletic program, and concessions will be available.",
+    pubDate: "2026-12-01T23:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ridgway Secondary School",
+    imageUrl: "https://localist-images.azureedge.net/photos/54656352151565/huge/e77ec2af666d532e7a34b0cf3c052768a483c927.jpg"
   },
   {
     title: "Open Studio Live Figure Drawing",
@@ -5893,6 +5923,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "The Annex on Cora",
     imageUrl: "https://localist-images.azureedge.net/photos/54435016951492/huge/4aedf9cff9cb59b9d7d929dc702bf6ea8b437111.jpg"
+  },
+  {
+    title: "Boys & Girls Basketball San Juan Mountain Madness",
+    link: "https://events.ourayridgwayevents.com/event/san-juan-mountain-madness",
+    description: "Boys & Girls Basketball San Juan Mountain Madness Follow all three days at Ouray High School and Ridgway High School. View the complete boys’ and girls’ brackets, game times, and results. These are the published opening-round tipoffs; the bracket notes that later game starts are approximate. This shared game-day listing covers both teams; click on the link below for the full scheudule. Boys Bracket: https://ridgwaybasketball.com/tournaments-camps/sjmm-2026 Girls Bracket: https://ridgwaybasketball.com/tournaments-camps/sjmm-2026?division=girls Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year)",
+    pubDate: "2026-12-03T21:00:00.000Z",
+    endDate: "2026-12-05",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ridgway Secondary School",
+    imageUrl: "https://localist-images.azureedge.net/photos/54656640207004/huge/75c4d6bfcbeac0212b02f54c2173184f36e98d14.jpg"
   },
   {
     title: "Floating Lotus Trivia Night – December 2026",
@@ -6130,6 +6172,18 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54241462626167/huge/7c0778035e072ff933b617f21809b1459dc84aca.jpg"
   },
   {
+    title: "Ridgway Film Club - Film Screening and Discussion",
+    link: "https://events.ourayridgwayevents.com/event/ridgway-film-club-8555",
+    description: "Free film screening with discussion afterwards. For movie details, sign up here (movie names released via email the week prior) www.ridgwayfilmclub.wordpress.com Sponsored by Ridgway Public Library.",
+    pubDate: "2026-12-07T02:00:00.000Z",
+    endDate: "2027-01-10",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Decker Community Room",
+    imageUrl: "https://localist-images.azureedge.net/photos/54631484321427/huge/ead006a763940115d29134649c759de0692fc3ab.jpg"
+  },
+  {
     title: "Monthly Karate in Ouray County",
     link: "https://events.ourayridgwayevents.com/event/monthly-karate-in-ouray-county",
     description: "Join Weehawken Creative Arts for Karate with Sensei Kay Briggs. We offer unlimited monthly classes in Ouray County (meaning you can attend each week in Ouray and/or Ridgway — or both). Tuition/registration is DUE the 1st week of the month. Karate class is a great way to learn skills to keep you safe, stay in shape and strong core movements. Karate believes in using it only to protect self and is taught accordingly. Whether you are new to Karate or a seasoned student, the Sensei will work with your level. Taught in the kyokushin kai-kan style, similar shotokan style of karate, we welcome new students to try this exceptional experience for your mind and body! Mixed ages --- Ages 7 through Adult (extended time for more experience) Mondays in Ouray: St. …",
@@ -6221,6 +6275,29 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray Community Center",
     imageUrl: "https://localist-images.azureedge.net/photos/52092297170097/huge/a4669339e18604293e5cc63dffd58e4d928eee49.jpg"
+  },
+  {
+    title: "Brews for the Backcountry • ROCC Pint Night with Flannel Feedback",
+    link: "https://events.ourayridgwayevents.com/event/brews-for-the-backcountry-rocc-pint-night-with-flannel-feedback",
+    description: "Break out the flannel and bring your trail crew. On Thursday, December 10, from 5–9 PM, Flannel Feedback brings live ’90s rock and grunge covers to Floating Lotus Brewery & Taproom, 144 Campbell Lane, Ridgway, CO. We’re teaming up with the Ridgway Ouray Community Council for a pint night benefiting the Ouray County Alpine Ranger Program. Grab a beer and let’s help ROCC fund the program for 2027. Come early and learn from the Rangers from 5-6:15pm. There's also food to purchase from the Taqueria Alonzo food truck. Entry and giveways are free, but a $20+ suggested donation at the door will be matched by a local donor (up to a set amount). Hosted by the Ridgway Ouray Community Council (ROCC).",
+    pubDate: "2026-12-11T00:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Floating Lotus Brewery",
+    imageUrl: "https://localist-images.azureedge.net/photos/54650348419772/huge/48d03b16ae48ec43b383a71fc7a51e04714659b6.jpg"
+  },
+  {
+    title: "Community Meditation",
+    link: "https://events.ourayridgwayevents.com/event/community-meditation-1981",
+    description: "Join us for a peer-led meditation series at the Decker Community Room. We will focus on practices for navigating Ridgway's quiet winter solitude! Free and open to the public!",
+    pubDate: "2026-12-11T01:30:00.000Z",
+    endDate: "2027-01-29",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Decker Community Room",
+    imageUrl: "https://localist-images.azureedge.net/photos/54631467293880/huge/1cc72a138254347665e87c2462345214a7784cfa.jpg"
   },
   {
     title: "Floating Lotus Music Bingo – November & December 2026",
@@ -6676,6 +6753,17 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     imageUrl: "https://townofmountainvillage.com/site/assets/files/49016/mountain_village_website.jpg"
   },
   {
+    title: "Après at 9,545 with SUBSHIFT with Snuffy",
+    link: "https://townofmountainvillage.com/explore/events/all-events/apres-at-9-545/",
+    description: "An après-ski gathering at Mountain Lodge in Mountain Village, held on the pool deck at 9,545 feet, featuring a performance by SUBSHIFT with Snuffy. The event is part of a Saturday winter series running throughout the season.",
+    pubDate: "2026-12-12T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50245/apres-at-9545-dec12-2160x1080.jpg"
+  },
+  {
     title: "Bike & Brewery Tour",
     link: "https://townofmountainvillage.com/explore/events/all-events/bike-brewery-tour/",
     description: "A guided bicycle ride departing from the Mountain Lodge in Mountain Village, following the Jurassic Trail and Meadows Trail down to Telluride Brewing Co., where riders receive a complimentary beer. The route takes participants through scenic mountain terrain between Mountain Village and town.",
@@ -6729,17 +6817,6 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/35410/mus_social_1200x628_2026.png"
-  },
-  {
-    title: "Mind Blown Telluride",
-    link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-7/",
-    description: "Magician Ty Gallenbeck presents Mind Blown Telluride. Since 2016 this highly acclaimed show has become a favorite of locals, tourist and celebrities.",
-    pubDate: "2026-12-19T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/49016/mountain_village_website.jpg"
   },
   {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
@@ -7007,6 +7084,17 @@ const TELLURIDE_COM_EVENTS = [
     imageUrl: "https://www.telluride.com/site/assets/files/36708/download_2.800x533.webp"
   },
   {
+    title: "Noel Night Party at The Alibi!",
+    link: "https://www.telluride.com/event/noel-night-party-at-the-alibi/",
+    description: "Moon Bear Jewels, Tim's Naturals, Roaming a Rock Creative, July 5, Telluride Theater, and Telluride Wheelhouse are …",
+    pubDate: "2026-12-09",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/64515/dsc_0781.800x533.webp"
+  },
+  {
     title: "The Regular",
     link: "https://www.telluride.com/event/the-regular/",
     description: "The Regular is a folk rock band based in Denver, CO. Originally formed in Chicago, IL, in 2014, the band's frontman, …",
@@ -7131,7 +7219,7 @@ const TELLURIDE_COM_EVENTS = [
     sourceLabel: "Telluride.com",
     category: "Community Event",
     location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/63709/elf_instagram.800x533.webp"
+    imageUrl: "https://www.telluride.com/site/assets/files/63709/12.800x533.webp"
   },
   {
     title: "The Very Merry Market",
@@ -7290,6 +7378,18 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/63796/screenshot-2026-10-12-at-10_30_44-am.800x533.webp"
+  },
+  {
+    title: "Tips Up Fri-Yay",
+    link: "https://www.telluride.com/event/tips-up-fri-yay/",
+    description: "Head to Mountain Village for Tips-Up FriYAY, an après ski music series held every Friday in Heritage Plaza. Think live …",
+    pubDate: "2027-01-15",
+    endDate: "2027-03-26",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/61382/visittelluridebanner.800x533.webp"
   },
   {
     title: "The Lone Bellow",
@@ -7796,23 +7896,6 @@ const LEGAL_NOTICES = [
     url: "https://www.telluridenews.com/news/legals/article_ba744009-b2ab-4c5a-b98a-f9fb25c487cd.html",
     address: "335 W Colorado Avenue, Lots 1, 3, and 5, Block 1, Town of Telluride, CO",
     noticeKey: "pz-hearing-335-w-colorado-subdivision"
-  },
-  {
-    title: "Request for Proposal -- County Jail Medical Provider",
-    entity: "San Miguel County",
-    entityClass: "ent-county",
-    entityLogo: "county",
-    icon: "🏛️",
-    iconClass: "type-rfp",
-    type: "Request for Proposal",
-    filterTag: "public-entity",
-    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
-    deadline: "Closes 2/20/2026",
-    expires: "2026-02-20",
-    dates: "11/29",
-    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
-    address: "",
-    smcBidID: "212"
   }
 ];
 
