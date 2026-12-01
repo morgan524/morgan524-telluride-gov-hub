@@ -5155,31 +5155,7 @@ const BEACON_EVENTS = [
   {
     title: "Weekly Young Adult Gathering",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "A weekly gathering downstairs at The Well for food, conversation, and bible study.",
-    date: "2026-11-24",
-    time: "6:00 PM",
-    source: "beacon",
-    sourceLabel: "Beacon",
-    category: "Community Event",
-    location: "The Well, 122 S Aspen",
-    imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
-  },
-  {
-    title: "Ski and Board Days",
-    link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Once a week, young adults gather over lunch to ski and board together.",
-    date: "2026-11-27",
-    time: "11:00 AM-1:00 PM",
-    source: "beacon",
-    sourceLabel: "Beacon",
-    category: "Community Event",
-    location: "Beacon, Telluride",
-    imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
-  },
-  {
-    title: "Weekly Young Adult Gathering",
-    link: "https://www.beacontelluride.com/upcoming-events",
-    description: "A weekly gathering downstairs at The Well for food, conversation, and bible study.",
+    description: "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
     date: "2026-12-01",
     time: "6:00 PM",
     source: "beacon",
@@ -5215,7 +5191,7 @@ const BEACON_EVENTS = [
   {
     title: "Weekly Young Adult Gathering",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "A weekly gathering downstairs at The Well for food, conversation, and bible study.",
+    description: "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
     date: "2026-12-08",
     time: "6:00 PM",
     source: "beacon",
@@ -5227,7 +5203,7 @@ const BEACON_EVENTS = [
   {
     title: "Clothing Swap",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "A clothing swap event held at Billies Restaurant.",
+    description: "A community clothing swap event.",
     date: "2026-12-10",
     time: "7:00 PM",
     source: "beacon",
@@ -5275,7 +5251,7 @@ const BEACON_EVENTS = [
   {
     title: "Weekly Young Adult Gathering",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "A weekly gathering downstairs at The Well for food, conversation, and bible study.",
+    description: "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
     date: "2026-12-15",
     time: "6:00 PM",
     source: "beacon",
@@ -5311,7 +5287,7 @@ const BEACON_EVENTS = [
   {
     title: "Weekly Young Adult Gathering",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "A weekly gathering downstairs at The Well for food, conversation, and bible study.",
+    description: "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
     date: "2026-12-22",
     time: "6:00 PM",
     source: "beacon",
@@ -5347,7 +5323,7 @@ const BEACON_EVENTS = [
   {
     title: "Weekly Young Adult Gathering",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "A weekly gathering downstairs at The Well for food, conversation, and bible study.",
+    description: "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
     date: "2026-12-29",
     time: "6:00 PM",
     source: "beacon",
@@ -5366,6 +5342,18 @@ const BEACON_EVENTS = [
     sourceLabel: "Beacon",
     category: "Community Event",
     location: "Beacon, Telluride",
+    imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
+  },
+  {
+    title: "Weekly Young Adult Gathering",
+    link: "https://www.beacontelluride.com/upcoming-events",
+    description: "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
+    date: "2027-01-05",
+    time: "6:00 PM",
+    source: "beacon",
+    sourceLabel: "Beacon",
+    category: "Community Event",
+    location: "The Well, 122 S Aspen",
     imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
   },
   {
@@ -5390,6 +5378,18 @@ const BEACON_EVENTS = [
     sourceLabel: "Beacon",
     category: "Community Event",
     location: "The Well Coffee Shop",
+    imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
+  },
+  {
+    title: "Ski and Board Days",
+    link: "https://www.beacontelluride.com/upcoming-events",
+    description: "Once a week, young adults gather over lunch to ski and board together.",
+    date: "2027-01-08",
+    time: "11:00 AM-1:00 PM",
+    source: "beacon",
+    sourceLabel: "Beacon",
+    category: "Community Event",
+    location: "Beacon, Telluride",
     imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
   },
   {
@@ -5479,7 +5479,7 @@ const BEACON_EVENTS = [
   {
     title: "Dodgeball Tournament",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "A dodgeball tournament open to attendees.",
+    description: "A community dodgeball tournament open to seasonal workers and local community members.",
     date: "2027-02-07",
     time: "7:00-9:00 PM",
     source: "beacon",
@@ -5547,6 +5547,18 @@ const BEACON_EVENTS = [
     category: "Community Event",
     location: "The Well Coffee Shop",
     imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
+  },
+  {
+    title: "Moonlight Skin and Ski",
+    link: "https://www.beacontelluride.com/upcoming-events",
+    description: "An uphill skin to the top of lift 10; no experience necessary. $10 equipment rentals available.",
+    date: "2027-03-24",
+    time: "",
+    source: "beacon",
+    sourceLabel: "Beacon",
+    category: "Community Event",
+    location: "Beacon, Telluride",
+    imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
   }
 ];
 
@@ -5557,7 +5569,7 @@ const CHAMBER_MUSIC_EVENTS = [
   {
     title: "Telluride Community Concert - January",
     link: "https://telluridechambermusic.org/concert/telluride-community-concert--september",
-    description: "An hour of free chamber music for community.",
+    description: "An hour of free chamber music for the community.",
     date: "2027-01-21",
     time: "5:30 PM",
     source: "chamber-music",
@@ -5601,6 +5613,18 @@ const CHAMBER_MUSIC_EVENTS = [
     category: "Concert",
     location: "Michael D. Palm Theatre",
     imageUrl: "https://telluridechambermusic.org/concerts/tom-stone-gary-hoffman-chloe-mun.webp"
+  },
+  {
+    title: "Telluride Community Concert - March",
+    link: "https://telluridechambermusic.org/concert/community-sep",
+    description: "An hour of free chamber music for community.",
+    date: "2027-03-25",
+    time: "5:30 PM",
+    source: "chamber-music",
+    sourceLabel: "Telluride Chamber Music",
+    category: "Concert",
+    location: "Telluride Science and Innovation Center",
+    imageUrl: "https://telluridechambermusic.org/concerts/community-sep.webp"
   }
 ];
 
