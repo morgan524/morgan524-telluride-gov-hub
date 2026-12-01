@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "Another look at the housing rulebook",
+    "body": "The Planning & Zoning Commission is holding a special meeting to weigh in on the scope of a consulting review of Telluride's employee rental housing policies. That's the question underneath the question: what should the review even cover?\n\nSome folks will say the existing policies have blind spots that need outside eyes — fresh scrutiny, no sacred cows. Others will wonder whether layering consultants and commissions onto housing policy just slows things down while real people wait for real units.\n\nWhat do you think the review should actually be looking at?",
+    "choices": [
+      "The whole policy — start fresh",
+      "Fine-tune what's already there",
+      "Skip the review, just act",
+      "It's complicated"
+    ],
+    "sourceUrl": "/gov-hub.html",
+    "topics": [
+      "meeting"
+    ]
+  },
+  {
     "date": "2026-11-30",
     "title": "The county wants a hazard mitigation plan — and a housing plan — at the same time",
     "body": "San Miguel County is moving to procure two things at once: an update to its multi-jurisdictional hazard mitigation plan and a housing action plan. That pairing will strike some people as smart — land use and risk go hand in hand up here, and doing them together might mean fewer contradictions down the road. Others will wonder whether bundling big-picture planning stretches attention and resources thin, or lets one priority quietly drive the other. Neither plan is final; the county is still at the proposal stage.\n\nWhich of these two should the county be treating as the more urgent priority right now?",
@@ -420,21 +435,6 @@
       "Broad input makes it stronger",
       "Too many cooks here",
       "Just hire someone and move on",
-      "It's complicated"
-    ],
-    "sourceUrl": "/gov-hub.html",
-    "topics": [
-      "meeting"
-    ]
-  },
-  {
-    "date": "2026-11-01",
-    "title": "One lot line erased on W. Columbia",
-    "body": "A minor subdivision application for 510 W Columbia Avenue would vacate the lot line between two existing parcels and merge them into a single roughly 5,625-square-foot lot — Lot 40R. Straightforward on paper. But combining parcels can change what's buildable, and neighbors tend to notice when a lot suddenly has more room to work with. Some will see a reasonable consolidation of property a landowner already holds. Others will wonder what comes next on a freshly enlarged footprint.\n\nWhat's your read — routine paperwork, or does it matter?",
-    "choices": [
-      "Routine, no big deal",
-      "Worth watching closely",
-      "Depends what gets built",
       "It's complicated"
     ],
     "sourceUrl": "/gov-hub.html",

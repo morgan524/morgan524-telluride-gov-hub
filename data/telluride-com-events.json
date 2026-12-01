@@ -536,5 +536,16 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/58269/ezgif-community-concert-6.800x533.webp"
+  },
+  {
+    "title": "KOTO Lip Sync Contest",
+    "link": "https://www.telluride.com/event/koto-lip-sync-contest/",
+    "description": "Local radio station KOTO presents the Annual KOTO Lip Sync Contest at the historic Sheridan Opera House.",
+    "pubDate": "2027-01-30",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/43998/142305303_5020736287998688_2446105765743191808_n.800x533.webp"
   }
 ]

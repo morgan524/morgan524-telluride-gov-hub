@@ -33,6 +33,17 @@
     "imageUrl": "https://koto.org/wp-content/uploads/2026/03/Bardic-Trails-2026.jpg"
   },
   {
+    "title": "Powder Tools Ladies' Snowboard Kickoff Party",
+    "link": "https://koto.org/event/powder-tools-ladies-snowboard-kickoff-party/",
+    "description": "Sofia & Alex will be hosting women's snowboarding events at Powder Tools in Mountain Village throughout this winter. The first kickoff party is Wednesday December 2nd at 6pm. Come meet other rad female riders in Telluride! FREE PIZZA, good vibes & new friends. All ages & all women are welcome!",
+    "pubDate": "2026-12-02T18:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/IMG_6008.jpeg"
+  },
+  {
     "title": "Art Walk Telluride",
     "link": "https://koto.org/event/art-walk-telluride/2026-12-03/",
     "description": "Join us the first Thursday of every month for Telluride's Art Walk. It will be an evening filled with inspiring exhibits, engaging receptions, and the chance to meet local and visiting artists. From 5–7 pm, participating venues will open their doors, showcasing new collections and inviting art lovers to explore the vibrant gallery scene. Find what's new on www.telluridearts.org Note: Special Edition Art Walk May 21st.",
@@ -473,6 +484,17 @@
     "imageUrl": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
   },
   {
+    "title": "The Shrink and The Shaman",
+    "link": "https://koto.org/event/the-shrink-and-the-shaman/",
+    "description": "A free evening event at the White Room in Norwood featuring psychologist Larry Welkowitz and shamanic practitioner Sam Moore in conversation about wellbeing and living a fulfilling life. The White Room is located on Grand Avenue above Crossbow Leather.",
+    "pubDate": "2026-12-18T19:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "White Room, Norwood",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/ShrinkShamanFlyerRevisedF.jpg"
+  },
+  {
     "title": "Mind Blown Telluride",
     "link": "https://koto.org/event/mind-blown-telluride/2026-12-18/",
     "description": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
@@ -493,5 +515,16 @@
     "category": "Community Event",
     "location": "Mountain Lodge Telluride, Mountain Village",
     "imageUrl": ""
+  },
+  {
+    "title": "Elf – The Musical",
+    "link": "https://koto.org/event/elf-the-musical/2026-12-19/",
+    "description": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
+    "pubDate": "2026-12-19T18:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Sheridan Opera House, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
   }
 ]

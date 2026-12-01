@@ -1,6 +1,6 @@
 {
-  "hash": "de36697ce2a84da876070bf6abd3d55502d465c2",
-  "lede": "The biggest thing on the government calendar this week is Thursday's Special Town Council meeting, where Council sits as an appellate body on a contested HARC approval for a three-story addition at 208 S Fir Street — a neighbor challenge that could reshape how that block looks for decades. Alongside that, the Ecology Commission takes up a proposed ordinance to phase out gas-powered lawn equipment townwide, TMVOA votes to adopt its 2027 budget and approve a gondola-tied IGA, and the County holds a special BOCC session touching wildfire mitigation funding and a Chamber seed-money request. Oh, and the ski resort opens Saturday.",
+  "hash": "93f44656d559d98212cf1d57e99eee7a915eb083",
+  "lede": "Town Council sits as an appellate body Thursday in a single-item public hearing on a challenge to HARC's approval of a three-story addition at 208 S Fir Street — the kind of neighbor-versus-neighbor land-use fight that sets precedent for how the town handles infill construction. Earlier in the week, the Ecology Commission takes up a proposed ordinance to phase out gas-powered lawn equipment townwide, TMVOA votes to adopt its 2027 budget and approve a gondola-tied IGA, and the county's special BOCC session works through 2027 budget adjustments. And if you need a break from all of it, ski resort opening day is Saturday.",
   "notable": [
     {
       "id": 0,
@@ -8,23 +8,23 @@
     },
     {
       "id": 1,
-      "stake": "Vote on $160,000 deed-restriction exception — sets precedent for housing program limits."
+      "stake": "Board decides whether to allow a $160,000 deed-restricted capital improvement exception."
     },
     {
       "id": 2,
-      "stake": "Proposed ordinance would ban gas lawn equipment townwide by 2028–2030."
+      "stake": "Proposed ordinance would ban gas-powered lawn equipment townwide by 2030."
     },
     {
       "id": 4,
-      "stake": "TMVOA votes to adopt 2027 budget and approve gondola-funding IGA."
+      "stake": "TMVOA votes to adopt 2027 budget and approve gondola-linked SMART IGA."
     },
     {
       "id": 8,
-      "stake": "County budget amendments include wildfire mitigation funds and Chamber seed money."
+      "stake": "County board considers 2027 budget amendments including wildfire and youth funding."
     },
     {
       "id": 9,
-      "stake": "Council hears appeal of approved three-story addition at 208 S Fir Street."
+      "stake": "Council rules on appeal of approved three-story infill addition at 208 S Fir Street."
     }
   ]
 }

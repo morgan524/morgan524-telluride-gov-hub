@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T22:15:20.807Z",
+ "generated": "2026-12-01T15:14:43.903Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -135,20 +135,23 @@
      "link": "https://tmvoa.org/site/assets/files/4892/tmvoa_board_meeting_agenda_12_03_26.pdf",
      "zoomLink": "https://us02web.zoom.us/meeting/register/-L-2BpELR8y7S8eOF2JeqQ",
      "livestream": ""
-    }
-   ],
-   "recent": [
+    },
     {
      "source": "smart",
-     "date": "2026-11-16",
+     "sourceLabel": "SMART Transit",
      "title": "SMART Gondola Advisory Committee",
-     "snippet": "The November 16 SMART Gondola Advisory Committee agenda hasn't been posted yet."
+     "date": "2026-12-21",
+     "time": "3:00 PM",
+     "location": "Virtual (Zoom link in the agenda)",
+     "agendaUrl": "",
+     "link": "https://smarttelluride.colorado.gov/board-meetings",
+     "zoomLink": "",
+     "livestream": ""
     }
    ],
+   "recent": [],
    "developments": [],
-   "stale": [
-    "Gondola 3A: smart discussed it on 2026-11-16 (\"SMART Gondola Advisory Committee\") but the deep dive was last edited 2026-07-20."
-   ]
+   "stale": []
   },
   "norwoodwater": {
    "label": "Norwood Water",
