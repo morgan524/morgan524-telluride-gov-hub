@@ -2,7 +2,7 @@
   {
     "title": "Telluride Community Concert - January",
     "link": "https://telluridechambermusic.org/concert/telluride-community-concert--september",
-    "description": "An hour of free chamber music for community.",
+    "description": "An hour of free chamber music for the community.",
     "date": "2027-01-21",
     "time": "5:30 PM",
     "source": "chamber-music",
@@ -46,5 +46,17 @@
     "category": "Concert",
     "location": "Michael D. Palm Theatre",
     "imageUrl": "https://telluridechambermusic.org/concerts/tom-stone-gary-hoffman-chloe-mun.webp"
+  },
+  {
+    "title": "Telluride Community Concert - March",
+    "link": "https://telluridechambermusic.org/concert/community-sep",
+    "description": "An hour of free chamber music for community.",
+    "date": "2027-03-25",
+    "time": "5:30 PM",
+    "source": "chamber-music",
+    "sourceLabel": "Telluride Chamber Music",
+    "category": "Concert",
+    "location": "Telluride Science and Innovation Center",
+    "imageUrl": "https://telluridechambermusic.org/concerts/community-sep.webp"
   }
 ]

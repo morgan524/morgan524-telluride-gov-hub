@@ -262,7 +262,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A weekly gathering downstairs at The Well for food, conversation, and bible study.",
+    "desc": "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
     "type": "Food & Drink"
   },
   {
@@ -1229,7 +1229,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A weekly gathering downstairs at The Well for food, conversation, and bible study.",
+    "desc": "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
     "type": "Food & Drink"
   },
   {
@@ -1507,7 +1507,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A clothing swap event held at Billies Restaurant.",
+    "desc": "A community clothing swap event.",
     "type": "Community"
   },
   {
@@ -1982,7 +1982,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A weekly gathering downstairs at The Well for food, conversation, and bible study.",
+    "desc": "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
     "type": "Food & Drink"
   },
   {
@@ -2361,7 +2361,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A weekly gathering downstairs at The Well for food, conversation, and bible study.",
+    "desc": "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
     "type": "Food & Drink"
   },
   {
@@ -2610,7 +2610,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A weekly gathering downstairs at The Well for food, conversation, and bible study.",
+    "desc": "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
     "type": "Food & Drink"
   },
   {
@@ -2798,6 +2798,19 @@
     "endDate": "2027-03-30"
   },
   {
+    "title": "Weekly Young Adult Gathering",
+    "href": "https://www.beacontelluride.com/upcoming-events",
+    "date": "2027-01-05",
+    "time": "6:00 PM",
+    "location": "The Well, 122 S Aspen",
+    "town": "",
+    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
+    "category": "Community Event",
+    "source": "Beacon",
+    "desc": "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
+    "type": "Food & Drink"
+  },
+  {
     "title": "Meal Prep/Cooking Classes",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-06",
@@ -2822,6 +2835,19 @@
     "source": "Telluride Rotary",
     "desc": "Telluride Rotary Club meets the 1st & 3rd Wednesdays at 6:00 PM (gathering at 5:30) — 1st Wednesday at Mountain Lodge in Mountain Village, 3rd Wednesday at an announced Telluride location. A service club supporting scholarships, Youth…",
     "type": "Family & Kids"
+  },
+  {
+    "title": "Ski and Board Days",
+    "href": "https://www.beacontelluride.com/upcoming-events",
+    "date": "2027-01-08",
+    "time": "11:00 AM-1:00 PM",
+    "location": "Beacon, Telluride",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
+    "category": "Community Event",
+    "source": "Beacon",
+    "desc": "Once a week, young adults gather over lunch to ski and board together.",
+    "type": "Community"
   },
   {
     "title": "Friday Feast",
@@ -3005,7 +3031,7 @@
     "img": "https://telluridechambermusic.org/concerts/telluride-community-concert--september.webp",
     "category": "Concert",
     "source": "Telluride Chamber Music",
-    "desc": "An hour of free chamber music for community.",
+    "desc": "An hour of free chamber music for the community.",
     "type": "Music"
   },
   {
