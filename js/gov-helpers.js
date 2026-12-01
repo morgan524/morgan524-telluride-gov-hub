@@ -1024,7 +1024,7 @@ const ENGAGE_MEETINGS = [
   }
 ];         // Engage Telluride project key dates
 const MANUAL_SUMMARIES_CACHE_DATE = '2026-11-30';
-const LEGAL_NOTICES_CACHE_DATE = '2026-11-29';
+const LEGAL_NOTICES_CACHE_DATE = '2026-12-01';
 
 const MANUAL_SUMMARIES = {
   "telluride|2026-11-04|Ecology Commission - Nov 04 2026":
@@ -3542,30 +3542,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "Telluride Ski Resort revises winter season opening date",
-    source: "Telluride Times",
-    date: "November 17, 2026",
-    firstSeen: "2026-11-18",
-    newsTopic: "recreation",
-    copy: "Telluride Ski Resort pushed its opening day back to Saturday, Dec. 5, citing warm high pressure that's made low-elevation snowmaking difficult despite solid snowpack up high. The mountain stays closed to all activity until then. The town-to-Mountain Village gondola reopens Nov. 20; the Chondola stays closed until ski season opens.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news_release/article_05e05805-a6de-4272-82a4-f6c0b39a61f7.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/6a/96aa3c9e-d835-4391-ba92-098813f855b9/6afcb2ef2655a.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Shake it up: Sneak peek at Telluride Bluegrass Festival's 2027 lineup",
-    source: "Telluride Times",
-    date: "November 17, 2026",
-    firstSeen: "2026-11-17",
-    newsTopic: "arts-culture",
-    copy: "Planet Bluegrass gave the Times an early look at the 2027 Telluride Bluegrass Festival lineup ahead of the official Dec. 1 announcement. It's the 54th fest, with heavy turnover — only five and a half acts returning from 2026 — alongside bluegrass hall-of-famers Sam Bush, Del McCoury, Bela Fleck, and Jerry Douglas. Tickets go on sale Dec. 10.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/arts_and_entertainment/article_9a01e184-c8a3-4137-8716-ef6fa0427e7d.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/a/d0/ad092fe3-f24b-4a56-ba84-131a206cf435/6afa91c013d65.image.jpg",
-    imgHiRes: true
-  },
-  {
     title: "Redvale couple killed last week in crash on Highway 141",
     source: "Telluride Times",
     date: "November 23, 2026",
@@ -3585,33 +3561,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
     href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
     img: ""
-  },
-  {
-    title: "Sign Up for the 2026 Turkey Trot!",
-    source: "San Miguel County",
-    date: "November 5, 2026",
-    newsTopic: "community",
-    copy: "",
-    href: "https://www.sanmiguelcountyco.gov/CivicAlerts.aspx?aid=1424",
-    img: "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=14909"
-  },
-  {
-    title: "Black Bear and Imogene Passes Closed for the Winter",
-    source: "San Miguel County",
-    date: "November 3, 2026",
-    newsTopic: "community",
-    copy: "",
-    href: "https://www.sanmiguelcountyco.gov/CivicAlerts.aspx?aid=1423",
-    img: "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=14906"
-  },
-  {
-    title: "Black Bear and Imogene Passes Closed for the Winter",
-    source: "San Miguel County",
-    date: "November 3, 2026",
-    newsTopic: "community",
-    copy: "Due to changing weather conditions and the onset of winter, Imogene and Black Bear Passes are now officially closed for the season.",
-    href: "https://www.sanmiguelcountyco.gov/AlertCenter.aspx?AID=551",
-    img: "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=14906"
   },
   {
     title: "Town Reminds Residents and Businesses about Snow Removal Rules",
@@ -3754,14 +3703,6 @@ const KOTO_NEWSCASTS = [
     newsTopic: "housing",
     copy: "Telluride Approves its 2027 Budget; Hospital District Considers Partnership with CommonSpirit; County Examines Housing Mitigation Fee",
     href: "https://koto.org/news/newscast-11-18-26/"
-  },
-  {
-    title: "Newscast 11-16-26",
-    source: "KOTO Community Radio",
-    date: "November 17, 2026",
-    newsTopic: "housing",
-    copy: "Telski Delays Opening Day; Local Communities Grapple with Affordable Housing Requirements; Coming Up Next, Telluride",
-    href: "https://koto.org/news/newscast-11-16-26/"
   }
 ];
 
@@ -7955,23 +7896,6 @@ const LEGAL_NOTICES = [
     url: "https://www.telluridenews.com/news/legals/article_ba744009-b2ab-4c5a-b98a-f9fb25c487cd.html",
     address: "335 W Colorado Avenue, Lots 1, 3, and 5, Block 1, Town of Telluride, CO",
     noticeKey: "pz-hearing-335-w-colorado-subdivision"
-  },
-  {
-    title: "Request for Proposal -- County Jail Medical Provider",
-    entity: "San Miguel County",
-    entityClass: "ent-county",
-    entityLogo: "county",
-    icon: "🏛️",
-    iconClass: "type-rfp",
-    type: "Request for Proposal",
-    filterTag: "public-entity",
-    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
-    deadline: "Closes 2/20/2026",
-    expires: "2026-02-20",
-    dates: "11/29",
-    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
-    address: "",
-    smcBidID: "212"
   }
 ];
 
