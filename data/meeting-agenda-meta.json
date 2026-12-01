@@ -442,8 +442,7 @@
   },
   "telluride|2026-12-03|Planning & Zoning Commission - Special Meeting - Dec 03 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8362",
-    "sv": 4,
-    "ph": "a5aeca1c51c0115f"
+    "sv": 4
   },
   "ouraycity|2026-11-16|Ouray City Council Regular Meeting": {
     "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=774802",
@@ -539,7 +538,7 @@
   "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
     "sv": 4,
-    "ph": "17e4f9dd2ee65452"
+    "ph": "7ca0290946c897bb"
   },
   "telluride|2026-12-17|Planning & Zoning Commission Chair - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8109",
@@ -570,7 +569,7 @@
   "telluride|2026-12-15|Special Joint Planning & Zoning Commission - Dec 15 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8368",
     "sv": 4,
-    "ph": "42ee0641b5a0c681"
+    "ph": "c1c4f37751358dc3"
   },
   "norwood|2026-12-21|Planning and Zoning Commission Meeting": {
     "sv": 4,
@@ -587,7 +586,7 @@
     "sv": 4
   },
   "county|2026-12-03|Board of County Commissioner meeting -Special": {
-    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1120/files/agenda/2082",
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1120/files/agenda/2084",
     "zoomUrl": "https://us02web.zoom.us/meeting/register/ZX_PyCyTS0Oj4fzOTO9w2g",
     "meetingId": "886 4762 0336",
     "passcode": "118664",
@@ -596,5 +595,9 @@
   },
   "county|2026-12-08|Historical Commission": {
     "sv": 4
+  },
+  "med|2026-12-10|Regular Board Meeting": {
+    "sv": 4,
+    "ph": "b858cb282617fb09"
   }
 }

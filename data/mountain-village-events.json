@@ -339,5 +339,27 @@
     "category": "Community Event",
     "location": "Mountain Village, CO",
     "imageUrl": "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
+  },
+  {
+    "title": "New Year’s Eve Fireworks",
+    "link": "https://townofmountainvillage.com/explore/events/all-events/new-years-eve-torchlight-parade/",
+    "description": "Ring in 2026 with fireworks from the Lift 4 area at 6:30 p.m. Fireworks are best viewed from the Mountain Village Center.",
+    "pubDate": "2026-12-31T12:00:00.000Z",
+    "source": "mv",
+    "sourceLabel": "Mountain Village",
+    "category": "Community Event",
+    "location": "Mountain Village, CO",
+    "imageUrl": "https://townofmountainvillage.com/site/assets/files/27572/torchlight_parade.jpg"
+  },
+  {
+    "title": "Live Music at Mountain Lodge",
+    "link": "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
+    "description": "Mountain Lodge Telluride hosts live music in its Après Lounge in Mountain Village, with local acts performing most Thursdays from 4 to 7 p.m. throughout the winter season. It's a relaxed après-ski setting for catching live local music at the end of the day.",
+    "pubDate": "2026-12-31T12:00:00.000Z",
+    "source": "mv",
+    "sourceLabel": "Mountain Village",
+    "category": "Community Event",
+    "location": "Mountain Village, CO",
+    "imageUrl": "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
   }
 ]
