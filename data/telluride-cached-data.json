@@ -14,5 +14,61 @@
     "location": "Rebekah Hall, 113 W Columbia Ave",
     "civicWebId": 8028,
     "time": "5:30 PM"
+  },
+  {
+    "date": "January 20, 2027",
+    "title": "HARC Meeting",
+    "board": "harc",
+    "location": "Rebekah Hall, 113 W Columbia Ave",
+    "civicWebId": 8395,
+    "time": "5:30 PM"
+  },
+  {
+    "date": "February 17, 2027",
+    "title": "HARC Meeting",
+    "board": "harc",
+    "location": "Rebekah Hall, 113 W Columbia Ave",
+    "civicWebId": 8397,
+    "time": "5:30 PM"
+  },
+  {
+    "date": "March 17, 2027",
+    "title": "HARC Meeting",
+    "board": "harc",
+    "location": "Rebekah Hall, 113 W Columbia Ave",
+    "civicWebId": 8399,
+    "time": "5:30 PM"
+  },
+  {
+    "date": "April 21, 2027",
+    "title": "HARC Meeting",
+    "board": "harc",
+    "location": "Rebekah Hall, 113 W Columbia Ave",
+    "civicWebId": 8401,
+    "time": "5:30 PM"
+  },
+  {
+    "date": "May 19, 2027",
+    "title": "HARC Meeting",
+    "board": "harc",
+    "location": "Rebekah Hall, 113 W Columbia Ave",
+    "civicWebId": 8403,
+    "time": "5:30 PM"
+  },
+  {
+    "date": "June 16, 2027",
+    "title": "HARC Meeting",
+    "board": "harc",
+    "location": "Rebekah Hall, 113 W Columbia Ave",
+    "civicWebId": 8405,
+    "time": "5:30 PM"
+  },
+  {
+    "date": "July 21, 2027",
+    "title": "HARC Meeting",
+    "board": "harc",
+    "location": "Rebekah Hall, 113 W Columbia Ave",
+    "civicWebId": 8407,
+    "time": "5:30 PM"
   }
 ]

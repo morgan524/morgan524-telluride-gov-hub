@@ -1,38 +1,5 @@
 [
   {
-    "title": "Trivia Night at The Stronghouse Brew Pub",
-    "link": "https://koto.org/event/trivia-night-at-the-stronghouse-brew-pub/",
-    "description": "Gather together your smartest friends and come on down to the Stronghouse Brew Pub for a thrilling night of Library Trivia! Top three teams will get a gift card to the Stronghouse ($75, $50, $25) and we'll do additional raffles for people who have a library card and/or a Friends of the Library membership. There will be staff members on hand to help you get a library card and/or a FOL membership if you don't have one already. Please keep your teams to a max of 6 and get ready for a night of brain-teasing fun! Get there early to grab your seat and a bite to eat!",
-    "pubDate": "2026-12-01T17:30:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Stronghouse Brewpub, Telluride",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/10/dec-Trivia-2.png"
-  },
-  {
-    "title": "A Sacred Pause Free Film Screening",
-    "link": "https://koto.org/event/a-sacred-pause-free-film-screening/",
-    "description": "Please join Thrive Community Health Network on Tuesday, December 1st from 6:30-8:30pm at the Telluride Science and Innovation Center for a free screening of the award-winning documentary about the Selah Carefarm in Sedona, AZ. A Sacred Pause documents real stories of deep grief and how people have found solace at the Selah Carefarm. For those of us who are grieving this holiday season, the film may provide some validation that the pain from grief is real and there are others in our community who understand. This film is recommended for ages 16 and up, as it explores intense, raw experiences of grief and loss.",
-    "pubDate": "2026-12-01T18:30:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Telluride Science &#038; Innovation Center, TELLURIDE",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/A-Sacred-Pause.png"
-  },
-  {
-    "title": "Bardic Trails Online Poetry Night",
-    "link": "https://koto.org/event/bardic-trails-online-poetry-night-3/2026-12-01/",
-    "description": "The Telluride Institute's Bardic Trails poetry night features an award-winning guest poet sharing their new and exciting work. The reading will be followed with a Q & A about the poet’s work and inspirations, with time afterwards for poetry sharing from attendees – a Gourd Circle of sharing whatever poetry attendees wish, or just listening in. The list of 2026 poets is below. The free Bardic Trails virtual Zoom series is on the first Tuesday of each month. Visit to get the zoom link each month, Thanks to the Wilkinson Public Library, Cantor Family, the Guttman Family Foundation, CCAASE and our Fischer and Cantor contest participants for supporting our program and projects. Jan. 6 / Euro-American poet Dane Cervine of California Feb. …",
-    "pubDate": "2026-12-01T19:00:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/03/Bardic-Trails-2026.jpg"
-  },
-  {
     "title": "Powder Tools Ladies' Snowboard Kickoff Party",
     "link": "https://koto.org/event/powder-tools-ladies-snowboard-kickoff-party/",
     "description": "Sofia & Alex will be hosting women's snowboarding events at Powder Tools in Mountain Village throughout this winter. The first kickoff party is Wednesday December 2nd at 6pm. Come meet other rad female riders in Telluride! FREE PIZZA, good vibes & new friends. All ages & all women are welcome!",
@@ -418,6 +385,17 @@
     "imageUrl": "https://koto.org/wp-content/uploads/2026/11/MTN-Film-Dec-15.png"
   },
   {
+    "title": "Backcountry Mingle",
+    "link": "https://koto.org/event/backcountry-mingle/",
+    "description": "Looking for someone to skin up with this winter? Join the Telluride Mountain Club and Christy Sports for an evening of community building as we gear up for touring season. Enjoy beer, charcuterSKI, and a little backcountry speed dating. Christy will offer backcountry gear discounts for attendees, and we’ll be raffling off a ski tune gift card. Stop by the TMtC table to learn about PI Avy Fund scholarships and free educational programming and connect with local guide companies running avalanche courses this winter. All levels welcome, from seasoned skinners to first-timers looking for a crew.",
+    "pubDate": "2026-12-15T18:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Christy Sports Main Street Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/Backcountry-Mingle-Poster.png"
+  },
+  {
     "title": "Salon Night at Telluride Arts HQ",
     "link": "https://koto.org/event/salon-night-at-telluride-arts-hq/2026-12-17/",
     "description": "Salon Nights are inspired by the legendary Parisian salons—those lively gatherings where artists, thinkers, and dreamers came together to meet up, debate, collaborate, and inspire. We’re bringing that spirit into the present and rooting it here in Telluride. These are evenings for conversation and connection, not lectures or formal programming. They are casual, open, and intentionally unstructured, designed to create the atmosphere where ideas can collide, new friendships form, and creativity sparks. Imagine an evening where musicians talk with writers, painters meet photographers, filmmakers share stories with ceramicists—and the unexpected happens!",
@@ -526,5 +504,16 @@
     "category": "Community Event",
     "location": "Sheridan Opera House, Telluride",
     "imageUrl": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
+  },
+  {
+    "title": "Craig Childs’ Dark Night 2026: ON FIRE, A Night of Storytelling, Visual Media and Poetry",
+    "link": "https://koto.org/event/craig-childs-dark-night-2026-on-fire-a-night-of-storytelling-visual-media-and-poetry/",
+    "description": "Doors at 6:30 PM || Event Starts at 7 PM || Seated Event Reserved Section — $29 advance Reserved seats may be selected from the seating chart and will be assigned to you after purchase. Your name will be placed on the chair(s) you purchase. General Admission — $22 advance GA seating is located behind the reserved section and is not assigned. Author and storyteller Craig Childs brings his 2026 Dark Night show, ON FIRE, to The Sherbino this December. CRAIG CHILDS has published more than a dozen critically acclaimed books, including Tracing Time: Seasons of Rock Art on the Colorado Plateau, The Secret Knowledge of Water, Atlas of a Lost World, and The Wild Dark: Finding the Night Sky in the Age of Light (Torrey House Press, May 2025). He was awarded the 2026 John Burroughs Medal for distinguished nature writing. …",
+    "pubDate": "2026-12-19T18:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "The Sherbino, Ridgway",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/Craig-childs-Dec-19.png"
   }
 ]

@@ -56,7 +56,7 @@ const COUNTY_CIVICCLERK_AGENDA_FILES = {
   919:  1705,  // Planning Commission May 14 2026
 };
 
-const COUNTY_CACHE_DATE = '2026-12-01';
+const COUNTY_CACHE_DATE = '2026-12-02';
 
 const COUNTY_CACHED_DATA = [
   {
@@ -187,18 +187,27 @@ const COUNTY_CACHED_DATA = [
     note: null
   },
   {
+    date: "January 6, 2027",
+    time: "9:30 AM",
+    title: "Board of County Commissioners Meeting",
+    type: "bocc",
+    location: "333 West Colorado Ave, 3rd floor, Telluride, CO 81435",
+    civicClerkId: 1122,
+    note: null
+  },
+  {
     date: "January 7, 2027",
-    time: "9:00 AM",
-    title: "Lodging Tax Panel",
+    time: "1:00 PM",
+    title: "Lodging Tax Panel Meeting",
     type: "other",
-    location: "333 W Colorado Ave, Second Floor, Telluride, CO 81435",
-    civicClerkId: 1076,
+    location: "333 West Colorado Ave 2nd Floor, Telluride, CO 81435",
+    civicClerkId: 1075,
     note: null
   },
   {
     date: "January 13, 2027",
     time: "9:30 AM",
-    title: "Board of County Commissioners Work Session",
+    title: "Board of County Commissioners Meeting",
     type: "bocc",
     location: "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
     civicClerkId: 1095,
@@ -214,6 +223,15 @@ const COUNTY_CACHED_DATA = [
     note: null
   },
   {
+    date: "January 20, 2027",
+    time: "9:30 AM",
+    title: "Board of County Commissioners Meeting",
+    type: "bocc",
+    location: "333 West Colorado Ave 2nd Floor, Telluride, CO 81435",
+    civicClerkId: 1186,
+    note: null
+  },
+  {
     date: "January 25, 2027",
     time: "4:00 PM",
     title: "Open Space Commission Meeting",
@@ -225,19 +243,28 @@ const COUNTY_CACHED_DATA = [
   {
     date: "January 27, 2027",
     time: "9:30 AM",
-    title: "Board of County Commissioners Work Session",
+    title: "Board of County Commissioners Meeting",
     type: "bocc",
-    location: "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
-    civicClerkId: 1108,
+    location: "333 West Colorado Ave 2nd Floor, Telluride, CO 81435",
+    civicClerkId: 1185,
+    note: null
+  },
+  {
+    date: "February 3, 2027",
+    time: "9:30 AM",
+    title: "Board of County Commissioners Meeting",
+    type: "bocc",
+    location: "333 West Colorado Ave, 2nd Floor, Telluride, CO 81435",
+    civicClerkId: 1135,
     note: null
   },
   {
     date: "February 10, 2027",
     time: "9:30 AM",
-    title: "Board of County Commissioners Work Session",
+    title: "Board of County Commissioners Meeting",
     type: "bocc",
     location: "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
-    civicClerkId: 1096,
+    civicClerkId: 1159,
     note: null
   },
   {
@@ -247,6 +274,15 @@ const COUNTY_CACHED_DATA = [
     type: "planning",
     location: "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
     civicClerkId: 1081,
+    note: null
+  },
+  {
+    date: "February 17, 2027",
+    time: "9:30 AM",
+    title: "Board of County Commissioners Meeting",
+    type: "bocc",
+    location: "333 West Colorado Ave, 2nd Floor, Telluride, CO 81435",
+    civicClerkId: 1147,
     note: null
   },
   {
@@ -261,17 +297,17 @@ const COUNTY_CACHED_DATA = [
   {
     date: "February 24, 2027",
     time: "9:30 AM",
-    title: "Board of County Commissioners Work Session",
+    title: "Board of County Commissioners Meeting",
     type: "bocc",
     location: "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
-    civicClerkId: 1109,
+    civicClerkId: 1172,
     note: null
   }
 ];
 
 const SMART_BOARD_URL = 'https://smarttelluride.colorado.gov/board-meetings';
 
-const SMART_CACHE_DATE = '2026-12-01';
+const SMART_CACHE_DATE = '2026-12-02';
 
 const SMART_CACHED_DATA = [
   {
@@ -304,7 +340,7 @@ const SMART_CACHED_DATA = [
 
 const TMVOA_URL = 'https://tmvoa.org/meetings-events/meeting-materials/';
 
-const TMVOA_CACHE_DATE = '2026-12-01';
+const TMVOA_CACHE_DATE = '2026-12-02';
 
 // TMVOA (Telluride Mountain Village Owners Association) — a private HOA, not
 // a government body, but its Gondola Leadership/Subcommittee meetings and
@@ -333,8 +369,8 @@ const TMVOA_CACHED_DATA = [
     date: "December 3, 2026",
     title: "TMVOA Board of Directors Budget Meeting #3",
     board: "board",
-    agendaUrl: "https://tmvoa.org/site/assets/files/4892/tmvoa_board_meeting_agenda_12_03_26.pdf",
-    packetUrl: "https://tmvoa.org/site/assets/files/4892/tmvoa_board_meeting_packet_12_03_26.pdf",
+    agendaUrl: "https://tmvoa.org/site/assets/files/4892/tmvoa_board_meeting_agenda_12_03_26-1.pdf",
+    packetUrl: "https://tmvoa.org/site/assets/files/4892/tmvoa_board_meeting_packet_12_03_26_v2-1.pdf",
     location: "Mountain Village, CO (see agenda for Zoom link)"
   },
   {
@@ -399,7 +435,7 @@ const MV_TC_URL = 'https://townofmountainvillage.com/government/town-council/tow
 
 const MV_DRB_URL = 'https://townofmountainvillage.com/business/planning/design-review-board/';
 
-const MV_CACHE_DATE = '2026-12-01';
+const MV_CACHE_DATE = '2026-12-02';
 
 const MV_CACHED_DATA = [
   {
@@ -471,7 +507,7 @@ const MV_CACHED_DATA = [
 
 const SCHOOL_BOARD_URL = 'https://www.tellurideschool.org/agendasandminutes';
 
-const SCHOOL_CACHE_DATE = '2026-12-01';
+const SCHOOL_CACHE_DATE = '2026-12-02';
 
 const SCHOOL_CACHED_DATA = [
   {
@@ -645,7 +681,7 @@ const SCHOOL_CACHED_DATA = [
 
 const FIRE_BOARD_URL = 'https://www.telluridefire.com/board-meetings';
 
-const FIRE_CACHE_DATE = '2026-12-01';
+const FIRE_CACHE_DATE = '2026-12-02';
 
 const FIRE_CACHED_DATA = [
   {
@@ -681,7 +717,7 @@ const FIRE_CACHED_DATA = [
 
 const MED_BOARD_URL = 'https://www.tellmed.org/board-meetings';
 
-const MED_CACHE_DATE = '2026-12-01';
+const MED_CACHE_DATE = '2026-12-02';
 
 const MED_CACHED_DATA = [
   {
@@ -732,7 +768,7 @@ const NORWOOD_NWC_URL = 'https://www.norwoodtown.com/nwc-meetings';
 
 const NORWOOD_SAN_URL = 'https://www.norwoodtown.com/norwood-sanitation-district-meeting';
 
-const NORWOOD_CACHE_DATE = '2026-12-01';
+const NORWOOD_CACHE_DATE = '2026-12-02';
 
 const NORWOOD_CACHED_DATA = [
   {
@@ -801,7 +837,7 @@ const OPHIR_GA_URL = 'https://townofophir.colorado.gov/general-assembly-2';
 
 const OPHIR_PZ_URL = 'https://townofophir.colorado.gov/planning-and-zoning';
 
-const OPHIR_CACHE_DATE = '2026-12-01';
+const OPHIR_CACHE_DATE = '2026-12-02';
 
 const OPHIR_CACHED_DATA = [
   {
@@ -1099,7 +1135,7 @@ const OURAY_CITY_CACHED_DATA = [
   }
 ];
 
-const RIDGWAY_CACHE_DATE = '2026-12-01';
+const RIDGWAY_CACHE_DATE = '2026-12-02';
 
 // Ridgway meeting stubs. Town Council = 2nd Wednesday @ 6:00 PM; Planning
 // Commission = 3rd Wednesday @ 5:30 PM. The agenda/packet PDF for each date is
@@ -1107,16 +1143,6 @@ const RIDGWAY_CACHE_DATE = '2026-12-01';
 // from the two colorado.gov board pages every 6h. Keep a couple of future stubs
 // ahead of today so upcoming meetings render before their agenda is posted.
 const RIDGWAY_CACHED_DATA = [
-  {
-    date: "November 11, 2026",
-    time: "6:00 PM",
-    title: "Ridgway Town Council Regular Meeting",
-    agendaUrl: null,
-    packetUrl: null,
-    special: false,
-    board: "council",
-    note: "Next scheduled meeting -- agenda posted the week before."
-  },
   {
     date: "December 9, 2026",
     time: "6:00 PM",
@@ -1156,7 +1182,7 @@ const TOWN_CIVICWEB_IDS = {
 
 const TELLURIDE_HARC_URL = 'https://telluride.gov/100/Historic-and-Architectural-Review-Commis';
 
-const TELLURIDE_CACHE_DATE = '2026-12-01';
+const TELLURIDE_CACHE_DATE = '2026-12-02';
 
 const TELLURIDE_CACHED_DATA = [
   {
@@ -1174,12 +1200,68 @@ const TELLURIDE_CACHED_DATA = [
     location: "Rebekah Hall, 113 W Columbia Ave",
     civicWebId: 8028,
     time: "5:30 PM"
+  },
+  {
+    date: "January 20, 2027",
+    title: "HARC Meeting",
+    board: "harc",
+    location: "Rebekah Hall, 113 W Columbia Ave",
+    civicWebId: 8395,
+    time: "5:30 PM"
+  },
+  {
+    date: "February 17, 2027",
+    title: "HARC Meeting",
+    board: "harc",
+    location: "Rebekah Hall, 113 W Columbia Ave",
+    civicWebId: 8397,
+    time: "5:30 PM"
+  },
+  {
+    date: "March 17, 2027",
+    title: "HARC Meeting",
+    board: "harc",
+    location: "Rebekah Hall, 113 W Columbia Ave",
+    civicWebId: 8399,
+    time: "5:30 PM"
+  },
+  {
+    date: "April 21, 2027",
+    title: "HARC Meeting",
+    board: "harc",
+    location: "Rebekah Hall, 113 W Columbia Ave",
+    civicWebId: 8401,
+    time: "5:30 PM"
+  },
+  {
+    date: "May 19, 2027",
+    title: "HARC Meeting",
+    board: "harc",
+    location: "Rebekah Hall, 113 W Columbia Ave",
+    civicWebId: 8403,
+    time: "5:30 PM"
+  },
+  {
+    date: "June 16, 2027",
+    title: "HARC Meeting",
+    board: "harc",
+    location: "Rebekah Hall, 113 W Columbia Ave",
+    civicWebId: 8405,
+    time: "5:30 PM"
+  },
+  {
+    date: "July 21, 2027",
+    title: "HARC Meeting",
+    board: "harc",
+    location: "Rebekah Hall, 113 W Columbia Ave",
+    civicWebId: 8407,
+    time: "5:30 PM"
   }
 ];
 
 const AIRPORT_BOARD_URL = 'https://tellurideairport.com/traa-board-information/';
 
-const AIRPORT_CACHE_DATE = '2026-12-01';
+const AIRPORT_CACHE_DATE = '2026-12-02';
 
 const AIRPORT_CACHED_DATA = [
   {

@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "One pot, two plans",
+    "body": "The county is moving to procure two things at once: an update to the multi-jurisdictional hazard mitigation plan and a new housing action plan. That's not unusual — budgets get bundled. But it puts two genuinely different priorities in the same procurement cycle, and people tend to have strong feelings about which one deserves more attention up here. Some will say hazard mitigation is the bedrock — you can't house people in a community that's unprepared for disaster. Others will say the housing crisis is the more immediate threat to who actually gets to live here long-term. Neither argument is wrong. So which do you think deserves to drive the agenda right now?",
+    "choices": [
+      "Hazard mitigation comes first",
+      "Housing action is more urgent",
+      "They're equally pressing",
+      "It's complicated"
+    ],
+    "sourceUrl": "/gov-hub.html",
+    "topics": [
+      "meeting"
+    ]
+  },
+  {
     "date": "2026-12-01",
     "title": "Another look at the housing rulebook",
     "body": "The Planning & Zoning Commission is holding a special meeting to weigh in on the scope of a consulting review of Telluride's employee rental housing policies. That's the question underneath the question: what should the review even cover?\n\nSome folks will say the existing policies have blind spots that need outside eyes — fresh scrutiny, no sacred cows. Others will wonder whether layering consultants and commissions onto housing policy just slows things down while real people wait for real units.\n\nWhat do you think the review should actually be looking at?",
@@ -420,21 +435,6 @@
       "Repairs only — hold the line",
       "Extensions can be reasonable",
       "Depends on the specifics",
-      "It's complicated"
-    ],
-    "sourceUrl": "/gov-hub.html",
-    "topics": [
-      "meeting"
-    ]
-  },
-  {
-    "date": "2026-11-02",
-    "title": "How many boards does it take to hire one consultant?",
-    "body": "The Planning & Zoning Commission is holding a special meeting to discuss a Request for Proposal for consulting services to review Telluride's employee rental housing policies. It's also on the agenda — in the same week — for the Housing Authority Subcommittee, the Arts & Special Events Commission, Town Council budget talks, and the Ecology Commission. Some residents will see that as thorough, multi-angle vetting before anything changes. Others will wonder why so many boards are weighing in before a consultant is even hired. Who actually drives this process — and does spreading it across this many tables help or slow things down?",
-    "choices": [
-      "Broad input makes it stronger",
-      "Too many cooks here",
-      "Just hire someone and move on",
       "It's complicated"
     ],
     "sourceUrl": "/gov-hub.html",
