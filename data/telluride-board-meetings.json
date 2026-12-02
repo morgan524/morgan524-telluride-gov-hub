@@ -1,6 +1,15 @@
 [
   {
     "date": "December 2, 2026",
+    "title": "Resident Advisory Committee",
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8418",
+    "hasAgenda": false,
+    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+    "time": "4:00 PM",
+    "civicwebId": 8418
+  },
+  {
+    "date": "December 2, 2026",
     "title": "Ecology Commission",
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8369",
     "hasAgenda": true,
@@ -140,6 +149,15 @@
     "civicwebId": 8330
   },
   {
+    "date": "January 28, 2027",
+    "title": "Planning & Zoning Commission",
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8371",
+    "hasAgenda": false,
+    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+    "time": "5:30 PM",
+    "civicwebId": 8371
+  },
+  {
     "date": "February 2, 2027",
     "title": "Town Council",
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8331",
@@ -165,5 +183,14 @@
     "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     "time": "10:00 AM",
     "civicwebId": 8332
+  },
+  {
+    "date": "February 25, 2027",
+    "title": "Planning & Zoning Commission",
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8373",
+    "hasAgenda": false,
+    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+    "time": "5:30 PM",
+    "civicwebId": 8373
   }
 ]

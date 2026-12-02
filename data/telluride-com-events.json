@@ -107,17 +107,6 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/63715/telluride_event_images_2200_x_1237_px.800x533.webp"
   },
   {
-    "title": "Telluride Ski Resort Opening Day 2026",
-    "link": "https://www.telluride.com/event/telluride-ski-resort-opening-day/",
-    "description": "Telluride Ski Resort has pushed its opening to Saturday, December 5. Join us for opening weekend with plenty to do on …",
-    "pubDate": "2026-12-05",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/42692/telluride_skier.800x533.webp"
-  },
-  {
     "title": "Chanukah in Telluride/Mountain Village",
     "link": "https://www.telluride.com/event/chanukah-in-telluride/",
     "description": "Celebrate the Festival of Lights in Telluride at Chabad’s 5th Annual Menorah Lighting and Chanukah Celebration! Join …",
@@ -183,6 +172,17 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/64280/dsc02424.800x533.webp"
+  },
+  {
+    "title": "Telluride Ski Resort Opening Day 2026",
+    "link": "https://www.telluride.com/event/telluride-ski-resort-opening-day/",
+    "description": "Telluride Ski Resort has pushed its opening to Friday, December 11. Join us for opening weekend with plenty to do on …",
+    "pubDate": "2026-12-11",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/42692/telluride_skier.800x533.webp"
   },
   {
     "title": "WinterSing!",
@@ -254,6 +254,17 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/63712/1789488966-daysoff.800x533.webp"
+  },
+  {
+    "title": "Backcountry Mingle",
+    "link": "https://www.telluride.com/event/backcountry-mingle/",
+    "description": "Looking for someone to skin up with this winter? Join the Telluride Mountain Club and Christy Sports for an evening of …",
+    "pubDate": "2026-12-15",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64563/backcountry_mingle_poster.800x533.webp"
   },
   {
     "title": "Telluride Backcountry Film Festival",
@@ -446,6 +457,18 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/63796/screenshot-2026-10-12-at-10_30_44-am.800x533.webp"
+  },
+  {
+    "title": "2nd Annual AI Summit for Rural Communities: The Agentic Era: From Chatbots to Coworkers",
+    "link": "https://www.telluride.com/event/2nd-annual-ai-summit-for-rural-communities-the-agentic-era-from-chatbots-to-coworkers/",
+    "description": "AI has entered the agentic era. Tools that once answered questions can now plan, act, and complete multi-step work. The …",
+    "pubDate": "2027-01-13",
+    "endDate": "2027-01-15",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64537/ai_telluride_com.800x533.webp"
   },
   {
     "title": "Tips Up Fri-Yay",

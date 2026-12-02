@@ -24,6 +24,18 @@
     "imageUrl": "https://1v09t9hszk.ucarecd.net/fc1ad9d1-f11b-4aca-9636-5b95b6e3c307/"
   },
   {
+    "title": "Noel Night - Moon Bear Jewels",
+    "link": "https://www.alibitelluride.com/calendar#eca-event=noel-night-moon-bear-jewels",
+    "description": "Noel Night at The Alibi is an annual holiday vendor party featuring local vendors and live music. Moon Bear Jewels is among the vendors participating in this festive evening event.",
+    "pubDate": "2026-12-09",
+    "time": "5:00 PM",
+    "source": "alibi",
+    "sourceLabel": "The Alibi",
+    "category": "Live Music",
+    "location": "The Alibi • Telluride, CO",
+    "imageUrl": "https://1v09t9hszk.ucarecd.net/f9752f4d-1fc9-4e2d-99dc-a56d51035c71/-/crop/1224x612/0,972/-/preview/"
+  },
+  {
     "title": "The Regular",
     "link": "https://www.alibitelluride.com/calendar#eca-event=the-regular",
     "description": "The Regular is a folk rock band based in Denver, Colorado, performing live at The Alibi. The band brings their folk rock sound to Telluride for a late-night show.",
@@ -120,6 +132,30 @@
     "imageUrl": "https://1v09t9hszk.ucarecd.net/5a0e2028-07e8-4974-b039-d62e8ab44ab4/"
   },
   {
+    "title": "Flannel Feedback",
+    "link": "https://www.alibitelluride.com/calendar#eca-event=flannel-feedback",
+    "description": "Flannel Feedback is a four-piece rock band performing live at The Alibi in Telluride. The late-night show begins at 9:00 PM.",
+    "pubDate": "2027-01-21",
+    "time": "9:00 PM",
+    "source": "alibi",
+    "sourceLabel": "The Alibi",
+    "category": "Live Music",
+    "location": "The Alibi • Telluride, CO",
+    "imageUrl": "https://1v09t9hszk.ucarecd.net/95d4af27-e537-4056-9efe-d76e7f8ab8bc/-/crop/2290x1146/0,148/-/preview/"
+  },
+  {
+    "title": "JOSH TEED X 5AM TRIO Ft Starfox",
+    "link": "https://www.alibitelluride.com/calendar#eca-event=josh-teed-x-5am-trio-ft-starfox",
+    "description": "Josh Teed joins forces with the 5AM Trio for a late-night live music event at The Alibi, with Starfox also featured on the bill. The 5AM Trio draw from an eclectic mix of dance music, funk, hip-hop, and jazz, promising a genre-blending set for the evening.",
+    "pubDate": "2027-01-22",
+    "time": "9:00 PM",
+    "source": "alibi",
+    "sourceLabel": "The Alibi",
+    "category": "Live Music",
+    "location": "The Alibi • Telluride, CO",
+    "imageUrl": "https://1v09t9hszk.ucarecd.net/cf4d0f51-0134-4776-81d8-e9bcf32d80e5/"
+  },
+  {
     "title": "Atlas Radio",
     "link": "https://www.alibitelluride.com/calendar#eca-event=atlas-radio",
     "description": "Atlas Radio is a funk-forward jam band led by guitarist Blake Beitzel, performing live at The Alibi in Telluride. The group brings an energetic, groove-driven sound rooted in funk and jam band traditions.",
@@ -130,5 +166,17 @@
     "category": "Live Music",
     "location": "The Alibi • Telluride, CO",
     "imageUrl": "https://1v09t9hszk.ucarecd.net/c259bebf-9fe4-48c3-b51c-8402400f2fea/-/crop/3550x1774/83,0/-/preview/"
+  },
+  {
+    "title": "Jammy Buffet - Night 1",
+    "link": "https://www.alibitelluride.com/calendar#eca-event=jammy-buffet-night-1",
+    "description": "A live music night at The Alibi featuring a Jimmy Buffett tribute experience. The event is the first of a multi-night run, bringing Buffett-inspired sounds to Telluride's beloved local venue.",
+    "pubDate": "2027-01-30",
+    "time": "9:00 PM",
+    "source": "alibi",
+    "sourceLabel": "The Alibi",
+    "category": "Live Music",
+    "location": "The Alibi • Telluride, CO",
+    "imageUrl": "https://1v09t9hszk.ucarecd.net/151c0230-7e9c-4319-a795-4546b599a78a/-/crop/4000x2002/0,319/-/preview/"
   }
 ]

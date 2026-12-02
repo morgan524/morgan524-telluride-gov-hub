@@ -127,18 +127,27 @@
     "note": null
   },
   {
+    "date": "January 6, 2027",
+    "time": "9:30 AM",
+    "title": "Board of County Commissioners Meeting",
+    "type": "bocc",
+    "location": "333 West Colorado Ave, 3rd floor, Telluride, CO 81435",
+    "civicClerkId": 1122,
+    "note": null
+  },
+  {
     "date": "January 7, 2027",
-    "time": "9:00 AM",
-    "title": "Lodging Tax Panel",
+    "time": "1:00 PM",
+    "title": "Lodging Tax Panel Meeting",
     "type": "other",
-    "location": "333 W Colorado Ave, Second Floor, Telluride, CO 81435",
-    "civicClerkId": 1076,
+    "location": "333 West Colorado Ave 2nd Floor, Telluride, CO 81435",
+    "civicClerkId": 1075,
     "note": null
   },
   {
     "date": "January 13, 2027",
     "time": "9:30 AM",
-    "title": "Board of County Commissioners Work Session",
+    "title": "Board of County Commissioners Meeting",
     "type": "bocc",
     "location": "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
     "civicClerkId": 1095,
@@ -154,6 +163,15 @@
     "note": null
   },
   {
+    "date": "January 20, 2027",
+    "time": "9:30 AM",
+    "title": "Board of County Commissioners Meeting",
+    "type": "bocc",
+    "location": "333 West Colorado Ave 2nd Floor, Telluride, CO 81435",
+    "civicClerkId": 1186,
+    "note": null
+  },
+  {
     "date": "January 25, 2027",
     "time": "4:00 PM",
     "title": "Open Space Commission Meeting",
@@ -165,19 +183,28 @@
   {
     "date": "January 27, 2027",
     "time": "9:30 AM",
-    "title": "Board of County Commissioners Work Session",
+    "title": "Board of County Commissioners Meeting",
     "type": "bocc",
-    "location": "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
-    "civicClerkId": 1108,
+    "location": "333 West Colorado Ave 2nd Floor, Telluride, CO 81435",
+    "civicClerkId": 1185,
+    "note": null
+  },
+  {
+    "date": "February 3, 2027",
+    "time": "9:30 AM",
+    "title": "Board of County Commissioners Meeting",
+    "type": "bocc",
+    "location": "333 West Colorado Ave, 2nd Floor, Telluride, CO 81435",
+    "civicClerkId": 1135,
     "note": null
   },
   {
     "date": "February 10, 2027",
     "time": "9:30 AM",
-    "title": "Board of County Commissioners Work Session",
+    "title": "Board of County Commissioners Meeting",
     "type": "bocc",
     "location": "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
-    "civicClerkId": 1096,
+    "civicClerkId": 1159,
     "note": null
   },
   {
@@ -187,6 +214,15 @@
     "type": "planning",
     "location": "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
     "civicClerkId": 1081,
+    "note": null
+  },
+  {
+    "date": "February 17, 2027",
+    "time": "9:30 AM",
+    "title": "Board of County Commissioners Meeting",
+    "type": "bocc",
+    "location": "333 West Colorado Ave, 2nd Floor, Telluride, CO 81435",
+    "civicClerkId": 1147,
     "note": null
   },
   {
@@ -201,10 +237,10 @@
   {
     "date": "February 24, 2027",
     "time": "9:30 AM",
-    "title": "Board of County Commissioners Work Session",
+    "title": "Board of County Commissioners Meeting",
     "type": "bocc",
     "location": "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
-    "civicClerkId": 1109,
+    "civicClerkId": 1172,
     "note": null
   }
 ]

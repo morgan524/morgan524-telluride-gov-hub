@@ -599,5 +599,14 @@
   "med|2026-12-10|Regular Board Meeting": {
     "sv": 4,
     "ph": "b858cb282617fb09"
+  },
+  "smart|2026-12-21|SMART Gondola Advisory Committee": {
+    "sv": 4,
+    "ph": "b858cb282617fb09"
+  },
+  "telluride|2026-12-02|Resident Advisory Committee - Dec 02 2026": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8418",
+    "sv": 4,
+    "ph": "0b754db400b912f5"
   }
 }
