@@ -1,4 +1,3 @@
-Maintenance Issues — 2026-12-02T11:04:15.378Z
+Maintenance Issues — 2026-12-03T15:12:34.970Z
 
-Dead link: https://www.youtube.com/watch?v=CkFxc1DpoNM (Parse Error: Header overflow)
-feed.xml is STALE — lastBuildDate was 19.8h ago (threshold: 12h). Either content-refresh.yml stopped running, build-rss-feed.js is failing silently, or GitHub Pages isn't picking up commits. Check Actions tab for the most recent Content Refresh run.
+feed.xml is STALE — lastBuildDate was 24.2h ago (threshold: 12h). Either content-refresh.yml stopped running, build-rss-feed.js is failing silently, or GitHub Pages isn't picking up commits. Check Actions tab for the most recent Content Refresh run.
