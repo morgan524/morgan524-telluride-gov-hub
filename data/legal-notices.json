@@ -376,5 +376,142 @@
     "url": "https://www.telluridenews.com/news/legals/article_ba744009-b2ab-4c5a-b98a-f9fb25c487cd.html",
     "address": "335 W Colorado Avenue, Lots 1, 3, and 5, Block 1, Town of Telluride, CO",
     "noticeKey": "pz-hearing-335-w-colorado-subdivision"
+  },
+  {
+    "title": "Public Hearing -- Proposed 2027 Budget (Wilson Mesa At Telluride Metropolitan District)",
+    "entity": "Wilson Mesa At Telluride Metropolitan District",
+    "entityClass": "ent-county",
+    "entityLogo": "assessor",
+    "icon": "💰",
+    "iconClass": "type-tax",
+    "type": "Tax & Finance",
+    "filterTag": "tax-finance",
+    "summary": "Wilson Mesa At Telluride Metropolitan District has submitted a proposed 2027 budget to its Board of Directors. The budget is available for public inspection at ASAP Accounting, 220 E. Colorado Avenue #219, Telluride. A public hearing will be held via Zoom on December 11, 2026, at 9:00 a.m., at which time any elector within the District may file objections prior to final adoption.",
+    "deadline": "December 11, 2026",
+    "expires": "2026-12-11",
+    "dates": "12/3",
+    "papers": [
+      "ttimes_1203"
+    ],
+    "url": "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
+    "address": "ASAP Accounting, 220 E. Colorado Avenue #219, Telluride, CO 81435",
+    "noticeKey": "COL-000299-wilson-mesa-budget-2027"
+  },
+  {
+    "title": "Public Hearing -- Proposed 2027 Budget Ordinance & 2026 Budget Revision (Town of Mountain Village)",
+    "entity": "Town of Mountain Village",
+    "entityClass": "ent-county",
+    "entityLogo": "telluride",
+    "icon": "📋",
+    "iconClass": "type-hearing",
+    "type": "Ordinance",
+    "filterTag": "ordinance",
+    "summary": "The Town of Mountain Village will hold a public hearing on a proposed ordinance to adopt the 2027 budget and revise the 2026 budget, as well as an ordinance levying property taxes for 2026 to be collected in 2027. The hearing begins at 2:00 p.m. on December 10, 2026, at Mountain Village Town Hall and via Zoom. Public comment is invited and the proposed ordinances and budgets are available for inspection on the Town's website.",
+    "deadline": "December 10, 2026",
+    "expires": "2026-12-10",
+    "dates": "12/3",
+    "papers": [
+      "ttimes_1203"
+    ],
+    "url": "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
+    "address": "Mountain Village Town Hall, 455 Mountain Village Blvd, Suite A, Mountain Village, CO",
+    "noticeKey": "COL-000306-mv-budget-ordinance-2027"
+  },
+  {
+    "title": "Public Hearing -- San Miguel County Planning Commission Regular Meeting (December 10, 2026)",
+    "entity": "San Miguel County Planning Commission",
+    "entityClass": "ent-county",
+    "entityLogo": "county",
+    "icon": "🏛️",
+    "iconClass": "type-rfp",
+    "type": "Public Notice",
+    "filterTag": "public-entity",
+    "summary": "San Miguel County Planning Commission will hold its regular meeting on December 10, 2026, at 9:00 a.m. at 333 West Colorado Ave., Second Floor, Telluride, also available via Zoom. The agenda includes consideration of amendments to Land Use Code Section 5-1303 G regarding the Affordable Housing Impact Mitigation Fee. Members of the public may participate in person or remotely.",
+    "deadline": "December 10, 2026",
+    "expires": "2026-12-10",
+    "dates": "12/3",
+    "papers": [
+      "ttimes_1203"
+    ],
+    "url": "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
+    "address": "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
+    "noticeKey": "COL-000308-smc-planning-commission-2026-12-10"
+  },
+  {
+    "title": "RFP -- Slash Pile Burning, Community Scale Shaded Fuel Break Project (Town of Mountain Village)",
+    "entity": "Town of Mountain Village",
+    "entityClass": "ent-county",
+    "entityLogo": "county",
+    "icon": "🏛️",
+    "iconClass": "type-rfp",
+    "type": "Public Notice",
+    "filterTag": "public-entity",
+    "summary": "The Town of Mountain Village is soliciting proposals for burning slash piles during the 2027 winter season in the Community Scale Shaded Fuel Break Project area, with operations scheduled between January and April 2027 and potentially fall 2027. A mandatory site walk is required on December 21, 2026, at 9:00 a.m.; only attendees may submit proposals. Proposals are due by December 31, 2026, at 11:59 p.m.; contact Town Forester Rodney Walters for the RFP packet.",
+    "deadline": "December 31, 2026 at 11:59 PM",
+    "expires": "2026-12-31",
+    "dates": "12/3",
+    "papers": [
+      "ttimes_1203"
+    ],
+    "url": "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
+    "address": "Town of Mountain Village, Community Scale Shaded Fuel Break Project area, Mountain Village, CO 81435",
+    "noticeKey": "COL-000309-mv-rfp-fuel-break-pile-burn-2027"
+  },
+  {
+    "title": "RFP -- Slash Pile Burning, Village Court Apartments Wildfire Mitigation Project (Town of Mountain Village)",
+    "entity": "Town of Mountain Village",
+    "entityClass": "ent-county",
+    "entityLogo": "county",
+    "icon": "🏛️",
+    "iconClass": "type-rfp",
+    "type": "Public Notice",
+    "filterTag": "public-entity",
+    "summary": "The Town of Mountain Village is soliciting proposals for burning slash piles during the 2027 winter season in the Village Court Apartments Wildfire Mitigation Project area, with operations scheduled between January and April 2027 and potentially fall 2027. This project was supported by the Colorado Natural Disaster Mitigation Enterprise. A mandatory site walk is required on December 22, 2026, at 9:00 a.m., and proposals are due by December 31, 2026, at 11:59 p.m.; contact Town Forester Rodney Walters for the RFP packet.",
+    "deadline": "December 31, 2026 at 11:59 PM",
+    "expires": "2026-12-31",
+    "dates": "12/3",
+    "papers": [
+      "ttimes_1203"
+    ],
+    "url": "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
+    "address": "Town of Mountain Village, Village Court Apartments Wildfire Mitigation Project area, Mountain Village, CO 81435",
+    "noticeKey": "COL-000310-mv-rfp-village-court-pile-burn-2027"
+  },
+  {
+    "title": "Certificate of Substantial Completion -- Telluride 2026 Mill & Overlay Project (Oldcastle SW Group dba Telluride Gravel)",
+    "entity": "Town of Telluride / Oldcastle SW Group, Inc. dba Telluride Gravel",
+    "entityClass": "ent-county",
+    "entityLogo": "county",
+    "icon": "🏛️",
+    "iconClass": "type-rfp",
+    "type": "Public Notice",
+    "filterTag": "public-entity",
+    "summary": "The Town of Telluride has issued a Certificate of Substantial Completion for the 2026 Mill & Overlay project, declaring the work substantially complete as of November 1, 2026. The contractor is Oldcastle SW Group, Inc., doing business as Telluride Gravel. A tentative punch list of items to be completed or corrected is attached to the certificate, though the list may not be all-inclusive.",
+    "deadline": "",
+    "expires": "2027-03-03",
+    "dates": "12/3",
+    "papers": [
+      "ttimes_1203"
+    ],
+    "url": "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
+    "address": "Town of Telluride, Colorado (project roadways subject to 2026 Mill & Overlay contract)",
+    "noticeKey": "telluride-2026-mill-overlay-substantial-completion"
+  },
+  {
+    "title": "Request for Proposal -- County Jail Medical Provider",
+    "entity": "San Miguel County",
+    "entityClass": "ent-county",
+    "entityLogo": "county",
+    "icon": "🏛️",
+    "iconClass": "type-rfp",
+    "type": "Request for Proposal",
+    "filterTag": "public-entity",
+    "summary": "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
+    "deadline": "Closes 2/20/2026",
+    "expires": "2026-02-20",
+    "dates": "12/3",
+    "url": "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
+    "address": "",
+    "smcBidID": "212"
   }
 ]

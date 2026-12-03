@@ -1,34 +1,5 @@
 [
   {
-    "date": "December 2, 2026",
-    "title": "Resident Advisory Committee",
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8418",
-    "hasAgenda": false,
-    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-    "time": "4:00 PM",
-    "civicwebId": 8418
-  },
-  {
-    "date": "December 2, 2026",
-    "title": "Ecology Commission",
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8369",
-    "hasAgenda": true,
-    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-    "time": "4:00 PM",
-    "civicwebId": 8369,
-    "packetUrl": "https://telluride-co.civicweb.net/document/448375/"
-  },
-  {
-    "date": "December 2, 2026",
-    "title": "Telluride Housing Authority Subcommittee",
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8166",
-    "hasAgenda": true,
-    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-    "time": "9:00 AM",
-    "civicwebId": 8166,
-    "packetUrl": "https://telluride-co.civicweb.net/document/448336/"
-  },
-  {
     "date": "December 3, 2026",
     "title": "Planning & Zoning Commission - Special Meeting",
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8362",
@@ -87,6 +58,15 @@
   },
   {
     "date": "December 15, 2026",
+    "title": "Town Council",
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047",
+    "hasAgenda": false,
+    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+    "time": "9:30 AM",
+    "civicwebId": 8047
+  },
+  {
+    "date": "December 15, 2026",
     "title": "Special Joint Town Council",
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8366",
     "hasAgenda": false,
@@ -111,15 +91,6 @@
     "location": "Ah Haa School For the Arts - Launch Pad",
     "time": "5:00 PM",
     "civicwebId": 8368
-  },
-  {
-    "date": "December 15, 2026",
-    "title": "Town Council",
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047",
-    "hasAgenda": false,
-    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-    "time": "10:00 AM",
-    "civicwebId": 8047
   },
   {
     "date": "December 16, 2026",

@@ -1,16 +1,5 @@
 [
   {
-    "title": "Powder Tools Ladies' Snowboard Kickoff Party",
-    "link": "https://koto.org/event/powder-tools-ladies-snowboard-kickoff-party/",
-    "description": "Sofia & Alex will be hosting women's snowboarding events at Powder Tools in Mountain Village throughout this winter. The first kickoff party is Wednesday December 2nd at 6pm. Come meet other rad female riders in Telluride! FREE PIZZA, good vibes & new friends. All ages & all women are welcome!",
-    "pubDate": "2026-12-02T18:00:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/IMG_6008.jpeg"
-  },
-  {
     "title": "Art Walk Telluride",
     "link": "https://koto.org/event/art-walk-telluride/2026-12-03/",
     "description": "Join us the first Thursday of every month for Telluride's Art Walk. It will be an evening filled with inspiring exhibits, engaging receptions, and the chance to meet local and visiting artists. From 5–7 pm, participating venues will open their doors, showcasing new collections and inviting art lovers to explore the vibrant gallery scene. Find what's new on www.telluridearts.org Note: Special Edition Art Walk May 21st.",
@@ -515,5 +504,38 @@
     "category": "Community Event",
     "location": "The Sherbino, Ridgway",
     "imageUrl": "https://koto.org/wp-content/uploads/2026/11/Craig-childs-Dec-19.png"
+  },
+  {
+    "title": "Mind Blown Telluride",
+    "link": "https://koto.org/event/mind-blown-telluride/2026-12-19/",
+    "description": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
+    "pubDate": "2026-12-19T19:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Mountain Lodge Telluride, Mountain Village",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
+  },
+  {
+    "title": "Tea and Tarot",
+    "link": "https://koto.org/event/tea-and-tarot/2026-12-20/",
+    "description": "Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective in the Telluride Room. Seating is limited; please sign up at telluridelibrary.org in advance.",
+    "pubDate": "2026-12-20T14:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2025/04/tea-1.jpg"
+  },
+  {
+    "title": "Sunday Live Music in the Lounge at Mountain Lodge Telluride",
+    "link": "https://koto.org/event/sunday-live-music-in-the-lounge-at-mountain-lodge-telluride/2026-12-20/",
+    "description": "Live music in the lounge at Mountain Lodge Telluride in Mountain Village, Sundays from 6 to 9 PM all winter.",
+    "pubDate": "2026-12-20T18:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Mountain Lodge Telluride, Mountain Village",
+    "imageUrl": ""
   }
 ]
