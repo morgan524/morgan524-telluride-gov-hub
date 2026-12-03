@@ -1,21 +1,13 @@
 {
- "generated": "2026-12-02T15:02:59.722Z",
+ "generated": "2026-12-03T17:15:10.004Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
    "lastUpdated": "2026-10-26",
    "upcoming": [],
-   "recent": [
-    {
-     "source": "telluride",
-     "date": "2026-11-18",
-     "title": "Historic & Architectural Review Commission - Nov 18 2026",
-     "snippet": "A heavy agenda for November 18. The two items that have been waiting since August — the Shandoka Lot redevelopment preliminary large-scale reviews for Buildings 1 & 2 and Buildings 3 & 4 at 860 Black…"
-    }
-   ],
+   "recent": [],
    "developments": [],
    "stale": [
-    "Carhenge / Shandoka: telluride discussed it on 2026-11-18 (\"Historic & Architectural Review Commission - Nov 18 2026\") but the deep dive was last edited 2026-10-26.",
     "Carhenge / Shandoka: timeline entry \"Council resolution puts the Carhenge consolidation decision…\" (Oct 27, 2026) is still marked upcoming but the date has passed.",
     "Carhenge / Shandoka: timeline entry \"HARC takes up Shandoka's four buildings\" (Nov 18, 2026) is still marked upcoming but the date has passed."
    ]
@@ -102,6 +94,12 @@
    "recent": [
     {
      "source": "telluride",
+     "date": "2026-12-02",
+     "title": "Ecology Commission - Dec 02 2026",
+     "snippet": "The Ecology Commission takes up a proposed ordinance that would phase out combustion-powered lawn and garden equipment townwide — first for leaf blowers by January 1, 2028, then for all other covered…"
+    },
+    {
+     "source": "telluride",
      "date": "2026-11-19",
      "title": "Planning & Zoning Commission - Nov 19 2026",
      "snippet": "A light agenda for this one. The 222 West San Juan Avenue subdivision work session — which had been continued from October — has since been withdrawn by the applicant, so it won't be heard. The…"
@@ -109,6 +107,7 @@
    ],
    "developments": [],
    "stale": [
+    "Wildfire Resiliency: telluride discussed it on 2026-12-02 (\"Ecology Commission - Dec 02 2026\") but the deep dive was last edited 2026-06-01.",
     "Wildfire Resiliency: telluride discussed it on 2026-11-19 (\"Planning & Zoning Commission - Nov 19 2026\") but the deep dive was last edited 2026-06-01."
    ]
   },
@@ -132,7 +131,7 @@
      "time": "",
      "location": "Mountain Village, CO (see agenda for Zoom link)",
      "agendaUrl": "https://tmvoa.org/site/assets/files/4892/tmvoa_board_meeting_agenda_12_03_26.pdf",
-     "link": "https://tmvoa.org/site/assets/files/4892/tmvoa_board_meeting_agenda_12_03_26-1.pdf",
+     "link": "https://tmvoa.org/site/assets/files/4892/tmvoa_board_meeting_agenda_12_03_26_v2.pdf",
      "zoomLink": "https://us02web.zoom.us/meeting/register/-L-2BpELR8y7S8eOF2JeqQ",
      "livestream": ""
     },
@@ -178,14 +177,7 @@
    "label": "Field Paving at Town Park",
    "lastUpdated": "",
    "upcoming": [],
-   "recent": [
-    {
-     "source": "telluride",
-     "date": "2026-11-18",
-     "title": "Parks & Recreation Commission - Nov 18 2026",
-     "snippet": "A routine Parks & Recreation Commission meeting. The one action item is a proposed update to the Town Park Pavilion Banner Policy — specifically to add a category recognizing Telluride high school…"
-    }
-   ],
+   "recent": [],
    "developments": [],
    "stale": []
   }

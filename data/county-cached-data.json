@@ -1,16 +1,5 @@
 [
   {
-    "date": "November 12, 2026",
-    "time": "9:00 AM",
-    "title": "Planning Commission Meeting",
-    "type": "planning",
-    "location": "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
-    "civicClerkId": 1078,
-    "note": null,
-    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1078/files/agenda/2071",
-    "packetUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1078/files/agenda/2072"
-  },
-  {
     "date": "November 16, 2026",
     "time": "4:00 PM",
     "title": "Open Space Commission Meeting 11/23",
@@ -241,6 +230,15 @@
     "type": "bocc",
     "location": "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
     "civicClerkId": 1172,
+    "note": null
+  },
+  {
+    "date": "March 3, 2027",
+    "time": "9:30 AM",
+    "title": "Board of County Commissioners Meeting",
+    "type": "bocc",
+    "location": "333 West Colorado Ave, 2nd Floor, Telluride, CO 81435",
+    "civicClerkId": 1136,
     "note": null
   }
 ]

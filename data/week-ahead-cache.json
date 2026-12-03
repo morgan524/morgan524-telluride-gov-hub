@@ -1,30 +1,18 @@
 {
-  "hash": "e7c42b1e0b86a01fd8b58257aba600fb418b6e64",
-  "lede": "The biggest thing on the calendar this week is Thursday's special Town Council session, where Council sits as an appellate body on a contested HARC approval for a three-story addition at 208 S Fir Street — the kind of neighbor-versus-neighbor land-use fight that sets precedent. Meanwhile, the Ecology Commission takes up a proposed ordinance to phase out gas-powered lawn equipment townwide, the Housing Authority Subcommittee weighs a significant deed-restriction exception for a $160,000 roof replacement, and TMVOA moves to adopt its 2027 budget by resolution.",
+  "hash": "d7fdfe8adc7b5b65228377bd1bc05a99c44ed09b",
+  "lede": "The biggest thing on the calendar this week is Thursday's special Town Council session, where Council sits as an appellate body to review a challenge to HARC's approval of a new three-story construction project at 208 S Fir Street — a neighbor filed the appeal and this hearing decides whether that approval stands. Also Thursday, TMVOA votes to adopt its 2027 budget and approve a SMART IGA tied to gondola funding, and the County commissioners take up 2027 budget adjustments including a wildfire mitigation line item and a $50,000 Chamber seed-money request.",
   "notable": [
     {
-      "id": 10,
-      "stake": "Council rules on appealed HARC approval for contested 3-story addition at 208 S Fir."
-    },
-    {
-      "id": 2,
-      "stake": "Proposed ordinance would ban gas-powered lawn equipment townwide by 2028–2030."
-    },
-    {
       "id": 1,
-      "stake": "Board decides whether to allow a $160K deed-restricted capital improvement exception."
+      "stake": "TMVOA votes to adopt 2027 budget and approve gondola-linked SMART IGA."
     },
     {
       "id": 5,
-      "stake": "TMVOA adopts 2027 budget by resolution and approves gondola-tied SMART IGA."
+      "stake": "BOCC decides 2027 budget amendments including wildfire mitigation and Chamber funding."
     },
     {
-      "id": 0,
-      "stake": "Public hearing on expanded street closure footprint for 2027 Skijoring event."
-    },
-    {
-      "id": 9,
-      "stake": "BOCC considers 2027 budget amendments including wildfire mitigation and Chamber seed money."
+      "id": 6,
+      "stake": "Council rules on appeal of HARC-approved three-story addition at 208 S Fir Street."
     }
   ]
 }
