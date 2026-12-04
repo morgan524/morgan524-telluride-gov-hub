@@ -234,13 +234,6 @@
     "meetingId": "865 1629 3864",
     "passcode": "480624"
   },
-  "med|2026-11-03|Regular Board Meeting": {
-    "agendaUrl": "https://www.tellmed.org/files/123ee1a0f/THD+Special+Bd+Mtg+Agenda+11.3.26.pdf",
-    "zoomUrl": "https://us02web.zoom.us/j/81643831702?pwd=0XmN8YVZcrXW0wphr0yCMnI0hISL77.1&from=addon",
-    "meetingId": "816 4383 1702",
-    "passcode": "525157",
-    "sv": 4
-  },
   "telluride|2026-12-02|Commission for Community Assistance, Arts & Special Events - Dec 02 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8069",
     "sv": 4,
@@ -537,7 +530,7 @@
   "telluride|2026-12-15|Special Joint Planning & Zoning Commission - Dec 15 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8368",
     "sv": 4,
-    "ph": "e9f67730edb76493"
+    "ph": "c1c4f37751358dc3"
   },
   "norwood|2026-12-21|Planning and Zoning Commission Meeting": {
     "sv": 4,
@@ -576,5 +569,21 @@
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8418",
     "sv": 4,
     "ph": "0b754db400b912f5"
+  },
+  "ouray|2026-12-08|Board of County Commissioners": {
+    "agendaUrl": "https://ouraycoco.portal.civicclerk.com/event/1071/files/agenda/7613",
+    "zoomUrl": "https://us06web.zoom.us/j/87606375697?pwd=F4epE8XNbLwY5HjLUYeETbwoQsL0ps.1",
+    "meetingId": "876 0637 5697",
+    "passcode": "946299",
+    "phone": "346-248-7799",
+    "sv": 4
+  },
+  "ouray|2026-12-09|Board of County Commissioners Work Session": {
+    "agendaUrl": "https://ouraycoco.portal.civicclerk.com/event/1119/files/agenda/7610",
+    "zoomUrl": "https://us06web.zoom.us/j/87606375697?pwd=F4epE8XNbLwY5HjLUYeETbwoQsL0ps.1",
+    "meetingId": "876 0637 5697",
+    "passcode": "946299",
+    "phone": "346-248-7799",
+    "sv": 4
   }
 }
