@@ -1,18 +1,18 @@
 {
-  "hash": "d7fdfe8adc7b5b65228377bd1bc05a99c44ed09b",
-  "lede": "The biggest thing on the calendar this week is Thursday's special Town Council session, where Council sits as an appellate body to review a challenge to HARC's approval of a new three-story construction project at 208 S Fir Street — a neighbor filed the appeal and this hearing decides whether that approval stands. Also Thursday, TMVOA votes to adopt its 2027 budget and approve a SMART IGA tied to gondola funding, and the County commissioners take up 2027 budget adjustments including a wildfire mitigation line item and a $50,000 Chamber seed-money request.",
+  "hash": "1acceeba1700e08d445c376ee072e24815f73e54",
+  "lede": "The biggest thing on the calendar this week is Thursday's Special Town Council meeting, where Council will hear a formal appeal of HARC's approval of a three-story, 34.88-foot addition at 208 S Fir Street — a neighbor-versus-neighbor dispute that puts the town's design-review process squarely on trial. Over in Ouray County, the Board of County Commissioners meets Monday to adopt the 2027 budget, set the property tax levy, and dissolve Loghill Improvement District 5A. San Miguel County's Planning Commission takes up proposed changes to the Affordable Housing Impact Mitigation Fee on Wednesday, a recommendation that will eventually land in front of the BOCC.",
   "notable": [
     {
-      "id": 1,
-      "stake": "TMVOA votes to adopt 2027 budget and approve gondola-linked SMART IGA."
+      "id": 0,
+      "stake": "Council decides whether to uphold or overturn HARC's 34.88-ft addition approval."
     },
     {
-      "id": 5,
-      "stake": "BOCC decides 2027 budget amendments including wildfire mitigation and Chamber funding."
+      "id": 7,
+      "stake": "Ouray County adopts 2027 budget, sets property tax levy, dissolves improvement district."
     },
     {
-      "id": 6,
-      "stake": "Council rules on appeal of HARC-approved three-story addition at 208 S Fir Street."
+      "id": 14,
+      "stake": "County Planning Commission weighs changes to the Affordable Housing Impact Mitigation Fee."
     }
   ]
 }

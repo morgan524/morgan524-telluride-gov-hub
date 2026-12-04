@@ -1,27 +1,5 @@
 [
   {
-    "title": "Art Walk Telluride",
-    "link": "https://koto.org/event/art-walk-telluride/2026-12-03/",
-    "description": "Join us the first Thursday of every month for Telluride's Art Walk. It will be an evening filled with inspiring exhibits, engaging receptions, and the chance to meet local and visiting artists. From 5–7 pm, participating venues will open their doors, showcasing new collections and inviting art lovers to explore the vibrant gallery scene. Find what's new on www.telluridearts.org Note: Special Edition Art Walk May 21st.",
-    "pubDate": "2026-12-03T17:00:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "",
-    "imageUrl": "https://koto.org/wp-content/uploads/2025/12/Screenshot-2025-11-10-at-2.54.42-PM.png"
-  },
-  {
-    "title": "Family Workshop – S.T.E.A.M Activity Stations",
-    "link": "https://koto.org/event/family-workshop-s-t-e-a-m-activity-stations/",
-    "description": "Join Bright Futures and the Wilkinson Public Library for a fun night of STEAM Exploration. Stations will be set up for children and adults to enjoy Science, Technology, Engineering, Art and Math. Únete a Bright Futures y a la Biblioteca Pública Wilkinson para una noche divertida de exploración STEAM. Se instalarán estaciones para que niños y adultos disfruten de la ciencia, la tecnología, la ingeniería, el arte y las matemáticas.",
-    "pubDate": "2026-12-03T17:00:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Wilkinson Public Library, Telluride",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/PAT-Workshops-26-27-4.pdf-1800-x-900-px.png"
-  },
-  {
     "title": "Up-Off Gymnastics, Dance, and Spanish",
     "link": "https://koto.org/event/up-off-gymnastics-dance-and-spanish/2026-12-04/",
     "description": "We are a MOBILE family business offering non-competitive Gymnastics, Preschool Spanish, & Dance classes to the San Miguel County area. Tia Uphoff was a competitive gymnast and an instructor for 20+ years, helping children develop balance, flexibility, strength and proper tumbling techniques while using positive reinforcement and encouragement for success. Infant to Age 5 — Padres & Pequenos Class – $10.00 per class This class invites adults & kids to participate in Educational songs, in English & Spanish, with intro to gymnastics. Sign up at any time and get started weekly. Fridays — 11:15-11:40 am @ Lone Cone Library Norwood K to 3rd Grade week Session 8 Week Winter Session $150 for the 8 sessions. Thursdays – 430-530 pm @ Lone Cone Library Norwood For more information and to register: Contact Tia @ liv2danz247@gmail.com or find us on Facebook!",
@@ -88,6 +66,17 @@
     "imageUrl": ""
   },
   {
+    "title": "Winter Kick-Off in Mountain Village",
+    "link": "https://koto.org/event/free-winter-family-activities-in-mountain-village/2026-12-05/",
+    "description": "A free family weekend event in Mountain Village's Heritage Plaza, featuring ice skating, a DJ skate party, and holiday crafts with Telluride Theatre among the activities. The Winter Kick-Off celebration spans Saturday and Sunday, December 5th and 6th, with a range of free programming for all ages at Reflection Plaza and surrounding venues.",
+    "pubDate": "2026-12-05T11:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Heritage Plaza, Mountain Village",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/EarlyDecTMVOA-3x4-1.png"
+  },
+  {
     "title": "Live Music in the Après Lounge at Mountain Lodge Telluride",
     "link": "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-05/",
     "description": "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
@@ -108,6 +97,28 @@
     "category": "Community Event",
     "location": "",
     "imageUrl": "https://koto.org/wp-content/uploads/2026/11/SpongeBob-Dec.-4-6-2026.jpg"
+  },
+  {
+    "title": "Winter Kick-Off in Mountain Village",
+    "link": "https://koto.org/event/free-winter-family-activities-in-mountain-village/2026-12-06/",
+    "description": "A free, family-friendly weekend event at Heritage Plaza in Mountain Village, featuring ice skating, a DJ skate party, crafts with Telluride Theatre, and other seasonal activities. The Winter Kick-Off spans Saturday and Sunday, December 5–6, welcoming the winter season with community programming for all ages.",
+    "pubDate": "2026-12-06T11:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Heritage Plaza, Mountain Village",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/EarlyDecTMVOA-3x4-1.png"
+  },
+  {
+    "title": "DIY: Make Your Own Paw Balm",
+    "link": "https://koto.org/event/diy-make-your-own-paw-balm/",
+    "description": "The snow-ice-filled winter months can be tough for our 4-legged furry friends. Marney Prince from My Pup's Remedy will be in the house to show us how to make our own paw balm. Sign up in advance to secure your spot. All supplies will be provided.",
+    "pubDate": "2026-12-06T13:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": ""
   },
   {
     "title": "Tea and Tarot",
@@ -140,6 +151,17 @@
     "sourceLabel": "KOTO",
     "category": "Community Event",
     "location": "Mountain Lodge Telluride, Mountain Village",
+    "imageUrl": ""
+  },
+  {
+    "title": "THS Mentorship Expo",
+    "link": "https://koto.org/event/ths-mentorship-expo/2026-12-08/",
+    "description": "The Telluride High School Mentorship Expo will take place in the THS lobby on Tuesday, December 8th, 11 a.m.- noon, and Wednesday, December 9th, 12:30-1:00 p.m. Stop by to see what these students learned this semester in areas including EMS, Education, Theology, Journalism, Technical Theater, finance, and law enforcement.",
+    "pubDate": "2026-12-08T11:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "",
     "imageUrl": ""
   },
   {
@@ -176,6 +198,17 @@
     "imageUrl": ""
   },
   {
+    "title": "THS Mentorship Expo",
+    "link": "https://koto.org/event/ths-mentorship-expo/2026-12-09/",
+    "description": "The Telluride High School Mentorship Expo will take place in the THS lobby on Tuesday, December 8th, 11 a.m.- noon, and Wednesday, December 9th, 12:30-1:00 p.m. Stop by to see what these students learned this semester in areas including EMS, Education, Theology, Journalism, Technical Theater, finance, and law enforcement.",
+    "pubDate": "2026-12-09T12:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "",
+    "imageUrl": ""
+  },
+  {
     "title": "Sewing 101 with Melissa",
     "link": "https://koto.org/event/sewing-101-with-melissa/2026-12-09/",
     "description": "Don't throw away your old clothes just because they have a tiny (or even a large) hole in them! Learn the basics of sewing and mending your clothing with our very own talented seamstress, Melissa Sumpter! Bring your own garment, we'll provide the sewing materials.",
@@ -185,6 +218,17 @@
     "category": "Community Event",
     "location": "Wilkinson Public Library, Telluride",
     "imageUrl": "https://koto.org/wp-content/uploads/2026/02/sewing.jpg"
+  },
+  {
+    "title": "Dudes Who Read",
+    "link": "https://koto.org/event/dudes-who-read/",
+    "description": "Join us for Dudes Who Read, led by our very own library bookworms, Dennis and Oliver. This month, the dudes will be discussing Improbable Fortunes by Jeffrey Price. This month's meeting will be at the Floradora Saloon (103 W Colorado Ave). Light snacks will be provided. Seats are limited, so make sure to sign up to secure your spot. In Improbable Fortunes, Jeffrey Price takes us on a wild ride into Vanadium, a dusty, down-on-its-heels mining town in southwest Colorado–where it would be fair to assume that nothing has ever happened. But you'd be wrong. As it turns out, quite a lot has happened, starting with a suspicious mudslide that destroys the town's Main Street and a cowboy, Buster McCaffrey, arrested for the death of one of the richest men in America, Marvin Mallomar. …",
+    "pubDate": "2026-12-09T17:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Flora Dora, Telluride",
+    "imageUrl": ""
   },
   {
     "title": "Matchstick Productions ~ The Way Out ~ Presented by The Sherbino",
@@ -218,6 +262,17 @@
     "category": "Community Event",
     "location": "Telluride Mountain School",
     "imageUrl": "https://koto.org/wp-content/uploads/2026/09/Screenshot-2026-09-18-at-2.05.52-PM.png"
+  },
+  {
+    "title": "Booze and Books",
+    "link": "https://koto.org/event/booze-and-books/",
+    "description": "Sip on a libation while chatting with other bibliophiles about books you have read recently. It's totally open ended and open to everyone! 5:15 the second Thursday of every month. The library will get some apps for the table; you purchase your own beverage. Please sign up in advance. This month we will meet at Liz. 200 West Colorado Ave (entrance is on Fir Street)",
+    "pubDate": "2026-12-10T17:15:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Liz, Telluride",
+    "imageUrl": ""
   },
   {
     "title": "The Creative Exchange at Telluride Arts HQ",
@@ -272,6 +327,17 @@
     "sourceLabel": "KOTO",
     "category": "Community Event",
     "location": "Mountain Lodge Telluride, Mountain Village",
+    "imageUrl": ""
+  },
+  {
+    "title": "Sound Bath with Danielle Christmas",
+    "link": "https://koto.org/event/sound-bath-with-danielle-christmas/2026-12-11/",
+    "description": "Please arrive at 4:45 to get settled and the sound bath will begin promptly at 5:00. Late arrivals will not be admitted. Thank you for your consideration of other participants. Space is limited; please sign in advance! Join us for an hour of traveling through sound and the inner self! In this once a month community event, we are healing the body and auric field with a multitude of sound frequencies. Hosted by Danielle Christmas, sound healer/ Reiki 2/ YTT 200hr/ breathwork coach. The library has a limited number of mats, so please bring your own mat if you can. Blankets also recommended.",
+    "pubDate": "2026-12-11T16:45:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
     "imageUrl": ""
   },
   {
@@ -349,6 +415,17 @@
     "sourceLabel": "KOTO",
     "category": "Community Event",
     "location": "Mountain Lodge Telluride, Mountain Village",
+    "imageUrl": ""
+  },
+  {
+    "title": "Authors Uncovered: Amy Irvine and Rosemerry Wahtola Trommer",
+    "link": "https://koto.org/event/authors-uncovered-amy-irvine-and-rosemerry-wahtola-trommer/",
+    "description": "Join us on Monday, December 14th at 5:30 for an evening with Amy Irvine, in conversation with Rosemerry Wahtola Trommer, about Amy's new memoir, Almost Animal: A Memoir of Motherhood, Wildness, and the American West and Rosemerry's new poetry collection, The Wonderment. Almost Animal A descendant of Utah’s earliest Mormon inhabitants, Amy Irvine spent her young adulthood rebelling against the patriarchy that was her inheritance. She sought adventure outdoors, climbing granite walls, skiing backcountry powder, and fighting wildfires. She tested every limit imposed on her. But after the birth of her daughter, Irvine found herself in a situation uncannily similar to those of her pioneer forebears: isolated on a remote Colorado mesa, with a husband who was often gone, a child who was frequently and mysteriously ill, and a once remarkable life that was growing smaller and smaller. …",
+    "pubDate": "2026-12-14T17:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
     "imageUrl": ""
   },
   {
@@ -433,105 +510,6 @@
     "link": "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-18/",
     "description": "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
     "pubDate": "2026-12-18T16:00:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "imageUrl": ""
-  },
-  {
-    "title": "Elf – The Musical",
-    "link": "https://koto.org/event/elf-the-musical/2026-12-18/",
-    "description": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
-    "pubDate": "2026-12-18T18:00:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Sheridan Opera House, Telluride",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
-  },
-  {
-    "title": "The Shrink and The Shaman",
-    "link": "https://koto.org/event/the-shrink-and-the-shaman/",
-    "description": "A free evening event at the White Room in Norwood featuring psychologist Larry Welkowitz and shamanic practitioner Sam Moore in conversation about wellbeing and living a fulfilling life. The White Room is located on Grand Avenue above Crossbow Leather.",
-    "pubDate": "2026-12-18T19:00:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "White Room, Norwood",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/ShrinkShamanFlyerRevisedF.jpg"
-  },
-  {
-    "title": "Mind Blown Telluride",
-    "link": "https://koto.org/event/mind-blown-telluride/2026-12-18/",
-    "description": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
-    "pubDate": "2026-12-18T19:30:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
-  },
-  {
-    "title": "Live Music in the Après Lounge at Mountain Lodge Telluride",
-    "link": "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-19/",
-    "description": "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
-    "pubDate": "2026-12-19T16:00:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "imageUrl": ""
-  },
-  {
-    "title": "Elf – The Musical",
-    "link": "https://koto.org/event/elf-the-musical/2026-12-19/",
-    "description": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
-    "pubDate": "2026-12-19T18:00:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Sheridan Opera House, Telluride",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
-  },
-  {
-    "title": "Craig Childs’ Dark Night 2026: ON FIRE, A Night of Storytelling, Visual Media and Poetry",
-    "link": "https://koto.org/event/craig-childs-dark-night-2026-on-fire-a-night-of-storytelling-visual-media-and-poetry/",
-    "description": "Doors at 6:30 PM || Event Starts at 7 PM || Seated Event Reserved Section — $29 advance Reserved seats may be selected from the seating chart and will be assigned to you after purchase. Your name will be placed on the chair(s) you purchase. General Admission — $22 advance GA seating is located behind the reserved section and is not assigned. Author and storyteller Craig Childs brings his 2026 Dark Night show, ON FIRE, to The Sherbino this December. CRAIG CHILDS has published more than a dozen critically acclaimed books, including Tracing Time: Seasons of Rock Art on the Colorado Plateau, The Secret Knowledge of Water, Atlas of a Lost World, and The Wild Dark: Finding the Night Sky in the Age of Light (Torrey House Press, May 2025). He was awarded the 2026 John Burroughs Medal for distinguished nature writing. …",
-    "pubDate": "2026-12-19T18:30:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "The Sherbino, Ridgway",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/Craig-childs-Dec-19.png"
-  },
-  {
-    "title": "Mind Blown Telluride",
-    "link": "https://koto.org/event/mind-blown-telluride/2026-12-19/",
-    "description": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
-    "pubDate": "2026-12-19T19:30:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
-  },
-  {
-    "title": "Tea and Tarot",
-    "link": "https://koto.org/event/tea-and-tarot/2026-12-20/",
-    "description": "Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective in the Telluride Room. Seating is limited; please sign up at telluridelibrary.org in advance.",
-    "pubDate": "2026-12-20T14:30:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Wilkinson Public Library, Telluride",
-    "imageUrl": "https://koto.org/wp-content/uploads/2025/04/tea-1.jpg"
-  },
-  {
-    "title": "Sunday Live Music in the Lounge at Mountain Lodge Telluride",
-    "link": "https://koto.org/event/sunday-live-music-in-the-lounge-at-mountain-lodge-telluride/2026-12-20/",
-    "description": "Live music in the lounge at Mountain Lodge Telluride in Mountain Village, Sundays from 6 to 9 PM all winter.",
-    "pubDate": "2026-12-20T18:00:00-07:00",
     "source": "koto",
     "sourceLabel": "KOTO",
     "category": "Community Event",

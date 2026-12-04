@@ -1,5 +1,13 @@
 [
   {
+    "title": "Newscast 12-3-26",
+    "source": "KOTO Community Radio",
+    "date": "December 4, 2026",
+    "newsTopic": "community",
+    "copy": "Noel Night Lights Up Norwood; West End Roundup with the San Miguel Basin Forum; Nucla’s Cosmic Cowboys Wrangle Robots",
+    "href": "https://koto.org/news/newscast-12-3-26/"
+  },
+  {
     "title": "Newscast 12-2-26",
     "source": "KOTO Community Radio",
     "date": "December 3, 2026",
@@ -38,13 +46,5 @@
     "newsTopic": "infrastructure",
     "copy": "Telluride and Mountain Village Move Towards Sewer Authority; Geothermal Energy Is Piping Hot in Rico; Cat Movie Fisher with Risho Unda",
     "href": "https://koto.org/news/newscast-11-20-26/"
-  },
-  {
-    "title": "Newscast 11-19-26",
-    "source": "KOTO Community Radio",
-    "date": "November 20, 2026",
-    "newsTopic": "public-safety",
-    "copy": "Forest Service Acquires Lizard Head Property; West End Roundup with the San Miguel Basin Forum; GMUG Looks at Gold Mountain Fire Recovery",
-    "href": "https://koto.org/news/newscast-11-19-26/"
   }
 ]

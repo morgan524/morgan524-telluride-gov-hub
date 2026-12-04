@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T17:15:10.004Z",
+ "generated": "2026-12-04T09:38:07.024Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -24,18 +24,6 @@
    "label": "Code Changes & Accelerated Review",
    "lastUpdated": "2026-07-19",
    "upcoming": [
-    {
-     "source": "county",
-     "sourceLabel": "San Miguel County",
-     "title": "Board of County Commissioner meeting -Special",
-     "date": "2026-12-03",
-     "time": "10:00 AM",
-     "location": "333 West Colorado Ave, 2nd Fl, Telluride, CO 81435",
-     "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1120/files",
-     "link": "https://sanmiguelcoco.portal.civicclerk.com/event/1120/files",
-     "zoomLink": "https://us02web.zoom.us/meeting/register/ZX_PyCyTS0Oj4fzOTO9w2g",
-     "livestream": "https://www.youtube.com/@sanmiguelcountyco/streams"
-    },
     {
      "source": "telluride",
      "sourceLabel": "Town of Telluride",
@@ -63,52 +51,39 @@
    ],
    "recent": [
     {
-     "source": "telluride",
-     "date": "2026-11-19",
-     "title": "Planning & Zoning Commission - Nov 19 2026",
-     "snippet": "A light agenda for this one. The 222 West San Juan Avenue subdivision work session — which had been continued from October — has since been withdrawn by the applicant, so it won't be heard. The…"
+     "source": "county",
+     "date": "2026-12-03",
+     "title": "Board of County Commissioner meeting -Special",
+     "snippet": "A special BOCC session with two distinct parts. First, budget adjustments for 2027: the board will work through potential amendments including clarifying the wildfire mitigation budget, a $50,000…"
     }
    ],
    "developments": [],
    "stale": [
-    "Code Changes & Accelerated Review: telluride discussed it on 2026-11-19 (\"Planning & Zoning Commission - Nov 19 2026\") but the deep dive was last edited 2026-07-19."
+    "Code Changes & Accelerated Review: county discussed it on 2026-12-03 (\"Board of County Commissioner meeting -Special\") but the deep dive was last edited 2026-07-19."
    ]
   },
   "wildfire": {
    "label": "Wildfire Resiliency",
    "lastUpdated": "2026-06-01",
-   "upcoming": [
+   "upcoming": [],
+   "recent": [
     {
      "source": "county",
-     "sourceLabel": "San Miguel County",
-     "title": "Board of County Commissioner meeting -Special",
      "date": "2026-12-03",
-     "time": "10:00 AM",
-     "location": "333 West Colorado Ave, 2nd Fl, Telluride, CO 81435",
-     "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1120/files",
-     "link": "https://sanmiguelcoco.portal.civicclerk.com/event/1120/files",
-     "zoomLink": "https://us02web.zoom.us/meeting/register/ZX_PyCyTS0Oj4fzOTO9w2g",
-     "livestream": "https://www.youtube.com/@sanmiguelcountyco/streams"
-    }
-   ],
-   "recent": [
+     "title": "Board of County Commissioner meeting -Special",
+     "snippet": "A special BOCC session with two distinct parts. First, budget adjustments for 2027: the board will work through potential amendments including clarifying the wildfire mitigation budget, a $50,000…"
+    },
     {
      "source": "telluride",
      "date": "2026-12-02",
      "title": "Ecology Commission - Dec 02 2026",
      "snippet": "The Ecology Commission takes up a proposed ordinance that would phase out combustion-powered lawn and garden equipment townwide — first for leaf blowers by January 1, 2028, then for all other covered…"
-    },
-    {
-     "source": "telluride",
-     "date": "2026-11-19",
-     "title": "Planning & Zoning Commission - Nov 19 2026",
-     "snippet": "A light agenda for this one. The 222 West San Juan Avenue subdivision work session — which had been continued from October — has since been withdrawn by the applicant, so it won't be heard. The…"
     }
    ],
    "developments": [],
    "stale": [
-    "Wildfire Resiliency: telluride discussed it on 2026-12-02 (\"Ecology Commission - Dec 02 2026\") but the deep dive was last edited 2026-06-01.",
-    "Wildfire Resiliency: telluride discussed it on 2026-11-19 (\"Planning & Zoning Commission - Nov 19 2026\") but the deep dive was last edited 2026-06-01."
+    "Wildfire Resiliency: county discussed it on 2026-12-03 (\"Board of County Commissioner meeting -Special\") but the deep dive was last edited 2026-06-01.",
+    "Wildfire Resiliency: telluride discussed it on 2026-12-02 (\"Ecology Commission - Dec 02 2026\") but the deep dive was last edited 2026-06-01."
    ]
   },
   "diamond": {
@@ -124,18 +99,6 @@
    "lastUpdated": "2026-07-20",
    "upcoming": [
     {
-     "source": "tmvoa",
-     "sourceLabel": "TMVOA",
-     "title": "TMVOA Board of Directors Budget Meeting #3",
-     "date": "2026-12-03",
-     "time": "",
-     "location": "Mountain Village, CO (see agenda for Zoom link)",
-     "agendaUrl": "https://tmvoa.org/site/assets/files/4892/tmvoa_board_meeting_agenda_12_03_26.pdf",
-     "link": "https://tmvoa.org/site/assets/files/4892/tmvoa_board_meeting_agenda_12_03_26_v2.pdf",
-     "zoomLink": "https://us02web.zoom.us/meeting/register/-L-2BpELR8y7S8eOF2JeqQ",
-     "livestream": ""
-    },
-    {
      "source": "smart",
      "sourceLabel": "SMART Transit",
      "title": "SMART Gondola Advisory Committee",
@@ -148,9 +111,18 @@
      "livestream": ""
     }
    ],
-   "recent": [],
+   "recent": [
+    {
+     "source": "tmvoa",
+     "date": "2026-12-03",
+     "title": "TMVOA Board of Directors Budget Meeting #3",
+     "snippet": "The Telluride Mountain Village Owners Association holds its third budget board meeting to adopt the 2027 budget by resolution — the main event. Also on the action list: approval of a SMART IGA, which…"
+    }
+   ],
    "developments": [],
-   "stale": []
+   "stale": [
+    "Gondola 3A: tmvoa discussed it on 2026-12-03 (\"TMVOA Board of Directors Budget Meeting #3\") but the deep dive was last edited 2026-07-20."
+   ]
   },
   "norwoodwater": {
    "label": "Norwood Water",

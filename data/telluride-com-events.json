@@ -459,6 +459,17 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/63702/falcobookportwashington-19.800x533.webp"
   },
   {
+    "title": "The Stews",
+    "link": "https://www.telluride.com/event/the-stews/",
+    "description": "TMVOA is bringing even more live music to Mountain Village this winter with three special Tips Up bonus shows! The …",
+    "pubDate": "2027-01-05",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64588/screenshot_2026-12-03_at_11_44_38_am.800x533.webp"
+  },
+  {
     "title": "Augment Music at the SHOW Bar",
     "link": "https://www.telluride.com/event/augment-music-at-the-show-bar/",
     "description": "The Sheridan Arts Foundation is teaming up with Augment Music to present four free evenings of live music at SHOW Bar …",
@@ -593,5 +604,16 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/43998/142305303_5020736287998688_2446105765743191808_n.800x533.webp"
+  },
+  {
+    "title": "Brainstory",
+    "link": "https://www.telluride.com/event/brainstory/",
+    "description": "Based in L.A. but hailing from the Inland Empire's own Rialto, CA, two-thirds of Brainstory, Kevin and Tony Martin are …",
+    "pubDate": "2027-02-02",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64430/screenshot_2026-11-19_at_3_05_08_pm.800x533.webp"
   }
 ]

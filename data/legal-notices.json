@@ -184,26 +184,6 @@
     "noticeKey": "rfp-tmv-conference-center-2026"
   },
   {
-    "title": "ITB -- Telluride Regional Airport New ARFF Truck Acquisition",
-    "entity": "Telluride Regional Airport",
-    "entityClass": "ent-county",
-    "entityLogo": "county",
-    "icon": "🏛️",
-    "iconClass": "type-rfp",
-    "type": "Public Notice",
-    "filterTag": "public-entity",
-    "summary": "The Telluride Regional Airport is soliciting bids for the procurement of one newly manufactured Index B – Class IV Aircraft Rescue and Fire Fighting (ARFF) Truck and auxiliary equipment. A non-mandatory pre-bid conference call is scheduled for November 10, 2026 at 1:00 PM MT via Microsoft Teams. Bids must be submitted electronically to coloradoairportdev@dibblecorp.com by Thursday, December 3, 2026 at 1:00 PM MT.",
-    "deadline": "2026-12-03",
-    "expires": "2026-12-03",
-    "dates": "11/5",
-    "papers": [
-      "ttimes_1105"
-    ],
-    "url": "https://www.telluridenews.com/news/legals/article_4fe133a6-ca5f-42a1-810d-63306c1b854d.html",
-    "address": "Telluride Regional Airport, Telluride, CO",
-    "noticeKey": "itb-telluride-airport-arff-truck-2026"
-  },
-  {
     "title": "Request for Proposal -- Lawson Hill Connector Trail Project",
     "entity": "San Miguel County",
     "entityClass": "ent-county",
@@ -509,7 +489,7 @@
     "summary": "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
     "deadline": "Closes 2/20/2026",
     "expires": "2026-02-20",
-    "dates": "12/3",
+    "dates": "12/4",
     "url": "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
     "address": "",
     "smcBidID": "212"
