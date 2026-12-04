@@ -438,16 +438,6 @@ const MV_CACHE_DATE = '2026-12-04';
 
 const MV_CACHED_DATA = [
   {
-    date: "December 3, 2026",
-    time: "10:00 AM - 3:00 PM",
-    title: "Design Review Board",
-    board: "drb",
-    agendaUrl: "https://townofmountainvillage.com/site/assets/files/50308/december_3-_2026_design_review_board_meeting_agenda.pdf",
-    packetUrl: "https://townofmountainvillage.com/site/assets/files/50309/december_3-_2026_design_review_board_meeting_packet.pdf",
-    special: false,
-    location: "Town Hall, 455 Mountain Village Blvd, Suite A"
-  },
-  {
     date: "December 10, 2026",
     time: "2:00 PM - 7:00 PM",
     title: "Town Council Meeting",
@@ -496,6 +486,17 @@ const MV_CACHED_DATA = [
     time: "2:00 PM - 8:00 PM",
     title: "Town Council Meeting",
     board: "tc",
+    agendaUrl: null,
+    packetUrl: null,
+    special: false,
+    location: "Town Hall, 455 Mountain Village Blvd, Suite A",
+    note: "Agenda typically posted the Friday before."
+  },
+  {
+    date: "March 4, 2027",
+    time: "10:00 AM - 3:00 PM",
+    title: "Design Review Board",
+    board: "drb",
     agendaUrl: null,
     packetUrl: null,
     special: false,
@@ -1135,6 +1136,26 @@ const OURAY_CITY_CACHED_DATA = [
     boardbookId: 774802,
     agendaUrl: "https://meetings.boardbook.org/Public/Agenda/2503?meeting=774802",
     packetUrl: "https://meetings.boardbook.org/Public/DownloadAgenda/2503?meeting=774802"
+  },
+  {
+    date: "December 7, 2026",
+    time: "3:30 PM",
+    title: "Ouray City Council Work Session",
+    board: "council",
+    location: "Ouray Community Center, 320 6th Ave, Ouray, CO 81427",
+    boardbookId: 773318,
+    agendaUrl: "https://meetings.boardbook.org/Public/Agenda/2503?meeting=773318",
+    packetUrl: "https://meetings.boardbook.org/Public/DownloadAgenda/2503?meeting=773318"
+  },
+  {
+    date: "December 7, 2026",
+    time: "6:00 PM",
+    title: "Ouray City Council Regular Meeting",
+    board: "council",
+    location: "Ouray Community Center, 320 6th Ave, Ouray, CO 81427",
+    boardbookId: 775491,
+    agendaUrl: "https://meetings.boardbook.org/Public/Agenda/2503?meeting=775491",
+    packetUrl: "https://meetings.boardbook.org/Public/DownloadAgenda/2503?meeting=775491"
   }
 ];
 

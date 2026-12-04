@@ -451,7 +451,7 @@
   "telluride|2026-12-16|Parks & Recreation Commission - Dec 16 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8085",
     "sv": 4,
-    "ph": "0875ac690f9acac0"
+    "ph": "4b8c8bd0b08a3933"
   },
   "county|2026-12-16|Board of County Commissioners Meeting": {
     "sv": 4,
@@ -584,6 +584,14 @@
     "meetingId": "876 0637 5697",
     "passcode": "946299",
     "phone": "346-248-7799",
+    "sv": 4
+  },
+  "ouraycity|2026-12-07|Ouray City Council Work Session": {
+    "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=773318",
+    "sv": 4
+  },
+  "ouraycity|2026-12-07|Ouray City Council Regular Meeting": {
+    "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=775491",
     "sv": 4
   }
 }

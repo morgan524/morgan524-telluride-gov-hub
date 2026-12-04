@@ -8,5 +8,25 @@
     "boardbookId": 774802,
     "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=774802",
     "packetUrl": "https://meetings.boardbook.org/Public/DownloadAgenda/2503?meeting=774802"
+  },
+  {
+    "date": "December 7, 2026",
+    "time": "3:30 PM",
+    "title": "Ouray City Council Work Session",
+    "board": "council",
+    "location": "Ouray Community Center, 320 6th Ave, Ouray, CO 81427",
+    "boardbookId": 773318,
+    "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=773318",
+    "packetUrl": "https://meetings.boardbook.org/Public/DownloadAgenda/2503?meeting=773318"
+  },
+  {
+    "date": "December 7, 2026",
+    "time": "6:00 PM",
+    "title": "Ouray City Council Regular Meeting",
+    "board": "council",
+    "location": "Ouray Community Center, 320 6th Ave, Ouray, CO 81427",
+    "boardbookId": 775491,
+    "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=775491",
+    "packetUrl": "https://meetings.boardbook.org/Public/DownloadAgenda/2503?meeting=775491"
   }
 ]

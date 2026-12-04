@@ -1,18 +1,18 @@
 {
-  "hash": "1acceeba1700e08d445c376ee072e24815f73e54",
-  "lede": "The biggest thing on the calendar this week is Thursday's Special Town Council meeting, where Council will hear a formal appeal of HARC's approval of a three-story, 34.88-foot addition at 208 S Fir Street — a neighbor-versus-neighbor dispute that puts the town's design-review process squarely on trial. Over in Ouray County, the Board of County Commissioners meets Monday to adopt the 2027 budget, set the property tax levy, and dissolve Loghill Improvement District 5A. San Miguel County's Planning Commission takes up proposed changes to the Affordable Housing Impact Mitigation Fee on Wednesday, a recommendation that will eventually land in front of the BOCC.",
+  "hash": "88cad03efd89cf123ac4e3d8193a7f6da9d1a263",
+  "lede": "The week's sharpest moment is Thursday's Special Town Council meeting, where council sits as an appellate body on a neighbor's challenge to HARC's approval of a three-story, 34.88-foot addition at 208 S Fir Street — the kind of decision that sets real precedent for what gets built next to whose backyard. Over in Ouray County on Monday, the Board of County Commissioners holds public hearings to adopt the 2027 budget, set the property tax levy, and dissolve Loghill Improvement District 5A. Closer to home, the week also brings the Winter Kick-Off, the Holiday Arts Bazaar, and Young People's Theater running SpongeBob through the weekend.",
   "notable": [
     {
       "id": 0,
-      "stake": "Council decides whether to uphold or overturn HARC's 34.88-ft addition approval."
+      "stake": "Council votes on neighbor's appeal of approved three-story addition at 208 S Fir."
     },
     {
-      "id": 7,
-      "stake": "Ouray County adopts 2027 budget, sets property tax levy, dissolves improvement district."
+      "id": 3,
+      "stake": "First reading of fire department ordinance and multiple formal action items up for vote."
     },
     {
-      "id": 14,
-      "stake": "County Planning Commission weighs changes to the Affordable Housing Impact Mitigation Fee."
+      "id": 8,
+      "stake": "Public hearing to adopt 2027 Ouray County budget and set the property tax levy."
     }
   ]
 }
