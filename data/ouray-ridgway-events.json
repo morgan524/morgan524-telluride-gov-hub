@@ -26,7 +26,7 @@
     "link": "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
     "description": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
     "pubDate": "2026-12-04T20:30:00.000Z",
-    "endDate": "2027-01-30",
+    "endDate": "2027-02-02",
     "source": "oray",
     "sourceLabel": "Ouray Ridgway Calendar",
     "category": "Community Event",
@@ -112,6 +112,18 @@
     "imageUrl": "https://localist-images.azureedge.net/photos/54570029190798/huge/0d9bc2cff135f1c27cef165714ae832277c90167.jpg"
   },
   {
+    "title": "Undercurrents - Carmella Wilson and Ron Hoeksama",
+    "link": "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
+    "description": "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an interest in the forces that exist beneath the visible. Through movement and the internal arts, Carmella Wilson explores the relationship between the body, energy, and creative expression. Ron Hoeksema explores color, light, and abstraction, inviting new ways of seeing and experiencing the world. Together, their work offers an opportunity to discover what moves beneath the surface. Opening night is December 4 at Noel Night, from 5 to 8 PM. Come meet the artists and enjoy an evening of art and community.",
+    "pubDate": "2026-12-05T00:00:00.000Z",
+    "endDate": "2027-01-21",
+    "source": "oray",
+    "sourceLabel": "Ouray Ridgway Calendar",
+    "category": "Community Event",
+    "location": "Space to Create Gallery",
+    "imageUrl": "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg"
+  },
+  {
     "title": "Weehawken Youth Art Show",
     "link": "https://events.ourayridgwayevents.com/event/weehawken-youth-art-show",
     "description": "Weehawken Youth Art Show We’re excited to celebrate our after school artists with a public art show featuring all of their beautiful work from this fall semester. Friends, grandparents, siblings, and all community members are warmly welcome to come and enjoy the exhibition and support our young artists. Date: Friday, Noel Night, December 4th Time: 5:00–6:30PM Location: Cora Annex, 145N Cora Street Stick around after the art show to explore Ridgway's open galleries from 5–7pm, then enjoy free live music at the Sherbino at 8pm! And don't miss our annual Family Gingerbread House Decorating event on Saturday, December 5, from 10am–noon at the Ridgway Sherbino Theater! The student art show will include: Student artwork from ages 5-12 on display, some are for sale!Secret Art Agents — kids sneak decorated clothespins onto guests without getting caught!People’s Choice Ribbon — guests place a sticker next to their favorite piece. …",
@@ -143,6 +155,17 @@
     "category": "Community Event",
     "location": "The Sherbino",
     "imageUrl": "https://localist-images.azureedge.net/photos/54066526309790/huge/ff0b5de590db048d92f439a0e7d952640d0c3de9.jpg"
+  },
+  {
+    "title": "Noel Night Dance Party",
+    "link": "https://events.ourayridgwayevents.com/event/noel-night-dance-party",
+    "description": "A festive holiday dance party at The Adobe Inn, held as an after-event following Noel Night festivities on Main Street. The evening features cocktails and dancing, bringing the community together to celebrate the holiday season.",
+    "pubDate": "2026-12-05T07:00:00.000Z",
+    "source": "oray",
+    "sourceLabel": "Ouray Ridgway Calendar",
+    "category": "Community Event",
+    "location": "The Adobe Inn",
+    "imageUrl": "https://localist-images.azureedge.net/photos/54687417450459/huge/be1556390667a4e0be0bda769b356bdf824c8753.jpg"
   },
   {
     "title": "Yule Day",
@@ -308,7 +331,7 @@
     "link": "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
     "description": "A recurring winter music series at The Adobe Inn featuring original music from local and traveling singer-songwriters. The event brings together a rotating cast of artists performing their own work throughout the season.",
     "pubDate": "2026-12-08T12:30:00.000Z",
-    "endDate": "2027-01-27",
+    "endDate": "2027-02-02",
     "source": "oray",
     "sourceLabel": "Ouray Ridgway Calendar",
     "category": "Community Event",
@@ -559,7 +582,7 @@
     "sourceLabel": "Ouray Ridgway Calendar",
     "category": "Community Event",
     "location": "Steps Tavern",
-    "imageUrl": "https://localist-images.azureedge.net/photos/54528016985213/huge/d5c76d660410708a93445cf6fa31edf1a9f61bf2.jpg"
+    "imageUrl": "https://localist-images.azureedge.net/photos/54528016985213/huge/d1d3419cec17d2a2de2658f47d56c5bd204d8887.jpg"
   },
   {
     "title": "Ridgway Wrecking Crew",
@@ -768,6 +791,7 @@
     "link": "https://events.ourayridgwayevents.com/event/mamas-caregivers-connect-prenatal-postpartum-and-beyond",
     "description": "A recurring community gathering at the Ridgway Public Library for new and expecting mothers to connect and support one another through the prenatal and postpartum journey. The group focuses on breastfeeding confidence, physical recovery, and emotional wellbeing, and meets both in person and virtually on the first Tuesday of each month.",
     "pubDate": "2027-01-05T18:00:00.000Z",
+    "endDate": "2027-02-02",
     "source": "oray",
     "sourceLabel": "Ouray Ridgway Calendar",
     "category": "Community Event",

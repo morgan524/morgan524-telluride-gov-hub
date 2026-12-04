@@ -390,7 +390,7 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028","sv":4,"ph":"b3cd4bc3eb8e2235"},
 
   "telluride|2026-12-16|Parks & Recreation Commission - Dec 16 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8085","sv":4,"ph":"0875ac690f9acac0"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8085","sv":4,"ph":"4b8c8bd0b08a3933"},
 
   "county|2026-12-16|Board of County Commissioners Meeting":
     {"sv":4,"ph":"a12dfd2ce826475e"},
@@ -465,7 +465,13 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://ouraycoco.portal.civicclerk.com/event/1071/files/agenda/7613","zoomUrl":"https://us06web.zoom.us/j/87606375697?pwd=F4epE8XNbLwY5HjLUYeETbwoQsL0ps.1","meetingId":"876 0637 5697","passcode":"946299","phone":"346-248-7799","sv":4},
 
   "ouray|2026-12-09|Board of County Commissioners Work Session":
-    {"agendaUrl":"https://ouraycoco.portal.civicclerk.com/event/1119/files/agenda/7610","zoomUrl":"https://us06web.zoom.us/j/87606375697?pwd=F4epE8XNbLwY5HjLUYeETbwoQsL0ps.1","meetingId":"876 0637 5697","passcode":"946299","phone":"346-248-7799","sv":4}
+    {"agendaUrl":"https://ouraycoco.portal.civicclerk.com/event/1119/files/agenda/7610","zoomUrl":"https://us06web.zoom.us/j/87606375697?pwd=F4epE8XNbLwY5HjLUYeETbwoQsL0ps.1","meetingId":"876 0637 5697","passcode":"946299","phone":"346-248-7799","sv":4},
+
+  "ouraycity|2026-12-07|Ouray City Council Work Session":
+    {"agendaUrl":"https://meetings.boardbook.org/Public/Agenda/2503?meeting=773318","sv":4},
+
+  "ouraycity|2026-12-07|Ouray City Council Regular Meeting":
+    {"agendaUrl":"https://meetings.boardbook.org/Public/Agenda/2503?meeting=775491","sv":4}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -785,14 +791,20 @@ const MEETING_PREVIEWS = {
   "county|2026-12-08|Historical Commission":
     "The Historical Commission is expected to meet on December 8, 2026, though no specific agenda items are detailed in the available notices. Related county activity includes requests for proposals on hazard mitigation planning and a housing action plan, which may inform future commission discussions.",
 
-  "telluride|2026-12-04|Special Town Council - Dec 04 2026":
-    "Council is expected to consider an appeal filed by Pascal Villiger challenging the Historic and Architectural Review Commission's approval of a large-scale new construction project at 208 S Fir Street, which would contain approximately 5,000 square feet of new development.",
-
   "ouray|2026-12-08|Board of County Commissioners":
     "Board will consider approving expenditures and minutes from June 2026, including records from two special emergency meetings related to the Gold Mountain Fire. The meeting will also include a public comment period and general business items involving the Chair and Finance Director.",
 
   "ouray|2026-12-09|Board of County Commissioners Work Session":
-    "Commissioners are expected to review 2026 goals and discuss priorities for 2027. They will also receive an update from the Trust for Land Restoration on the Silver Mountain Mine Acquisition Project, including a Phase 1 Environmental Site Assessment, followed by a commissioner and administrative report."
+    "Commissioners are expected to review 2026 goals and discuss priorities for 2027. They will also receive an update from the Trust for Land Restoration on the Silver Mountain Mine Acquisition Project, including a Phase 1 Environmental Site Assessment, followed by a commissioner and administrative report.",
+
+  "telluride|2026-12-04|Special Town Council - Dec 04 2026":
+    "Council is expected to hear an appeal filed by Pascal Villiger challenging the Historic and Architectural Review Commission's conditional approval of a large-scale new construction project at 208 S Fir Street.",
+
+  "ouraycity|2026-12-07|Ouray City Council Work Session":
+    "Council is expected to discuss operations of the Ouray Ice Park and receive updates from the ice park organization, followed by a review of deed restriction templates related to affordable housing covenants, with presentations, public comment, and direction to staff planned for both items.",
+
+  "ouraycity|2026-12-07|Ouray City Council Regular Meeting":
+    "Council is expected to discuss OHV recreation policy, appoint a Parks and Recreation Committee member, and approve legal retention for a wastewater expansion project. Action items include amendments to a water use agreement, fire department municipal code changes, updated volunteer fire department bylaws, and related correspondence."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -1302,7 +1314,13 @@ const MANUAL_SUMMARIES = {
     "Two public hearings anchor this December 8 meeting. The first is the adoption of the 2027 Ouray County budget — five resolutions covering cost allocations, appropriations, and the property tax levy, plus the dissolution of Loghill Improvement District 5A. The second is a termination-for-cause appeal hearing for county employee Joseph Bunn, where the BOCC will act as the deciding body. Before those hearings, the board works through contract renewals: the 2027 VALE victim assistance grant, a shared-services IGA with San Miguel County covering a veterans service officer, noxious weeds, and WIC, the county engineer contract with KLJ, the public health medical officer contract, and a cooperative road agreement with the Forest Service through December 2027. The board also sits as the Local Licensing Authority on a liquor license renewal for the Red Mountain Alpine Lodge.",
 
   "ouray|2026-12-09|Board of County Commissioners Work Session":
-    "This work session runs the county through its year-end housekeeping and a look ahead. Commissioners will review how 2026 goals shook out, then turn to setting priorities for 2027 — the kind of planning conversation that shapes what actually gets staff attention and budget in the coming year. The substantive outside item is a presentation from Pat Willits of the Trust for Land Restoration on the Silver Mountain Mine Acquisition Project, including an update on the Phase 1 Environmental Site Assessment for that property. The session closes with the usual commissioner and administrative report. No formal action is taken at work sessions, though direction given here often signals what shows up on future regular-meeting agendas."
+    "This work session runs the county through its year-end housekeeping and a look ahead. Commissioners will review how 2026 goals shook out, then turn to setting priorities for 2027 — the kind of planning conversation that shapes what actually gets staff attention and budget in the coming year. The substantive outside item is a presentation from Pat Willits of the Trust for Land Restoration on the Silver Mountain Mine Acquisition Project, including an update on the Phase 1 Environmental Site Assessment for that property. The session closes with the usual commissioner and administrative report. No formal action is taken at work sessions, though direction given here often signals what shows up on future regular-meeting agendas.",
+
+  "ouraycity|2026-12-07|Ouray City Council Work Session":
+    "Two substantive work sessions fill the afternoon. First, an hour on Ice Park operations — council vision, comments from the Ouray Ice Park Inc. (OIPI), and direction to staff on how the park runs going forward. Then another hour on deed restriction templates: Evan Henson walks council through six reference documents, including the Colorado Housing Accelerator Initiative covenant, the city's own deed restriction templates, and the Waterview affordable housing guidelines. The deed restriction conversation is the kind of foundational work that shapes every affordable unit the city touches for years to come — getting the template right matters.",
+
+  "ouraycity|2026-12-07|Ouray City Council Regular Meeting":
+    "Three of the meeting's six action items cluster around the Ouray Volunteer Fire Department: first reading of Ordinance 9 amending the municipal code's fire department section, updated OVFD bylaws, and a resolution formally recognizing the department under the Volunteer Fire Department Organization Act. A second amendment to the Mineral Farms water-use agreement — covering water access outside city limits for the city and fire department — also goes to a vote. First reading of Ordinance 10 would change membership rules for the Main Street Committee. Council then convenes as the Housing Committee to consider a right of first refusal on a property at 2252 Namichi Way. The evening closes with an executive session on potential real property interest involving 333 6th Avenue — the kind of closed-door item that tends to surface a bigger announcement down the road."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -2716,6 +2734,42 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "'Back for dance' with 'a few tricks up our sleeve'",
+    source: "Telluride Times",
+    date: "December 4, 2026",
+    firstSeen: "2026-12-04",
+    newsTopic: "arts-culture",
+    copy: "The Palm Theatre took serious flood damage this past July, but after months of repairs — including reinstalling the sprung-wood dance floor — it's functional again and hosting \"Neverland,\" a Peter Pan–based production with over 100 young dancers. The show runs as Palm Arts' sole annual dance fundraiser, supporting tuition assistance.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/arts_and_entertainment/article_b3b2afa8-c447-4fe6-ac18-d98b0a0694ba.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/d8/5d8ddea7-6737-4112-87d5-ef958450ab46/6b1319cc9815f.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Telluride Rewind",
+    source: "Telluride Times",
+    date: "December 4, 2026",
+    firstSeen: "2026-12-04",
+    newsTopic: "recreation",
+    copy: "Back in 1966, Telluride locals were running their own rope tow — 1,200 feet long, 500-foot rise — through the Ski-Hi Club for $1 a day. Six years later the ski resort opened. Also noted: Jud Wiebe, the Forest Service's winter sports specialist, passed in 1986 — the trail north of town bears his name.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_80848dfe-7f61-42ac-be7d-205338025f5f.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/c2/dc2dc1df-0056-4813-bf5b-d88a4c9672a0/6b1295a91f9a0.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Norwood Nordic Association celebrates its 10th birthday",
+    source: "Telluride Times",
+    date: "December 4, 2026",
+    firstSeen: "2026-12-04",
+    newsTopic: "recreation",
+    copy: "Norwood Nordic Association turns 10 this year and is kicking off the season with a potluck meeting Friday, Dec. 11, 6–8 p.m. at The Livery. The all-volunteer group maintains groomed trails at Busted Arm Draw and loans ski gear through Lone Cone Library — no membership required to use either. Trails are open to all abilities whenever snow allows.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/norwood_post/article_dc0ede71-bda1-48b1-8747-b5d7f098cd1f.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/6/83/683b85df-4f87-4282-8cfd-d5cfde7a867d/6b0c4ced53aa2.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "Skijoring will return to Telluride in 2027",
     source: "Telluride Times",
     date: "December 3, 2026",
@@ -4071,13 +4125,33 @@ const TELLURIDE_FARMERS_MARKET = (function () {
 // out-of-season entries simply don't render until they approach.
 const TELLURIDE_SCIENCE_EVENTS = [
   {
-    title: "Wreaths for Rescues",
-    date: "2026-12-03",
-    time: "5:30 PM – 7:30 PM",
-    location: "Telluride Innovation Center, 300 S. Townsend, Telluride",
-    description: "Celebrate your beloved pets, past & present, by making a festive pet-themed holiday wreath. Adela Floral will lead this hands-on wreath-making workshop to benefit Second Chance Humane Society. Bring mementos such as small pet photos to place in frames, a beloved small toy, collar, or keepsake that reminds you of your pet. You will leave this event with a beautiful, one-of-a-kind keepsake wreath.\nDirt Dawg will host a Stocking Stuffer Station where you can pick up fun gifts for your furry family members! Browse a selection of curated holiday favorites that you can purchase to spoil your pets. We will also have stockings for Second Chance shelter pets available for you to stuff with goodies or donations to make their holiday special.\nTickets are available  for $150 per person and include entry to the workshop, the wreath you make, a festive beverage, and light bites. Purchase tickets HERE.",
-    link: "https://telluridescience.org/event/wreaths-for-rescues/",
-    imageUrl: "https://telluridescience.org/wp-content/uploads/2026/11/wreaths.png",
+    title: "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
+    date: "2027-01-07",
+    time: "6:00 PM – 7:00 PM",
+    location: "Telluride Innovation Center, Telluride",
+    description: "What does a changing climate mean for the fish on our plates? Join Telluride Science for an evening with Chef Jordan Rubin of Portland, Maine. He is the chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai. He was named one of Food & Wine’s 2025 Best New Chefs and was a 2025 James Beard Foundation semifinalist for Best Chef Northeast.\r\nChef Rubin will talk about how important it is to know where your fish comes from, how climate change is reshaping fishing, the differences in fish farming, and how to make the responsible choice when buying seafood. \r\nThe talk is free and open to the public and organized by Telluride Science and the Telluride Foundation. Register HERE",
+    link: "https://telluridescience.org/event/sustainable-seafood/",
+    imageUrl: "https://telluridescience.org/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-12.38.35-PM.png",
+    sourceLabel: "Telluride Science"
+  },
+  {
+    title: "2nd Annual AI Summit for Rural Communities: The Agentic Era-From Chatbots to Coworkers",
+    date: "2027-01-13",
+    time: "5:30 PM – 7:00 PM",
+    location: "Telluride Innovation Center, Telluride",
+    description: "AI has entered the agentic era. Tools that once answered questions can now plan, act, and complete multi-step work. The Telluride Foundation and Telluride Science invite local leaders, business owners, nonprofits, and residents to explore what this shift means for how we live and work. AI strategist Tom Miaskiewicz, Katz Endowed Professor at Fort Lewis College, returns to lead the program.\nDay 1: The Agentic Era: From Chatbots to Coworkers\nWednesday, January 13, 5:30 PM – 7:00 PMLearn how AI agents differ from chatbots, what today’s tools can actually do, and which tasks to hand off at work and at home. Free and open to the public. Register HERE\nDay 2: AI Business Sprint (Limited Space Available)\nThursday, January 14, 10:00 AM – 4 PMA hands-on session where business owners use AI to tackle real problems. Interested in this Learning Cohort? Contact annemarie@telluridefoundation.org.",
+    link: "https://telluridescience.org/event/ai-summit/",
+    imageUrl: "https://telluridescience.org/wp-content/uploads/2026/12/AI_JAN27_wed-thurs-square.jpg",
+    sourceLabel: "Telluride Science"
+  },
+  {
+    title: "Let's Make It Snow: Can We Engineer a Better Water Future?",
+    date: "2027-01-20",
+    time: "6:00 PM – 7:00 PM",
+    location: "Telluride Innovation Center, Telluride",
+    description: "A conversation with Rainmaker, the Cloud Seeding Leaders Snowpack is the West’s water bank, feeding our rivers, ranches, ski economy and communities downstream. As winters grow less predictable, cloud seeding, the practice of coaxing more snow from passing storms, is drawing new attention. Join the Telluride Foundation and Telluride Science for a conversation with the team from Rainmaker, a company using drones, radar and modern sensing technology to seed winter clouds and quantify precipitation yields through revolutionary validation methodology. They’ll explain how cloud seeding works, what’s changed since the technique was first developed in the 1940s, and what they’ve learned operating across the Mountain West. Whether you ski, farm, fish, work on water policy or simply care about watershed resilience in the San Juans, this is a conversation to be a part of. This event, organized by Telluride Science and Telluride Foundation, is free and open to the public. …",
+    link: "https://telluridescience.org/event/cloud-seeding/",
+    imageUrl: "https://telluridescience.org/wp-content/uploads/2026/12/rainmaker_1080x1080.jpg",
     sourceLabel: "Telluride Science"
   }
 ];
@@ -4123,28 +4197,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 })();
 
 const KOTO_COMMUNITY_EVENTS = [
-  {
-    title: "Up-Off Gymnastics, Dance, and Spanish",
-    link: "https://koto.org/event/up-off-gymnastics-dance-and-spanish/2026-12-04/",
-    description: "We are a MOBILE family business offering non-competitive Gymnastics, Preschool Spanish, & Dance classes to the San Miguel County area. Tia Uphoff was a competitive gymnast and an instructor for 20+ years, helping children develop balance, flexibility, strength and proper tumbling techniques while using positive reinforcement and encouragement for success. Infant to Age 5 — Padres & Pequenos Class – $10.00 per class This class invites adults & kids to participate in Educational songs, in English & Spanish, with intro to gymnastics. Sign up at any time and get started weekly. Fridays — 11:15-11:40 am @ Lone Cone Library Norwood K to 3rd Grade week Session 8 Week Winter Session $150 for the 8 sessions. Thursdays – 430-530 pm @ Lone Cone Library Norwood For more information and to register: Contact Tia @ liv2danz247@gmail.com or find us on Facebook!",
-    pubDate: "2026-12-04T10:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Lone Cone Library Norwood",
-    imageUrl: "https://koto.org/wp-content/uploads/2025/06/Messenger_creation_3FA37E27-C0AC-4E9D-ABF5-592710E68D81.jpeg"
-  },
-  {
-    title: "Mamas & Caregivers Connect – Prenatal, Postpartum, and Beyond",
-    link: "https://koto.org/event/mamas-caregivers-connect-prenatal-postpartum-and-beyond/2026-12-04/",
-    description: "A supportive skill-building community for new and expecting moms to connect, share, and grow in breastfeeding confidence, physical recovery, and emotional wellbeing throughout the perinatal and postpartum journey.",
-    pubDate: "2026-12-04T11:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/11/Mamas-Caregivers-Connect-.png"
-  },
   {
     title: "Holiday Arts Bazaar",
     link: "https://koto.org/event/holiday-arts-bazaar/",
@@ -5573,7 +5625,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
     description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
     pubDate: "2026-12-04T20:30:00.000Z",
-    endDate: "2027-01-30",
+    endDate: "2027-02-02",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -5659,6 +5711,18 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54570029190798/huge/0d9bc2cff135f1c27cef165714ae832277c90167.jpg"
   },
   {
+    title: "Undercurrents - Carmella Wilson and Ron Hoeksama",
+    link: "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
+    description: "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an interest in the forces that exist beneath the visible. Through movement and the internal arts, Carmella Wilson explores the relationship between the body, energy, and creative expression. Ron Hoeksema explores color, light, and abstraction, inviting new ways of seeing and experiencing the world. Together, their work offers an opportunity to discover what moves beneath the surface. Opening night is December 4 at Noel Night, from 5 to 8 PM. Come meet the artists and enjoy an evening of art and community.",
+    pubDate: "2026-12-05T00:00:00.000Z",
+    endDate: "2027-01-21",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Space to Create Gallery",
+    imageUrl: "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg"
+  },
+  {
     title: "Weehawken Youth Art Show",
     link: "https://events.ourayridgwayevents.com/event/weehawken-youth-art-show",
     description: "Weehawken Youth Art Show We’re excited to celebrate our after school artists with a public art show featuring all of their beautiful work from this fall semester. Friends, grandparents, siblings, and all community members are warmly welcome to come and enjoy the exhibition and support our young artists. Date: Friday, Noel Night, December 4th Time: 5:00–6:30PM Location: Cora Annex, 145N Cora Street Stick around after the art show to explore Ridgway's open galleries from 5–7pm, then enjoy free live music at the Sherbino at 8pm! And don't miss our annual Family Gingerbread House Decorating event on Saturday, December 5, from 10am–noon at the Ridgway Sherbino Theater! The student art show will include: Student artwork from ages 5-12 on display, some are for sale!Secret Art Agents — kids sneak decorated clothespins onto guests without getting caught!People’s Choice Ribbon — guests place a sticker next to their favorite piece. …",
@@ -5690,6 +5754,17 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "The Sherbino",
     imageUrl: "https://localist-images.azureedge.net/photos/54066526309790/huge/ff0b5de590db048d92f439a0e7d952640d0c3de9.jpg"
+  },
+  {
+    title: "Noel Night Dance Party",
+    link: "https://events.ourayridgwayevents.com/event/noel-night-dance-party",
+    description: "A festive holiday dance party at The Adobe Inn, held as an after-event following Noel Night festivities on Main Street. The evening features cocktails and dancing, bringing the community together to celebrate the holiday season.",
+    pubDate: "2026-12-05T07:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "The Adobe Inn",
+    imageUrl: "https://localist-images.azureedge.net/photos/54687417450459/huge/be1556390667a4e0be0bda769b356bdf824c8753.jpg"
   },
   {
     title: "Yule Day",
@@ -5855,7 +5930,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
     description: "A recurring winter music series at The Adobe Inn featuring original music from local and traveling singer-songwriters. The event brings together a rotating cast of artists performing their own work throughout the season.",
     pubDate: "2026-12-08T12:30:00.000Z",
-    endDate: "2027-01-27",
+    endDate: "2027-02-02",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6106,7 +6181,7 @@ const OURAY_RIDGWAY_EVENTS = [
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
     location: "Steps Tavern",
-    imageUrl: "https://localist-images.azureedge.net/photos/54528016985213/huge/d5c76d660410708a93445cf6fa31edf1a9f61bf2.jpg"
+    imageUrl: "https://localist-images.azureedge.net/photos/54528016985213/huge/d1d3419cec17d2a2de2658f47d56c5bd204d8887.jpg"
   },
   {
     title: "Ridgway Wrecking Crew",
@@ -6315,6 +6390,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/mamas-caregivers-connect-prenatal-postpartum-and-beyond",
     description: "A recurring community gathering at the Ridgway Public Library for new and expecting mothers to connect and support one another through the prenatal and postpartum journey. The group focuses on breastfeeding confidence, physical recovery, and emotional wellbeing, and meets both in person and virtually on the first Tuesday of each month.",
     pubDate: "2027-01-05T18:00:00.000Z",
+    endDate: "2027-02-02",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6483,17 +6559,6 @@ const NORWOOD_EVENTS = [
 ];
 
 const MOUNTAIN_VILLAGE_EVENTS = [
-  {
-    title: "Design Review Board Meeting December 2026",
-    link: "https://townofmountainvillage.com/explore/events/all-events/december-design-review-board-meeting/",
-    description: "The Mountain Village Design Review Board meets for its monthly meeting. Meeting material is typically posted on the Friday before a scheduled meeting.",
-    pubDate: "2026-12-03T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/30530/drb-event-new.png"
-  },
   {
     title: "Live Music at Mountain Lodge",
     link: "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",

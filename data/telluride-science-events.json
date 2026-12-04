@@ -1,12 +1,32 @@
 [
   {
-    "title": "Wreaths for Rescues",
-    "date": "2026-12-03",
-    "time": "5:30 PM – 7:30 PM",
-    "location": "Telluride Innovation Center, 300 S. Townsend, Telluride",
-    "description": "Celebrate your beloved pets, past & present, by making a festive pet-themed holiday wreath. Adela Floral will lead this hands-on wreath-making workshop to benefit Second Chance Humane Society. Bring mementos such as small pet photos to place in frames, a beloved small toy, collar, or keepsake that reminds you of your pet. You will leave this event with a beautiful, one-of-a-kind keepsake wreath.\nDirt Dawg will host a Stocking Stuffer Station where you can pick up fun gifts for your furry family members! Browse a selection of curated holiday favorites that you can purchase to spoil your pets. We will also have stockings for Second Chance shelter pets available for you to stuff with goodies or donations to make their holiday special.\nTickets are available  for $150 per person and include entry to the workshop, the wreath you make, a festive beverage, and light bites. Purchase tickets HERE.",
-    "link": "https://telluridescience.org/event/wreaths-for-rescues/",
-    "imageUrl": "https://telluridescience.org/wp-content/uploads/2026/11/wreaths.png",
+    "title": "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
+    "date": "2027-01-07",
+    "time": "6:00 PM – 7:00 PM",
+    "location": "Telluride Innovation Center, Telluride",
+    "description": "What does a changing climate mean for the fish on our plates? Join Telluride Science for an evening with Chef Jordan Rubin of Portland, Maine. He is the chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai. He was named one of Food & Wine’s 2025 Best New Chefs and was a 2025 James Beard Foundation semifinalist for Best Chef Northeast.\r\nChef Rubin will talk about how important it is to know where your fish comes from, how climate change is reshaping fishing, the differences in fish farming, and how to make the responsible choice when buying seafood. \r\nThe talk is free and open to the public and organized by Telluride Science and the Telluride Foundation. Register HERE",
+    "link": "https://telluridescience.org/event/sustainable-seafood/",
+    "imageUrl": "https://telluridescience.org/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-12.38.35-PM.png",
+    "sourceLabel": "Telluride Science"
+  },
+  {
+    "title": "2nd Annual AI Summit for Rural Communities: The Agentic Era-From Chatbots to Coworkers",
+    "date": "2027-01-13",
+    "time": "5:30 PM – 7:00 PM",
+    "location": "Telluride Innovation Center, Telluride",
+    "description": "AI has entered the agentic era. Tools that once answered questions can now plan, act, and complete multi-step work. The Telluride Foundation and Telluride Science invite local leaders, business owners, nonprofits, and residents to explore what this shift means for how we live and work. AI strategist Tom Miaskiewicz, Katz Endowed Professor at Fort Lewis College, returns to lead the program.\nDay 1: The Agentic Era: From Chatbots to Coworkers\nWednesday, January 13, 5:30 PM – 7:00 PMLearn how AI agents differ from chatbots, what today’s tools can actually do, and which tasks to hand off at work and at home. Free and open to the public. Register HERE\nDay 2: AI Business Sprint (Limited Space Available)\nThursday, January 14, 10:00 AM – 4 PMA hands-on session where business owners use AI to tackle real problems. Interested in this Learning Cohort? Contact annemarie@telluridefoundation.org.",
+    "link": "https://telluridescience.org/event/ai-summit/",
+    "imageUrl": "https://telluridescience.org/wp-content/uploads/2026/12/AI_JAN27_wed-thurs-square.jpg",
+    "sourceLabel": "Telluride Science"
+  },
+  {
+    "title": "Let's Make It Snow: Can We Engineer a Better Water Future?",
+    "date": "2027-01-20",
+    "time": "6:00 PM – 7:00 PM",
+    "location": "Telluride Innovation Center, Telluride",
+    "description": "A conversation with Rainmaker, the Cloud Seeding Leaders Snowpack is the West’s water bank, feeding our rivers, ranches, ski economy and communities downstream. As winters grow less predictable, cloud seeding, the practice of coaxing more snow from passing storms, is drawing new attention. Join the Telluride Foundation and Telluride Science for a conversation with the team from Rainmaker, a company using drones, radar and modern sensing technology to seed winter clouds and quantify precipitation yields through revolutionary validation methodology. They’ll explain how cloud seeding works, what’s changed since the technique was first developed in the 1940s, and what they’ve learned operating across the Mountain West. Whether you ski, farm, fish, work on water policy or simply care about watershed resilience in the San Juans, this is a conversation to be a part of. This event, organized by Telluride Science and Telluride Foundation, is free and open to the public. …",
+    "link": "https://telluridescience.org/event/cloud-seeding/",
+    "imageUrl": "https://telluridescience.org/wp-content/uploads/2026/12/rainmaker_1080x1080.jpg",
     "sourceLabel": "Telluride Science"
   }
 ]

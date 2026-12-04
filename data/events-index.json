@@ -11,20 +11,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours…",
     "type": "Community",
-    "endDate": "2027-01-30"
-  },
-  {
-    "title": "Up-Off Gymnastics, Dance, and Spanish",
-    "href": "https://koto.org/event/up-off-gymnastics-dance-and-spanish/2026-12-04/",
-    "date": "2026-12-04",
-    "time": "10:00 AM",
-    "location": "Lone Cone Library Norwood",
-    "town": "Norwood",
-    "img": "https://koto.org/wp-content/uploads/2025/06/Messenger_creation_3FA37E27-C0AC-4E9D-ABF5-592710E68D81.jpeg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "We are a MOBILE family business offering non-competitive Gymnastics, Preschool Spanish, & Dance classes to the San Miguel County area. Tia Uphoff was a competitive gymnast and an instructor for 20+ years, helping children develop balance,…",
-    "type": "Music"
+    "endDate": "2027-02-02"
   },
   {
     "title": "You & Me / Tu Y Yo",
@@ -37,19 +24,6 @@
     "category": "Library Event",
     "source": "Wilkinson Public Library",
     "desc": "10:30 AM – 11:00 AM · Join us every Friday for a fun and engaging parent-child program designed for preschoolers! Each week, we explore a new theme through hands-on activities that spark creativity. Acomp enos todos los viernes en un…",
-    "type": "Community"
-  },
-  {
-    "title": "Mamas & Caregivers Connect – Prenatal, Postpartum, and Beyond",
-    "href": "https://koto.org/event/mamas-caregivers-connect-prenatal-postpartum-and-beyond/2026-12-04/",
-    "date": "2026-12-04",
-    "time": "11:00 AM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/11/Mamas-Caregivers-Connect-.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "A supportive skill-building community for new and expecting moms to connect, share, and grow in breastfeeding confidence, physical recovery, and emotional wellbeing throughout the perinatal and postpartum journey.",
     "type": "Community"
   },
   {
@@ -221,6 +195,20 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "The holiday spirit is coming to Ridgway! Mark your calendars for Friday, December 4th, as the community comes together for Ridgway's annual Noel Night celebration. This beloved holiday tradition promises an evening filled with festive fun,…",
     "type": "Community"
+  },
+  {
+    "title": "Undercurrents - Carmella Wilson and Ron Hoeksama",
+    "href": "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
+    "date": "2026-12-04",
+    "time": "5:00 PM",
+    "location": "Space to Create Gallery",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an…",
+    "type": "Arts & Film",
+    "endDate": "2027-01-21"
   },
   {
     "title": "Weehawken Youth Art Show",
@@ -484,6 +472,19 @@
     "source": "Sherbino Theater",
     "desc": "A beloved Ouray County holiday tradition held at The Sherbino in Ridgway, this family-friendly event invites all ages to decorate gingerbread houses with candy and icing on a Saturday morning from 10:00am to noon. Gingerbread houses are…",
     "type": "Family & Kids"
+  },
+  {
+    "title": "Noel Night Dance Party",
+    "href": "https://events.ourayridgwayevents.com/event/noel-night-dance-party",
+    "date": "2026-12-05",
+    "time": "",
+    "location": "The Adobe Inn",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54687417450459/huge/be1556390667a4e0be0bda769b356bdf824c8753.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "A festive holiday dance party at The Adobe Inn, held as an after-event following Noel Night festivities on Main Street. The evening features cocktails and dancing, bringing the community together to celebrate the holiday season.",
+    "type": "Music"
   },
   {
     "title": "Yule Day",
@@ -802,7 +803,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "A recurring winter music series at The Adobe Inn featuring original music from local and traveling singer-songwriters. The event brings together a rotating cast of artists performing their own work throughout the season.",
     "type": "Music",
-    "endDate": "2027-01-27"
+    "endDate": "2027-02-02"
   },
   {
     "title": "Ouray Public Library Culinary Club Event",
@@ -1304,7 +1305,7 @@
     "time": "8:00 PM",
     "location": "Steps Tavern",
     "town": "Ridgway",
-    "img": "https://localist-images.azureedge.net/photos/54528016985213/huge/d5c76d660410708a93445cf6fa31edf1a9f61bf2.jpg",
+    "img": "https://localist-images.azureedge.net/photos/54528016985213/huge/d1d3419cec17d2a2de2658f47d56c5bd204d8887.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
     "desc": "Steps Tavern Presents Karaoke Night. Doors Open at 8:00 PM every Thursday Night.",
@@ -2751,7 +2752,8 @@
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
     "desc": "A recurring community gathering at the Ridgway Public Library for new and expecting mothers to connect and support one another through the prenatal and postpartum journey. The group focuses on breastfeeding confidence, physical recovery,…",
-    "type": "Community"
+    "type": "Community",
+    "endDate": "2027-02-02"
   },
   {
     "title": "The Stews",
@@ -2831,6 +2833,19 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "The Beautification Committee (OBC) works on projects to help beautify the community. The committee oversees the installation of all the flower gardens in the City as well as all the hanging baskets and plantings on Main Street. They have…",
     "type": "Community"
+  },
+  {
+    "title": "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
+    "href": "https://telluridescience.org/event/sustainable-seafood/",
+    "date": "2027-01-07",
+    "time": "6:00 PM – 7:00 PM",
+    "location": "Telluride Innovation Center, Telluride",
+    "town": "Telluride",
+    "img": "https://telluridescience.org/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-12.38.35-PM.png",
+    "category": "",
+    "source": "Telluride Science",
+    "desc": "What does a changing climate mean for the fish on our plates? Join Telluride Science for an evening with Chef Jordan Rubin of Portland, Maine. He is the chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai. He was…",
+    "type": "Food & Drink"
   },
   {
     "title": "Ski and Board Days",
@@ -2988,6 +3003,19 @@
     "category": "Community Event",
     "source": "Telluride.com",
     "desc": "With their upcoming sixth studio album, “What A Time To Be Alive” , The Lone Bellow embarks on a bold new chapter …",
+    "type": "Community"
+  },
+  {
+    "title": "Let's Make It Snow: Can We Engineer a Better Water Future?",
+    "href": "https://telluridescience.org/event/cloud-seeding/",
+    "date": "2027-01-20",
+    "time": "6:00 PM – 7:00 PM",
+    "location": "Telluride Innovation Center, Telluride",
+    "town": "Telluride",
+    "img": "https://telluridescience.org/wp-content/uploads/2026/12/rainmaker_1080x1080.jpg",
+    "category": "",
+    "source": "Telluride Science",
+    "desc": "A conversation with Rainmaker, the Cloud Seeding Leaders Snowpack is the West’s water bank, feeding our rivers, ranches, ski economy and communities downstream. As winters grow less predictable, cloud seeding, the practice of coaxing more…",
     "type": "Community"
   },
   {
