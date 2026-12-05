@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:54:26.181Z",
+ "generated": "2026-12-05T11:42:45.963Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -52,6 +52,12 @@
    ],
    "recent": [
     {
+     "source": "telluride",
+     "date": "2026-12-04",
+     "title": "Special Town Council - Dec 04 2026",
+     "snippet": "This special meeting is a single-item public hearing: Town Council sits as an appellate body to review a challenge to HARC's September 16, 2026 approval of a new construction project at 208 S Fir…"
+    },
+    {
      "source": "county",
      "date": "2026-12-03",
      "title": "Board of County Commissioner meeting -Special",
@@ -60,6 +66,7 @@
    ],
    "developments": [],
    "stale": [
+    "Code Changes & Accelerated Review: telluride discussed it on 2026-12-04 (\"Special Town Council - Dec 04 2026\") but the deep dive was last edited 2026-07-19.",
     "Code Changes & Accelerated Review: county discussed it on 2026-12-03 (\"Board of County Commissioner meeting -Special\") but the deep dive was last edited 2026-07-19."
    ]
   },

@@ -1235,8 +1235,8 @@ const TELLURIDE_CACHED_DATA = [
     location: "Rebekah Hall, 113 W Columbia Ave",
     civicWebId: 8028,
     time: "5:30 PM",
-    packetUrl: "https://telluride-co.civicweb.net/document/450125/",
-    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028"
+    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028",
+    packetUrl: "https://telluride-co.civicweb.net/document/450125/"
   },
   {
     date: "January 20, 2027",

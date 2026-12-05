@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "id": "TEL-A-215",
+    "name": "Twinkles",
+    "species": "Dog",
+    "breed": "Pyrenees, Great",
+    "ageGroup": "Young Puppy",
+    "sex": "Female",
+    "photo": "https://new-s3.shelterluv.com/profile-pictures/19bd475e4e047a5d779ef5150d89157f/f05f331ed08c8cdeb17ffae22e4cf4ce.JPG",
+    "profileUrl": "https://www.shelterluv.com/embed/animal/215165866",
+    "summary": "Young Puppy • Pyrenees, Great • Female",
+    "firstSeen": "2026-12-05",
+    "revealDate": "2026-12-05",
+    "lastSeen": "2026-12-05"
+  },
+  {
+    "id": "TEL-A-216",
+    "name": "Sparkles-Scheduled to arrive on 12/05/26",
+    "species": "Dog",
+    "breed": "Bernese Mountain Dog / Poodle, Standard",
+    "ageGroup": "Puppy",
+    "sex": "Female",
+    "photo": "https://new-s3.shelterluv.com/profile-pictures/0e9e17a43a0c114a787b78290640b289/abbf7d4bdeb25ed5d0dd8689c981ae90.JPG",
+    "profileUrl": "https://www.shelterluv.com/embed/animal/215165875",
+    "summary": "Puppy • Bernese Mountain Dog / Poodle, Standard • Female",
+    "firstSeen": "2026-12-05",
+    "revealDate": "2026-12-07",
+    "lastSeen": "2026-12-05"
+  },
+  {
+    "id": "TEL-A-217",
+    "name": "Wednesday",
+    "species": "Cat",
+    "breed": "Bengal",
+    "ageGroup": "Senior",
+    "sex": "Female",
+    "photo": "https://new-s3.shelterluv.com/profile-pictures/907a2a58b0dda3678980380a5859cadc/335c9298fad97d493e3dbc72b7d92a65.JPG",
+    "profileUrl": "https://www.shelterluv.com/embed/animal/215165884",
+    "summary": "Senior • Bengal • Female",
+    "firstSeen": "2026-12-05",
+    "revealDate": "2026-12-05",
+    "lastSeen": "2026-12-05"
+  }
+]

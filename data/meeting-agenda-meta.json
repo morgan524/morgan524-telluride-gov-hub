@@ -314,7 +314,11 @@
   },
   "ridgway|2026-12-09|Ridgway Town Council Regular Meeting": {
     "sv": 4,
-    "ph": "b858cb282617fb09"
+    "agendaUrl": "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Town-Council-Regular-Meeting-Packet---December-9%2C-2026.pdf",
+    "zoomUrl": "https://us02web.zoom.us/j/87826142942?pwd=LnlsziWUnGZBR1k1tEO2pCDbeJ8odl.1",
+    "meetingId": "878 2614 2942",
+    "passcode": "041459",
+    "phone": "346 248 7799"
   },
   "county|2026-12-09|Board of County Commissioners Regular Meeting": {
     "sv": 4,
@@ -330,7 +334,9 @@
   },
   "mv|2026-12-10|Town Council Meeting": {
     "sv": 4,
-    "ph": "b858cb282617fb09"
+    "agendaUrl": "https://townofmountainvillage.com/site/assets/files/50373/december_10-_2026_town_council_meeting_agenda.pdf",
+    "zoomUrl": "https://us06web.zoom.us/webinar/register/WN_LOQa_Y8mQ4iSHlWVml4i3A",
+    "phone": "970-369-6429"
   },
   "county|2026-12-10|Planning Commission Meeting": {
     "sv": 4,
@@ -471,7 +477,7 @@
   "telluride|2026-12-17|Liquor Licensing Authority - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8123",
     "sv": 4,
-    "ph": "0edcf55e2dd5102d"
+    "ph": "e8c092d7dc733b1f"
   },
   "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
