@@ -137,7 +137,9 @@ jobs:
           WS="${{ steps.build.outputs.ws }}"
           cp /tmp/week.html digest/week.html
           UNTIL="$(date -u -d "$WS +1 day" +%F)T18:00:00Z"
-          printf '{\n  "until": "%s",\n  "reason": "Week Ahead editor draft frozen for review (%s)"\n}\n' "$UNTIL" "$WS" > digest/freeze.json
+          # editor:true + weekStart make digest-refresh keep this copy even on a
+          # forced (Sunday review) render.
+          printf '{\n  "until": "%s",\n  "editor": true,\n  "weekStart": "%s",\n  "reason": "Week Ahead editor draft frozen for review (%s)"\n}\n' "$UNTIL" "$WS" "$WS" > digest/freeze.json
           git config user.name "Gov Hub Bot"
           git config user.email "bot@livabletelluride.org"
           git add digest/week.html digest/freeze.json
@@ -145,7 +147,13 @@ jobs:
             echo "no digest change to freeze"
           else
             git commit -m "Digest: freeze Week Ahead editor draft for $WS (bot stops updating until Tue)"
-            for i in 1 2 3; do git pull --rebase origin main && git push && break || { echo "push retry $i"; sleep 8; }; done
+            # --autostash: the render leaves other tracked files modified, and a
+            # plain `pull --rebase` refused ("You have unstaged changes") on
+            # 2026-12-05 — all three retries failed, the freeze never landed,
+            # and the bot re-rendered the intro John was editing. Fail loudly.
+            ok=0
+            for i in 1 2 3; do git pull --rebase --autostash origin main && git push && { ok=1; break; } || { echo "push retry $i"; sleep 8; }; done
+            [ "$ok" = 1 ] || { echo "::error::freeze commit did not push — digest/week.html will drift from the editor's copy"; exit 1; }
           fi
 
       - name: Mark this week as sent

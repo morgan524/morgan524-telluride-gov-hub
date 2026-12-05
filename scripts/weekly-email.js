@@ -26,8 +26,11 @@ const RI = require('./lib/recap-importance.js');
 const { meetingDisplayName, SELF_IDENTIFYING } = require('./lib/meeting-title.js');
 const RR = require('./lib/recap-regions.js');
 const { fixNames } = require('./lib/name-spellings.js');
+// John Metzger's copy-editing rules (Week Ahead editor, 2026-11-28 / 12-05).
+const HS = require('./lib/house-style.js');
 const GD = process.argv[2], GH = process.argv[3];
 const WEEK_START = process.argv[4] || new Date().toISOString().slice(0, 10);
+const prose = (s) => HS.proseStyle(s, { year: WEEK_START.slice(0, 4) });
 const LABEL = process.argv[5] || 'This Week';
 const OUT = process.argv[6] || 'weekly-email.html';
 const PREVIEW = !!process.env.WEEKLY_PREVIEW;   // render an info@ review draft (banner + topic sections shown inline, merge tags neutralised) instead of the paste-ready Mailchimp HTML
@@ -220,14 +223,15 @@ for (const name of EVENT_ARRAYS) {
     if (!inWeek(date)) continue;
     if (isGovMeetingTitle(e.title)) continue;            // meetings live in their own section
     if (/closed|closure|holiday hours/i.test(e.title)) continue;
+    if (/^private (event|party)\b/i.test(e.title.trim())) continue;   // not open to the public (The Alibi, Dec 8 2026)
     if (/(^|:\s*)(postponed|cancell?ed)\b/i.test(e.title)) continue;   // don't feature a postponed/canceled event
     if (MAJOR_FEST_RE.test(e.title)) continue;           // marquee festivals → featured hero, not daily picks
     if (outOfSeasonRepeat(e.summary || e.copy || e.description || '', date)) continue;
     evts.push({
-      title: titleCaseEventTitle(e.title), date,
+      title: HS.titleStyle(titleCaseEventTitle(e.title)), date,
       href: e.link || e.href || e.url || '',
-      summary: stripFormLabels(stripDescPreamble((e.summary || e.copy || e.description || '').replace(/<[^>]+>/g, ' ').replace(/https?:\/\/\S+/g, '').replace(/\*+/g, '').replace(/[\\|]/g, ' ').replace(/\s+/g, ' ').trim())),
-      time: e.time || '', location: e.location || '', img: resolveEmailImg(e),
+      summary: prose(stripFormLabels(stripDescPreamble((e.summary || e.copy || e.description || '').replace(/<[^>]+>/g, ' ').replace(/https?:\/\/\S+/g, '').replace(/\*+/g, '').replace(/[\\|]/g, ' ').replace(/\s+/g, ' ').trim()))),
+      time: e.time || '', location: HS.locationStyle(e.location || ''), img: resolveEmailImg(e),
       isFestival: !!e.isFestival, source: e.sourceLabel || e.source || name,
     });
   }
@@ -397,22 +401,25 @@ function deepDiveFor(entry) {
   if (/lucarelli|aldasoro|diamond/.test(src))                  return SITE + '/deep-dive-diamond.html';
   return null;
 }
+// Full sentences, no serial comma — John Metzger's Dec 7 2026 edits
+// ("The regional transit authority board — routes, funding, and operations."
+// → "…board meeting discusses routes, funding and operations.").
 function bodyDesc(name, src) {
   const n = (name + ' ' + src).toLowerCase();
   // Name the right county (2026-10-19: Ouray County's BOCC was described as San Miguel's).
-  if (/county commissioner|bocc/.test(n)) return (/ouray/.test(n) ? 'Ouray County’s' : 'San Miguel County’s') + ' governing board — land use, budget, and countywide policy.';
-  if (/town council/.test(n) && /mountain village/.test(n)) return 'Mountain Village’s governing council — ordinances, budget, and town policy.';
-  if (/town council/.test(n)) return 'The town council — ordinances, budget, and local policy.';
-  if (/planning|zoning|p&z/.test(n)) return 'The land-use board — development, subdivision, and zoning applications.';
+  if (/county commissioner|bocc/.test(n)) return (/ouray/.test(n) ? 'Ouray County’s' : 'San Miguel County’s') + ' governing board addresses land use, budget and countywide policy.';
+  if (/town council/.test(n) && /mountain village/.test(n)) return 'Mountain Village’s governing council addresses ordinances, budget and town policy.';
+  if (/town council/.test(n)) return 'The town council addresses ordinances, budget and local policy.';
+  if (/planning|zoning|p&z/.test(n)) return 'The land-use board reviews development, subdivision and zoning applications.';
   if (/historic|architectural|harc/.test(n)) return 'Reviews exterior changes and new construction in the historic district.';
-  if (/parks|recreation/.test(n)) return 'Advises on parks, trails, and recreation programs and facilities.';
-  if (/fire/.test(n)) return 'The Fire Protection District board — budget, staffing, and fire/EMS operations.';
+  if (/parks|recreation/.test(n)) return 'Advises on parks, trails and recreation programs and facilities.';
+  if (/fire/.test(n)) return 'The Fire Protection District board oversees budget, staffing and fire/EMS operations.';
   if (/general assembly/.test(n)) return 'Ophir’s General Assembly — the town’s governing body.';
-  if (/judicial/.test(n)) return 'Telluride’s judicial subcommittee — municipal court matters.';
-  if (/smart/.test(n)) return 'The regional transit authority board — routes, funding, and operations.';
-  if (/school|education/.test(n)) return 'The school district board — policy, budget, and schools.';
+  if (/judicial/.test(n)) return 'Telluride’s judicial subcommittee handles municipal court matters.';
+  if (/smart/.test(n)) return 'The regional transit authority board meeting discusses routes, funding and operations.';
+  if (/school|education/.test(n)) return 'The school district board oversees policy, budget and schools.';
   if (/airport/.test(n)) return 'The regional airport authority board.';
-  if (/housing/.test(n)) return 'The regional housing authority — deed-restricted housing and applications.';
+  if (/housing/.test(n)) return 'The regional housing authority oversees deed-restricted housing and applications.';
   return 'Regular public meeting. The agenda hasn’t been posted yet — details will follow closer to the meeting.';
 }
 // "hasn't posted an agenda yet" (2026-11-29): the AI stub for the Dec 3 P&Z
@@ -448,6 +455,11 @@ const trunc = (s, n) => {
   // Drop a source-supplied trailing truncation marker ("…" or "..") so it can't
   // masquerade as a real sentence end and leave a cut word like "the mus...".
   s = String(s || '').replace(/\s+/g, ' ').trim().replace(/\s*(?:\.{2,}|…)+$/, '').trim();
+  // Long prose that arrives already cut mid-sentence (Neverland's source ends
+  // "…this performance will"): end on its last complete sentence rather than
+  // the dangling fragment. Only for prose (> 80 chars), so a short label like
+  // "St. Patrick's Church" is never clipped at its abbreviation.
+  if (s.length > 80 && !/[.!?…"”')\]]$/.test(s)) { const e0 = sentenceEnd(s); if (e0 >= 40) s = s.slice(0, e0 + 1).trim(); }
   // Fits entirely — return as-is. The sentence-boundary/ellipsis backoff below
   // is ONLY for strings we actually cut; running it on a complete string clipped
   // its last word and appended "…" (e.g. venue labels: "Sheridan Opera House" →
@@ -465,7 +477,18 @@ const trunc = (s, n) => {
   if (!/[.!?…]$/.test(out)) {
     const end = sentenceEnd(out);
     if (end >= out.length * 0.5) out = out.slice(0, end + 1).trim();
-    else out = out.replace(/\s+\S*$/, '').replace(/[,;:]+$/, '') + '…';
+    else {
+      // John Metzger (Nov 30 / Dec 7 2026) finishes every "…" teaser by hand
+      // ("Featuring local vendors and live…" → "…live music."). When the cut
+      // sentence ends within ~60% more text, run on to its end instead.
+      const ahead = s.slice(0, Math.round(n * 1.6)) + ' ';
+      const end2 = sentenceEnd(ahead);
+      if (end2 >= n * 0.5) return ahead.slice(0, end2 + 1).trim();
+      // The source ends mid-thought (no terminal punctuation at all) but fits
+      // in that allowance: show it whole rather than clip its last word.
+      if (s.length <= n * 1.6) return s;
+      out = out.replace(/\s+\S*$/, '').replace(/[,;:]+$/, '') + '…';
+    }
   }
   return out;
 };
@@ -502,6 +525,8 @@ for (const fn of MEETING_FNS) {
     const rawTitle = m.title || '';
     let name = rawTitle.replace(/\s*--?\s*Special Meeting$/i, '').trim();
     if (name !== rawTitle.trim()) name = name.replace(/\bRegular\b/, 'Special');
+    // John 2026-12-05: the hospital's board is the *Telluride* Medical Center's.
+    name = name.replace(/^Medical Center\b/, 'Telluride Medical Center');
     const src = m.sourceLabel || m.source || '';
     if (isExcludedMeeting(m.source, date, m.title || name)) continue;   // specific dated meetings hidden from the digest (see MEETING_EXCLUDE)
     // Dedup key: alphabetise the title's word tokens before joining so word-order
@@ -572,7 +597,7 @@ for (const fn of MEETING_FNS) {
       // Still not visible (cut off, or only in the raw agenda text) → no box.
       if (!wtm.match.test(name + ' ' + shown)) wtm = null;
     }
-    meetings.push({ name, date, src, srcKey: m.source || '', summary: shown, noAgenda: noAgendaContent, ledeText: noAgendaContent ? '' : sm, agenda, link: m.link || (SITE + '/gov-hub.html'), hasAgenda: !!agenda, wtm,
+    meetings.push({ name, date, src: src === 'Medical Center' ? 'Telluride Medical Center' : src, srcKey: m.source || '', summary: prose(HS.noSelfDate(shown)), noAgenda: noAgendaContent, ledeText: noAgendaContent ? '' : sm, agenda, link: m.link || (SITE + '/gov-hub.html'), hasAgenda: !!agenda, wtm,
       // Carried for the "Add to calendar" button only. eventTimes is the field
       // every get*Meetings() source populates ('' when the body publishes no
       // hour → the calendar entry lands as all-day).
@@ -743,7 +768,7 @@ const meetingRow = (m) => {
   const dd = m.wtm ? deepDiveFor(m.wtm) : '';
   const ddLink = dd ? ` <a href="${esc(dd)}" style="color:#2d6a4f;font-weight:700;text-decoration:underline;">Read the full Deep Dive →</a>` : '';
   const wtmBlock = m.wtm
-    ? `<div style="margin:8px 0 4px;padding:10px 12px;background:#eef5f0;border-left:3px solid #2d6a4f;border-radius:4px;"><div style="font-family:Georgia,serif;font-size:10px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:#2d6a4f;margin-bottom:4px;">ℹ Why This Matters</div><div style="font-size:12.5px;color:#2c3b35;line-height:1.55;">${renderSummary(trunc(m.wtm.popup || m.wtm.impact || m.wtm.decision || '', 400))}${ddLink}</div></div>`
+    ? `<div style="margin:8px 0 4px;padding:10px 12px;background:#eef5f0;border-left:3px solid #2d6a4f;border-radius:4px;"><div style="font-family:Georgia,serif;font-size:10px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:#2d6a4f;margin-bottom:4px;">ℹ Why This Matters</div><div style="font-size:12.5px;color:#2c3b35;line-height:1.55;">${renderSummary(trunc(prose(m.wtm.popup || m.wtm.impact || m.wtm.decision || ''), 400))}${ddLink}</div></div>`
     : '';
   // Highlighted card (green border + faint tint) when a WHY_THIS_MATTERS entry
   // matched, matching gov-hub.html's `.meet-card.has-wtm` treatment.
@@ -791,7 +816,7 @@ const evRow = (e) => {
   const u = safeUrl(e.href);
   const badge = `<span style="display:inline-block;background:${EV_ACCENT};color:#fff;font-size:11px;font-weight:700;padding:3px 9px;border-radius:4px;white-space:nowrap;">${esc(wd(e.date)).toUpperCase()}</span>`;
   const locText = townLabel(e);
-  const loc = locText ? `<span style="font-size:12px;color:#7a8a85;margin-left:8px;">📍 ${esc(trunc(locText, 38))}</span>` : '';
+  const loc = locText ? `<span style="font-size:12px;color:#7a8a85;margin-left:8px;">📍 ${esc(trunc(locText, 60))}</span>` : '';
   const text = `${badge}${loc}`
     + `<div style="font-family:Georgia,serif;font-size:15px;font-weight:700;color:#1a2e29;margin-top:5px;"><a href="${esc(u)}" style="color:#1a2e29;text-decoration:none;">${esc(e.title)}</a></div>`
     + `<div style="font-size:15.5px;color:#5a6b64;line-height:1.55;margin:4px 0 6px;">${esc(trunc(e.summary, 200))}</div>`
@@ -1026,7 +1051,7 @@ const festivalHero = festivalsThisWeek.map(festCard).join('');
 function ledeBodyName(name, src) {
   const place = String(src || '').replace(/^(town|city) of\s+/i, '').trim();
   let n = String(name || '').replace(/^(town|city) of\s+/i, '').trim();
-  if (!place || SELF_IDENTIFYING.test(n) || n.toLowerCase().startsWith(place.toLowerCase())) return n || place;
+  if (!place || SELF_IDENTIFYING.test(n) || new RegExp('\\b' + place.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i').test(n)) return n || place;
   return place + ' ' + n;
 }
 // Morgan 2026-10-25: the recap scorer (RI.isMajor) wants two community
@@ -1086,6 +1111,7 @@ if (!LEDE_IS_OVERRIDE) {
   });
   if (rickLede) LEDE = rickLede;
 }
+LEDE = prose(LEDE);
 
 const html = `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
 @media only screen and (max-width:480px){
@@ -1183,7 +1209,7 @@ if (process.env.EDITOR_JSON) {
     subject: SUBJECT, weekStart: WEEK_START, label: LABEL, lede: LEDE,
     meetings: meetings.map((m) => ({
       date: m.date, time: m.time || '', body: meetingDisplayName(m.name, m.src), source: m.src,
-      summary: m.summary || '', whyThisMatters: m.wtm ? (m.wtm.popup || m.wtm.impact || m.wtm.decision || '') : '',
+      summary: m.summary || '', whyThisMatters: m.wtm ? prose(m.wtm.popup || m.wtm.impact || m.wtm.decision || '') : '',
       agenda: m.agenda || '',
     })),
     festivals: festivalsThisWeek.map((f) => ({ name: f.name, dates: [f.month, f.dayStart, f.dayEnd].filter(Boolean).join(' '), promo: f.promo || '', url: f.ticketUrl || f.url || '' })),

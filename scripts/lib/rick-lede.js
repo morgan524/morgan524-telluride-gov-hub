@@ -93,7 +93,10 @@ function ledePrompt({ meetings, events }) {
   // "proposed resale" at 57%, and a single appeal argued on two grounds into
   // "two related appeals". The body cards were right; the intro recast them.
   const fidelity = ' Describe each item exactly as its "summary" does — the kind of action (an exception request, an appeal, a hearing, a work session) and how many there are. Never recast a figure as a sale price, a resale, a vote, or a dispute the summary does not state, and never change the count of items (one appeal on two grounds is one appeal).';
-  const spec = 'a plain-prose intro that orients a busy local (120-220 words), written DAY BY DAY in date order: one short paragraph per day that has a meeting worth mentioning, each opening with that day (e.g. "Monday, …"). Give the major meetings the most weight within their days and name the minor meetings briefly on theirs. Aim to name most of the meetings. Do NOT mention community events, concerts, films, festivals, or anything "on the lighter side" — public meetings only.' + importance + fidelity + timing + style + byDay;
+  // John Metzger's copy-edit rules (scripts/lib/house-style.js) — every one
+  // is an edit he made by hand on a Week Ahead draft.
+  const editorStyle = ' Follow this house style:\n' + require('./house-style.js').HOUSE_STYLE_PROMPT + '\n';
+  const spec = 'a plain-prose intro that orients a busy local (120-220 words), written DAY BY DAY in date order: one short paragraph per day that has a meeting worth mentioning, each opening with that day (e.g. "Monday, …"). Give the major meetings the most weight within their days and name the minor meetings briefly on theirs. Aim to name most of the meetings. Do NOT mention community events, concerts, films, festivals, or anything "on the lighter side" — public meetings only.' + importance + fidelity + timing + style + byDay + editorStyle;
   const parts = [
     RICK_VOICE,
     '',
@@ -132,8 +135,9 @@ function ledeInputFingerprint({ meetings, events, cadence } = {}) {
     // v5 = major meetings summarized, minor meetings only named,
     // v6 = meetings only, no events,
     // v7 = minor meetings with an agenda get a short clause,
-    // v8 = start times passed in; same-day order and time-of-day follow them).
-    style: 8,
+    // v8 = start times passed in; same-day order and time-of-day follow them,
+    // v9 = John Metzger's house style — no serial comma, no counts, etc.).
+    style: 9,
     // Always 'week' now (Weekend Ahead retired 2026-10-04). Kept in the
     // payload so every existing cache key stays valid.
     cadence: 'week',

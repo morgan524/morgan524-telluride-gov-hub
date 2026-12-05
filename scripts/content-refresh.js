@@ -722,6 +722,9 @@ KEY LOCAL ISSUES IN THE TELLURIDE REGION:
 9. HB24-1107 — Fee-Shifting Against Land Use Challengers
 10. CORA TRANSPARENCY & GOVERNMENT ACCOUNTABILITY
 
+HOUSE STYLE (the Week Ahead editor's copy-edit rules — scripts/lib/house-style.js):
+${require('./lib/house-style.js').HOUSE_STYLE_PROMPT}
+
 OUTPUT FORMAT (JSON):
 {
   "shortSummary": "Overview for the meeting card. Scale to the agenda: ~50-70 words for a routine meeting, UP TO ~150 words when a posted agenda has substantive detail (code changes, multiple land-use items) worth spelling out for residents; 1 short sentence when no agenda is posted yet. Read as complete thoughts, never a fragment. Lead with the most consequential items (code changes / land use), then cover the rest. Voice-rule compliant.",
