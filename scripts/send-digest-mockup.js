@@ -70,7 +70,7 @@ function banner(key, cover, approveUrl) {
   if (!d) { console.error('No "' + key + '" digest in the manifest.'); process.exit(1); }
   const ws = d.weekStart || '';
   const subject = d.subject || '';
-  let html = fs.readFileSync(path.join(ROOT, 'digest', d.file), 'utf8');
+  let html = fs.readFileSync(path.join(ROOT, /^digest\//.test(d.file) ? d.file : path.join('digest', d.file)), 'utf8');   // manifest gives 'digest/week.html' (older: 'week.html')
 
   const exp = Math.floor(Date.now() / 1000) + expDays * 86400;
   const sig = crypto.createHmac('sha256', DIGEST_KEY).update('approve|' + key + '|' + ws + '|' + exp).digest('hex');
