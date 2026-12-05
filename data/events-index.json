@@ -702,7 +702,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Join a self-led water aerobics group every Wednesday (and occasionally Tuesdays and Thursdays!) from 10–11 a.m. at the Ouray Hot Springs Pool. Get a workout, build community, and enjoy a fun, positive atmosphere! Please note: Water…",
     "type": "Community",
-    "endDate": "2027-01-27"
+    "endDate": "2027-02-03"
   },
   {
     "title": "Mountainfilm Noel Night Local Pass Sale",
@@ -2532,6 +2532,19 @@
     "type": "Arts & Film"
   },
   {
+    "title": "Bike & Brewery Tour",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/bike-brewery-tour/",
+    "date": "2027-01-04",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/49136/bike-and-brewery-tour-1800x900.jpg",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "A guided two-brewery bike ride starting from the Mountain Lodge in Mountain Village, following the Jurassic Trail and Meadows Trail down to town. Riders will stop at Telluride Brewing Co. for a complimentary beer along the way.",
+    "type": "Outdoors & Sports"
+  },
+  {
     "title": "Mamas & Caregivers Connect - Prenatal, Postpartum, and Beyond",
     "href": "https://events.ourayridgwayevents.com/event/mamas-caregivers-connect-prenatal-postpartum-and-beyond",
     "date": "2027-01-05",
@@ -2622,7 +2635,8 @@
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
     "desc": "The Beautification Committee (OBC) works on projects to help beautify the community. The committee oversees the installation of all the flower gardens in the City as well as all the hanging baskets and plantings on Main Street. They have…",
-    "type": "Community"
+    "type": "Community",
+    "endDate": "2027-02-03"
   },
   {
     "title": "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",

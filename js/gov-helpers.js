@@ -831,7 +831,7 @@ const REGIONAL_NEWS_ARTICLES = [
     date: "December 3, 2026",
     newsTopic: "infrastructure",
     copy: "Next to a green utility box tucked among fading willows, the water flows quick, cold and cloudy over rocks stained the color of terracotta. Running past an orderly tailings pile, the relic of a long-abandoned mine, the creek has the acidity of orange juice and carries forth between 35 and 70 pounds ",
-    href: "https://www.ouraynews.com/2026/12/02/theres-no-beautiful-easy-solution/",
+    href: "https://www.ouraynews.com/2026/12/02/theres-no-beautiful-easy-solution/?ta_paidstory",
     img: ""
   },
   {
@@ -871,7 +871,7 @@ const REGIONAL_NEWS_ARTICLES = [
     date: "December 3, 2026",
     newsTopic: "public-safety",
     copy: "Dear Editor: The wildfires and subsequent flooding we experienced this past summer and fall exceeded anything our community could have anticipated. Historically, natural disasters of this magnitude seem to happen elsewhere, yet this year, they became a deeply personal reality for the residents of Po",
-    href: "https://www.ouraynews.com/2026/12/02/local-officials-met-fire-flood-crisis-head/",
+    href: "https://www.ouraynews.com/2026/12/02/local-officials-met-fire-flood-crisis-head/?ta_paidstory",
     img: ""
   },
   {
@@ -5915,7 +5915,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/water-aerobics",
     description: "Join a self-led water aerobics group every Wednesday (and occasionally Tuesdays and Thursdays!) from 10–11 a.m. at the Ouray Hot Springs Pool. Get a workout, build community, and enjoy a fun, positive atmosphere! Please note: Water aerobics takes place during member-only hours and is open to Ouray Hot Springs members only.",
     pubDate: "2026-12-09T17:00:00.000Z",
-    endDate: "2027-01-27",
+    endDate: "2027-02-03",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6281,6 +6281,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/beautification-committee",
     description: "The Beautification Committee (OBC) works on projects to help beautify the community. The committee oversees the installation of all the flower gardens in the City as well as all the hanging baskets and plantings on Main Street. They have also worked hard over the years to acquire many historic mining pieces and equipment that are displayed throughout the community to recognize Ouray's mining heritage. The committee has also provided direction on signage, light poles, and benches on the public rights of way. The Beautification Committee also plays an important role in developing and implementing master plans for the City’s park system. The committee makes recommendations to the City Council on these many beautification projects as well as the use of dollars from the Beautification Fund. This fund is supported by a portion of the Lodging Occupation Tax and is used exclusively for projects that help beautify the community. …",
     pubDate: "2027-01-06T15:00:00.000Z",
+    endDate: "2027-02-03",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6812,6 +6813,17 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/49016/mountain_village_website.jpg"
+  },
+  {
+    title: "Bike & Brewery Tour",
+    link: "https://townofmountainvillage.com/explore/events/all-events/bike-brewery-tour/",
+    description: "A guided two-brewery bike ride starting from the Mountain Lodge in Mountain Village, following the Jurassic Trail and Meadows Trail down to town. Riders will stop at Telluride Brewing Co. for a complimentary beer along the way.",
+    pubDate: "2027-01-04T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/49136/bike-and-brewery-tour-1800x900.jpg"
   }
 ];
 
