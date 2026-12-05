@@ -255,6 +255,24 @@ If no time was published, show none.
   `gov-hub.html`'s load-time sort, and the `meetings.sort` in
   `scripts/weekly-email.js` (the digest).
 
+## CRITICAL: the bot never changes a digest once it goes to the editor
+
+**Rule (Morgan, 2026-12-05).** The Week Ahead Word copy goes to John Metzger on
+Friday (`editor-docx.yml`); the Past Meetings copy goes to Emily on Thursday
+night (`past-meetings-docx.yml`). From then on, the sendable HTML stays exactly
+what they are editing, until their edits are applied and Morgan approves it.
+
+- Each workflow commits the HTML it built the Word doc from, plus an **editor
+  hold**: `digest/freeze.json` (week) or `digest/past.freeze.json` (past) with
+  `"editor": true`, `weekStart` and `until`.
+- `digest-refresh.yml` keeps a held copy even on a forced render;
+  `digest-review.js` reports fixes but never applies them to one; the Sunday
+  review **merges** its freeze into an existing hold; the Mac `sunday-fix` job
+  is denied edits to `digest/week.html` / `past.html` / either freeze file.
+- Applying John's or Emily's edits by hand: keep the hold (`editor: true`).
+  Drift check: if the Friday/Thursday freeze commit is missing from
+  `git log -- digest/freeze.json digest/past.freeze.json`, the HTML drifted.
+
 ## City of Ouray source; agenda-packet patching
 
 - **City of Ouray** (source `ouraycity`, separate from `ouray` = Ouray County)
