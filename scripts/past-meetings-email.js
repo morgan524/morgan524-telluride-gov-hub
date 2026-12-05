@@ -63,8 +63,10 @@ function weekLabel(weekStart) {
   return longDate(s, s.slice(0, 4) !== e.slice(0, 4)) + ' - ' + longDate(e, true);
 }
 
-function render(recaps, weekStart, preview) {
-  const label = weekLabel(weekStart);
+// opts.label / opts.lede: the Thursday-night editor draft (past-meetings-editor.js)
+// covers Friday–Thursday "this week", not the retired Mon–Fri "last week".
+function render(recaps, weekStart, preview, opts = {}) {
+  const label = opts.label || weekLabel(weekStart);
   const row = (r, major) => `<tr><td style="padding:${major ? '14px' : '12px'} 0;border-top:1px solid #eef1ee;"><span style="display:inline-block;background:#e9efe9;color:#21443c;font-size:11px;font-weight:700;padding:3px 9px;border-radius:4px;white-space:nowrap;">${esc(wd(r.date)).toUpperCase()}</span><span style="font-size:12px;color:#7a8a85;margin-left:8px;">${esc(r.sourceLabel || '')}</span><div style="font-family:Georgia,serif;font-size:${major ? '16.5px' : '15px'};font-weight:700;color:#1a2e29;margin-top:5px;">${esc(r.title || '')}</div><div style="font-size:${major ? '15px;color:#2c3b35;line-height:1.6' : '14.5px;color:#5a6b64;line-height:1.55'};margin:4px 0 6px;">${renderBold(major ? RI.longRecap(r.recap) : RR.shortRecap(r.recap), esc)}</div><a href="${esc(PAST_PAGE + '#' + RR.recapId(r))}" style="color:#a0531f;text-decoration:underline;font-size:12.5px;font-weight:600;">Read the full summary &rarr;</a></td></tr>`;
   const list = recaps.slice(0, MAX_ROWS);
   const major = list.filter((r) => RI.isMajor(r));
@@ -74,7 +76,7 @@ function render(recaps, weekStart, preview) {
   const otherRows = other.map((r) => row(r, false)).join('');
   const moreRow = `<tr><td style="padding:10px 0 0;border-top:1px solid #eef1ee;"><a href="${esc(PAST_PAGE)}" style="color:#21443c;font-size:12.5px;font-weight:700;text-decoration:underline;">See every meeting recap on the Past Meetings page &rarr;</a></td></tr>`;
   const n = recaps.length;
-  const lede = `What happened at ${n} public meeting${n === 1 ? '' : 's'} across the region last week. ` +
+  const lede = opts.lede || `What happened at ${n} public meeting${n === 1 ? '' : 's'} across the region last week. ` +
     (major.length ? 'Decisions on issues that affect everyone come first, in more detail; the rest follow in brief. ' : 'In brief: ') +
     "Each summary links to the full recap, written from the meeting's video or minutes.";
 

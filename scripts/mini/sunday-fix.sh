@@ -73,7 +73,11 @@ ALLOWED=(
 DENIED=(
   "Bash(gh workflow run digest-scheduled-send.yml:*)" "Bash(gh workflow run one-off-broadcast.yml:*)"
   "Bash(git push --force:*)" "Bash(git push -f:*)" "Bash(git reset:*)" "Bash(rm:*)"
-  "Edit(digest/*.lock.json)" "Edit(digest/freeze.json)"
+  "Edit(digest/*.lock.json)" "Edit(digest/freeze.json)" "Edit(digest/past.freeze.json)"
+  # By Sunday both digests are the editors' copies (John's Week Ahead went out
+  # Friday, Emily's Past Meetings Thursday) — the bot never changes them
+  # (Morgan 2026-12-05). Fix at the source for future weeks only.
+  "Edit(digest/week.html)" "Edit(digest/past.html)"
 )
 
 log "running Claude Code"
@@ -89,4 +93,5 @@ log "Claude Code exited $STATUS"
 # Belt and braces: never leave local edits behind (the next run's sync would
 # stash them), and confirm no lock was touched.
 if git status --porcelain | grep -q 'digest/.*\.lock\.json'; then log "WARNING: a lock file changed locally — restoring"; git checkout -- digest/*.lock.json 2>/dev/null; fi
+if git status --porcelain digest/week.html digest/past.html digest/freeze.json digest/past.freeze.json | grep -q .; then log "WARNING: an editor-held digest changed locally — restoring"; git checkout -- digest/week.html digest/past.html digest/freeze.json digest/past.freeze.json 2>/dev/null; fi
 exit $STATUS

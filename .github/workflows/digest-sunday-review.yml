@@ -115,10 +115,23 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, os, datetime
-          json.dump({"frozenAt": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
-                     "until": os.environ["UNTIL"], "weekStart": os.environ["WK"],
-                     "reason": "Sunday review (digest-sunday-review.yml): the bot will not re-render the digests until this time. Review Desk edits still save."},
-                    open("digest/freeze.json", "w"), indent=2)
+          new = {"frozenAt": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
+                 "until": os.environ["UNTIL"], "weekStart": os.environ["WK"],
+                 "reason": "Sunday review (digest-sunday-review.yml): the bot will not re-render the digests until this time. Review Desk edits still save."}
+          # Keep John's editor hold (editor-docx.yml / a hand-applied edit):
+          # overwriting it dropped "editor": true, so the next forced render
+          # could replace his edited copy. Keep its flag, subject and the later
+          # of the two until times. Morgan 2026-12-05.
+          try:
+              old = json.load(open("digest/freeze.json"))
+          except Exception:
+              old = {}
+          if old.get("editor") and old.get("weekStart") == new["weekStart"]:
+              new["editor"] = True
+              if old.get("subject"): new["subject"] = old["subject"]
+              if old.get("until", "") > new["until"]: new["until"] = old["until"]
+              new["reason"] = "Editor's copy held (John's edits) + Sunday review. " + new["reason"]
+          json.dump(new, open("digest/freeze.json", "w"), indent=2)
           PY
           cat digest/freeze.json
 

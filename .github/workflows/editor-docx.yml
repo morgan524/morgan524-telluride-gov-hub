@@ -152,7 +152,7 @@ jobs:
             # 2026-12-05 — all three retries failed, the freeze never landed,
             # and the bot re-rendered the intro John was editing. Fail loudly.
             ok=0
-            for i in 1 2 3; do git pull --rebase --autostash origin main && git push && { ok=1; break; } || { echo "push retry $i"; sleep 8; }; done
+            for i in 1 2 3; do git pull --rebase --autostash -X theirs origin main && git push && { ok=1; break; } || { echo "push retry $i"; sleep 8; }; done
             [ "$ok" = 1 ] || { echo "::error::freeze commit did not push — digest/week.html will drift from the editor's copy"; exit 1; }
           fi
 

@@ -131,9 +131,27 @@ jobs:
           # prints PAST_COUNT=0 and writes nothing otherwise). PAST_ON=1 puts it
           # in the manifest; no entry means nothing to approve or send.
           PAST_SUBJ_LOCK=""; PAST_ON=0
+          # Emily's Thursday-night editor draft (past-meetings-docx.yml) writes
+          # digest/past.freeze.json (editor:true, weekStart, until). Until it
+          # expires, keep that past.html and its tab exactly as she has it —
+          # even on a forced (Sunday review) render. Morgan 2026-12-05.
+          PAST_ED_WS=""
+          if [ -f digest/past.freeze.json ]; then
+            P_UNTIL="$(python3 -c "import json;print(json.load(open('digest/past.freeze.json')).get('until',''))" 2>/dev/null || true)"
+            if [ -z "$P_UNTIL" ] || [ "$(date -u +%s)" -ge "$(date -u -d "$P_UNTIL" +%s)" ]; then
+              echo "past editor freeze expired ($P_UNTIL) — removing"; rm -f digest/past.freeze.json
+            else
+              PAST_ED_WS="$(python3 -c "import json;d=json.load(open('digest/past.freeze.json'));print(d.get('weekStart','') if d.get('editor') else '')" 2>/dev/null || true)"
+            fi
+          fi
           if [ "$(lock_ws digest/past.lock.json)" = "$PAST_WK" ] && [ -f digest/past.html ]; then
             echo "past digest LOCKED for $PAST_WK — preserving the approved version"
             PAST_SUBJ_LOCK="$(lock_subj digest/past.lock.json)"; PAST_ON=1
+          elif [ -n "$PAST_ED_WS" ] && [ -f digest/past.html ]; then
+            # weekStart may be a day off from today's PAST_WK (it rolls on
+            # Tuesday); the until time is what bounds the hold.
+            echo "past digest holds Emily's editor draft (digest/past.freeze.json, weekStart $PAST_ED_WS) — not re-rendering"
+            PAST_SUBJ_LOCK="$(lock_subj digest/past.freeze.json)"; PAST_ON=1; PAST_WK="$PAST_ED_WS"
           else
             rm -f digest/past.lock.json
             PAST_OUT="$(node scripts/past-meetings-email.js "$PAST_WK" digest/past.html)"

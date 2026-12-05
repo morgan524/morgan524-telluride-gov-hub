@@ -63,7 +63,15 @@ the bot won't re-render them.
 - NEVER send, trigger or schedule an email. Never run
   `digest-scheduled-send.yml`, `one-off-broadcast.yml` or any Customer.io call.
 - NEVER create, edit or delete `digest/*.lock.json` (those are Morgan's
-  approvals), and never remove `digest/freeze.json`.
+  approvals), and never remove `digest/freeze.json` or `digest/past.freeze.json`.
+- NEVER change `digest/week.html` or `digest/past.html`, directly or by
+  re-rendering. By Sunday they are the copies John Metzger (Week Ahead, sent to
+  him Friday) and Emily (Past Meetings, sent Thursday) are editing, and the bot
+  never updates a digest after it goes to the editor. Fix real problems AT THE
+  SOURCE so next week's draft is right, and list anything that matters for THIS
+  week's email in `digest/review-followup.md` for Morgan. Skip step 6
+  (re-render) whenever `digest/freeze.json` or `digest/past.freeze.json` says
+  `"editor": true`.
 - Never force-push, rewrite history, or delete files you didn't create.
 - Don't change the newsletter's voice or Morgan's own writing; fix data, code
   and template text.

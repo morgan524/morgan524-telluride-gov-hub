@@ -95,5 +95,16 @@ const data = {
   pending,
 };
 fs.writeFileSync(OUT, JSON.stringify(data, null, 2));
+// PAST_HTML=<path> (past-meetings-docx.yml): also write the sendable email from
+// the SAME recaps and wording Emily is editing, so her tracked changes apply
+// cleanly (scripts/apply-editor-edits.py --base digest/past.html) and the
+// workflow can freeze it — the bot never rewrites it after she has it.
+// Morgan 2026-12-05. Before this, past.html was rebuilt by hand each Friday.
+if (process.env.PAST_HTML && recaps.length) {
+  const { render } = require('./past-meetings-email.js');
+  const { html, subject } = render(recaps, null, false, { label: LABEL, lede: data.lede });
+  fs.writeFileSync(process.env.PAST_HTML, html);
+  console.log('PAST_SUBJECT=' + subject);
+}
 console.log(`past-meetings-editor: ${FROM} to ${THU} — ${major.length} major, ${other.length} other, ${pending.length} pending → ${OUT}`);
 console.log('LABEL=' + LABEL);

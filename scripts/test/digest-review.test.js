@@ -87,7 +87,7 @@ test('a digest with a matching lock is locked; a sent subject is sent', () => {
     'digest/past.lock.json': { weekStart: '2026-11-09', subject: PAST.subject, sha256: 'abc' },
     'data/sent-broadcasts.json': [{ subject: PAST.subject, sentAt: '2026-11-07T15:12:15.946Z' }],
   });
-  assert.deepStrictEqual(approvalState('past', PAST, root), { locked: true, sent: true, sentAt: '2026-11-07' });
+  assert.deepStrictEqual(approvalState('past', PAST, root), { locked: true, held: false, sent: true, sentAt: '2026-11-07' });
 });
 
 test('a stale lock (other week) and an unsent subject leave the digest open', () => {
@@ -95,9 +95,24 @@ test('a stale lock (other week) and an unsent subject leave the digest open', ()
     'digest/past.lock.json': { weekStart: '2026-11-02', subject: 'older' },
     'data/sent-broadcasts.json': [{ subject: 'something else' }],
   });
-  assert.deepStrictEqual(approvalState('past', PAST, root), { locked: false, sent: false, sentAt: '' });
+  assert.deepStrictEqual(approvalState('past', PAST, root), { locked: false, held: false, sent: false, sentAt: '' });
 });
 
 test('no lock file and no sent archive is simply open', () => {
-  assert.deepStrictEqual(approvalState('weekly', { subject: 'x', weekStart: '2026-11-09' }, fakeRepo({})), { locked: false, sent: false, sentAt: '' });
+  assert.deepStrictEqual(approvalState('weekly', { subject: 'x', weekStart: '2026-11-09' }, fakeRepo({})), { locked: false, held: false, sent: false, sentAt: '' });
+});
+
+// 2026-12-05 (Morgan): once a draft goes to John (Week Ahead) or Emily (Past
+// Meetings), the bot never changes it — an editor freeze marks it "held".
+test('an editor freeze holds its digest until it expires', () => {
+  const WK = { subject: 'The Week Ahead Outlook - December 7 - December 13, 2026', weekStart: '2026-12-07' };
+  const future = new Date(Date.now() + 864e5).toISOString(), past = new Date(Date.now() - 864e5).toISOString();
+  assert.strictEqual(approvalState('weekly', WK, fakeRepo({ 'digest/freeze.json': { editor: true, weekStart: '2026-12-07', until: future } })).held, true);
+  assert.strictEqual(approvalState('past', PAST, fakeRepo({ 'digest/past.freeze.json': { editor: true, weekStart: '2026-11-09', until: future } })).held, true);
+  // A plain Sunday-review freeze (no editor flag), an expired hold, or another week's hold doesn't count.
+  assert.strictEqual(approvalState('weekly', WK, fakeRepo({ 'digest/freeze.json': { weekStart: '2026-12-07', until: future } })).held, false);
+  assert.strictEqual(approvalState('weekly', WK, fakeRepo({ 'digest/freeze.json': { editor: true, weekStart: '2026-12-07', until: past } })).held, false);
+  assert.strictEqual(approvalState('weekly', WK, fakeRepo({ 'digest/freeze.json': { editor: true, weekStart: '2026-11-30', until: future } })).held, false);
+  // The week's hold doesn't hold the past digest, and vice versa.
+  assert.strictEqual(approvalState('past', PAST, fakeRepo({ 'digest/freeze.json': { editor: true, weekStart: '2026-11-09', until: future } })).held, false);
 });

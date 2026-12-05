@@ -242,8 +242,16 @@ function applyTextFixes(html, issues) {
 //   • a digest with a matching approval lock is reviewed (Morgan may still want
 //     to know) but NEVER edited — an approved file must stay byte-for-byte what
 //     was approved, or the send's integrity gate refuses it.
+// 2026-12-05 (Morgan): the same goes for an EDITOR's copy — the Week Ahead John
+// Metzger edited (digest/freeze.json, editor:true) or the Past Meetings Emily
+// has (digest/past.freeze.json). Once the draft has gone to the editor, the bot
+// never changes it: fixes are reported for Morgan, not applied.
 function approvalState(key, d, root) {
-  const st = { locked: false, sent: false, sentAt: '' };
+  const st = { locked: false, held: false, sent: false, sentAt: '' };
+  try {
+    const fz = JSON.parse(fs.readFileSync(path.join(root, 'digest', key === 'weekly' ? 'freeze.json' : 'past.freeze.json'), 'utf8'));
+    st.held = !!fz.editor && (!fz.weekStart || !d.weekStart || fz.weekStart === d.weekStart) && !(fz.until && Date.parse(fz.until) <= Date.now());
+  } catch (_) {}
   try {
     const lock = JSON.parse(fs.readFileSync(path.join(root, 'digest', key + '.lock.json'), 'utf8'));
     st.locked = !lock.weekStart || !d.weekStart || lock.weekStart === d.weekStart;
@@ -318,6 +326,9 @@ async function main() {
     if (process.env.APPLY_FIXES === '1' && st.locked) {
       note = 'Approved on the Review Desk — nothing was changed; apply any fix there and re-approve.';
       console.log(`  i ${key}: approved (lock) — fixes reported, not applied`);
+    } else if (process.env.APPLY_FIXES === '1' && st.held) {
+      note = 'Editor’s copy (' + (key === 'weekly' ? 'John' : 'Emily') + ') — nothing was changed; any fix here is Morgan’s call.';
+      console.log(`  i ${key}: editor's copy held — fixes reported, not applied`);
     } else if (process.env.APPLY_FIXES === '1') {
       const fixedHtml = applyTextFixes(html, issues);
       if (fixedHtml !== html) fs.writeFileSync(path.join(ROOT, d.file), fixedHtml);

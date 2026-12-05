@@ -29,7 +29,7 @@ on:
         required: false
 
 permissions:
-  contents: read
+  contents: write  # commit the frozen digest/past.html Emily is editing
   actions: write   # save the once-per-week cache marker
 
 concurrency:
@@ -96,7 +96,8 @@ jobs:
           set -eo pipefail
           pip install -q python-docx==1.1.2
           THU="${{ steps.w.outputs.thu }}"
-          node scripts/past-meetings-editor.js "$THU" /tmp/past-editor.json | tee /tmp/pe.log
+          PAST_HTML=/tmp/past.html node scripts/past-meetings-editor.js "$THU" /tmp/past-editor.json | tee /tmp/pe.log
+          echo "subject=$(sed -n 's/^PAST_SUBJECT=//p' /tmp/pe.log)" >> "$GITHUB_OUTPUT"
           FILE="Past-Meetings-$THU.docx"
           python3 scripts/past-meetings-docx.py /tmp/past-editor.json "$FILE"
           echo "file=$FILE" >> "$GITHUB_OUTPUT"
@@ -125,6 +126,49 @@ jobs:
             Thanks,
             Livable Telluride
           attachments: ${{ steps.build.outputs.file }}
+
+      # Freeze the sendable Past Meetings email at exactly what Emily is editing
+      # (Morgan 2026-12-05: once a draft goes to the editor, the bot never
+      # updates it). digest/past.freeze.json (editor:true + weekStart) makes
+      # digest-refresh keep digest/past.html and its manifest tab — before this,
+      # every refresh dropped the tab and past.html was rebuilt by hand on
+      # Friday. Her edits then apply with scripts/apply-editor-edits.py --base
+      # digest/past.html. Nothing SENDS without an approval lock.
+      - name: Freeze the editor-draft digest (bot stops updating it)
+        if: steps.g.outputs.go == 'true' && github.event.inputs.to == '' && steps.build.outputs.subject != ''
+        env:
+          SUBJ: ${{ steps.build.outputs.subject }}
+          THU: ${{ steps.w.outputs.thu }}
+        run: |
+          set -eo pipefail
+          # Same weekStart digest-refresh.yml gives the past digest (the Monday
+          # before the coming Tuesday), so the freeze and any approval lock match.
+          PAST_WK="$(date -u -d "$(date -u -d tuesday +%F) -1 day" +%F)"
+          UNTIL="$(date -u -d "$THU +4 days" +%F)T18:00:00Z"   # Monday after the Friday send
+          export PAST_WK UNTIL
+          cp /tmp/past.html digest/past.html
+          python3 - <<'PY'
+          import json, os
+          wk, subj = os.environ["PAST_WK"], os.environ["SUBJ"]
+          json.dump({"until": os.environ["UNTIL"], "editor": True, "weekStart": wk, "subject": subj,
+                     "reason": "Past Meetings editor draft frozen for Emily's edits (" + os.environ["THU"] + ")"},
+                    open("digest/past.freeze.json", "w"), indent=2)
+          m = json.load(open("digest/manifest.json"))
+          d = m.setdefault("digests", {})
+          d["past"] = {"name": "Past Meetings", "subject": subj, "covers": "Meetings " + subj.split(" - ", 1)[-1],
+                       "weekStart": wk, "audience": "Past Meetings", "file": "digest/past.html"}
+          open("digest/manifest.json", "w").write(json.dumps(m, indent=2) + "\n")
+          PY
+          git config user.name "Gov Hub Bot"
+          git config user.email "bot@livabletelluride.org"
+          git add digest/past.html digest/past.freeze.json digest/manifest.json
+          if git diff --cached --quiet; then echo "no digest change to freeze"; exit 0; fi
+          git commit -m "Digest: freeze Past Meetings editor draft for $THU (bot stops updating it)"
+          ok=0
+          # -X theirs: on a rebase "theirs" is this commit, so Emily's copy wins
+          # over a digest refresh that raced it.
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs origin main && git push && { ok=1; break; } || { echo "push retry $i"; sleep 8; }; done
+          [ "$ok" = 1 ] || { echo "::error::past freeze did not push — digest/past.html will not match Emily's copy"; exit 1; }
 
       - name: Mark this week as sent
         if: steps.g.outputs.go == 'true' && github.event.inputs.to == ''
