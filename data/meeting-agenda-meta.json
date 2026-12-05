@@ -1,28 +1,4 @@
 {
-  "telluride|2026-11-04|Ecology Commission - Nov 04 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8120",
-    "sv": 4,
-    "zoomUrl": "https://us06web.zoom.us/j/84372531870?pwd=Dzpb3SzCKOLJejMu5DGalEWqJghGlM.1",
-    "phone": "970-728-2496"
-  },
-  "telluride|2026-11-04|Commission for Community Assistance, Arts & Special Events - Nov 04 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8068",
-    "sv": 4,
-    "zoomUrl": "https://us06web.zoom.us/meeting/register/tZ0pc-ChqDwsGNFpPigfqqLQptmoMmpJdiOx"
-  },
-  "telluride|2026-11-04|Telluride Housing Authority Subcommittee - Nov 04 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8165",
-    "sv": 4,
-    "ph": "89b54e4a61932908"
-  },
-  "county|2026-11-04|Board of County Commissioners Meeting": {
-    "sv": 4,
-    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/889/files/agenda/2064",
-    "zoomUrl": "https://us02web.zoom.us/meeting/register/yEtLDh7pSEiLm35vgwuJWQ",
-    "meetingId": "848 3698 7431",
-    "passcode": "369177",
-    "phone": "719-359-4580"
-  },
   "telluride|2026-11-05|Special Meeting - Planning & Zoning Commission - Nov 05 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8312",
     "sv": 4,
@@ -206,10 +182,6 @@
     "passcode": "281002.",
     "phone": "346-248-7799"
   },
-  "school|2026-11-04|Telluride Board of Education Work Session": {
-    "sv": 4,
-    "agendaUrl": "https://files.smartsites.parentsquare.com/3403/1142026_ws_packet.pdf"
-  },
   "county|2026-11-23|Open Space Commission Meeting": {
     "sv": 4,
     "ph": "1ff606174e68cca5"
@@ -256,14 +228,6 @@
     "agendaUrl": "https://townofmountainvillage.com/site/assets/files/50308/december_3-_2026_design_review_board_meeting_agenda.pdf",
     "zoomUrl": "https://us06web.zoom.us/j/86575861027?pwd=jB2Z1X9A7Tt4LTgZpv6aUoxjCJQb0i.1",
     "meetingId": "865 7586 1027"
-  },
-  "norwood|2026-11-04|Board of Trustees Budget Work Session": {
-    "agendaUrl": "https://www.norwoodtown.com/files/8bb3805e6/11.04.2026+BOT+Work+Session+Agenda.pdf",
-    "zoomUrl": "https://us02web.zoom.us/j/88369352327",
-    "meetingId": "883 6935 2327",
-    "passcode": "122688",
-    "phone": "970-327-4288",
-    "sv": 4
   },
   "tmvoa|2026-12-03|TMVOA Board of Directors Budget Meeting #3": {
     "sv": 4,
@@ -331,7 +295,10 @@
   "telluride|2026-12-07|Open Space Commission - Dec 07 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8134",
     "sv": 4,
-    "ph": "73dde754d9947413"
+    "zoomUrl": "https://us06web.zoom.us/meeting/register/ePrh_CzmTLKqp0syEbUesw",
+    "meetingId": "894 7506 0147",
+    "passcode": "314276.",
+    "phone": "719) 359-4580"
   },
   "norwood|2026-12-08|Norwood Water Commission Meeting": {
     "sv": 4,
@@ -351,7 +318,11 @@
   },
   "county|2026-12-09|Board of County Commissioners Regular Meeting": {
     "sv": 4,
-    "ph": "9aaa47f1803242c3"
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2087",
+    "zoomUrl": "https://us02web.zoom.us/meeting/register/qAhATxGWShGMp21Qb41qJw",
+    "meetingId": "841 6156 7806",
+    "passcode": "503884",
+    "phone": "719-359-4580"
   },
   "telluride|2026-11-17|(Master Lease Lottery) Telluride Housing Authority - Nov 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8329",
@@ -441,17 +412,23 @@
   "telluride|2026-12-16|Historic & Architectural Review Commission Chair - Dec 16 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8029",
     "sv": 4,
-    "ph": "c6ce421268a71d96"
+    "zoomUrl": "https://us06web.zoom.us/meeting/register/dRjdHtmeTB6DmemBLALAFw",
+    "meetingId": "854 0207 9752",
+    "passcode": "775535.",
+    "phone": "301-715-8592"
   },
   "telluride|2026-12-16|Historic & Architectural Review Commission - Dec 16 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028",
     "sv": 4,
-    "ph": "b3cd4bc3eb8e2235"
+    "zoomUrl": "https://us06web.zoom.us/meeting/register/KKzcuKFdTuyXzpw65k2aAA",
+    "meetingId": "812 9136 3866",
+    "passcode": "440860.",
+    "phone": "301-715-8592"
   },
   "telluride|2026-12-16|Parks & Recreation Commission - Dec 16 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8085",
     "sv": 4,
-    "ph": "4b8c8bd0b08a3933"
+    "ph": "0875ac690f9acac0"
   },
   "county|2026-12-16|Board of County Commissioners Meeting": {
     "sv": 4,
@@ -460,7 +437,7 @@
   "telluride|2026-12-11|Telluride Housing Authority Subcommittee Special Meeting - Dec 11 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8365",
     "sv": 4,
-    "ph": "635fc2db9b080013"
+    "ph": "d4751e23b4bf775b"
   },
   "telluride|2026-12-08|Telluride Housing Authority Subcommittee Special Meeting - Dec 08 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8364",
@@ -494,7 +471,7 @@
   "telluride|2026-12-17|Liquor Licensing Authority - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8123",
     "sv": 4,
-    "ph": "e8c092d7dc733b1f"
+    "ph": "0edcf55e2dd5102d"
   },
   "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
@@ -525,7 +502,7 @@
   "telluride|2026-12-15|Special Joint Historic & Architectural Review Commission - Dec 15 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8367",
     "sv": 4,
-    "ph": "6f777296adfe6d4b"
+    "ph": "3fa53e53f05069e0"
   },
   "telluride|2026-12-15|Special Joint Planning & Zoning Commission - Dec 15 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8368",
@@ -592,6 +569,17 @@
   },
   "ouraycity|2026-12-07|Ouray City Council Regular Meeting": {
     "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=775491",
+    "sv": 4
+  },
+  "telluride|2026-12-08|Special Telluride Housing Authority Subcommittee Meeting - Dec 08 2026": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8364",
+    "zoomUrl": "https://us06web.zoom.us/meeting/register/eK7B2jNtRkGxg0CYk4H6Pg",
+    "meetingId": "870 4708 9108",
+    "passcode": "374211.",
+    "sv": 4
+  },
+  "ouraycity|2026-12-08|Ouray Planning Commission Regular Meeting": {
+    "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=781408",
     "sv": 4
   }
 }

@@ -1,31 +1,23 @@
 [
   {
-    "date": "December 4, 2026",
-    "title": "Special Town Council",
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8324",
-    "hasAgenda": true,
-    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-    "time": "10:00 AM",
-    "civicwebId": 8324,
-    "packetUrl": "https://telluride-co.civicweb.net/document/448285/"
-  },
-  {
     "date": "December 7, 2026",
     "title": "Open Space Commission",
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8134",
-    "hasAgenda": false,
+    "hasAgenda": true,
     "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     "time": "4:00 PM",
-    "civicwebId": 8134
+    "civicwebId": 8134,
+    "packetUrl": "https://telluride-co.civicweb.net/document/450188/"
   },
   {
     "date": "December 8, 2026",
-    "title": "Telluride Housing Authority Subcommittee Special Meeting",
+    "title": "Special Telluride Housing Authority Subcommittee Meeting",
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8364",
-    "hasAgenda": false,
+    "hasAgenda": true,
     "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     "time": "9:00 AM",
-    "civicwebId": 8364
+    "civicwebId": 8364,
+    "packetUrl": "https://telluride-co.civicweb.net/document/450184/"
   },
   {
     "date": "December 11, 2026",
