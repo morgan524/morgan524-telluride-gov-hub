@@ -60,17 +60,6 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/64458/tdp4468.800x533.webp"
   },
   {
-    "title": "Wreaths for Rescues",
-    "link": "https://www.telluride.com/event/wreaths-for-rescues/",
-    "description": "Celebrate your beloved pets, past & present, by making a festive pet-themed holiday wreath. Adela Floral will lead …",
-    "pubDate": "2026-12-03",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64277/wreaths_for_rescues_square.800x533.webp"
-  },
-  {
     "title": "Free Tasting",
     "link": "https://www.telluride.com/event/free-tasting-at-telluride-wine-merchant/",
     "description": "Free tasting every Thursday from 4-6pm. The theme of the tasting will vary from different seasonal selections in wine, …",
@@ -315,7 +304,7 @@
   {
     "title": "From Mozart to Piazzolla",
     "link": "https://www.telluride.com/event/from-mozart-to-piazzolla-an-evening-of-piano-and-violin/",
-    "description": "A piano and violin recital featuring works by Mozart, Piazzolla, Villa-Lobos, Elgar, and other composers, spanning classical and tango traditions. The program traces a musical journey from the elegance of the classical era to the passionate rhythms of 20th-century Latin American composition.",
+    "description": "Piano and violin recital with works by Mozart, Villa-Lobos, Elgar and more.",
     "pubDate": "2026-12-20",
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
@@ -615,5 +604,16 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/64430/screenshot_2026-11-19_at_3_05_08_pm.800x533.webp"
+  },
+  {
+    "title": "Stewart Goodyear",
+    "link": "https://www.telluride.com/event/stewart-goodyear/",
+    "description": "One of the acclaimed pianists of this generation will perform a beautiful program of Beethoven, Ravel and Gershwin’s …",
+    "pubDate": "2027-02-03",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64119/ezgif-stewart-goodyear-1.800x533.webp"
   }
 ]

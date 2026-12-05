@@ -146,18 +146,6 @@ function resolveEventImage(e, opts) {
 // stays current automatically; the static config is the fallback for
 // sources without a PDF agenda.
 const MEETING_AGENDA_META = {
-  "telluride|2026-11-04|Ecology Commission - Nov 04 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8120","sv":4,"zoomUrl":"https://us06web.zoom.us/j/84372531870?pwd=Dzpb3SzCKOLJejMu5DGalEWqJghGlM.1","phone":"970-728-2496"},
-
-  "telluride|2026-11-04|Commission for Community Assistance, Arts & Special Events - Nov 04 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8068","sv":4,"zoomUrl":"https://us06web.zoom.us/meeting/register/tZ0pc-ChqDwsGNFpPigfqqLQptmoMmpJdiOx"},
-
-  "telluride|2026-11-04|Telluride Housing Authority Subcommittee - Nov 04 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8165","sv":4,"ph":"89b54e4a61932908"},
-
-  "county|2026-11-04|Board of County Commissioners Meeting":
-    {"sv":4,"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/889/files/agenda/2064","zoomUrl":"https://us02web.zoom.us/meeting/register/yEtLDh7pSEiLm35vgwuJWQ","meetingId":"848 3698 7431","passcode":"369177","phone":"719-359-4580"},
-
   "telluride|2026-11-05|Special Meeting - Planning & Zoning Commission - Nov 05 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8312","sv":4,"ph":"930623a06e6efd7f"},
 
@@ -248,9 +236,6 @@ const MEETING_AGENDA_META = {
   "telluride|2026-11-19|Liquor Licensing Authority - Nov 19 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8147","sv":4,"zoomUrl":"https://us06web.zoom.us/j/86169871704?pwd=oK56hZLiXIbBia4HLKYI9XqWcVl8Uz.1","meetingId":"861 6987 1704","passcode":"281002.","phone":"346-248-7799"},
 
-  "school|2026-11-04|Telluride Board of Education Work Session":
-    {"sv":4,"agendaUrl":"https://files.smartsites.parentsquare.com/3403/1142026_ws_packet.pdf"},
-
   "county|2026-11-23|Open Space Commission Meeting":
     {"sv":4,"ph":"1ff606174e68cca5"},
 
@@ -277,9 +262,6 @@ const MEETING_AGENDA_META = {
 
   "mv|2026-12-03|Design Review Board":
     {"sv":4,"agendaUrl":"https://townofmountainvillage.com/site/assets/files/50308/december_3-_2026_design_review_board_meeting_agenda.pdf","zoomUrl":"https://us06web.zoom.us/j/86575861027?pwd=jB2Z1X9A7Tt4LTgZpv6aUoxjCJQb0i.1","meetingId":"865 7586 1027"},
-
-  "norwood|2026-11-04|Board of Trustees Budget Work Session":
-    {"agendaUrl":"https://www.norwoodtown.com/files/8bb3805e6/11.04.2026+BOT+Work+Session+Agenda.pdf","zoomUrl":"https://us02web.zoom.us/j/88369352327","meetingId":"883 6935 2327","passcode":"122688","phone":"970-327-4288","sv":4},
 
   "tmvoa|2026-12-03|TMVOA Board of Directors Budget Meeting #3":
     {"sv":4,"agendaUrl":"https://tmvoa.org/site/assets/files/4892/tmvoa_board_meeting_agenda_12_03_26.pdf","zoomUrl":"https://us02web.zoom.us/meeting/register/-L-2BpELR8y7S8eOF2JeqQ","meetingId":"886 0312 7620","passcode":"659571","phone":"970) 728-1904"},
@@ -312,7 +294,7 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://meetings.boardbook.org/Public/Agenda/2503?meeting=776213","sv":4},
 
   "telluride|2026-12-07|Open Space Commission - Dec 07 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8134","sv":4,"ph":"73dde754d9947413"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8134","sv":4,"zoomUrl":"https://us06web.zoom.us/meeting/register/ePrh_CzmTLKqp0syEbUesw","meetingId":"894 7506 0147","passcode":"314276.","phone":"719) 359-4580"},
 
   "norwood|2026-12-08|Norwood Water Commission Meeting":
     {"sv":4,"ph":"b858cb282617fb09"},
@@ -327,7 +309,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "county|2026-12-09|Board of County Commissioners Regular Meeting":
-    {"sv":4,"ph":"9aaa47f1803242c3"},
+    {"sv":4,"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2087","zoomUrl":"https://us02web.zoom.us/meeting/register/qAhATxGWShGMp21Qb41qJw","meetingId":"841 6156 7806","passcode":"503884","phone":"719-359-4580"},
 
   "telluride|2026-11-17|(Master Lease Lottery) Telluride Housing Authority - Nov 17 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8329","sv":4},
@@ -384,19 +366,19 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "telluride|2026-12-16|Historic & Architectural Review Commission Chair - Dec 16 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8029","sv":4,"ph":"c6ce421268a71d96"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8029","sv":4,"zoomUrl":"https://us06web.zoom.us/meeting/register/dRjdHtmeTB6DmemBLALAFw","meetingId":"854 0207 9752","passcode":"775535.","phone":"301-715-8592"},
 
   "telluride|2026-12-16|Historic & Architectural Review Commission - Dec 16 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028","sv":4,"ph":"b3cd4bc3eb8e2235"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028","sv":4,"zoomUrl":"https://us06web.zoom.us/meeting/register/KKzcuKFdTuyXzpw65k2aAA","meetingId":"812 9136 3866","passcode":"440860.","phone":"301-715-8592"},
 
   "telluride|2026-12-16|Parks & Recreation Commission - Dec 16 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8085","sv":4,"ph":"4b8c8bd0b08a3933"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8085","sv":4,"ph":"0875ac690f9acac0"},
 
   "county|2026-12-16|Board of County Commissioners Meeting":
     {"sv":4,"ph":"a12dfd2ce826475e"},
 
   "telluride|2026-12-11|Telluride Housing Authority Subcommittee Special Meeting - Dec 11 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8365","sv":4,"ph":"635fc2db9b080013"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8365","sv":4,"ph":"d4751e23b4bf775b"},
 
   "telluride|2026-12-08|Telluride Housing Authority Subcommittee Special Meeting - Dec 08 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8364","sv":4,"ph":"2f3612d70d8225e4"},
@@ -414,7 +396,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "telluride|2026-12-17|Liquor Licensing Authority - Dec 17 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8123","sv":4,"ph":"e8c092d7dc733b1f"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8123","sv":4,"ph":"0edcf55e2dd5102d"},
 
   "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110","sv":4,"ph":"7ca0290946c897bb"},
@@ -432,7 +414,7 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8366","sv":4,"ph":"057310c1bdf7122a"},
 
   "telluride|2026-12-15|Special Joint Historic & Architectural Review Commission - Dec 15 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8367","sv":4,"ph":"6f777296adfe6d4b"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8367","sv":4,"ph":"3fa53e53f05069e0"},
 
   "telluride|2026-12-15|Special Joint Planning & Zoning Commission - Dec 15 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8368","sv":4,"ph":"c1c4f37751358dc3"},
@@ -471,7 +453,13 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://meetings.boardbook.org/Public/Agenda/2503?meeting=773318","sv":4},
 
   "ouraycity|2026-12-07|Ouray City Council Regular Meeting":
-    {"agendaUrl":"https://meetings.boardbook.org/Public/Agenda/2503?meeting=775491","sv":4}
+    {"agendaUrl":"https://meetings.boardbook.org/Public/Agenda/2503?meeting=775491","sv":4},
+
+  "telluride|2026-12-08|Special Telluride Housing Authority Subcommittee Meeting - Dec 08 2026":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8364","zoomUrl":"https://us06web.zoom.us/meeting/register/eK7B2jNtRkGxg0CYk4H6Pg","meetingId":"870 4708 9108","passcode":"374211.","sv":4},
+
+  "ouraycity|2026-12-08|Ouray Planning Commission Regular Meeting":
+    {"agendaUrl":"https://meetings.boardbook.org/Public/Agenda/2503?meeting=781408","sv":4}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -797,14 +785,20 @@ const MEETING_PREVIEWS = {
   "ouray|2026-12-09|Board of County Commissioners Work Session":
     "Commissioners are expected to review 2026 goals and discuss priorities for 2027. They will also receive an update from the Trust for Land Restoration on the Silver Mountain Mine Acquisition Project, including a Phase 1 Environmental Site Assessment, followed by a commissioner and administrative report.",
 
-  "telluride|2026-12-04|Special Town Council - Dec 04 2026":
-    "Council is expected to hear an appeal filed by Pascal Villiger challenging the Historic and Architectural Review Commission's conditional approval of a large-scale new construction project at 208 S Fir Street.",
-
   "ouraycity|2026-12-07|Ouray City Council Work Session":
     "Council is expected to discuss operations of the Ouray Ice Park and receive updates from the ice park organization, followed by a review of deed restriction templates related to affordable housing covenants, with presentations, public comment, and direction to staff planned for both items.",
 
   "ouraycity|2026-12-07|Ouray City Council Regular Meeting":
-    "Council is expected to discuss OHV recreation policy, appoint a Parks and Recreation Committee member, and approve legal retention for a wastewater expansion project. Action items include amendments to a water use agreement, fire department municipal code changes, updated volunteer fire department bylaws, and related correspondence."
+    "Council is expected to discuss OHV recreation policy, appoint a Parks and Recreation Committee member, and approve legal retention for a wastewater expansion project. Action items include amendments to a water use agreement, fire department municipal code changes, updated volunteer fire department bylaws, and related correspondence.",
+
+  "telluride|2026-12-08|Special Telluride Housing Authority Subcommittee Meeting - Dec 08 2026":
+    "The Telluride Housing Authority Subcommittee will consider an appeal from Connor Krell and Desirae Tarris challenging staff's determination that their household is unqualified for the December 11, 2026 housing lottery drawing.",
+
+  "telluride|2026-12-04|Special Town Council - Dec 04 2026":
+    "Council is expected to hear an appeal filed by Pascal Villiger challenging the Historic and Architectural Review Commission's approval of a large-scale new construction project at 208 S Fir Street.",
+
+  "ouraycity|2026-12-08|Ouray Planning Commission Regular Meeting":
+    "The Ouray Planning Commission will consider amending the municipal code to define \"bed and breakfast\" and \"principal use\" and update definitions for lodging businesses. Commissioners will also discuss adding conflict of interest as a standing agenda item and approve minutes from the November meeting."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -834,7 +828,7 @@ const REGIONAL_NEWS_ARTICLES = [
     date: "December 3, 2026",
     newsTopic: "infrastructure",
     copy: "Next to a green utility box tucked among fading willows, the water flows quick, cold and cloudy over rocks stained the color of terracotta. Running past an orderly tailings pile, the relic of a long-abandoned mine, the creek has the acidity of orange juice and carries forth between 35 and 70 pounds ",
-    href: "https://www.ouraynews.com/2026/12/02/theres-no-beautiful-easy-solution/",
+    href: "https://www.ouraynews.com/2026/12/02/theres-no-beautiful-easy-solution/?ta_paidstory",
     img: ""
   },
   {
@@ -874,7 +868,7 @@ const REGIONAL_NEWS_ARTICLES = [
     date: "December 3, 2026",
     newsTopic: "public-safety",
     copy: "Dear Editor: The wildfires and subsequent flooding we experienced this past summer and fall exceeded anything our community could have anticipated. Historically, natural disasters of this magnitude seem to happen elsewhere, yet this year, they became a deeply personal reality for the residents of Po",
-    href: "https://www.ouraynews.com/2026/12/02/local-officials-met-fire-flood-crisis-head/",
+    href: "https://www.ouraynews.com/2026/12/02/local-officials-met-fire-flood-crisis-head/?ta_paidstory",
     img: ""
   },
   {
@@ -991,22 +985,10 @@ const ENGAGE_MEETINGS = [
     dateUrl: "https://engagetelluride.org/facilities-master-plan/widgets/99345/key_dates#43153"
   }
 ];         // Engage Telluride project key dates
-const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-04';
-const LEGAL_NOTICES_CACHE_DATE = '2026-12-04';
+const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-05';
+const LEGAL_NOTICES_CACHE_DATE = '2026-12-05';
 
 const MANUAL_SUMMARIES = {
-  "telluride|2026-11-04|Ecology Commission - Nov 04 2026":
-    "The Ecology Commission meets to finalize its 2027 workplan and, more consequentially, to discuss a draft ordinance that would phase out combustion-powered lawn and garden equipment within town limits. The proposed ordinance — a new Article 10 added to Chapter 7 of the Municipal Code — would ban gas-powered leaf blowers by 2028 and all other covered equipment by 2030. The recitals cite the box canyon's particular sensitivity to noise (90–110 decibels, amplified by the terrain) and air quality impacts. Colorado's HB23-1161 already provides a 30% point-of-sale discount on electric replacements, and the San Miguel Power Association offers additional rebates up to 25%, potentially offsetting roughly half the replacement cost. Exceptions are included for pre-adoption dual-use enclosed-cab tractors. The commission also votes to formally adopt its 2027 workplan, which carries forward ongoing threads: the Climate Action Plan update, bear safety programming, Trash Bash, Green Grants, and landscaping ordinance advocacy.",
-
-  "telluride|2026-11-04|Commission for Community Assistance, Arts & Special Events - Nov 04 2026":
-    "The Commission for Community Assistance, Arts & Special Events works through a full plate of calendar and banner requests from Telluride Arts — Art Walk dates running from December 2026 through May 2027, plus a Holiday Arts Bazaar in December 2027 — and a date change request from SBG Productions moving the Telluride Jazz Festival to August 13–15, 2027. The more consequential work happens in the afternoon worksession: the Grant Subcommittee's financial training, a discussion of 2027 grant guidelines and philosophies, and a first look at revised 2027 special event policies. The subcommittee also brings back a recommendation on grant application discrepancies it flagged at its October 23 meeting.",
-
-  "telluride|2026-11-04|Telluride Housing Authority Subcommittee - Nov 04 2026":
-    "The November 4, 2026 Telluride Housing Authority Subcommittee agenda hasn't been posted yet.",
-
-  "county|2026-11-04|Board of County Commissioners Meeting":
-    "A relatively light BOCC session. The consent agenda includes acceptance of the September road report, approval of October minutes, and ratification of a letter supporting a ban on recreational prairie dog shooting on public lands. Administrative matters include a quarterly update from the Tres Rios BLM Field Office, adoption of Resolution 2027-38 setting the 2027 meeting schedule, a resolution setting the 2027 Vegetation Control and Management Fee schedule, and a professional services agreement with RMMI Digital Document Solutions to digitize Planning Department files. The Natural Resources and Climate Resilience update includes a motion to sign on to a CC4CA letter opposing legal immunity for Big Oil. The Board will also convene in executive session to discuss potential legislation related to the county's Suncor/Exxon litigation. Sitting as the Housing Authority, commissioners will consider exception requests from Esperanza Reyes to continuing residency and employment standards under her deed restriction.",
-
   "telluride|2026-11-05|Special Meeting - Planning & Zoning Commission - Nov 05 2026":
     "The November 5, 2026 Special Meeting – Planning & Zoning Commission agenda hasn't been posted yet.",
 
@@ -1097,9 +1079,6 @@ const MANUAL_SUMMARIES = {
   "telluride|2026-11-19|Liquor Licensing Authority - Nov 19 2026":
     "Three special event liquor permits are on the table for early December. The Telluride Nordic Association is requesting a permit for its annual membership party on December 2 (5:00–7:30 pm, ~50 attendees) at 300 S. Townsend St. Second Chance Humane Society follows with a holiday wreath-making workshop benefiting animal rescue on December 3 (4:00–8:30 pm, ~30–35 people) at the same location. The Town of Telluride itself is seeking a permit for its employee holiday party on December 10 (3:00–10:00 pm), also at 300 S. Townsend. Staff recommends approval on all three. The Authority will also ratify minutes from the October 14 special meeting, where permits for the Telluride Horror Show were approved.",
 
-  "school|2026-11-04|Telluride Board of Education Work Session":
-    "The Board of Education meets Wednesday, November 4 at 3:30 PM at Bridal Veil for a work session focused on one item: interviewing student candidates for the Student Representative seat on the school board. Each candidate gets two minutes per question, covering their motivations, how they'd gather and share peer input, how they'd elevate underrepresented student voices, and how they'd manage the time commitment — which includes twice-monthly board meetings and a Colorado Association of School Boards conference in Colorado Springs, December 3–5, 2026.",
-
   "county|2026-11-23|Open Space Commission Meeting":
     "The November 23 Open Space Commission Meeting agenda hasn't been posted yet.",
 
@@ -1126,9 +1105,6 @@ const MANUAL_SUMMARIES = {
 
   "mv|2026-12-03|Design Review Board":
     "The December 3 Mountain Village Design Review Board agenda contains only a single-family home design review — a continued final architecture review for a new residence at Lot 224-B on Snowdrift Lane, carried over from October 1. Nothing of broad public consequence is on the agenda.",
-
-  "norwood|2026-11-04|Board of Trustees Budget Work Session":
-    "The Norwood Board of Trustees sits down for a work session on the 2027 draft budget. No formal action can be taken at a work session — this is the stage where trustees dig into the numbers before any votes. Budget season in a small mountain town is always a tight exercise, and what gets funded (and what doesn't) shapes everything from road maintenance to staffing.",
 
   "tmvoa|2026-12-03|TMVOA Board of Directors Budget Meeting #3":
     "The Telluride Mountain Village Owners Association holds its third budget board meeting to adopt the 2027 budget by resolution — the main event. Also on the action list: approval of a SMART IGA, which connects this session directly to the ongoing gondola funding structure. The board will review the proposed 2027 meeting calendar before opening the floor to public comment. Any decisions made here head to the full Members Meeting on December 17.",
@@ -1161,7 +1137,7 @@ const MANUAL_SUMMARIES = {
     "The Ouray Planning Commission takes up two substantive matters at its November 10 meeting. First, an action item on restricting natural medicine — a proposed ordinance that would regulate or limit psychedelic substances in city limits, a question municipalities across Colorado have been navigating since voters passed Proposition 122 in 2022. Second, a discussion on proposed amendments to Chapter 7 of the Land Use Code that would define short-term rentals and bed-and-breakfasts — the kind of definitional work that tends to quietly shape how STR enforcement and permitting plays out for years afterward. The commission also considers a remote-participation request from Commissioner Wood and approves minutes from three prior meetings dating back to February. Planning Commission vacancies round out the agenda.",
 
   "telluride|2026-12-07|Open Space Commission - Dec 07 2026":
-    "The December 7, 2026 Open Space Commission agenda hasn't been posted yet.",
+    "The Open Space Commission takes up two related requests — from the Telluride Bluegrass Festival and the Telluride Blues & Brews Festival — to allow up to 400 campers each in Zone 1 of the Bear Creek Preserve for their 2027 events. Planet Bluegrass, which runs both festivals, is proposing the same terms as 2026: revegetation boundary marking, camper education, and a $2.50-per-ticket fee directed to an Open Space reclamation fund. The Commission also reviews and approves the 2026/2027 Valley Floor Winter Use Operational Plan, discusses a letter from Ramona Gaylord about the goat pilot program on the Valley Floor, hears a Native Engagement update from Nancy Craft, and sets the 2027 regular meeting schedule.",
 
   "norwood|2026-12-08|Norwood Water Commission Meeting":
     "The December 8, 2026 Norwood Water Commission Meeting agenda hasn't been posted yet.",
@@ -1176,7 +1152,7 @@ const MANUAL_SUMMARIES = {
     "The December 9, 2026 Ridgway Town Council Regular Meeting agenda hasn't been posted yet.",
 
   "county|2026-12-09|Board of County Commissioners Regular Meeting":
-    "The December 9 Board of County Commissioners Regular Meeting agenda hasn't been posted yet.",
+    "The December 9 BOCC regular meeting is anchored by budget and tax resolutions for 2027. Finance Director Ramona Rummel brings six resolutions covering San Miguel County's budget adoption, fund appropriations, and 2026 property tax levy — along with the parallel set for the Solid Waste Disposal District. The board also takes up a potential amendment to the county's Housing Authority deed restriction covenant template, a discussion that ties directly to how affordable units stay affordable over time. On the environmental side, commissioners consider signing on to oppose a federal planning and budgeting regulation revision and the EPA's proposed rollback of methane rules. An IGA renewal with Ouray County covers Veteran Services, Noxious Weed management, and WIC. The afternoon includes a 45-minute update with San Miguel Power Association on current and future wildfire mitigation, and an executive session on a proposal to purchase county property.",
 
   "telluride|2026-11-17|(Master Lease Lottery) Telluride Housing Authority - Nov 17 2026":
     "The Telluride Housing Authority meets to conduct two Master Lease Lottery drawings — one for the Telluride Boarding House at 1100 Black Bear Rd and one for the Virginia Placer IIA Apartments at 1280 Black Bear Rd. Both drawings proceed under Employee Rental Housing Policies §107 and 707.2. For anyone waiting on workforce housing up on Black Bear Road, this is the meeting that determines who gets in.",
@@ -1233,10 +1209,10 @@ const MANUAL_SUMMARIES = {
     "The December 16, 2026 Rico Board of Trustees Regular Meeting agenda hasn't been posted yet.",
 
   "telluride|2026-12-16|Historic & Architectural Review Commission Chair - Dec 16 2026":
-    "The December 16, 2026 Historic & Architectural Review Commission Chair agenda hasn't been posted yet.",
+    "The December 16 HARC agenda has one item: a remodel and addition at 432 W Colorado Ave (Lot 32, Block 5, West Telluride), owned by Big Bear Creek LLC. The application covers a minor-scale addition that increases floor area by more than 10% but less than 25%, keeping the building under 2,500 square feet, and a separate minor-scale alteration that doesn't increase floor area — both reviewed under the 2024 Design Guidelines.",
 
   "telluride|2026-12-16|Historic & Architectural Review Commission - Dec 16 2026":
-    "The December 16, 2026 HARC agenda hasn't been posted yet.",
+    "The December 16 HARC meeting is dominated by the Carhenge Redevelopment Project — three separate preliminary large-scale applications covering Buildings E1/E2/E3, D1/D2, and C/B/A at 700 W Pacific Ave, all carried forward from July, August, and September hearings. Also on the docket: 335 W Colorado, a Town-owned Historic Commercial site where HOK is proposing large-scale new construction alongside demolition of a non-rated structure and relocation of two historic sheds — continued without discussion from November 18. HARC will also review a new construction application at 448 Tomboy Road (2,500+ sq ft on a 25%+ slope site in the Hillside Developing District) and a Certificate of Appropriateness extension for 228 W Columbia. The commission wraps with its 2026 Annual Report and scheduling its 2027 strategic planning retreat.",
 
   "telluride|2026-12-16|Parks & Recreation Commission - Dec 16 2026":
     "The December 16, 2026 Parks & Recreation Commission agenda hasn't been posted yet.",
@@ -1263,7 +1239,7 @@ const MANUAL_SUMMARIES = {
     "The December 17 TMVOA Members Budget Meeting agenda hasn't been posted yet.",
 
   "telluride|2026-12-17|Liquor Licensing Authority - Dec 17 2026":
-    "The Dec 17 2026 Liquor Licensing Authority agenda hasn't been posted yet.",
+    "The December 17, 2026 Liquor Licensing Authority agenda hasn't been posted yet.",
 
   "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026":
     "The December 17, 2026 Planning & Zoning Commission agenda hasn't been posted yet.",
@@ -1281,7 +1257,7 @@ const MANUAL_SUMMARIES = {
     "The December 15, 2026 Special Joint Town Council agenda hasn't been posted yet.",
 
   "telluride|2026-12-15|Special Joint Historic & Architectural Review Commission - Dec 15 2026":
-    "The December 15, 2026 Special Joint Historic & Architectural Review Commission agenda hasn't been posted yet.",
+    "The December 15 Special Joint Historic & Architectural Review Commission agenda hasn't been posted yet.",
 
   "telluride|2026-12-15|Special Joint Planning & Zoning Commission - Dec 15 2026":
     "The December 15, 2026 Special Joint Planning & Zoning Commission agenda hasn't been posted yet.",
@@ -1320,7 +1296,13 @@ const MANUAL_SUMMARIES = {
     "Two substantive work sessions fill the afternoon. First, an hour on Ice Park operations — council vision, comments from the Ouray Ice Park Inc. (OIPI), and direction to staff on how the park runs going forward. Then another hour on deed restriction templates: Evan Henson walks council through six reference documents, including the Colorado Housing Accelerator Initiative covenant, the city's own deed restriction templates, and the Waterview affordable housing guidelines. The deed restriction conversation is the kind of foundational work that shapes every affordable unit the city touches for years to come — getting the template right matters.",
 
   "ouraycity|2026-12-07|Ouray City Council Regular Meeting":
-    "Three of the meeting's six action items cluster around the Ouray Volunteer Fire Department: first reading of Ordinance 9 amending the municipal code's fire department section, updated OVFD bylaws, and a resolution formally recognizing the department under the Volunteer Fire Department Organization Act. A second amendment to the Mineral Farms water-use agreement — covering water access outside city limits for the city and fire department — also goes to a vote. First reading of Ordinance 10 would change membership rules for the Main Street Committee. Council then convenes as the Housing Committee to consider a right of first refusal on a property at 2252 Namichi Way. The evening closes with an executive session on potential real property interest involving 333 6th Avenue — the kind of closed-door item that tends to surface a bigger announcement down the road."
+    "Three of the meeting's six action items cluster around the Ouray Volunteer Fire Department: first reading of Ordinance 9 amending the municipal code's fire department section, updated OVFD bylaws, and a resolution formally recognizing the department under the Volunteer Fire Department Organization Act. A second amendment to the Mineral Farms water-use agreement — covering water access outside city limits for the city and fire department — also goes to a vote. First reading of Ordinance 10 would change membership rules for the Main Street Committee. Council then convenes as the Housing Committee to consider a right of first refusal on a property at 2252 Namichi Way. The evening closes with an executive session on potential real property interest involving 333 6th Avenue — the kind of closed-door item that tends to surface a bigger announcement down the road.",
+
+  "telluride|2026-12-08|Special Telluride Housing Authority Subcommittee Meeting - Dec 08 2026":
+    "The THA Subcommittee convenes in a special session to hear one appeal: Connor Krell and Desirae Tarris were disqualified from the December 11, 2026 Spruce House H lottery after SMRHA staff determined their household income exceeded the Tier 2 limit of $188,820 for a two-person household. The applicants — both self-employed, one in plumbing and heating, one in therapy — contend staff mishandled business expense deductions and retained earnings in the income calculation. Staff maintain the Guidelines were applied consistently across all nine applicants in the lottery pool, four of whom had self-employment income. The subcommittee reviews only whether staff erred; no new documentation may be introduced at this stage.",
+
+  "ouraycity|2026-12-08|Ouray Planning Commission Regular Meeting":
+    "The Ouray Planning Commission takes up a code amendment to Chapter 7, Section 7-4 of the Municipal Code — adding definitions for bed and breakfast and principal use, and revising the definitions of lodging business and use. Getting the definitions right matters: how a municipality draws the line between a B&B, a short-term rental, and a lodging business shapes what's allowed where, and those distinctions tend to follow a place for a long time. The commission also has a discussion item on adding conflict-of-interest disclosures as a standing agenda item."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -1351,22 +1333,13 @@ const MEETING_RECAPS = [
     videoUrl: "https://www.youtube.com/watch?v=7I6JZZEG6vA"
   },
   {
-    sourceKey: "telluride",
-    sourceLabel: "Town of Telluride",
+    sourceKey: "mv",
+    sourceLabel: "Mountain Village",
     date: "2026-11-19",
-    title: "Planning & Zoning — Nov 19, 2026",
-    recap: "The commission reelected Angela Dye as chair and Kathy Green as vice chair, both unanimously. Members discussed whether to create a second vice chair position to assist with plat signing when others are unavailable; staff noted a land use code amendment would be required and the topic was deferred to a future agenda.\n\nA work session featured a presentation from Firebird Technologies on wildfire modeling tools that simulate fire behavior across millions of ignitions to identify high-transmission corridors, structure exposure, and evacuation route risk. The demonstration used Mountain Village as the study area. No action was taken; commissioners and staff discussed whether a county- or fire-district-scale partnership would be the appropriate procurement vehicle.\n\nThe commission held a work session on proposed amendments to **land use code sections 3-502 and 3-505** covering landscaping requirements and tree removal. Key discussion points included aligning mitigation fees for trees removed during development with those removed outside a project, clarifying the definition of a hazard tree using ISA standards, addressing Colorado Wildfire Resiliency Code trees that lack a permit trigger, and exploring stewardship incentives. Staff will return in December with a redlined draft.",
-    votes: [{"item":"Election of chair — Angela Dye","outcome":"Passed","tally":""}, {"item":"Election of vice chair — Kathy Green","outcome":"Passed","tally":""}],
-    videoUrl: "https://www.youtube.com/watch?v=ht2GEQ4zAbM"
-  },
-  {
-    sourceKey: "ridgway",
-    sourceLabel: "Town of Ridgway",
-    date: "2026-11-19",
-    title: "Town Council — Nov 19, 2026",
-    recap: "The meeting opened with an extended budget work session focused on the 2027 general fund, which projects revenues of roughly $3.2 million against expenditures of $4.8 million — a **$1.6 million shortfall** to be drawn from reserves. Council worked through a list of potential cuts, reaching tentative agreement to eliminate several line items including the Decker Room coordinator position, short-term rental compliance platform, bike park planning documents, and the Ridgeway Area Home Trust grant contribution. Community grants will be trimmed by 25%. The summer concert series budget was reduced to roughly $120,000. Staff's cost-of-living compensation adjustment was cut while merit steps were retained. A follow-up budget work session was scheduled for November 30th; final adoption remains targeted for December 9th or a special meeting before December 15th.\n\nAfter presentations from Destination by Design and the Chamber of Commerce, council opted to hold the tourism promotion budget at $105,000, concluding that cutting the contracted marketing program mid-implementation would waste prior investment.\n\nCouncil approved a lodging liquor license for Chiquita Lodge Resort and Spa (changing from a hotel-restaurant license), approved a third amendment to the Lena Commons LLC development agreement adjusting the construction phasing schedule, ratified the 2026 Water Supply Element as an amendment to the town master plan, and passed the first reading of an ordinance reducing Planning Commission term lengths from six years to three years.\n\nCouncil also voted to terminate the HARTransit grant management agreement, ending the transit service when grant funding expires December 31. Items 21–24 related to the Circular Action Alliance recycling initiative were pulled from the agenda and deferred to December 9th. A congressional appropriations bill was noted to include a **$2 million** directed-spending request for the wastewater treatment plant renovation, though further steps remain.",
-    votes: [{"item":"Consent calendar approval","outcome":"Passed","tally":""}, {"item":"Lodging liquor license — Chiquita Lodge","outcome":"Passed","tally":""}, {"item":"3rd amendment — Lena Commons dev agreement","outcome":"Passed","tally":""}, {"item":"2026 Water Supply Element master plan amendment","outcome":"Passed","tally":""}, {"item":"1st reading — Ord 05-2026 planning commission terms","outcome":"Passed","tally":""}, {"item":"Terminate HARTransit grant agreement","outcome":"Passed","tally":""}],
-    videoUrl: "https://www.youtube.com/watch?v=HBNV6Mslf-I"
+    title: "Mountain Village Town Council — Nov 19, 2026",
+    recap: "Council approved the **2027 budget** on first reading, 6-1, with a projected deficit offset by roughly $33 million in reserves. The companion ordinance levying 2026 property taxes passed 7-0. Both are set for a public hearing and second reading December 10. Discussion touched on a temporary mill levy rate reduction continuing into 2027, the unresolved **Big Billy's breezeway** cost-share with Telski (**$750,000** earmarked), and a proposed chamber of commerce funding mechanism that needs legal review before the second reading.\n\nThe 2027 fee schedule resolution passed unanimously, covering water/sewer rates (3% increase), Mountain Munchkins childcare rates, and community development fees. The 3rd quarter 2026 financial statements were accepted; the general fund showed a $1.5 million surplus year-to-date.\n\nCouncil approved a minor subdivision replat for Lot 640A/OSP 35A (Mountain View Apartments expansion), 5-2, with added conditions requiring the adjacent open space be maintained consistent with the comp plan, the welcome sign be relocated, and the contested eastern footpath be replaced with stairs. Council also approved a resolution establishing the alternative review process for the **Pond Plaza Improvements Project**, setting a task force and DRB review timeline through a target May 2027 development order.\n\nPaul Zoitis was appointed to the Public Art Commission as the Mountain Village business community representative for a four-year term. Council received a work session update on the draft **regional wastewater treatment plant** sewer authority creation agreement with Telluride — a 50/50 intergovernmental authority with a five-member board — expected for formal adoption in December. Rural Homes presented a feasibility update on 49 deed-restricted for-sale homes on the Alexander Parcel in Ilium, with a notice to proceed toward entitlements anticipated at the December 10 meeting.",
+    votes: [{"item":"2027 budget ordinance — first reading","outcome":"Passed","tally":"6-1"}, {"item":"2026 property tax levy ordinance — first reading","outcome":"Passed","tally":"7-0"}, {"item":"2027 fee schedules resolution","outcome":"Passed","tally":""}, {"item":"3rd quarter 2026 financial statements","outcome":"Passed","tally":""}, {"item":"Paul Zoitis appointed to Public Art Commission","outcome":"Passed","tally":""}, {"item":"Pond Plaza Improvements review procedure resolution","outcome":"Passed","tally":""}, {"item":"Minor subdivision — Lot 640A/OSP 35A (Mountain View Apts)","outcome":"Passed","tally":"5-2"}, {"item":"Continue agenda items 14 and 15","outcome":"Passed","tally":""}],
+    videoUrl: "https://media.avcaptureall.cloud/meeting/ccbb2627-96d6-4df4-9461-f04a177129b8"
   },
   {
     sourceKey: "rico",
@@ -1378,40 +1351,22 @@ const MEETING_RECAPS = [
     videoUrl: "https://www.youtube.com/watch?v=XNlShke6Xss"
   },
   {
-    sourceKey: "mv",
-    sourceLabel: "Mountain Village",
+    sourceKey: "ridgway",
+    sourceLabel: "Town of Ridgway",
     date: "2026-11-19",
-    title: "Mountain Village Town Council — Nov 19, 2026",
-    recap: "Council approved the **2027 budget** on first reading, 6-1, with a projected deficit offset by roughly $33 million in reserves. The companion ordinance levying 2026 property taxes passed 7-0. Both are set for a public hearing and second reading December 10. Discussion touched on a temporary mill levy rate reduction continuing into 2027, the unresolved **Big Billy's breezeway** cost-share with Telski (**$750,000** earmarked), and a proposed chamber of commerce funding mechanism that needs legal review before the second reading.\n\nThe 2027 fee schedule resolution passed unanimously, covering water/sewer rates (3% increase), Mountain Munchkins childcare rates, and community development fees. The 3rd quarter 2026 financial statements were accepted; the general fund showed a $1.5 million surplus year-to-date.\n\nCouncil approved a minor subdivision replat for Lot 640A/OSP 35A (Mountain View Apartments expansion), 5-2, with added conditions requiring the adjacent open space be maintained consistent with the comp plan, the welcome sign be relocated, and the contested eastern footpath be replaced with stairs. Council also approved a resolution establishing the alternative review process for the **Pond Plaza Improvements Project**, setting a task force and DRB review timeline through a target May 2027 development order.\n\nPaul Zoitis was appointed to the Public Art Commission as the Mountain Village business community representative for a four-year term. Council received a work session update on the draft **regional wastewater treatment plant** sewer authority creation agreement with Telluride — a 50/50 intergovernmental authority with a five-member board — expected for formal adoption in December. Rural Homes presented a feasibility update on 49 deed-restricted for-sale homes on the Alexander Parcel in Ilium, with a notice to proceed toward entitlements anticipated at the December 10 meeting.",
-    votes: [{"item":"2027 budget ordinance — first reading","outcome":"Passed","tally":"6-1"}, {"item":"2026 property tax levy ordinance — first reading","outcome":"Passed","tally":"7-0"}, {"item":"2027 fee schedules resolution","outcome":"Passed","tally":""}, {"item":"3rd quarter 2026 financial statements","outcome":"Passed","tally":""}, {"item":"Paul Zoitis appointed to Public Art Commission","outcome":"Passed","tally":""}, {"item":"Pond Plaza Improvements review procedure resolution","outcome":"Passed","tally":""}, {"item":"Minor subdivision — Lot 640A/OSP 35A (Mountain View Apts)","outcome":"Passed","tally":"5-2"}, {"item":"Continue agenda items 14 and 15","outcome":"Passed","tally":""}],
-    videoUrl: "https://media.avcaptureall.cloud/meeting/ccbb2627-96d6-4df4-9461-f04a177129b8"
+    title: "Town Council — Nov 19, 2026",
+    recap: "The meeting opened with an extended budget work session focused on the 2027 general fund, which projects revenues of roughly $3.2 million against expenditures of $4.8 million — a **$1.6 million shortfall** to be drawn from reserves. Council worked through a list of potential cuts, reaching tentative agreement to eliminate several line items including the Decker Room coordinator position, short-term rental compliance platform, bike park planning documents, and the Ridgeway Area Home Trust grant contribution. Community grants will be trimmed by 25%. The summer concert series budget was reduced to roughly $120,000. Staff's cost-of-living compensation adjustment was cut while merit steps were retained. A follow-up budget work session was scheduled for November 30th; final adoption remains targeted for December 9th or a special meeting before December 15th.\n\nAfter presentations from Destination by Design and the Chamber of Commerce, council opted to hold the tourism promotion budget at $105,000, concluding that cutting the contracted marketing program mid-implementation would waste prior investment.\n\nCouncil approved a lodging liquor license for Chiquita Lodge Resort and Spa (changing from a hotel-restaurant license), approved a third amendment to the Lena Commons LLC development agreement adjusting the construction phasing schedule, ratified the 2026 Water Supply Element as an amendment to the town master plan, and passed the first reading of an ordinance reducing Planning Commission term lengths from six years to three years.\n\nCouncil also voted to terminate the HARTransit grant management agreement, ending the transit service when grant funding expires December 31. Items 21–24 related to the Circular Action Alliance recycling initiative were pulled from the agenda and deferred to December 9th. A congressional appropriations bill was noted to include a **$2 million** directed-spending request for the wastewater treatment plant renovation, though further steps remain.",
+    votes: [{"item":"Consent calendar approval","outcome":"Passed","tally":""}, {"item":"Lodging liquor license — Chiquita Lodge","outcome":"Passed","tally":""}, {"item":"3rd amendment — Lena Commons dev agreement","outcome":"Passed","tally":""}, {"item":"2026 Water Supply Element master plan amendment","outcome":"Passed","tally":""}, {"item":"1st reading — Ord 05-2026 planning commission terms","outcome":"Passed","tally":""}, {"item":"Terminate HARTransit grant agreement","outcome":"Passed","tally":""}],
+    videoUrl: "https://www.youtube.com/watch?v=HBNV6Mslf-I"
   },
   {
     sourceKey: "telluride",
     sourceLabel: "Town of Telluride",
-    date: "2026-11-18",
-    title: "HARC — Nov 18, 2026",
-    recap: "HARC elected a new chair and vice chair: Mark Shamba was voted chair and Stacy Lake (absent) was voted vice chair, both unanimously.\n\nThe commission continued the **Shandoka Lot redevelopment** at 860 Black Bear Road — a town-owned mixed-use project combining a parking structure, affordable housing, transit infrastructure, and neighborhood commercial — to its January 20, 2027 meeting. For Buildings 1 & 2, commissioners added conditions requiring Building 1's east-west length be reduced to a maximum of 200 ft with at least 30 ft of additional setback off Mahoney Drive, a cut to the east end to give the appearance of two separate buildings, Building 2's river-trail facades reduced to two stories per design guideline RC 11-A-1, more green space on the rooftop in place of solar panels, and substantially reduced board-form concrete. For Buildings 3 & 4, approval was made contingent on approval of Buildings 1 & 2. Both votes passed 4-1, with commissioner Matt Lee dissenting.\n\nThe small-scale addition at 421 East Columbia was continued to February 17, 2027. Conditions require changing the addition's roof from shed to gable matching the historic pitch, eliminating or fully screening the spiral stair from public view, and protecting a neighboring tree's critical root zone.\n\nThe new Marshal's Department facility proposed at 113 West Columbia — demolition of Rebecca Hall and construction of a new municipal building adjacent to the landmark Miners Union building — was continued to January 20, 2027. Key added conditions: set back the east module at least an additional 5 ft, reduce the height of the main gable, replace the flat ancillary roof with a minimum code-compliant pitched roof, change the primary facade material away from all-brick to a wood-predominant mix, reduce west-elevation windows, shorten the two alley dormers by one window each, and delete the two northernmost first-floor windows on the east elevation.\n\nTwo items at 238 North Pine (Lots 18A and 18B) and one item at 335 West Colorado were continued without discussion — 335 West Colorado to the December 16, 2026 meeting, including its required story-pole site walk.",
-    votes: [{"item":"HARC Chair — Mark Shamba","outcome":"Passed","tally":""}, {"item":"HARC Vice Chair — Stacy Lake","outcome":"Passed","tally":""}, {"item":"Shandoka Lot Bldgs 1 & 2 — continue to Jan 20, 2027","outcome":"Continued","tally":"4-1"}, {"item":"Shandoka Lot Bldgs 3 & 4 — continue to Jan 20, 2027","outcome":"Continued","tally":"4-1"}, {"item":"421 East Columbia addition — continue to Feb 17, 2027","outcome":"Continued","tally":""}, {"item":"113 West Columbia Marshal's facility — continue Jan 20","outcome":"Continued","tally":""}, {"item":"238 North Pine Lot 18A — continue to Apr 21, 2027","outcome":"Continued","tally":""}, {"item":"238 North Pine Lot 18B — continue to Apr 21, 2027","outcome":"Continued","tally":""}],
-    videoUrl: "https://www.youtube.com/watch?v=rK0565zpmlE"
-  },
-  {
-    sourceKey: "county",
-    sourceLabel: "San Miguel County",
-    date: "2026-11-18",
-    title: "Board of County Commissioners — Nov 18, 2026",
-    recap: "The board approved a revised employee tuition reimbursement policy, changing the eligibility waiting period from one year to six months and directing staff to align all related documents for consistency.\n\nThe board approved a mutual aid agreement with several southern Colorado counties and two tribal nations, committing up to 48 hours of assistance per activation on a voluntary basis — an expansion beyond the existing one-period state requirement.\n\nThe board held a deep-dive public hearing on the draft 2027 budget. Projected all-funds revenue is roughly $40.2 million against $40.7 million in expenditures, drawing down reserves by approximately **$476,000**. Key budget items discussed included a 4% employee wage adjustment, a 17% health insurance renewal partially passed to employees, **$426,763** to pay off new road-and-bridge tractor-trailers, **$65,000** for wildfire mitigation projects, a **$30,000** investment-grade energy audit of county facilities, and a **$50,000** placeholder for seed funding for a proposed regional chamber of commerce. Final budget adoption is scheduled for December 9.\n\nThe board approved land use code amendments adding standards for major and minor subdivisions and a new condominium/townhouse plat exemption process. The board approved a six-month SIA extension for Lasal Vista subdivision, authorized the chair's signature on a peace officer training fund compliance resolution, and allocated **$100,000** toward the 2027 Telluride Foundation down payment assistance program. The board also appointed a new fair board member.",
-    votes: [{"item":"Consent agenda","outcome":"Passed","tally":""}, {"item":"Tuition reimbursement policy revisions","outcome":"Passed","tally":""}, {"item":"Southern counties/tribes mutual aid agreement","outcome":"Passed","tally":""}, {"item":"Resolution 2027-38: 2027 BOCC meeting schedule","outcome":"Passed","tally":""}, {"item":"Land use code amendments — subdivisions/condo plats","outcome":"Passed","tally":""}, {"item":"Lasal Vista SIA extension to Feb 1, 2027","outcome":"Passed","tally":""}, {"item":"Resolution 2026-47: peace officer training fund","outcome":"Passed","tally":""}, {"item":"$100,000 for 2027 down payment assistance program","outcome":"Passed","tally":""}],
-    videoUrl: "https://www.youtube.com/watch?v=63NGMBu4oIM"
-  },
-  {
-    sourceKey: "ridgway",
-    sourceLabel: "Town of Ridgway",
-    date: "2026-11-18",
-    title: "Planning Commission — Nov 18, 2026",
-    recap: "The commission recommended approval of a **resubdivision of lots 16–20, block 22** (North Laura and Clinton streets) from one parcel back into five historic 25-foot lots, with conditions including payment of excise tax before recording and minor staff red-line corrections. A tap-fee deferral until sale or development of each lot was included. The vote was unanimous. Discussion followed about how the town came to treat historic platted lots as single parcels by default through the county assessor, and commissioners noted more similar situations likely exist.\n\nOn a conditional use permit amendment for outdoor storage at 542 North Kora (light industrial), a motion to approve with staff conditions failed on a 3–3 tie. A revised motion passed unanimously requiring the screening fence be completed by December 31, 2026, with no administrative extension.\n\nThe commission unanimously recommended approval of a **text amendment reducing planning commission terms from six years to three years**, and separately adopted conforming bylaw amendments. Both items advance to town council for ordinance action.\n\nIn open discussion, commissioners expressed interest in exploring a code amendment that would allow workforce housing above light industrial uses — prompted by public comment — and agreed to bring the concept forward through staff and council.",
-    votes: [{"item":"Resubdivision lots 16–20, block 22 (recommendation)","outcome":"Passed","tally":""}, {"item":"CUP amendment 542 N Kora — staff conditions as written","outcome":"Failed","tally":"3-3"}, {"item":"CUP amendment 542 N Kora — fence by Dec 31, 2026","outcome":"Passed","tally":""}, {"item":"Text amendment — PC terms 6 yrs to 3 yrs (recommendation)","outcome":"Passed","tally":""}, {"item":"Planning commission bylaw amendments","outcome":"Passed","tally":""}],
-    videoUrl: "https://www.youtube.com/watch?v=8elbrg_Iphw"
+    date: "2026-11-19",
+    title: "Planning & Zoning — Nov 19, 2026",
+    recap: "The commission reelected Angela Dye as chair and Kathy Green as vice chair, both unanimously. Members discussed whether to create a second vice chair position to assist with plat signing when others are unavailable; staff noted a land use code amendment would be required and the topic was deferred to a future agenda.\n\nA work session featured a presentation from Firebird Technologies on wildfire modeling tools that simulate fire behavior across millions of ignitions to identify high-transmission corridors, structure exposure, and evacuation route risk. The demonstration used Mountain Village as the study area. No action was taken; commissioners and staff discussed whether a county- or fire-district-scale partnership would be the appropriate procurement vehicle.\n\nThe commission held a work session on proposed amendments to **land use code sections 3-502 and 3-505** covering landscaping requirements and tree removal. Key discussion points included aligning mitigation fees for trees removed during development with those removed outside a project, clarifying the definition of a hazard tree using ISA standards, addressing Colorado Wildfire Resiliency Code trees that lack a permit trigger, and exploring stewardship incentives. Staff will return in December with a redlined draft.",
+    votes: [{"item":"Election of chair — Angela Dye","outcome":"Passed","tally":""}, {"item":"Election of vice chair — Kathy Green","outcome":"Passed","tally":""}],
+    videoUrl: "https://www.youtube.com/watch?v=ht2GEQ4zAbM"
   },
   {
     sourceKey: "ouray",
@@ -1423,13 +1378,31 @@ const MEETING_RECAPS = [
     videoUrl: "https://vimeo.com/1252532061"
   },
   {
+    sourceKey: "ridgway",
+    sourceLabel: "Town of Ridgway",
+    date: "2026-11-18",
+    title: "Planning Commission — Nov 18, 2026",
+    recap: "The commission recommended approval of a **resubdivision of lots 16–20, block 22** (North Laura and Clinton streets) from one parcel back into five historic 25-foot lots, with conditions including payment of excise tax before recording and minor staff red-line corrections. A tap-fee deferral until sale or development of each lot was included. The vote was unanimous. Discussion followed about how the town came to treat historic platted lots as single parcels by default through the county assessor, and commissioners noted more similar situations likely exist.\n\nOn a conditional use permit amendment for outdoor storage at 542 North Kora (light industrial), a motion to approve with staff conditions failed on a 3–3 tie. A revised motion passed unanimously requiring the screening fence be completed by December 31, 2026, with no administrative extension.\n\nThe commission unanimously recommended approval of a **text amendment reducing planning commission terms from six years to three years**, and separately adopted conforming bylaw amendments. Both items advance to town council for ordinance action.\n\nIn open discussion, commissioners expressed interest in exploring a code amendment that would allow workforce housing above light industrial uses — prompted by public comment — and agreed to bring the concept forward through staff and council.",
+    votes: [{"item":"Resubdivision lots 16–20, block 22 (recommendation)","outcome":"Passed","tally":""}, {"item":"CUP amendment 542 N Kora — staff conditions as written","outcome":"Failed","tally":"3-3"}, {"item":"CUP amendment 542 N Kora — fence by Dec 31, 2026","outcome":"Passed","tally":""}, {"item":"Text amendment — PC terms 6 yrs to 3 yrs (recommendation)","outcome":"Passed","tally":""}, {"item":"Planning commission bylaw amendments","outcome":"Passed","tally":""}],
+    videoUrl: "https://www.youtube.com/watch?v=8elbrg_Iphw"
+  },
+  {
+    sourceKey: "county",
+    sourceLabel: "San Miguel County",
+    date: "2026-11-18",
+    title: "Board of County Commissioners — Nov 18, 2026",
+    recap: "The board approved a revised employee tuition reimbursement policy, changing the eligibility waiting period from one year to six months and directing staff to align all related documents for consistency.\n\nThe board approved a mutual aid agreement with several southern Colorado counties and two tribal nations, committing up to 48 hours of assistance per activation on a voluntary basis — an expansion beyond the existing one-period state requirement.\n\nThe board held a deep-dive public hearing on the draft 2027 budget. Projected all-funds revenue is roughly $40.2 million against $40.7 million in expenditures, drawing down reserves by approximately **$476,000**. Key budget items discussed included a 4% employee wage adjustment, a 17% health insurance renewal partially passed to employees, **$426,763** to pay off new road-and-bridge tractor-trailers, **$65,000** for wildfire mitigation projects, a **$30,000** investment-grade energy audit of county facilities, and a **$50,000** placeholder for seed funding for a proposed regional chamber of commerce. Final budget adoption is scheduled for December 9.\n\nThe board approved land use code amendments adding standards for major and minor subdivisions and a new condominium/townhouse plat exemption process. The board approved a six-month SIA extension for Lasal Vista subdivision, authorized the chair's signature on a peace officer training fund compliance resolution, and allocated **$100,000** toward the 2027 Telluride Foundation down payment assistance program. The board also appointed a new fair board member.",
+    votes: [{"item":"Consent agenda","outcome":"Passed","tally":""}, {"item":"Tuition reimbursement policy revisions","outcome":"Passed","tally":""}, {"item":"Southern counties/tribes mutual aid agreement","outcome":"Passed","tally":""}, {"item":"Resolution 2027-38: 2027 BOCC meeting schedule","outcome":"Passed","tally":""}, {"item":"Land use code amendments — subdivisions/condo plats","outcome":"Passed","tally":""}, {"item":"Lasal Vista SIA extension to Feb 1, 2027","outcome":"Passed","tally":""}, {"item":"Resolution 2026-47: peace officer training fund","outcome":"Passed","tally":""}, {"item":"$100,000 for 2027 down payment assistance program","outcome":"Passed","tally":""}],
+    videoUrl: "https://www.youtube.com/watch?v=63NGMBu4oIM"
+  },
+  {
     sourceKey: "telluride",
     sourceLabel: "Town of Telluride",
-    date: "2026-11-17",
-    title: "Town Council — Nov 17, 2026",
-    recap: "Council held a work session on the proposed formation of a **regional wastewater treatment plant** sewer authority with the Town of Mountain Village. The joint authority would be a separate political subdivision with five directors (two from each town plus one at-large), 50/50 ownership and capacity split, and a supermajority threshold for debt above **$10 million**. Staff is targeting a resolution vote at the December 15 meeting; Mountain Village holds its own work session November 19.\n\nCouncil unanimously passed the **2027 budget** (covering more than 20 funds) and an accompanying fee resolution. Notable adjustments: water rates up 12%, wastewater rates up 18%, tap fees up 15–21%, with council directing removal of a per-square-foot discount on tap fees for homes above 3,500 sq ft and a correction to building-permit fees for valuations over $1 million.\n\nCouncil also passed on second reading an ordinance updating the **Telluride Energy Mitigation Program (TEMP)** and an ordinance suspending the 5% open-space-fund dedication from RET revenues for the 2027 budget year. The TEMP offset calculator was adopted by separate resolution (6-0, one absent).\n\nOther votes: Todd Brown reappointed to Planning & Zoning Commission; Jessica Galbo (regular seat) and Natalie Woring (alternate) appointed to the Public Art Commission; the town authorized purchase of deed-restricted Wilin Court Unit M for re-tiering and lottery resale; and the Telluride Jazz Festival was granted a code exemption to add Sunday to its 2027 three-day run.",
-    votes: [{"item":"TEMP ordinance amendment — 2nd reading","outcome":"Passed","tally":"7-0"}, {"item":"Open space fund 5% suspension ordinance — 2nd reading","outcome":"Passed","tally":"7-0"}, {"item":"2027 budget resolution adoption","outcome":"Passed","tally":"7-0"}, {"item":"2027 fees and charges resolution","outcome":"Passed","tally":"7-0"}, {"item":"TEMP energy offset calculator resolution","outcome":"Passed","tally":"6-0"}, {"item":"Todd Brown reappointed to P&Z Commission","outcome":"Passed","tally":"7-0"}, {"item":"Jessica Galbo & Natalie Woring — Public Art Commission","outcome":"Passed","tally":"7-0"}, {"item":"2027 Ecology Commission work plan","outcome":"Passed","tally":"7-0"}],
-    videoUrl: "https://www.youtube.com/watch?v=R73vZJH5QXM"
+    date: "2026-11-18",
+    title: "HARC — Nov 18, 2026",
+    recap: "HARC elected a new chair and vice chair: Mark Shamba was voted chair and Stacy Lake (absent) was voted vice chair, both unanimously.\n\nThe commission continued the **Shandoka Lot redevelopment** at 860 Black Bear Road — a town-owned mixed-use project combining a parking structure, affordable housing, transit infrastructure, and neighborhood commercial — to its January 20, 2027 meeting. For Buildings 1 & 2, commissioners added conditions requiring Building 1's east-west length be reduced to a maximum of 200 ft with at least 30 ft of additional setback off Mahoney Drive, a cut to the east end to give the appearance of two separate buildings, Building 2's river-trail facades reduced to two stories per design guideline RC 11-A-1, more green space on the rooftop in place of solar panels, and substantially reduced board-form concrete. For Buildings 3 & 4, approval was made contingent on approval of Buildings 1 & 2. Both votes passed 4-1, with commissioner Matt Lee dissenting.\n\nThe small-scale addition at 421 East Columbia was continued to February 17, 2027. Conditions require changing the addition's roof from shed to gable matching the historic pitch, eliminating or fully screening the spiral stair from public view, and protecting a neighboring tree's critical root zone.\n\nThe new Marshal's Department facility proposed at 113 West Columbia — demolition of Rebecca Hall and construction of a new municipal building adjacent to the landmark Miners Union building — was continued to January 20, 2027. Key added conditions: set back the east module at least an additional 5 ft, reduce the height of the main gable, replace the flat ancillary roof with a minimum code-compliant pitched roof, change the primary facade material away from all-brick to a wood-predominant mix, reduce west-elevation windows, shorten the two alley dormers by one window each, and delete the two northernmost first-floor windows on the east elevation.\n\nTwo items at 238 North Pine (Lots 18A and 18B) and one item at 335 West Colorado were continued without discussion — 335 West Colorado to the December 16, 2026 meeting, including its required story-pole site walk.",
+    votes: [{"item":"HARC Chair — Mark Shamba","outcome":"Passed","tally":""}, {"item":"HARC Vice Chair — Stacy Lake","outcome":"Passed","tally":""}, {"item":"Shandoka Lot Bldgs 1 & 2 — continue to Jan 20, 2027","outcome":"Continued","tally":"4-1"}, {"item":"Shandoka Lot Bldgs 3 & 4 — continue to Jan 20, 2027","outcome":"Continued","tally":"4-1"}, {"item":"421 East Columbia addition — continue to Feb 17, 2027","outcome":"Continued","tally":""}, {"item":"113 West Columbia Marshal's facility — continue Jan 20","outcome":"Continued","tally":""}, {"item":"238 North Pine Lot 18A — continue to Apr 21, 2027","outcome":"Continued","tally":""}, {"item":"238 North Pine Lot 18B — continue to Apr 21, 2027","outcome":"Continued","tally":""}],
+    videoUrl: "https://www.youtube.com/watch?v=rK0565zpmlE"
   },
   {
     sourceKey: "ouray",
@@ -1441,6 +1414,15 @@ const MEETING_RECAPS = [
     videoUrl: "https://vimeo.com/1252529814"
   },
   {
+    sourceKey: "telluride",
+    sourceLabel: "Town of Telluride",
+    date: "2026-11-17",
+    title: "Town Council — Nov 17, 2026",
+    recap: "Council held a work session on the proposed formation of a **regional wastewater treatment plant** sewer authority with the Town of Mountain Village. The joint authority would be a separate political subdivision with five directors (two from each town plus one at-large), 50/50 ownership and capacity split, and a supermajority threshold for debt above **$10 million**. Staff is targeting a resolution vote at the December 15 meeting; Mountain Village holds its own work session November 19.\n\nCouncil unanimously passed the **2027 budget** (covering more than 20 funds) and an accompanying fee resolution. Notable adjustments: water rates up 12%, wastewater rates up 18%, tap fees up 15–21%, with council directing removal of a per-square-foot discount on tap fees for homes above 3,500 sq ft and a correction to building-permit fees for valuations over $1 million.\n\nCouncil also passed on second reading an ordinance updating the **Telluride Energy Mitigation Program (TEMP)** and an ordinance suspending the 5% open-space-fund dedication from RET revenues for the 2027 budget year. The TEMP offset calculator was adopted by separate resolution (6-0, one absent).\n\nOther votes: Todd Brown reappointed to Planning & Zoning Commission; Jessica Galbo (regular seat) and Natalie Woring (alternate) appointed to the Public Art Commission; the town authorized purchase of deed-restricted Wilin Court Unit M for re-tiering and lottery resale; and the Telluride Jazz Festival was granted a code exemption to add Sunday to its 2027 three-day run.",
+    votes: [{"item":"TEMP ordinance amendment — 2nd reading","outcome":"Passed","tally":"7-0"}, {"item":"Open space fund 5% suspension ordinance — 2nd reading","outcome":"Passed","tally":"7-0"}, {"item":"2027 budget resolution adoption","outcome":"Passed","tally":"7-0"}, {"item":"2027 fees and charges resolution","outcome":"Passed","tally":"7-0"}, {"item":"TEMP energy offset calculator resolution","outcome":"Passed","tally":"6-0"}, {"item":"Todd Brown reappointed to P&Z Commission","outcome":"Passed","tally":"7-0"}, {"item":"Jessica Galbo & Natalie Woring — Public Art Commission","outcome":"Passed","tally":"7-0"}, {"item":"2027 Ecology Commission work plan","outcome":"Passed","tally":"7-0"}],
+    videoUrl: "https://www.youtube.com/watch?v=R73vZJH5QXM"
+  },
+  {
     sourceKey: "smart",
     sourceLabel: "SMART",
     date: "2026-11-16",
@@ -1450,15 +1432,6 @@ const MEETING_RECAPS = [
     videoUrl: "https://www.youtube.com/watch?v=RvyVNWFc3os"
   },
   {
-    sourceKey: "smart",
-    sourceLabel: "SMART",
-    date: "2026-11-12",
-    title: "SMART Board — Nov 12, 2026",
-    recap: "The board passed a resolution authorizing a formal comment letter to the Federal Transit Administration on proposed changes to the **Capital Investments Grant program** — the federal funding pathway for the gondola replacement project. Staff described most proposed changes as favorable to SMART's position. Chair Harvey was directed to sign the letter ahead of the November 16 public comment deadline.\n\nThe board also approved an amendment to the executive director's employment agreement, extending David Averill's contract on a **month-to-month basis** at an annualized salary of **$170,000** while the executive search continues. The search committee reported a solid pool of six candidates advancing to interviews, with in-person finalist meetings planned for December 6–7 in Telluride.\n\nStaff updates covered the ongoing gondola condition assessment, a lobbying firm RFQ with proposals due November 24, and a goal of bringing a lobbying contract recommendation to the December board meeting. The FY2027 budget will be adopted at the December 10 meeting, scheduled at 10:00 a.m.",
-    votes: [{"item":"Resolution 2026-23: minutes & agenda approval","outcome":"Passed","tally":""}, {"item":"Resolution 2026-24: CIG comment letter support","outcome":"Passed","tally":""}, {"item":"Resolution 2026-25: ED employment agreement amendment","outcome":"Passed","tally":""}],
-    videoUrl: "https://www.youtube.com/watch?v=Fcjjuwxmk08"
-  },
-  {
     sourceKey: "county",
     sourceLabel: "San Miguel County",
     date: "2026-11-12",
@@ -1466,6 +1439,15 @@ const MEETING_RECAPS = [
     recap: "The commission held a joint work session with the Board of County Commissioners on proposed amendments to the **employee housing impact mitigation fee** (Land Use Code section 5-130). Staff presented three options adjusting the exemption threshold and graduated mitigation rates. After extended discussion, commissioners gave staff direction to model a fourth option: no fee below 2,500 sq ft, a low rate (around 5%) from 2,501 to 3,000 sq ft, scaling to roughly 80% at 5,500 sq ft (tied to a one-employee generation threshold), and 90% at 8,500 sq ft (two-employee threshold). No vote was taken; a formal recommendation is expected at the December meeting.\n\nThe commission voted to recommend that the Board of County Commissioners approve a rezoning of a 2.397-acre portion of the Placerville park parcel — surrounding the Telluride Fire Protection District Station No. 3 — from Forestry A and Open to Public. The change corrects a longstanding nonconformity; a fire-department training tower (funded by a **$575,000** FEMA grant) and station expansion are anticipated to follow as separate one-step applications. The vote was 5-0 with one abstention (alternate).",
     votes: [{"item":"Rezoning ~2.4 acres Placerville park to Public","outcome":"Passed","tally":"5-0"}],
     videoUrl: "https://www.youtube.com/watch?v=l0PnZyGgFEI"
+  },
+  {
+    sourceKey: "smart",
+    sourceLabel: "SMART",
+    date: "2026-11-12",
+    title: "SMART Board — Nov 12, 2026",
+    recap: "The board passed a resolution authorizing a formal comment letter to the Federal Transit Administration on proposed changes to the **Capital Investments Grant program** — the federal funding pathway for the gondola replacement project. Staff described most proposed changes as favorable to SMART's position. Chair Harvey was directed to sign the letter ahead of the November 16 public comment deadline.\n\nThe board also approved an amendment to the executive director's employment agreement, extending David Averill's contract on a **month-to-month basis** at an annualized salary of **$170,000** while the executive search continues. The search committee reported a solid pool of six candidates advancing to interviews, with in-person finalist meetings planned for December 6–7 in Telluride.\n\nStaff updates covered the ongoing gondola condition assessment, a lobbying firm RFQ with proposals due November 24, and a goal of bringing a lobbying contract recommendation to the December board meeting. The FY2027 budget will be adopted at the December 10 meeting, scheduled at 10:00 a.m.",
+    votes: [{"item":"Resolution 2026-23: minutes & agenda approval","outcome":"Passed","tally":""}, {"item":"Resolution 2026-24: CIG comment letter support","outcome":"Passed","tally":""}, {"item":"Resolution 2026-25: ED employment agreement amendment","outcome":"Passed","tally":""}],
+    videoUrl: "https://www.youtube.com/watch?v=Fcjjuwxmk08"
   },
   {
     sourceKey: "county",
@@ -1531,13 +1513,13 @@ const MEETING_RECAPS = [
     videoUrl: "https://www.youtube.com/watch?v=VDG3lAFoWhU"
   },
   {
-    sourceKey: "rico",
-    sourceLabel: "Rico",
+    sourceKey: "telluride",
+    sourceLabel: "Town of Telluride",
     date: "2026-10-22",
-    title: "Rico Board of Trustees — Oct 22, 2026",
-    recap: "The board denied a request by a property owner to waive or reduce the $9,535 water system improvement fee, citing lack of demonstrated hardship, precedent concerns, and the fee's direct nexus to each user's share of capital projects including Silver Creek reactivation and a third water tank.\n\nThe board approved renewal of the liquor license for Rock Lobster LLC (Mountain Top Liquor) and approved a use agreement for Rico Trails Alliance to hold a mountain film event at the Rico Community Center on January 8, 2027.\n\nThe board cancelled the November 3 municipal election, as only one write-in candidate qualified for the available trustee seat. First reading of the 2027 budget ordinance passed; second readings of three housekeeping ordinances repealing outdated provisions on town warrants, the old firehouse lease, and temporary sidewalk seating permits also passed. Third-quarter financial statements were approved.\n\nThe board received a Colorado Parks and Wildlife presentation on human-bear conflict reduction grants and discussed bear-resistant trash infrastructure options, including a possible centralized transfer station. Staff updated trustees on wastewater collection system design progress, Proposition 123 affordable-housing compliance, and mine-waste road remediation sampling showing 26 of 39 samples above action levels — the board directed staff to push Atlantic Richfield to include additional road segments.",
-    votes: [{"item":"Waiver of water system improvement fee — Greg Brown","outcome":"Failed","tally":""}, {"item":"Liquor license renewal — Rock Lobster LLC","outcome":"Passed","tally":""}, {"item":"Use agreement — Trails Alliance / Community Center Jan 8","outcome":"Passed","tally":""}, {"item":"Resolution 2026-01 — cancel municipal election","outcome":"Passed","tally":""}, {"item":"Letter of support — Historical Society Rico Center grant","outcome":"Passed","tally":""}, {"item":"Q3 financial statements","outcome":"Passed","tally":""}, {"item":"Ordinance 2026-13 first reading — 2027 budget","outcome":"Passed","tally":""}, {"item":"Ordinance 2026-10 second reading — repeal town warrants ordinance","outcome":"Passed","tally":""}],
-    videoUrl: "https://www.youtube.com/watch?v=1DNWCbGEQOk"
+    title: "Planning & Zoning — Oct 22, 2026",
+    recap: "The commission continued the **Shandoka lot redevelopment preliminary PUD** to its December 17, 2026 meeting, requesting additional information before acting. The project proposes a mixed-use development at 860 Black Bear Road — combining a parking structure, affordable housing (80% deed-restricted), child care, a food bank, and a transit hub — with dimensional variations for building height, site coverage, and floor area.\n\nThe commission cited several unresolved issues: no cross-sections showing the relationship of proposed structures to the river, the water table, and neighboring buildings; no snow-removal or pedestrian-safety plan for shaded areas; no EV or e-bike charging plan; no strategy for accommodating high-clearance vehicles; inadequate detail on covered bike parking; and missing data on how many vehicles and bicycles are currently authorized to park on Lots L and J.\n\nThe minor subdivision application for 238 North Pine Street was continued to April 22, 2027, at the applicant's request, to allow time to pursue a single-family HARC approval instead. The 222 West San Juan Avenue subdivision work session was continued to November 19, 2026, at the applicant's request.",
+    votes: [{"item":"Shandoka lot prelim. PUD — continue to Dec 17","outcome":"Continued","tally":""}, {"item":"238 N. Pine St. minor subdivision — continue to Apr 22","outcome":"Continued","tally":""}, {"item":"222 W. San Juan Ave. subdivision work session — continue to Nov 19","outcome":"Continued","tally":""}],
+    videoUrl: "https://www.youtube.com/watch?v=jzRVXoqZaec"
   },
   {
     sourceKey: "county",
@@ -1549,31 +1531,13 @@ const MEETING_RECAPS = [
     videoUrl: "https://www.youtube.com/watch?v=jSLaPW_lKyQ"
   },
   {
-    sourceKey: "telluride",
-    sourceLabel: "Town of Telluride",
+    sourceKey: "rico",
+    sourceLabel: "Rico",
     date: "2026-10-22",
-    title: "Planning & Zoning — Oct 22, 2026",
-    recap: "The commission continued the **Shandoka lot redevelopment preliminary PUD** to its December 17, 2026 meeting, requesting additional information before acting. The project proposes a mixed-use development at 860 Black Bear Road — combining a parking structure, affordable housing (80% deed-restricted), child care, a food bank, and a transit hub — with dimensional variations for building height, site coverage, and floor area.\n\nThe commission cited several unresolved issues: no cross-sections showing the relationship of proposed structures to the river, the water table, and neighboring buildings; no snow-removal or pedestrian-safety plan for shaded areas; no EV or e-bike charging plan; no strategy for accommodating high-clearance vehicles; inadequate detail on covered bike parking; and missing data on how many vehicles and bicycles are currently authorized to park on Lots L and J.\n\nThe minor subdivision application for 238 North Pine Street was continued to April 22, 2027, at the applicant's request, to allow time to pursue a single-family HARC approval instead. The 222 West San Juan Avenue subdivision work session was continued to November 19, 2026, at the applicant's request.",
-    votes: [{"item":"Shandoka lot prelim. PUD — continue to Dec 17","outcome":"Continued","tally":""}, {"item":"238 N. Pine St. minor subdivision — continue to Apr 22","outcome":"Continued","tally":""}, {"item":"222 W. San Juan Ave. subdivision work session — continue to Nov 19","outcome":"Continued","tally":""}],
-    videoUrl: "https://www.youtube.com/watch?v=jzRVXoqZaec"
-  },
-  {
-    sourceKey: "telluride",
-    sourceLabel: "Town of Telluride",
-    date: "2026-10-21",
-    title: "HARC — Oct 21, 2026",
-    recap: "HARC approved a payment-in-lieu of one required parking space at 510 West Columbia / 129 North Townsend. The property contains a contributing historic shed too narrow and low to accommodate a vehicle, and site constraints — including a utility transformer — preclude a second on-site space. The vote authorizes the planning director to proceed with administrative approval under Land Use Code 3-205.E.2. One commissioner voted no, believing tandem parking might be feasible.\n\nHARC approved **small-scale new construction at 785 Primrose Lane** (Lot 9, the Overlook at Telluride) with conditions: remove all building elements from the eastern 5-ft side yard setback except egress and retaining; significantly reduce glazing on Level 2 overall and at the south elevation of Level 3; and change the entry door side lights to no more than two-thirds light. Conditions regarding mass/scale and materials were struck. Vote was unanimous.\n\nA pending CA amendment for 214 South Fir, which had already been continued multiple times, was withdrawn by the applicant at the meeting rather than pursuing an 8-month tabling request.",
-    votes: [{"item":"Payment-in-lieu of parking, 510 W Columbia/129 N Townsend","outcome":"Passed","tally":""}, {"item":"Small-scale new construction, 785 Primrose Lane","outcome":"Passed","tally":"5-0"}],
-    videoUrl: "https://www.youtube.com/watch?v=zY-yjS_ESdo"
-  },
-  {
-    sourceKey: "ridgway",
-    sourceLabel: "Town of Ridgway",
-    date: "2026-10-21",
-    title: "Planning Commission — Oct 21, 2026",
-    recap: "The commission voted unanimously to recommend that town council adopt the **2026 Water Supply Element** as an addendum to the 2019 Ridgway Master Plan. The element covers the town's two water sources (Cottonwood Creek and Beaver Creek), supply and demand projections, infrastructure needs, and conservation goals. Staff noted the state requires a water supply element by December 31 to maintain compliance. Town council is expected to ratify it at its November 19 meeting.\n\nThe commission also received a work session update on Chapter 7 land use code updates. A walking tour of town is planned for November 18 before the next regular meeting, with a final planning commission hearing on the code updates pushed from December to January.\n\nOn other business: the Lena Street Commons applicant withdrew its proposed PUD amendment and will proceed under the existing approved development agreement. A third amendment to that agreement — addressing timeline only, not workforce housing obligations — will go to town council.",
-    votes: [{"item":"Recommend adoption of 2026 Water Supply Element","outcome":"Passed","tally":"7-0"}, {"item":"Approve September meeting minutes (w/ clerical edits)","outcome":"Passed","tally":""}],
-    videoUrl: "https://www.youtube.com/watch?v=zwaIUKRxtAI"
+    title: "Rico Board of Trustees — Oct 22, 2026",
+    recap: "The board denied a request by a property owner to waive or reduce the $9,535 water system improvement fee, citing lack of demonstrated hardship, precedent concerns, and the fee's direct nexus to each user's share of capital projects including Silver Creek reactivation and a third water tank.\n\nThe board approved renewal of the liquor license for Rock Lobster LLC (Mountain Top Liquor) and approved a use agreement for Rico Trails Alliance to hold a mountain film event at the Rico Community Center on January 8, 2027.\n\nThe board cancelled the November 3 municipal election, as only one write-in candidate qualified for the available trustee seat. First reading of the 2027 budget ordinance passed; second readings of three housekeeping ordinances repealing outdated provisions on town warrants, the old firehouse lease, and temporary sidewalk seating permits also passed. Third-quarter financial statements were approved.\n\nThe board received a Colorado Parks and Wildlife presentation on human-bear conflict reduction grants and discussed bear-resistant trash infrastructure options, including a possible centralized transfer station. Staff updated trustees on wastewater collection system design progress, Proposition 123 affordable-housing compliance, and mine-waste road remediation sampling showing 26 of 39 samples above action levels — the board directed staff to push Atlantic Richfield to include additional road segments.",
+    votes: [{"item":"Waiver of water system improvement fee — Greg Brown","outcome":"Failed","tally":""}, {"item":"Liquor license renewal — Rock Lobster LLC","outcome":"Passed","tally":""}, {"item":"Use agreement — Trails Alliance / Community Center Jan 8","outcome":"Passed","tally":""}, {"item":"Resolution 2026-01 — cancel municipal election","outcome":"Passed","tally":""}, {"item":"Letter of support — Historical Society Rico Center grant","outcome":"Passed","tally":""}, {"item":"Q3 financial statements","outcome":"Passed","tally":""}, {"item":"Ordinance 2026-13 first reading — 2027 budget","outcome":"Passed","tally":""}, {"item":"Ordinance 2026-10 second reading — repeal town warrants ordinance","outcome":"Passed","tally":""}],
+    videoUrl: "https://www.youtube.com/watch?v=1DNWCbGEQOk"
   },
   {
     sourceKey: "county",
@@ -1585,6 +1549,24 @@ const MEETING_RECAPS = [
     videoUrl: "https://www.youtube.com/watch?v=Skgdyzwae8s"
   },
   {
+    sourceKey: "ridgway",
+    sourceLabel: "Town of Ridgway",
+    date: "2026-10-21",
+    title: "Planning Commission — Oct 21, 2026",
+    recap: "The commission voted unanimously to recommend that town council adopt the **2026 Water Supply Element** as an addendum to the 2019 Ridgway Master Plan. The element covers the town's two water sources (Cottonwood Creek and Beaver Creek), supply and demand projections, infrastructure needs, and conservation goals. Staff noted the state requires a water supply element by December 31 to maintain compliance. Town council is expected to ratify it at its November 19 meeting.\n\nThe commission also received a work session update on Chapter 7 land use code updates. A walking tour of town is planned for November 18 before the next regular meeting, with a final planning commission hearing on the code updates pushed from December to January.\n\nOn other business: the Lena Street Commons applicant withdrew its proposed PUD amendment and will proceed under the existing approved development agreement. A third amendment to that agreement — addressing timeline only, not workforce housing obligations — will go to town council.",
+    votes: [{"item":"Recommend adoption of 2026 Water Supply Element","outcome":"Passed","tally":"7-0"}, {"item":"Approve September meeting minutes (w/ clerical edits)","outcome":"Passed","tally":""}],
+    videoUrl: "https://www.youtube.com/watch?v=zwaIUKRxtAI"
+  },
+  {
+    sourceKey: "telluride",
+    sourceLabel: "Town of Telluride",
+    date: "2026-10-21",
+    title: "HARC — Oct 21, 2026",
+    recap: "HARC approved a payment-in-lieu of one required parking space at 510 West Columbia / 129 North Townsend. The property contains a contributing historic shed too narrow and low to accommodate a vehicle, and site constraints — including a utility transformer — preclude a second on-site space. The vote authorizes the planning director to proceed with administrative approval under Land Use Code 3-205.E.2. One commissioner voted no, believing tandem parking might be feasible.\n\nHARC approved **small-scale new construction at 785 Primrose Lane** (Lot 9, the Overlook at Telluride) with conditions: remove all building elements from the eastern 5-ft side yard setback except egress and retaining; significantly reduce glazing on Level 2 overall and at the south elevation of Level 3; and change the entry door side lights to no more than two-thirds light. Conditions regarding mass/scale and materials were struck. Vote was unanimous.\n\nA pending CA amendment for 214 South Fir, which had already been continued multiple times, was withdrawn by the applicant at the meeting rather than pursuing an 8-month tabling request.",
+    votes: [{"item":"Payment-in-lieu of parking, 510 W Columbia/129 N Townsend","outcome":"Passed","tally":""}, {"item":"Small-scale new construction, 785 Primrose Lane","outcome":"Passed","tally":"5-0"}],
+    videoUrl: "https://www.youtube.com/watch?v=zY-yjS_ESdo"
+  },
+  {
     sourceKey: "mv",
     sourceLabel: "Mountain Village",
     date: "2026-10-15",
@@ -1594,15 +1576,6 @@ const MEETING_RECAPS = [
     videoUrl: "https://media.avcaptureall.cloud/meeting/4c730f8b-ae31-4f67-a23a-8874b2f5b385"
   },
   {
-    sourceKey: "ridgway",
-    sourceLabel: "Town of Ridgway",
-    date: "2026-10-14",
-    title: "Town Council — Oct 14, 2026",
-    recap: "Council approved the **Riverbend Townhome site plan** — five townhomes on Lot 10 of the Liddell-Stanton Business Park — with conditions including recordation of a 20-foot drainage and utility easement and approval of a companion amended plat. The project generated public comment focused on stormwater and flood modeling concerns from the neighboring property owner, who offered to fund a 2D flood study. Council found the approval criteria met and noted that multi-family housing is a use by right in the Historic Business District.\n\nThe companion **amended plat of Lot 4 and Outlot, Riverview Business Park** was also approved, vacating two 10-foot easements and creating a 20-foot drainage easement to route stormwater to the Uncompahgre River.\n\nCouncil adopted the town's **Housing Action Plan** per state Senate Bill 24-174 requirements and approved a resolution expressing intent to participate in the Proposition 123 **2027–2029 commitment cycle**, with a projected unit commitment of 13 units for Ridgeway.\n\nThe Workforce and Affordable Housing Committee declined to exercise right of first refusal on a deed-restricted unit at 683 Frederick Street, citing budget constraints and the absence of a housing acquisition fund. Council also approved a revised water conservation and management plan, a permanent easement with Wolf Lang Company for the Ridgeway Ditch diversion structure, an MOU with the Ridgeway Independent Film Festival organization allocating **$15,000**, confirmation of Stage 1 fire restrictions, and a target of **$100,000** for the 2027 community grant program. The draft 2027 fiscal year budget was introduced to meet statutory requirements, with a retreat scheduled for October 31.",
-    votes: [{"item":"Riverbend Townhome site plan approval","outcome":"Passed","tally":""}, {"item":"Amended plat, Riverview Business Park","outcome":"Passed","tally":""}, {"item":"Resolution 26-08: Housing Action Plan adoption","outcome":"Passed","tally":""}, {"item":"Prop 123 2027–2029 opt-in resolution","outcome":"Passed","tally":""}, {"item":"Decline right of first refusal – 683 Frederick St","outcome":"Passed","tally":""}, {"item":"Resolution 26-10: Water conservation plan","outcome":"Passed","tally":""}, {"item":"Permanent easement – Wolf Lang Company","outcome":"Passed","tally":""}, {"item":"MOU – Ridgeway Independent Film Festival ($15,000)","outcome":"Passed","tally":""}],
-    videoUrl: "https://www.youtube.com/watch?v=DP8JCxYE6Mo"
-  },
-  {
     sourceKey: "county",
     sourceLabel: "San Miguel County",
     date: "2026-10-14",
@@ -1610,6 +1583,15 @@ const MEETING_RECAPS = [
     recap: "Commissioners approved a consent agenda item authorizing the chair's signature on an amendment request letter for a local planning capacity grant, following the county's recent adoption of an expedited housing review policy. The $45,000 grant would direct $30,000 toward architectural and engineering fees for potential workforce housing at the Deep Creek Road and Bridge property, with $15,000 for personnel costs.\n\nCommissioners unanimously adopted Resolution 2026-39, amending a prior resolution to clarify the Office of Emergency Management's reporting structure. Emergency Manager Shannon Armstrong will now operate with greater autonomy as her own department head, reporting to commissioners through the county manager rather than under the sheriff's direct supervision.\n\nThe Veterans Service Officer reported a $45,000 grant secured a new vehicle to launch a regional veterans transportation service, running Wednesdays from Norwood through Ridgway to Montrose and Grand Junction. San Miguel County ranked first in the state for increasing veteran benefits last year.\n\nCommissioners discussed a proposed state excise tax bill that would allow counties to levy taxes on specific goods or activities, subject to voter approval — potentially targeting solar energy production or recreation services. Several county concerns from July feedback were not addressed in the revised draft. The topic was deferred for further reporting after a scheduled CCAT meeting. Commissioners also flagged an incoming $12,000 funding request from West End Family Link for a future agenda.",
     votes: [{"item":"Consent agenda — planning capacity grant letter","outcome":"Passed","tally":""}, {"item":"Resolution 2026-39 — emergency management restructure","outcome":"Passed","tally":""}],
     videoUrl: "https://www.youtube.com/watch?v=rk14kQjSs4Y"
+  },
+  {
+    sourceKey: "ridgway",
+    sourceLabel: "Town of Ridgway",
+    date: "2026-10-14",
+    title: "Town Council — Oct 14, 2026",
+    recap: "Council approved the **Riverbend Townhome site plan** — five townhomes on Lot 10 of the Liddell-Stanton Business Park — with conditions including recordation of a 20-foot drainage and utility easement and approval of a companion amended plat. The project generated public comment focused on stormwater and flood modeling concerns from the neighboring property owner, who offered to fund a 2D flood study. Council found the approval criteria met and noted that multi-family housing is a use by right in the Historic Business District.\n\nThe companion **amended plat of Lot 4 and Outlot, Riverview Business Park** was also approved, vacating two 10-foot easements and creating a 20-foot drainage easement to route stormwater to the Uncompahgre River.\n\nCouncil adopted the town's **Housing Action Plan** per state Senate Bill 24-174 requirements and approved a resolution expressing intent to participate in the Proposition 123 **2027–2029 commitment cycle**, with a projected unit commitment of 13 units for Ridgeway.\n\nThe Workforce and Affordable Housing Committee declined to exercise right of first refusal on a deed-restricted unit at 683 Frederick Street, citing budget constraints and the absence of a housing acquisition fund. Council also approved a revised water conservation and management plan, a permanent easement with Wolf Lang Company for the Ridgeway Ditch diversion structure, an MOU with the Ridgeway Independent Film Festival organization allocating **$15,000**, confirmation of Stage 1 fire restrictions, and a target of **$100,000** for the 2027 community grant program. The draft 2027 fiscal year budget was introduced to meet statutory requirements, with a retreat scheduled for October 31.",
+    votes: [{"item":"Riverbend Townhome site plan approval","outcome":"Passed","tally":""}, {"item":"Amended plat, Riverview Business Park","outcome":"Passed","tally":""}, {"item":"Resolution 26-08: Housing Action Plan adoption","outcome":"Passed","tally":""}, {"item":"Prop 123 2027–2029 opt-in resolution","outcome":"Passed","tally":""}, {"item":"Decline right of first refusal – 683 Frederick St","outcome":"Passed","tally":""}, {"item":"Resolution 26-10: Water conservation plan","outcome":"Passed","tally":""}, {"item":"Permanent easement – Wolf Lang Company","outcome":"Passed","tally":""}, {"item":"MOU – Ridgeway Independent Film Festival ($15,000)","outcome":"Passed","tally":""}],
+    videoUrl: "https://www.youtube.com/watch?v=DP8JCxYE6Mo"
   },
   {
     sourceKey: "telluride",
@@ -1640,15 +1622,6 @@ const MEETING_RECAPS = [
     minutesUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/Board-Packet_November-12th-2026.pdf"
   },
   {
-    sourceKey: "mv",
-    sourceLabel: "Mountain Village",
-    date: "2026-10-07",
-    title: "Mountain Village Town Council — Oct 7, 2026",
-    recap: "This was an all-day special budget work session for the proposed 2027 budget. No formal votes were taken; council gave staff direction on several items.\n\nOn the temporary mill levy credit: council reached rough consensus to continue it for another year but at a reduced level — approximately 5% year-over-year growth on existing property valuations rather than the 10% cap used last year. Staff will recalculate and bring a formal proposal to the next meeting.\n\nOther notable direction: the $750,000 Big Billy's breezeway snowmelt project stays in the budget as a placeholder pending a November work session to clarify legal easements and rights-of-way on Telski property. The community grants budget was directed upward by roughly 5% (from ~$203,000 to ~$213,000). Staff was asked to scale back and further define the IT/AI budget line items, with the understanding that supplemental appropriations would be sought once a program is defined. Council also discussed the 10-year capital plan including gondola controls, waterline replacements, the new wastewater plant design costs, and a possible parking garage expansion.",
-    votes: [],
-    videoUrl: "https://media.avcaptureall.cloud/meeting/56775c5f-d4a3-4a53-97b4-6bfa11c3a4dd"
-  },
-  {
     sourceKey: "county",
     sourceLabel: "San Miguel County",
     date: "2026-10-07",
@@ -1658,6 +1631,15 @@ const MEETING_RECAPS = [
     videoUrl: "https://www.youtube.com/watch?v=YucG9EKdbAo"
   },
   {
+    sourceKey: "mv",
+    sourceLabel: "Mountain Village",
+    date: "2026-10-07",
+    title: "Mountain Village Town Council — Oct 7, 2026",
+    recap: "This was an all-day special budget work session for the proposed 2027 budget. No formal votes were taken; council gave staff direction on several items.\n\nOn the temporary mill levy credit: council reached rough consensus to continue it for another year but at a reduced level — approximately 5% year-over-year growth on existing property valuations rather than the 10% cap used last year. Staff will recalculate and bring a formal proposal to the next meeting.\n\nOther notable direction: the $750,000 Big Billy's breezeway snowmelt project stays in the budget as a placeholder pending a November work session to clarify legal easements and rights-of-way on Telski property. The community grants budget was directed upward by roughly 5% (from ~$203,000 to ~$213,000). Staff was asked to scale back and further define the IT/AI budget line items, with the understanding that supplemental appropriations would be sought once a program is defined. Council also discussed the 10-year capital plan including gondola controls, waterline replacements, the new wastewater plant design costs, and a possible parking garage expansion.",
+    votes: [],
+    videoUrl: "https://media.avcaptureall.cloud/meeting/56775c5f-d4a3-4a53-97b4-6bfa11c3a4dd"
+  },
+  {
     sourceKey: "telluride",
     sourceLabel: "Town of Telluride",
     date: "2026-10-06",
@@ -1665,15 +1647,6 @@ const MEETING_RECAPS = [
     recap: "The dominant topic was a two-hour work session on the Marshal's Department's use of Flock automated license plate readers (ALPRs). Chief Marshall presented the technology's legal basis, operational uses, audit controls, and data-sharing limits under Colorado law. Council members raised concerns about data security, civil liberties, and potential federal misuse. The consensus at the end was to remove the Flock contract from the budget, effectively ending the program. No formal vote was taken during the work session; the direction was given to staff as a budget decision.\n\nCouncil unanimously approved a three-year extension of vested property rights for 221 West Colorado (New Sheridan Hotel), allowing additional suites and two employee housing units to move forward when market conditions improve.\n\nThe ethics code amendment (removal of the word \"profanity\" from general guidelines) passed on second reading, 6-0.\n\nTwo new alternates — Shayni Saftler and Marcin Ostromecki — were appointed to the Planning & Zoning Commission, 6-0. For HARC, council appointed Mark Shamba to a one-year regular seat, Matt Lee to a two-year regular seat, and Troy Gulick to a two-year alternate seat, all unanimously. Discussion touched on whether to impose term limits on HARC and P&Z chairs; staff was directed to prepare a work session on chair term limits.\n\nAn appeal hearing for 208 South Fir was scheduled for December 4.",
     votes: [{"item":"Vested property rights extension — 221 W Colorado","outcome":"Passed","tally":"6-0"}, {"item":"Ethics code amendment — 2nd reading","outcome":"Passed","tally":"6-0"}, {"item":"P&Z alternate appointments — Saftler & Ostromecki","outcome":"Passed","tally":"6-0"}, {"item":"HARC appointments — Shamba, Lee, Gulick","outcome":"Passed","tally":"7-0"}],
     videoUrl: "https://www.youtube.com/watch?v=4qp_ZrxhG2I"
-  },
-  {
-    sourceKey: "telluride",
-    sourceLabel: "Town of Telluride",
-    date: "2026-10-01",
-    title: "Town Council Budget Work Session — Oct 1, 2026",
-    recap: "Council held its first 2027 budget work session, covering the general fund, capital fund, and street/bridge/alley fund. The draft general fund shows revenues running about $1.88 million below expenditures, but with vacancy savings, contingency reserves, and one-time items factored in, the net shortfall is just over $800,000 — while the fund balance remains above 50%, well clear of the 35% target. Sales tax revenue for 2026 is down roughly 4.5% through August but recovering; the 2027 projection uses 3.2% growth over audited 2025 figures rather than the anomalous 2026 year.\n\nA $150,000 expense for floodplain (AO zone) remapping — inadvertently omitted from the proposed budget — was directed to be added back. Staff also flagged that the $100,000 previously listed for the Telluride Historic and Architectural Survey update was a memo error; that work will proceed only if grant funding is secured.\n\nOn the capital side, council gave direction to withhold the 2027 open-space fund transfer (roughly $348,500) for one year, structured as a one-time withholding rather than a loan, requiring an ordinance amendment. The gondola replacement project carries a $1.63 million capital fund allocation representing the town's 25% regional share. Council also directed staff to analyze whether TEMP funds can support upgrading the historic information center boiler to electric rather than gas-to-gas replacement.",
-    votes: [],
-    videoUrl: "https://www.youtube.com/watch?v=VM3hlLkPw0E"
   },
   {
     sourceKey: "mv",
@@ -1687,20 +1660,11 @@ const MEETING_RECAPS = [
   {
     sourceKey: "telluride",
     sourceLabel: "Town of Telluride",
-    date: "2026-09-30",
-    title: "HARC — Sep 30, 2026",
-    recap: "A special meeting was devoted entirely to the Carhenge Redevelopment project at 700 West Pacific — a proposed mixed-use, attainable-housing complex on town-owned land. The project is divided into three separate applications; none received approval. All three were continued to December 15–16, 2026 with revised conditions.\n\nFor Buildings A, B, and C (along the river), HARC directed the applicant to significantly reduce mass and scale, eliminate the loft level on Building C, step down facades more intentionally, reduce glazing on specific elevations, and add a dedicated pedestrian bridge per Accommodations Policy 6.\n\nFor Buildings D1 and D2, HARC called for significant mass-and-scale reductions including stepping the northwest corner down to a two-story element, eliminating fourth-story elements, and varying building materials across the three applications per AC31D.\n\nFor Buildings E1, E2, and E3, HARC again required significant reductions in perceived mass and scale — most urgently on E3 — elimination of fourth-story elements, breaking up continuous roof ridges on all three buildings, and increased attention to positive open space, site planning, and natural resources per AC3, AC13, and AC14. All three votes were unanimous.",
-    votes: [{"item":"Buildings A, B & C — continue to Dec w/ conditions","outcome":"Continued","tally":"6-0"}, {"item":"Buildings D1 & D2 — continue to Dec w/ conditions","outcome":"Continued","tally":"6-0"}, {"item":"Buildings E1, E2 & E3 — continue to Dec w/ conditions","outcome":"Continued","tally":"6-0"}],
-    videoUrl: "https://www.youtube.com/watch?v=xXw2-gwfaXA"
-  },
-  {
-    sourceKey: "telluride",
-    sourceLabel: "Town of Telluride",
-    date: "2026-09-30",
-    title: "Town Council (Special) — Sep 30, 2026",
-    recap: "Council met in special session to hear an appeal of the Planning and Zoning Commission's unanimous July 23 approval of a preliminary large-scale subdivision to consolidate two lots — Lot 34 and Lot 34B — into a single parcel at 700 West Pacific Avenue (the Carhenge lot). Three council members were recused due to proximity to the property, leaving a four-member quorum.\n\nAppellants argued that the town attorney never performed a required gatekeeping review of whether the applicant had authority to submit the application under the Bachmann Village covenants, that 17 of 23 subdivision design criteria were improperly bypassed, and that a pending HARC application showed development was in fact being proposed. Staff and the applicant's attorney countered that covenants are a private matter outside the land use code, that staging applications is lawful, and that inapplicable criteria are not waived. Acting town attorney advised that no written town-attorney sign-off is required under the code.\n\nCouncil voted 3-1 to affirm the PNZ decision. The dissenting member expressed concern that the Bachmann Village covenants were not factored into PNZ's factual basis. Council directed special counsel to draft a resolution memorializing the decision.",
-    votes: [{"item":"Affirm PNZ approval — Carhenge lot consolidation","outcome":"Passed","tally":"3-1"}],
-    videoUrl: "https://www.youtube.com/watch?v=vMvbknjbh4g"
+    date: "2026-10-01",
+    title: "Town Council Budget Work Session — Oct 1, 2026",
+    recap: "Council held its first 2027 budget work session, covering the general fund, capital fund, and street/bridge/alley fund. The draft general fund shows revenues running about $1.88 million below expenditures, but with vacancy savings, contingency reserves, and one-time items factored in, the net shortfall is just over $800,000 — while the fund balance remains above 50%, well clear of the 35% target. Sales tax revenue for 2026 is down roughly 4.5% through August but recovering; the 2027 projection uses 3.2% growth over audited 2025 figures rather than the anomalous 2026 year.\n\nA $150,000 expense for floodplain (AO zone) remapping — inadvertently omitted from the proposed budget — was directed to be added back. Staff also flagged that the $100,000 previously listed for the Telluride Historic and Architectural Survey update was a memo error; that work will proceed only if grant funding is secured.\n\nOn the capital side, council gave direction to withhold the 2027 open-space fund transfer (roughly $348,500) for one year, structured as a one-time withholding rather than a loan, requiring an ordinance amendment. The gondola replacement project carries a $1.63 million capital fund allocation representing the town's 25% regional share. Council also directed staff to analyze whether TEMP funds can support upgrading the historic information center boiler to electric rather than gas-to-gas replacement.",
+    votes: [],
+    videoUrl: "https://www.youtube.com/watch?v=VM3hlLkPw0E"
   },
   {
     sourceKey: "county",
@@ -1712,13 +1676,22 @@ const MEETING_RECAPS = [
     videoUrl: "https://www.youtube.com/watch?v=UAjUR20ORiw"
   },
   {
-    sourceKey: "ouray",
-    sourceLabel: "Ouray County",
-    date: "2026-09-29",
-    title: "BOCC — Sep 29, 2026",
-    recap: "Ouray County held its second 2027 budget work session, working through department spending plans aimed at closing a roughly $1.5–1.6 million general fund deficit. No formal votes were taken; commissioners gave direction to department heads and the county manager on bottom-line budgets, with a formal adoption meeting set for December 8.\n\nEMS presented the largest single development: a restructured budget that eliminates the general fund transfer entirely for 2027 — saving approximately $155,000 — through a revised billing matrix, moving employees onto Ridgway Fire's health insurance plan, and zeroing out the ambulance barn lease after Ouray Fire agreed to provide bay access at no cost.\n\nLand use was directed to meet the 15% reduction target even if it requires reducing staff hours or eliminating a position, with the county manager to work out specifics. A fee schedule update covering building permits (a ~29% inflation adjustment), land use permits, short-term rental renewals (proposed increase from $235 to $400), and road impact fees was authorized to proceed to a hearing.\n\nThe assessor, clerk/elections, treasurer, public health, IT/GIS, road and bridge, and human services budgets were reviewed and accepted as placeholders pending final reconciliation. Commissioners discussed including the BOCC share in the cost allocation to road and bridge (potentially ~$200,000), directing staff to verify feasibility. A sheriff's office work session is scheduled for the following Tuesday, following a Monday joint session with the City of Ouray on a proposed law enforcement cooperation agreement.",
-    votes: [],
-    videoUrl: "https://vimeo.com/1231719755"
+    sourceKey: "telluride",
+    sourceLabel: "Town of Telluride",
+    date: "2026-09-30",
+    title: "Town Council (Special) — Sep 30, 2026",
+    recap: "Council met in special session to hear an appeal of the Planning and Zoning Commission's unanimous July 23 approval of a preliminary large-scale subdivision to consolidate two lots — Lot 34 and Lot 34B — into a single parcel at 700 West Pacific Avenue (the Carhenge lot). Three council members were recused due to proximity to the property, leaving a four-member quorum.\n\nAppellants argued that the town attorney never performed a required gatekeeping review of whether the applicant had authority to submit the application under the Bachmann Village covenants, that 17 of 23 subdivision design criteria were improperly bypassed, and that a pending HARC application showed development was in fact being proposed. Staff and the applicant's attorney countered that covenants are a private matter outside the land use code, that staging applications is lawful, and that inapplicable criteria are not waived. Acting town attorney advised that no written town-attorney sign-off is required under the code.\n\nCouncil voted 3-1 to affirm the PNZ decision. The dissenting member expressed concern that the Bachmann Village covenants were not factored into PNZ's factual basis. Council directed special counsel to draft a resolution memorializing the decision.",
+    votes: [{"item":"Affirm PNZ approval — Carhenge lot consolidation","outcome":"Passed","tally":"3-1"}],
+    videoUrl: "https://www.youtube.com/watch?v=vMvbknjbh4g"
+  },
+  {
+    sourceKey: "telluride",
+    sourceLabel: "Town of Telluride",
+    date: "2026-09-30",
+    title: "HARC — Sep 30, 2026",
+    recap: "A special meeting was devoted entirely to the Carhenge Redevelopment project at 700 West Pacific — a proposed mixed-use, attainable-housing complex on town-owned land. The project is divided into three separate applications; none received approval. All three were continued to December 15–16, 2026 with revised conditions.\n\nFor Buildings A, B, and C (along the river), HARC directed the applicant to significantly reduce mass and scale, eliminate the loft level on Building C, step down facades more intentionally, reduce glazing on specific elevations, and add a dedicated pedestrian bridge per Accommodations Policy 6.\n\nFor Buildings D1 and D2, HARC called for significant mass-and-scale reductions including stepping the northwest corner down to a two-story element, eliminating fourth-story elements, and varying building materials across the three applications per AC31D.\n\nFor Buildings E1, E2, and E3, HARC again required significant reductions in perceived mass and scale — most urgently on E3 — elimination of fourth-story elements, breaking up continuous roof ridges on all three buildings, and increased attention to positive open space, site planning, and natural resources per AC3, AC13, and AC14. All three votes were unanimous.",
+    votes: [{"item":"Buildings A, B & C — continue to Dec w/ conditions","outcome":"Continued","tally":"6-0"}, {"item":"Buildings D1 & D2 — continue to Dec w/ conditions","outcome":"Continued","tally":"6-0"}, {"item":"Buildings E1, E2 & E3 — continue to Dec w/ conditions","outcome":"Continued","tally":"6-0"}],
+    videoUrl: "https://www.youtube.com/watch?v=xXw2-gwfaXA"
   },
   {
     sourceKey: "rico",
@@ -1728,6 +1701,15 @@ const MEETING_RECAPS = [
     recap: "The board held its first budget hearing for the 2027 fiscal year. Staff flagged a larger-than-expected sales tax decline, attributed partly to a slowdown in building permits and the wind-down of a major local project. The budget is described as conservative, with possible draws on reserves if the board later prioritizes a master plan or avalanche study. Grant funding for either item may also be pursued if opportunities arise.\n\nA $25,000 placeholder was included in the Rico Center grant line for back-stair repairs and AV equipment replacement. The board discussed combining maintenance and grooming positions and explored a volunteer grooming program for the coming winter.\n\nThe board directed staff to bring numbers to first reading on a pay increase for town marshals — options discussed included a $5/hour raise for the senior marshal and adding paid travel time for both officers. No vote was taken.\n\nOn the water fund, staff detailed the condition of an aging storage tank, with restoration quotes ranging from roughly $50,000 to $70,000. Two vendors offered to split payment across two budget cycles at no additional cost. A Silver Creek design-engineering grant previously expected did not materialize; staff is monitoring for the funding to reopen.",
     votes: [],
     videoUrl: "https://www.youtube.com/watch?v=OJHEQPCmfrs"
+  },
+  {
+    sourceKey: "ouray",
+    sourceLabel: "Ouray County",
+    date: "2026-09-29",
+    title: "BOCC — Sep 29, 2026",
+    recap: "Ouray County held its second 2027 budget work session, working through department spending plans aimed at closing a roughly $1.5–1.6 million general fund deficit. No formal votes were taken; commissioners gave direction to department heads and the county manager on bottom-line budgets, with a formal adoption meeting set for December 8.\n\nEMS presented the largest single development: a restructured budget that eliminates the general fund transfer entirely for 2027 — saving approximately $155,000 — through a revised billing matrix, moving employees onto Ridgway Fire's health insurance plan, and zeroing out the ambulance barn lease after Ouray Fire agreed to provide bay access at no cost.\n\nLand use was directed to meet the 15% reduction target even if it requires reducing staff hours or eliminating a position, with the county manager to work out specifics. A fee schedule update covering building permits (a ~29% inflation adjustment), land use permits, short-term rental renewals (proposed increase from $235 to $400), and road impact fees was authorized to proceed to a hearing.\n\nThe assessor, clerk/elections, treasurer, public health, IT/GIS, road and bridge, and human services budgets were reviewed and accepted as placeholders pending final reconciliation. Commissioners discussed including the BOCC share in the cost allocation to road and bridge (potentially ~$200,000), directing staff to verify feasibility. A sheriff's office work session is scheduled for the following Tuesday, following a Monday joint session with the City of Ouray on a proposed law enforcement cooperation agreement.",
+    votes: [],
+    videoUrl: "https://vimeo.com/1231719755"
   },
   {
     sourceKey: "smart",
@@ -1748,15 +1730,6 @@ const MEETING_RECAPS = [
     videoUrl: "https://media.avcaptureall.cloud/meeting/f0518ee8-8370-4a16-9138-d66835eaf7cd"
   },
   {
-    sourceKey: "telluride",
-    sourceLabel: "Town of Telluride",
-    date: "2026-09-24",
-    title: "Planning & Zoning — Sep 24, 2026",
-    recap: "The commission held a work session on a proposed Telluride R-1 School District employee housing project at the northwest corner of the Telluride Middle-High School site (725 West Colorado). The IGA between the town and the school district, already executed and effective, frames P&Z's review as limited to density, parking, and traffic. The proposal calls for four duplex buildings — eight one-bedroom units on a 0.91-acre site — which is within both the IGA's cap of ten units and the zone district's density limits. Staff noted that converting existing commuter parking spaces to resident parking produces no net parking loss and no added traffic.\n\nThe Shandoka Lot preliminary PUD public hearing was continued to the October 22, 2026 P&Z meeting at staff's request due to staff capacity.\n\nThe commission continued its work session on potential amendments to land use code sections 3-502 and 3-505 (landscaping and tree removal). Staff presented a peer-review of Aspen, Crested Butte, Boulder, and Breckenridge codes. Discussion centered on protection zones, damage definitions, replacement standards, and enforcement. The commission directed staff to convene a small working group — including arborists, a HARC member, and public works representation — to identify specific code problems before a draft amendment comes forward, likely in November.",
-    votes: [{"item":"Shandoka Lot preliminary PUD — continued to Oct 22","outcome":"Continued","tally":""}],
-    videoUrl: "https://www.youtube.com/watch?v=B2bYEedrpbo"
-  },
-  {
     sourceKey: "county",
     sourceLabel: "San Miguel County",
     date: "2026-09-24",
@@ -1766,13 +1739,13 @@ const MEETING_RECAPS = [
     videoUrl: "https://www.youtube.com/watch?v=wPoEdes-hkU"
   },
   {
-    sourceKey: "ouray",
-    sourceLabel: "Ouray County",
-    date: "2026-09-23",
-    title: "BOCC Budget Work Session — Sep 23, 2026",
-    recap: "The Board held its first 2026–27 budget work session, aiming to identify roughly $1.5 million in general-fund reductions. No formal votes were taken; commissioners gave direction to staff for a preliminary budget due October 13 and a final adoption December 8.\n\nKey directional outcomes: the County Attorney's office outside-legal-services line was set at $18,000 (down from $27,000); the Fairgrounds budget was accepted as presented, with staff projecting the facility could break even in 2027; the Building & Facilities and Courthouse Security budgets were held at 2026 levels with no cuts identified; the Emergency Management budget was accepted with a direction to seek $14,000 each from the City of Ouray and Town of Ridgway (up from $5,000 each) under the annual MOU; and the Vegetation Management budget was accepted with the second seasonal position eliminated.\n\nThe Sheriff's Office discussion was deferred — commissioners lacked the revenue data needed to evaluate the department's position. A follow-up work session was scheduled for the morning of October 6, after a joint city-county meeting on October 5.\n\nCommissioners directed staff to prepare a resolution dissolving the Pinon Local Improvement District and sweeping its roughly $224,000 surplus to offset Sheriff's Office expenditures. Outside contributions to EcoAction Partners, West Region Wildfire Council, UWP, and CAIC were each reduced to $100. A 15% reduction placeholder of approximately $34,400 was set for the District Attorney's budget. Staff reported that confirmed cuts so far total roughly $400,000, with the Pinon LID sweep bringing the running total to an estimated $624,000 of the $1.5 million target.",
-    votes: [],
-    videoUrl: "https://vimeo.com/1231717718"
+    sourceKey: "telluride",
+    sourceLabel: "Town of Telluride",
+    date: "2026-09-24",
+    title: "Planning & Zoning — Sep 24, 2026",
+    recap: "The commission held a work session on a proposed Telluride R-1 School District employee housing project at the northwest corner of the Telluride Middle-High School site (725 West Colorado). The IGA between the town and the school district, already executed and effective, frames P&Z's review as limited to density, parking, and traffic. The proposal calls for four duplex buildings — eight one-bedroom units on a 0.91-acre site — which is within both the IGA's cap of ten units and the zone district's density limits. Staff noted that converting existing commuter parking spaces to resident parking produces no net parking loss and no added traffic.\n\nThe Shandoka Lot preliminary PUD public hearing was continued to the October 22, 2026 P&Z meeting at staff's request due to staff capacity.\n\nThe commission continued its work session on potential amendments to land use code sections 3-502 and 3-505 (landscaping and tree removal). Staff presented a peer-review of Aspen, Crested Butte, Boulder, and Breckenridge codes. Discussion centered on protection zones, damage definitions, replacement standards, and enforcement. The commission directed staff to convene a small working group — including arborists, a HARC member, and public works representation — to identify specific code problems before a draft amendment comes forward, likely in November.",
+    votes: [{"item":"Shandoka Lot preliminary PUD — continued to Oct 22","outcome":"Continued","tally":""}],
+    videoUrl: "https://www.youtube.com/watch?v=B2bYEedrpbo"
   },
   {
     sourceKey: "county",
@@ -1786,11 +1759,11 @@ const MEETING_RECAPS = [
   {
     sourceKey: "ouray",
     sourceLabel: "Ouray County",
-    date: "2026-09-22",
-    title: "Ouray County BOCC — Sep 22, 2026",
-    recap: "The board approved a $145,000 supplemental grant amendment for the regional affordable housing Local Planning Capacity Grant, extending the agreement through October 2028 with no additional local match required. It also authorized the county's signature on a GOCO grant agreement with Trust for Land Restoration for the Silver Mountain Mine Property Acquisition — a roughly 100-acre parcel the county can secure for about $10,000 in Conservation Trust funds against nearly $400,000 in grant money.\n\nThe board approved cancellation of four software contracts (items 1, 3, 4, and 5 from a five-item list), preserving the Tyler Host Reporting Services needed for financial data backups, saving an estimated $30,000 in the 2027 budget. It also approved waivers of the active-rental requirement for all county short-term rentals for 2026, citing broad impacts from the Gold Mountain fire; 2027 cases will be handled individually.\n\nA public hearing resulted in unanimous approval of a special use permit amendment for a restaurant expansion at 35 Hotchkiss Avenue in Kelowna, with a four-year staff-renewal term and added conditions on parking lot access from Highway 550 and cooperation on the election drop box.\n\nOther unanimous actions: a DHSEM intergovernmental grant agreement covering 75% of the county's 25% EWP match; adoption of Resolution 2026-23 replacing the State Wildfire Code (effective September 24) to close a 35-acre exemption loophole and restore PUD/subdivision language; ratification of a LEAP MOU with Goodwill Colorado; a therapeutic-services purchase agreement for child welfare; appointment of Lexi Marr to the County Fair Board through October 2028; and a fourth extension of the emergency disaster declaration. The board deferred action on a veteran medical transportation IGA and new position with San Miguel County, directing staff to renegotiate terms given the county's budget constraints. Direction was given to opt in to the 2027–29 Proposition 123 affordable housing cycle with an 18-unit regional commitment.",
-    votes: [{"item":"Expenditures — consent agenda","outcome":"Passed","tally":""}, {"item":"Domestic Violence Awareness Month proclamation","outcome":"Passed","tally":""}, {"item":"Local Planning Capacity Grant amendment ($145k)","outcome":"Passed","tally":""}, {"item":"GOCO/TLR Silver Mountain Mine grant agreement","outcome":"Passed","tally":""}, {"item":"Contract cancellations (items 1,3,4,5) — ~$30k savings","outcome":"Passed","tally":""}, {"item":"Lexi Marr appointed to County Fair Board","outcome":"Passed","tally":""}, {"item":"DFPC Assumption of Control form","outcome":"Passed","tally":""}, {"item":"Conditional letter of intent — gravel pit shared access","outcome":"Passed","tally":""}],
-    videoUrl: "https://vimeo.com/1231715111"
+    date: "2026-09-23",
+    title: "BOCC Budget Work Session — Sep 23, 2026",
+    recap: "The Board held its first 2026–27 budget work session, aiming to identify roughly $1.5 million in general-fund reductions. No formal votes were taken; commissioners gave direction to staff for a preliminary budget due October 13 and a final adoption December 8.\n\nKey directional outcomes: the County Attorney's office outside-legal-services line was set at $18,000 (down from $27,000); the Fairgrounds budget was accepted as presented, with staff projecting the facility could break even in 2027; the Building & Facilities and Courthouse Security budgets were held at 2026 levels with no cuts identified; the Emergency Management budget was accepted with a direction to seek $14,000 each from the City of Ouray and Town of Ridgway (up from $5,000 each) under the annual MOU; and the Vegetation Management budget was accepted with the second seasonal position eliminated.\n\nThe Sheriff's Office discussion was deferred — commissioners lacked the revenue data needed to evaluate the department's position. A follow-up work session was scheduled for the morning of October 6, after a joint city-county meeting on October 5.\n\nCommissioners directed staff to prepare a resolution dissolving the Pinon Local Improvement District and sweeping its roughly $224,000 surplus to offset Sheriff's Office expenditures. Outside contributions to EcoAction Partners, West Region Wildfire Council, UWP, and CAIC were each reduced to $100. A 15% reduction placeholder of approximately $34,400 was set for the District Attorney's budget. Staff reported that confirmed cuts so far total roughly $400,000, with the Pinon LID sweep bringing the running total to an estimated $624,000 of the $1.5 million target.",
+    votes: [],
+    videoUrl: "https://vimeo.com/1231717718"
   },
   {
     sourceKey: "telluride",
@@ -1800,6 +1773,15 @@ const MEETING_RECAPS = [
     recap: "Council unanimously approved a resolution converting two Feno2 affordable housing units (215 East Colorado Avenue, units 1A and 2A) from town-constructed units to employee dwelling units, removing the maximum sale price cap. The Telluride Housing Authority board then approved the same conversion on its end, as required by the dual-beneficiary deed restriction structure.\n\nTHA also approved a policy statement setting 0% rent increases for 2027 rental rates, and extended the waitlist policy suspension through January 31, 2027, pending results of a third-party policy review.\n\nOn second reading, council unanimously authorized the sale of three affordable units: Spruce House unit H (226 East Pacific Ave) and both Feno2 units (1A and 2A). Sale timelines and lottery details will be worked out at the October 7 THA subcommittee meeting.\n\nCouncil approved on first reading an ethics code amendment removing the phrase \"above reproach\" and replacing it with specific conduct expectations — with a floor amendment dropping \"profanity\" in favor of language focused on civility and respect. Second reading is set for October 6.",
     votes: [{"item":"Resolution: convert Feno2 units 1A & 2A to EDUs (Council)","outcome":"Passed","tally":"7-0"}, {"item":"Resolution: convert Feno2 units 1A & 2A to EDUs (THA)","outcome":"Passed","tally":"7-0"}, {"item":"Policy statement: 0% rent increase for 2027","outcome":"Passed","tally":"7-0"}, {"item":"Policy statement: extend waitlist suspension to Jan 31, 2027","outcome":"Passed","tally":"7-0"}, {"item":"Ordinance 2nd reading: sale of Spruce House unit H","outcome":"Passed","tally":"7-0"}, {"item":"Ordinance 2nd reading: sale of Feno2 unit 1A","outcome":"Passed","tally":"7-0"}, {"item":"Ordinance 2nd reading: sale of Feno2 unit 2A","outcome":"Passed","tally":"7-0"}, {"item":"Ordinance 1st reading: ethics code conduct amendment","outcome":"Passed","tally":"7-0"}],
     videoUrl: "https://www.youtube.com/watch?v=M6Gkc6D0qTw"
+  },
+  {
+    sourceKey: "ouray",
+    sourceLabel: "Ouray County",
+    date: "2026-09-22",
+    title: "Ouray County BOCC — Sep 22, 2026",
+    recap: "The board approved a $145,000 supplemental grant amendment for the regional affordable housing Local Planning Capacity Grant, extending the agreement through October 2028 with no additional local match required. It also authorized the county's signature on a GOCO grant agreement with Trust for Land Restoration for the Silver Mountain Mine Property Acquisition — a roughly 100-acre parcel the county can secure for about $10,000 in Conservation Trust funds against nearly $400,000 in grant money.\n\nThe board approved cancellation of four software contracts (items 1, 3, 4, and 5 from a five-item list), preserving the Tyler Host Reporting Services needed for financial data backups, saving an estimated $30,000 in the 2027 budget. It also approved waivers of the active-rental requirement for all county short-term rentals for 2026, citing broad impacts from the Gold Mountain fire; 2027 cases will be handled individually.\n\nA public hearing resulted in unanimous approval of a special use permit amendment for a restaurant expansion at 35 Hotchkiss Avenue in Kelowna, with a four-year staff-renewal term and added conditions on parking lot access from Highway 550 and cooperation on the election drop box.\n\nOther unanimous actions: a DHSEM intergovernmental grant agreement covering 75% of the county's 25% EWP match; adoption of Resolution 2026-23 replacing the State Wildfire Code (effective September 24) to close a 35-acre exemption loophole and restore PUD/subdivision language; ratification of a LEAP MOU with Goodwill Colorado; a therapeutic-services purchase agreement for child welfare; appointment of Lexi Marr to the County Fair Board through October 2028; and a fourth extension of the emergency disaster declaration. The board deferred action on a veteran medical transportation IGA and new position with San Miguel County, directing staff to renegotiate terms given the county's budget constraints. Direction was given to opt in to the 2027–29 Proposition 123 affordable housing cycle with an 18-unit regional commitment.",
+    votes: [{"item":"Expenditures — consent agenda","outcome":"Passed","tally":""}, {"item":"Domestic Violence Awareness Month proclamation","outcome":"Passed","tally":""}, {"item":"Local Planning Capacity Grant amendment ($145k)","outcome":"Passed","tally":""}, {"item":"GOCO/TLR Silver Mountain Mine grant agreement","outcome":"Passed","tally":""}, {"item":"Contract cancellations (items 1,3,4,5) — ~$30k savings","outcome":"Passed","tally":""}, {"item":"Lexi Marr appointed to County Fair Board","outcome":"Passed","tally":""}, {"item":"DFPC Assumption of Control form","outcome":"Passed","tally":""}, {"item":"Conditional letter of intent — gravel pit shared access","outcome":"Passed","tally":""}],
+    videoUrl: "https://vimeo.com/1231715111"
   },
   {
     sourceKey: "smart",
@@ -1820,15 +1802,6 @@ const MEETING_RECAPS = [
     videoUrl: "https://www.youtube.com/watch?v=cuSYCwY9lMA"
   },
   {
-    sourceKey: "rico",
-    sourceLabel: "Rico",
-    date: "2026-09-17",
-    title: "Rico Board of Trustees — Sep 17, 2026",
-    recap: "The board approved a revocable license and operating plan agreement with the Rico Trails Alliance for the Rio Grande Southern River Trail North, covering trail construction, bridge maintenance, insurance, and periodic inspection reimbursements. The vote was 5-1, with one trustee voting no.\n\nA liquor license renewal for Boulder City Mixology LLC (Enterprise Bar and Grill) was approved unanimously. The mayor recused himself due to a planned future event with the licensee.\n\nThe board passed first readings of three ordinances repealing outdated local laws: Ordinance 2026-10 (town warrants), Ordinance 2026-11 (old firehouse lease), and Ordinance 2026-12 (temporary sidewalk service area permits). All passed 6-0. The sidewalk ordinance repeal drew discussion about liquor license boundaries and state highway jurisdiction; staff will research further before the second reading.\n\nA road erosion control access agreement was approved 6-0, allowing a contractor to begin mitigation work on town roads. Staff also briefed the board on plans to open investment accounts for the parks and sewer funds to capture higher interest returns. A special budget hearing was scheduled for Monday, September 28 at 6:30 p.m. The board voted to enter executive session to discuss a potential property transfer for road access to the north Argentine neighborhood.",
-    votes: [{"item":"RGS River Trail North license & operating plan","outcome":"Passed","tally":"5-1"}, {"item":"Liquor license renewal — Enterprise Bar and Grill","outcome":"Passed","tally":""}, {"item":"First reading — Ordinance 2026-10 (town warrants)","outcome":"Passed","tally":"6-0"}, {"item":"First reading — Ordinance 2026-11 (firehouse lease)","outcome":"Passed","tally":"6-0"}, {"item":"First reading — Ordinance 2026-12 (sidewalk permits)","outcome":"Passed","tally":"6-0"}, {"item":"Road erosion control access agreement","outcome":"Passed","tally":"6-0"}],
-    videoUrl: "https://www.youtube.com/watch?v=8RfRG5-CKhs"
-  },
-  {
     sourceKey: "mv",
     sourceLabel: "Mountain Village",
     date: "2026-09-17",
@@ -1838,13 +1811,13 @@ const MEETING_RECAPS = [
     videoUrl: "https://media.avcaptureall.cloud/meeting/cccbf5e1-eca4-4a46-b8b3-2ee4452ed273"
   },
   {
-    sourceKey: "ridgway",
-    sourceLabel: "Town of Ridgway",
-    date: "2026-09-16",
-    title: "Planning Commission — Sep 16, 2026",
-    recap: "The commission approved two linked applications for the Riverbend Town Homes project on Liddell Drive. A site plan for a five-unit, three-story townhome development was recommended to town council unanimously, with conditions including recordation of a 20-foot drainage and utility easement, approval of the related amended plat, and a revised geotech report before any building permit. The commission also unanimously approved a conditional use permit — within its own authority — for the building's size in the historic business zone.\n\nA companion amended plat for nearby parcels in the Riverview Business Park subdivision was recommended unanimously to town council. The plat vacates two existing 10-foot drainage easements that dead-end at a neighboring property line and replaces them with a new 20-foot easement connecting to the Uncompahgre River, establishing a public stormwater outfall that could eventually serve a broader drainage problem area.\n\nA third item — an amended plat and PUD amendment for Lena Street Commons — was continued to October 21 at the applicant's request.",
-    votes: [{"item":"Riverbend Town Homes site plan — recommend to council","outcome":"Passed","tally":""}, {"item":"Riverbend Town Homes conditional use permit","outcome":"Passed","tally":""}, {"item":"Amended plat, Riverview Business Park — recommend to council","outcome":"Passed","tally":""}, {"item":"Lena Street Commons amended plat/PUD — continued to Oct 21","outcome":"Continued","tally":""}],
-    videoUrl: "https://www.youtube.com/watch?v=A2zrmObL01E"
+    sourceKey: "rico",
+    sourceLabel: "Rico",
+    date: "2026-09-17",
+    title: "Rico Board of Trustees — Sep 17, 2026",
+    recap: "The board approved a revocable license and operating plan agreement with the Rico Trails Alliance for the Rio Grande Southern River Trail North, covering trail construction, bridge maintenance, insurance, and periodic inspection reimbursements. The vote was 5-1, with one trustee voting no.\n\nA liquor license renewal for Boulder City Mixology LLC (Enterprise Bar and Grill) was approved unanimously. The mayor recused himself due to a planned future event with the licensee.\n\nThe board passed first readings of three ordinances repealing outdated local laws: Ordinance 2026-10 (town warrants), Ordinance 2026-11 (old firehouse lease), and Ordinance 2026-12 (temporary sidewalk service area permits). All passed 6-0. The sidewalk ordinance repeal drew discussion about liquor license boundaries and state highway jurisdiction; staff will research further before the second reading.\n\nA road erosion control access agreement was approved 6-0, allowing a contractor to begin mitigation work on town roads. Staff also briefed the board on plans to open investment accounts for the parks and sewer funds to capture higher interest returns. A special budget hearing was scheduled for Monday, September 28 at 6:30 p.m. The board voted to enter executive session to discuss a potential property transfer for road access to the north Argentine neighborhood.",
+    votes: [{"item":"RGS River Trail North license & operating plan","outcome":"Passed","tally":"5-1"}, {"item":"Liquor license renewal — Enterprise Bar and Grill","outcome":"Passed","tally":""}, {"item":"First reading — Ordinance 2026-10 (town warrants)","outcome":"Passed","tally":"6-0"}, {"item":"First reading — Ordinance 2026-11 (firehouse lease)","outcome":"Passed","tally":"6-0"}, {"item":"First reading — Ordinance 2026-12 (sidewalk permits)","outcome":"Passed","tally":"6-0"}, {"item":"Road erosion control access agreement","outcome":"Passed","tally":"6-0"}],
+    videoUrl: "https://www.youtube.com/watch?v=8RfRG5-CKhs"
   },
   {
     sourceKey: "county",
@@ -1854,6 +1827,15 @@ const MEETING_RECAPS = [
     recap: "Commissioners took opposed positions on Amendment 81 (law enforcement/ICE communication), citing Sheriff Kovalt's memo that it circumvents existing statute, is vague, and raises due process concerns. On Amendment 86 (congressional redistricting), commissioners took no position, viewing it as redundant with existing safeguards.\n\nCommissioners approved a memorandum of understanding with the Town of Mountain Village and the Ridge at Telluride HOA clarifying that the 1999 Coonskin viewplane restriction uses a continuously sloped rather than stepped interpretation — with staff authorized to finalize details.\n\nThe 2025 county audit received a clean (unmodified) opinion on financial statements and federal single-audit compliance. Auditors flagged best-practice recommendations around communication between the finance and treasurer's offices, including joint reconciliation schedules and cross-training.\n\nA housing authority exception was approved for a deed-restricted property owner to rent his unit to qualified employees for another year, with conditions carried forward from the prior agreement plus a new prohibition on subleasing. The 2024 International Building Code and Low Energy Code adoption was continued to September 23. An IGA with Ouray County for veterans medical transportation was approved, as was a new part-time driver position to support the program. A year-round 32-hour fairgrounds maintenance position was also approved. Commissioners directed staff to update a resolution raising the assessor's authority to settle abatements to $20,000 (from $10,000) per new state law.",
     votes: [{"item":"MOU with Mountain Village on viewplane interpretation","outcome":"Passed","tally":"3-0"}, {"item":"Housing exception — David Whitlaw, annual leave","outcome":"Passed","tally":"3-0"}, {"item":"Continue 2024 IBC/Low Energy Code to Sep 23","outcome":"Continued","tally":"3-0"}, {"item":"IGA with Ouray County — veterans transportation","outcome":"Passed","tally":"3-0"}, {"item":"New veteran transportation driver position","outcome":"Passed","tally":"3-0"}, {"item":"New 32-hr year-round fairgrounds maintenance position","outcome":"Passed","tally":"3-0"}],
     videoUrl: "https://www.youtube.com/watch?v=VR6L_qdCyz4"
+  },
+  {
+    sourceKey: "ridgway",
+    sourceLabel: "Town of Ridgway",
+    date: "2026-09-16",
+    title: "Planning Commission — Sep 16, 2026",
+    recap: "The commission approved two linked applications for the Riverbend Town Homes project on Liddell Drive. A site plan for a five-unit, three-story townhome development was recommended to town council unanimously, with conditions including recordation of a 20-foot drainage and utility easement, approval of the related amended plat, and a revised geotech report before any building permit. The commission also unanimously approved a conditional use permit — within its own authority — for the building's size in the historic business zone.\n\nA companion amended plat for nearby parcels in the Riverview Business Park subdivision was recommended unanimously to town council. The plat vacates two existing 10-foot drainage easements that dead-end at a neighboring property line and replaces them with a new 20-foot easement connecting to the Uncompahgre River, establishing a public stormwater outfall that could eventually serve a broader drainage problem area.\n\nA third item — an amended plat and PUD amendment for Lena Street Commons — was continued to October 21 at the applicant's request.",
+    votes: [{"item":"Riverbend Town Homes site plan — recommend to council","outcome":"Passed","tally":""}, {"item":"Riverbend Town Homes conditional use permit","outcome":"Passed","tally":""}, {"item":"Amended plat, Riverview Business Park — recommend to council","outcome":"Passed","tally":""}, {"item":"Lena Street Commons amended plat/PUD — continued to Oct 21","outcome":"Continued","tally":""}],
+    videoUrl: "https://www.youtube.com/watch?v=A2zrmObL01E"
   },
   {
     sourceKey: "county",
@@ -1884,13 +1866,13 @@ const MEETING_RECAPS = [
     minutesUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART-Board-Meeting-Packet_October-8th-2026.pdf"
   },
   {
-    sourceKey: "county",
-    sourceLabel: "San Miguel County",
+    sourceKey: "ridgway",
+    sourceLabel: "Town of Ridgway",
     date: "2026-09-09",
-    title: "Board of County Commissioners — Sep 9, 2026",
-    recap: "Commissioners reviewed Colorado's November ballot measures and staked out positions. They agreed to oppose the constitutional right to natural gas (formerly Initiative 177), oppose the income tax rate cap, support the graduated income tax amendment (Amendment 87), support the TABOR revenue cap increase for K-12 education (Prop NN), and oppose the mandatory life-without-parole sentencing for human trafficking of a minor — taking an abstain position on the latter instead. Commissioners also agreed to oppose Amendment 84 (mail ballot ID requirement), oppose the constitutional right to hunt and fish, and oppose Prop 132 (mandatory fentanyl sentencing), with Sheriff Kovalt detailing the unfunded-mandate burden on rural jails. Amendment 85 (plain-language ballot requirement) drew initial interest but ended in an oppose position after staff flagged conflicts with existing constitutional ballot language. Amendment 81 (law enforcement/federal immigration communication) was held pending the sheriff's further research.\n\nCommissioners, sitting as the San Miguel County Housing Authority, approved Resolution 2026-34 amending the area median income limitations for certain Pinion Park deed-restricted properties — raising qualifying units from 80% AMI to 100% AMI, with the third \"whereas\" clause corrected to reflect AMI limits ranging from 80% to 180%.\n\nThe board held a lengthy work session on potential amendments to the county's deed-restriction covenant. Commissioners coalesced around a 4% annual appreciation cap (excluding Lawson Hill due to HOA declaration conflicts), dropping the \"subject to market forces\" language, maintaining the 1,200-hour employment standard, removing the option-to-purchase provision in favor of ensuring deed restrictions survive foreclosure via recording-order instructions, and tightening trust/estate provisions. Questions around qualifying income and remote workers were tabled for a follow-up session by end of October.\n\nOn staffing and capital matters, the county manager reported the Illium housing project (five sheriff's office units) came in at a $3.3 million GMP — roughly $1 million over initial estimates — and the project will be rebid rather than contracted at current figures. A new parks and open space manager, JD Wise, was hired and starts October 19. The planning director search was relaunched after the first round of interviews did not yield a hire.",
-    votes: [{"item":"Consent agenda","outcome":"Passed","tally":"3-0"}, {"item":"Resolution 2026-34: Pinion Park AMI limit change (80% to 100%)","outcome":"Passed","tally":"3-0"}, {"item":"Appoint Commissioner Gleason as CCI alternate for 2027 legislative priorities vote","outcome":"Passed","tally":"3-0"}],
-    videoUrl: "https://www.youtube.com/watch?v=i1grtO2SwzE"
+    title: "Ridgway Town Council — Sep 9, 2026",
+    recap: "Council unanimously approved a proclamation declaring September 2026 National Suicide Prevention Awareness Month. Two community events were approved: a parking-lot sale at the library on October 10th and a trunk-or-treat event at the same location on October 30th.\n\nTwo applicants were appointed to the Sustainability Advisory Board, filling vacancies left by three departing members. The board now has five members, still below its seven-member cap.\n\nCouncil authorized staff to issue an RFP for a consultant to develop 100% construction-level documents for the Ridgway Athletic Park Bike Park, drawing on $125,000 in previously earmarked athletic-park reserves. The move is aimed at making the coalition's application for a GO Colorado grant competitive.\n\nA contract with Surf Structures LLC (not to exceed $50,000) was approved for post-office-area sidewalk and Clinton Street valley-pan repairs, with Mesa Concrete as a named backup. Council also awarded a professional-services agreement to 2757 Design Co. to develop four pre-approved ADU plan sets, largely offset by a DOLA grant leaving the town's share just over $7,000.\n\nThe revised Marshal's Office overtime policy — lowering the overtime threshold from 86 to 80 hours in a 14-day pay period — was adopted. Resolution 26-07 formally accepted completion of the ductile-iron pipe replacement project. Stage Two fire restrictions were rescinded in favor of Stage One, and mandatory water restrictions were lifted entirely.",
+    votes: [{"item":"Suicide Prevention Awareness Month proclamation","outcome":"Passed","tally":""}, {"item":"Library parking lot use — Oct 10 community sale","outcome":"Passed","tally":""}, {"item":"Sustainability Advisory Board appointments","outcome":"Passed","tally":""}, {"item":"Award ADU plans contract to 2757 Design Co.","outcome":"Passed","tally":""}, {"item":"Sidewalk/valley-pan repairs — Surf Structures LLC","outcome":"Passed","tally":""}, {"item":"Library parking lot use — Oct 30 trunk-or-treat","outcome":"Passed","tally":""}, {"item":"Authorize RFP for Bike Park construction docs","outcome":"Passed","tally":""}, {"item":"Revised Marshal's Office overtime policy","outcome":"Passed","tally":""}],
+    videoUrl: "https://www.youtube.com/watch?v=O0WD-MM9NfQ"
   },
   {
     sourceKey: "ouray",
@@ -1902,13 +1884,13 @@ const MEETING_RECAPS = [
     videoUrl: "https://vimeo.com/1225421786"
   },
   {
-    sourceKey: "ridgway",
-    sourceLabel: "Town of Ridgway",
+    sourceKey: "county",
+    sourceLabel: "San Miguel County",
     date: "2026-09-09",
-    title: "Ridgway Town Council — Sep 9, 2026",
-    recap: "Council unanimously approved a proclamation declaring September 2026 National Suicide Prevention Awareness Month. Two community events were approved: a parking-lot sale at the library on October 10th and a trunk-or-treat event at the same location on October 30th.\n\nTwo applicants were appointed to the Sustainability Advisory Board, filling vacancies left by three departing members. The board now has five members, still below its seven-member cap.\n\nCouncil authorized staff to issue an RFP for a consultant to develop 100% construction-level documents for the Ridgway Athletic Park Bike Park, drawing on $125,000 in previously earmarked athletic-park reserves. The move is aimed at making the coalition's application for a GO Colorado grant competitive.\n\nA contract with Surf Structures LLC (not to exceed $50,000) was approved for post-office-area sidewalk and Clinton Street valley-pan repairs, with Mesa Concrete as a named backup. Council also awarded a professional-services agreement to 2757 Design Co. to develop four pre-approved ADU plan sets, largely offset by a DOLA grant leaving the town's share just over $7,000.\n\nThe revised Marshal's Office overtime policy — lowering the overtime threshold from 86 to 80 hours in a 14-day pay period — was adopted. Resolution 26-07 formally accepted completion of the ductile-iron pipe replacement project. Stage Two fire restrictions were rescinded in favor of Stage One, and mandatory water restrictions were lifted entirely.",
-    votes: [{"item":"Suicide Prevention Awareness Month proclamation","outcome":"Passed","tally":""}, {"item":"Library parking lot use — Oct 10 community sale","outcome":"Passed","tally":""}, {"item":"Sustainability Advisory Board appointments","outcome":"Passed","tally":""}, {"item":"Award ADU plans contract to 2757 Design Co.","outcome":"Passed","tally":""}, {"item":"Sidewalk/valley-pan repairs — Surf Structures LLC","outcome":"Passed","tally":""}, {"item":"Library parking lot use — Oct 30 trunk-or-treat","outcome":"Passed","tally":""}, {"item":"Authorize RFP for Bike Park construction docs","outcome":"Passed","tally":""}, {"item":"Revised Marshal's Office overtime policy","outcome":"Passed","tally":""}],
-    videoUrl: "https://www.youtube.com/watch?v=O0WD-MM9NfQ"
+    title: "Board of County Commissioners — Sep 9, 2026",
+    recap: "Commissioners reviewed Colorado's November ballot measures and staked out positions. They agreed to oppose the constitutional right to natural gas (formerly Initiative 177), oppose the income tax rate cap, support the graduated income tax amendment (Amendment 87), support the TABOR revenue cap increase for K-12 education (Prop NN), and oppose the mandatory life-without-parole sentencing for human trafficking of a minor — taking an abstain position on the latter instead. Commissioners also agreed to oppose Amendment 84 (mail ballot ID requirement), oppose the constitutional right to hunt and fish, and oppose Prop 132 (mandatory fentanyl sentencing), with Sheriff Kovalt detailing the unfunded-mandate burden on rural jails. Amendment 85 (plain-language ballot requirement) drew initial interest but ended in an oppose position after staff flagged conflicts with existing constitutional ballot language. Amendment 81 (law enforcement/federal immigration communication) was held pending the sheriff's further research.\n\nCommissioners, sitting as the San Miguel County Housing Authority, approved Resolution 2026-34 amending the area median income limitations for certain Pinion Park deed-restricted properties — raising qualifying units from 80% AMI to 100% AMI, with the third \"whereas\" clause corrected to reflect AMI limits ranging from 80% to 180%.\n\nThe board held a lengthy work session on potential amendments to the county's deed-restriction covenant. Commissioners coalesced around a 4% annual appreciation cap (excluding Lawson Hill due to HOA declaration conflicts), dropping the \"subject to market forces\" language, maintaining the 1,200-hour employment standard, removing the option-to-purchase provision in favor of ensuring deed restrictions survive foreclosure via recording-order instructions, and tightening trust/estate provisions. Questions around qualifying income and remote workers were tabled for a follow-up session by end of October.\n\nOn staffing and capital matters, the county manager reported the Illium housing project (five sheriff's office units) came in at a $3.3 million GMP — roughly $1 million over initial estimates — and the project will be rebid rather than contracted at current figures. A new parks and open space manager, JD Wise, was hired and starts October 19. The planning director search was relaunched after the first round of interviews did not yield a hire.",
+    votes: [{"item":"Consent agenda","outcome":"Passed","tally":"3-0"}, {"item":"Resolution 2026-34: Pinion Park AMI limit change (80% to 100%)","outcome":"Passed","tally":"3-0"}, {"item":"Appoint Commissioner Gleason as CCI alternate for 2027 legislative priorities vote","outcome":"Passed","tally":"3-0"}],
+    videoUrl: "https://www.youtube.com/watch?v=i1grtO2SwzE"
   },
   {
     sourceKey: "ouray",
@@ -1938,15 +1920,6 @@ const MEETING_RECAPS = [
     videoUrl: "https://www.youtube.com/watch?v=I1B3OGB1XzE"
   },
   {
-    sourceKey: "mv",
-    sourceLabel: "Mountain Village",
-    date: "2026-08-20",
-    title: "Mountain Village Town Council — Aug 20, 2026",
-    recap: "Council approved a budget appropriation resolution covering several items: $500,000 from TMVOA for fire mitigation efforts (defensive space rebates, assessments, and dead-tree removal on vacant lots); replacement of two Mountain Munchkins vans funded through the Child Development Fund; and $200,000 for the first-ever YES Program down payment assistance application, helping a longtime local purchase a home in Placerville with a deed restriction and 4% annual price appreciation cap attached.\n\nCouncil also passed a resolution setting a 4% annual price appreciation cap for affordable housing restriction properties under municipal code section 16.02.070, aligning those units with the Meadowlark and YES Program standards.\n\nOver DRB's 5-1 recommendation for denial, council approved a conditional use permit allowing a temporary office use at the vacant Wells Fargo space (Lot 68R, Unit 1A) for up to three years — through August 20, 2029 — to house construction staff for the Four Seasons project. The approval included conditions requiring Telski to market all vacant commercial spaces publicly within 45 days and prohibiting tenants from using the 11 parking spaces directly in front of the unit. The staff-level one-year extension was removed.\n\nCouncil approved amended bylaws for the Plaza Vending Committee, replacing the staff voting seat with a TMVOA-recommended representative to be appointed by council. First reading of an ordinance making a parallel change to the Public Art Commission's composition also passed. A worker protection ordinance proposal — covering anonymous complaint portals, up-the-chain contractor liability, business license accountability, and a CEO pay-ratio fee — was presented by Thrive Community Health Network and Raíces en Fronteras; council directed staff to research a framework and return with options.",
-    votes: [{"item":"Budget appropriation resolution (fire mitigation, vans, YES Program)","outcome":"Passed","tally":"6-0"}, {"item":"Resolution setting 4% price appreciation cap (16.02.070)","outcome":"Passed","tally":""}, {"item":"CUP for temporary office at Lot 68R Unit 1A (Wells Fargo space)","outcome":"Passed","tally":"5-1"}, {"item":"Resolution amending Plaza Vending Committee bylaws","outcome":"Passed","tally":""}, {"item":"First reading: ordinance amending Public Art Commission (Ch. 2.18)","outcome":"Passed","tally":""}],
-    videoUrl: "https://media.avcaptureall.cloud/meeting/3e38de7b-9e4f-43e3-8a96-2d5b71511d10"
-  },
-  {
     sourceKey: "telluride",
     sourceLabel: "Town of Telluride",
     date: "2026-08-20",
@@ -1954,6 +1927,15 @@ const MEETING_RECAPS = [
     recap: "Two items were continued without discussion. The Telluride School District R-1 employee housing work session — proposed new construction at the middle school site — was continued to September 24, pending the town's intergovernmental agreement with the district, which awaits the school board's signature. A minor subdivision application for 238 North Pine Street was continued to October 22, with staff noting it will be recommended for withdrawal if the applicant is not ready to proceed at that meeting.\n\nThe commission held a comprehensive plan status update with consultants Logan Simpson. Phase one outreach reached roughly 480 in-person contacts and 357 questionnaire responses; top themes were housing and affordability, sustainability, and community equity. Commissioners flagged concerns about census data understating the Hispanic population, the absence of natural-hazard topics (wildfire, flood, mudslide) from phase-one findings, and the need for higher engagement numbers. The team is targeting a major community outreach push in late September through October, with a follow-up work session tentatively set for September 17.\n\nThe commission then took up a discussion on Land Use Code Section 3-505 governing tree maintenance, removal, and relocation. Two local arborists addressed the commission, raising concerns about inconsistent permitting, the lack of a clear hazard-tree definition, mitigation fees that discourage removal of genuinely dangerous trees, and staff turnover creating unpredictable reviews. Key themes included the need for a formal hazard-tree definition, a public tree inventory, streamlined site-visit protocols, and the long-term possibility of a municipal arborist position. No code amendments were adopted; next steps include a community info session for contractors on August 25 and a follow-up work session at the September 24 regular meeting.",
     votes: [{"item":"Continue R-1 employee housing work session to Sep 24","outcome":"Continued","tally":""}, {"item":"Continue 238 N Pine St minor subdivision to Oct 22","outcome":"Continued","tally":""}],
     videoUrl: "https://www.youtube.com/watch?v=owcOgLJ1Qto"
+  },
+  {
+    sourceKey: "mv",
+    sourceLabel: "Mountain Village",
+    date: "2026-08-20",
+    title: "Mountain Village Town Council — Aug 20, 2026",
+    recap: "Council approved a budget appropriation resolution covering several items: $500,000 from TMVOA for fire mitigation efforts (defensive space rebates, assessments, and dead-tree removal on vacant lots); replacement of two Mountain Munchkins vans funded through the Child Development Fund; and $200,000 for the first-ever YES Program down payment assistance application, helping a longtime local purchase a home in Placerville with a deed restriction and 4% annual price appreciation cap attached.\n\nCouncil also passed a resolution setting a 4% annual price appreciation cap for affordable housing restriction properties under municipal code section 16.02.070, aligning those units with the Meadowlark and YES Program standards.\n\nOver DRB's 5-1 recommendation for denial, council approved a conditional use permit allowing a temporary office use at the vacant Wells Fargo space (Lot 68R, Unit 1A) for up to three years — through August 20, 2029 — to house construction staff for the Four Seasons project. The approval included conditions requiring Telski to market all vacant commercial spaces publicly within 45 days and prohibiting tenants from using the 11 parking spaces directly in front of the unit. The staff-level one-year extension was removed.\n\nCouncil approved amended bylaws for the Plaza Vending Committee, replacing the staff voting seat with a TMVOA-recommended representative to be appointed by council. First reading of an ordinance making a parallel change to the Public Art Commission's composition also passed. A worker protection ordinance proposal — covering anonymous complaint portals, up-the-chain contractor liability, business license accountability, and a CEO pay-ratio fee — was presented by Thrive Community Health Network and Raíces en Fronteras; council directed staff to research a framework and return with options.",
+    votes: [{"item":"Budget appropriation resolution (fire mitigation, vans, YES Program)","outcome":"Passed","tally":"6-0"}, {"item":"Resolution setting 4% price appreciation cap (16.02.070)","outcome":"Passed","tally":""}, {"item":"CUP for temporary office at Lot 68R Unit 1A (Wells Fargo space)","outcome":"Passed","tally":"5-1"}, {"item":"Resolution amending Plaza Vending Committee bylaws","outcome":"Passed","tally":""}, {"item":"First reading: ordinance amending Public Art Commission (Ch. 2.18)","outcome":"Passed","tally":""}],
+    videoUrl: "https://media.avcaptureall.cloud/meeting/3e38de7b-9e4f-43e3-8a96-2d5b71511d10"
   },
   {
     sourceKey: "telluride",
@@ -1996,19 +1978,19 @@ const MEETING_RECAPS = [
     sourceKey: "mv",
     sourceLabel: "Mountain Village",
     date: "2026-08-06",
-    title: "Design Review Board — Aug 6, 2026",
-    recap: "The board approved an initial architecture and site review for a new four-unit multi-family condominium building at Lot 726-R1 on Pennington Place. The J-shaped, three-level structure will complement the existing six-unit Pennington Lodge, stepping down the hillside at well under the 48-foot height limit. A specific approval was granted for a secondary curb cut off Pennington Place, supported by both the public works director and fire marshal. A required fire-truck turnaround condition was dropped after staff confirmed the driveway falls under the 150-foot trigger length.\n\nThe board approved a final architecture review for Belvedere 3, a 19-condominium and two employee-unit multi-family building at Lot 27A on Lost Creek Lane. The vote was not unanimous; one member dissented, citing concerns about the scope of encroachments into the general easements — including a pool and spa — and unresolved lighting plan compliance. Conditions added include: stone cladding raised to 35% (with staff and chair sign-off on revised elevations), full ADA parking compliance, a lighting plan with foot-candle study reviewed by staff and one board member, and a blanket requirement that the applicant secure all necessary easements before construction.\n\nThe board voted to recommend denial to Town Council of a conditional use permit that would have allowed Telluride Ski & Golf to lease the vacant former Wells Fargo ground-floor space in the Palmyra Building as temporary office space for up to three years. Members broadly agreed the use conflicts with long-standing goals for ground-floor retail vitality on a primary pedestrian route in the village core.",
-    votes: [{"item":"Initial arch/site review — 4 units, Pennington Place","outcome":"Passed","tally":""}, {"item":"Final arch review — Belvedere 3, Lost Creek Lane","outcome":"Passed","tally":""}, {"item":"CUP recommendation — office space, 620 MV Blvd 1A","outcome":"Failed","tally":""}],
-    videoUrl: "https://media.avcaptureall.cloud/meeting/8ba62c5e-4012-4c9d-881e-7f6940944abd"
+    title: "Mountain Village Town Council — Jul 16, 2025",
+    recap: "Council approved a rezone and density transfer at 306 Adams Ranch Road (Lot 640A), allowing Telluride Ski & Golf to add 15 deed-restricted employee apartments to an existing 30-unit complex. The vote was 4-3, with the dissenting members preferring to continue the application until a formal use-and-maintenance agreement for the adjacent open-space lawn was secured as a condition. The majority chose to approve without that condition, expressing trust that a park agreement would follow.\n\nCouncil also approved a variance allowing the existing 1,716-square-foot accessory dwelling unit at 500 Benchmark Drive to exceed the CDC's 1,500-square-foot ADU limit, resolving a pre-purchase discrepancy.\n\nA lighting-code amendment (CDC Section 17.5.12) passed on second reading, with a last-minute addition exempting wall-mounted sconces and soffit fixtures on existing structures from mandatory replacement — provided bulbs meet a 2,700 Kelvin-or-below color temperature. Staff was directed to develop an incentive program proposal for the 2027 budget.\n\nCouncil also approved Q2 2026 financials, appointed three members to the VCA Residents Committee for two-year terms, adopted a resolution correcting application types in the Prop 123 expedited-review policy, and extended the Stage 2 fire restrictions.",
+    votes: [{"item":"Rezone & density transfer — 306 Adams Ranch Rd","outcome":"Passed","tally":"4-3"}, {"item":"ADU floor-area variance — 500 Benchmark Dr","outcome":"Passed","tally":""}, {"item":"Lighting code amendment — 2nd reading","outcome":"Passed","tally":""}, {"item":"Q2 2026 financials approval","outcome":"Passed","tally":""}, {"item":"VCA Residents Committee — 3 appointments","outcome":"Passed","tally":""}, {"item":"Prop 123 resolution correction","outcome":"Passed","tally":""}, {"item":"Extend Stage 2 fire restrictions","outcome":"Passed","tally":""}],
+    videoUrl: "https://media.avcaptureall.cloud/meeting/400b4a0e-0d7e-40d9-b64d-71fca2f808aa"
   },
   {
     sourceKey: "mv",
     sourceLabel: "Mountain Village",
     date: "2026-08-06",
-    title: "Mountain Village Town Council — Jul 16, 2025",
-    recap: "Council approved a rezone and density transfer at 306 Adams Ranch Road (Lot 640A), allowing Telluride Ski & Golf to add 15 deed-restricted employee apartments to an existing 30-unit complex. The vote was 4-3, with the dissenting members preferring to continue the application until a formal use-and-maintenance agreement for the adjacent open-space lawn was secured as a condition. The majority chose to approve without that condition, expressing trust that a park agreement would follow.\n\nCouncil also approved a variance allowing the existing 1,716-square-foot accessory dwelling unit at 500 Benchmark Drive to exceed the CDC's 1,500-square-foot ADU limit, resolving a pre-purchase discrepancy.\n\nA lighting-code amendment (CDC Section 17.5.12) passed on second reading, with a last-minute addition exempting wall-mounted sconces and soffit fixtures on existing structures from mandatory replacement — provided bulbs meet a 2,700 Kelvin-or-below color temperature. Staff was directed to develop an incentive program proposal for the 2027 budget.\n\nCouncil also approved Q2 2026 financials, appointed three members to the VCA Residents Committee for two-year terms, adopted a resolution correcting application types in the Prop 123 expedited-review policy, and extended the Stage 2 fire restrictions.",
-    votes: [{"item":"Rezone & density transfer — 306 Adams Ranch Rd","outcome":"Passed","tally":"4-3"}, {"item":"ADU floor-area variance — 500 Benchmark Dr","outcome":"Passed","tally":""}, {"item":"Lighting code amendment — 2nd reading","outcome":"Passed","tally":""}, {"item":"Q2 2026 financials approval","outcome":"Passed","tally":""}, {"item":"VCA Residents Committee — 3 appointments","outcome":"Passed","tally":""}, {"item":"Prop 123 resolution correction","outcome":"Passed","tally":""}, {"item":"Extend Stage 2 fire restrictions","outcome":"Passed","tally":""}],
-    videoUrl: "https://media.avcaptureall.cloud/meeting/400b4a0e-0d7e-40d9-b64d-71fca2f808aa"
+    title: "Design Review Board — Aug 6, 2026",
+    recap: "The board approved an initial architecture and site review for a new four-unit multi-family condominium building at Lot 726-R1 on Pennington Place. The J-shaped, three-level structure will complement the existing six-unit Pennington Lodge, stepping down the hillside at well under the 48-foot height limit. A specific approval was granted for a secondary curb cut off Pennington Place, supported by both the public works director and fire marshal. A required fire-truck turnaround condition was dropped after staff confirmed the driveway falls under the 150-foot trigger length.\n\nThe board approved a final architecture review for Belvedere 3, a 19-condominium and two employee-unit multi-family building at Lot 27A on Lost Creek Lane. The vote was not unanimous; one member dissented, citing concerns about the scope of encroachments into the general easements — including a pool and spa — and unresolved lighting plan compliance. Conditions added include: stone cladding raised to 35% (with staff and chair sign-off on revised elevations), full ADA parking compliance, a lighting plan with foot-candle study reviewed by staff and one board member, and a blanket requirement that the applicant secure all necessary easements before construction.\n\nThe board voted to recommend denial to Town Council of a conditional use permit that would have allowed Telluride Ski & Golf to lease the vacant former Wells Fargo ground-floor space in the Palmyra Building as temporary office space for up to three years. Members broadly agreed the use conflicts with long-standing goals for ground-floor retail vitality on a primary pedestrian route in the village core.",
+    votes: [{"item":"Initial arch/site review — 4 units, Pennington Place","outcome":"Passed","tally":""}, {"item":"Final arch review — Belvedere 3, Lost Creek Lane","outcome":"Passed","tally":""}, {"item":"CUP recommendation — office space, 620 MV Blvd 1A","outcome":"Failed","tally":""}],
+    videoUrl: "https://media.avcaptureall.cloud/meeting/8ba62c5e-4012-4c9d-881e-7f6940944abd"
   },
   {
     sourceKey: "telluride",
@@ -2039,15 +2021,6 @@ const MEETING_RECAPS = [
     minutesUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART-Board-meeting-packet_August-13th-2026.pdf"
   },
   {
-    sourceKey: "mv",
-    sourceLabel: "Mountain Village",
-    date: "2026-07-21",
-    title: "Mountain Village Town Council — Jul 21, 2026",
-    recap: "Council appointed three new members to the VCA Residents Advisory Committee for two-year terms.\n\nThe main event was a 4-2 vote approving second reading of an ordinance rezoning and authorizing a density transfer at Lot 640A, 306 Adams Ranch Road, allowing 15 additional employee apartment units (all two-bedroom) in a new building on the northeast corner of the existing Mountain View employee housing site. The dissenting votes came from two councilmembers who wanted conditions requiring a formal use-and-maintenance agreement for the adjacent open-space field before the project could proceed. The majority chose to approve without that condition, citing the value of private workforce housing and a desire to extend goodwill toward the developer.\n\nCouncil approved second reading of an ordinance amending the Community Development Code's lighting regulations. A late amendment exempts existing wall-mounted fixtures and sconces attached to a structure from mandatory replacement, while still requiring bulb color temperature at or below 2,700 Kelvin. New construction remains fully subject to the updated rules; the five- and ten-year compliance timelines for other exterior lighting are unchanged. Staff was directed to study a potential fixture-incentive program for the 2027 budget.\n\nOther actions: Q2 2026 financials approved; a resolution correcting application types under Proposition 123 affordable-housing expedited review approved; Stage 2 fire restrictions extended; and an ADU floor-area variance for an existing structure at 500 Benchmark Drive approved.",
-    votes: [{"item":"VCA Residents Advisory Committee appointments (3)","outcome":"Passed","tally":""}, {"item":"Q2 2026 financials approval","outcome":"Passed","tally":""}, {"item":"Rezone & density transfer — 306 Adams Ranch Rd (15 units)","outcome":"Passed","tally":"4-2"}, {"item":"ADU floor-area variance — 500 Benchmark Drive","outcome":"Passed","tally":""}, {"item":"Lighting regulations code amendment (CDC §17.5.12)","outcome":"Passed","tally":""}, {"item":"Prop 123 resolution correction — expedited review types","outcome":"Passed","tally":""}, {"item":"Stage 2 fire restrictions extension","outcome":"Passed","tally":""}, {"item":"Motion to extend meeting beyond time limit","outcome":"Passed","tally":""}],
-    videoUrl: "https://media.avcaptureall.cloud/meeting/cd3f90c7-4db2-46f9-a23e-94cd069ced43"
-  },
-  {
     sourceKey: "telluride",
     sourceLabel: "Town of Telluride",
     date: "2026-07-21",
@@ -2059,11 +2032,11 @@ const MEETING_RECAPS = [
   {
     sourceKey: "mv",
     sourceLabel: "Mountain Village",
-    date: "2026-07-16",
-    title: "Mountain Village Town Council — Jul 16, 2026",
-    recap: "Council approved the second reading of an ordinance rezoning and transferring density at Lot 640A, 306 Adams Ranch Road, allowing Telluride Ski & Golf to add 15 employee apartment units to the existing Mountain View workforce housing complex. The vote was 4-2. Conditions require completion of the Class 3 design review by the DRB and approval of a minor subdivision plat. Several councilmembers had pushed for an additional condition tying approval to a formal use-and-maintenance agreement for the adjacent open-space field; that condition was not included in the motion that passed.\n\nCouncil also approved on second reading an ordinance amending the Community Development Code's lighting regulations. A last-minute amendment exempts existing wall-mounted sconces and soffit/covered-roof/under-deck fixtures from mandatory replacement, provided bulbs are 2,700 Kelvin or below; staff was directed to explore an incentive program for the 2027 budget. The vote appeared unanimous.\n\nCouncil approved a resolution correcting application types in a previously adopted Proposition 123 affordable-housing expedited-review resolution, and approved a resolution extending the Stage 2 fire restrictions. Three members were appointed to the VCA Resident Advisory Committee for two-year terms. Q2 2026 financials were approved; the town is roughly $500,000 behind in sales tax year-to-date.",
-    votes: [{"item":"Rezone & density transfer — 306 Adams Ranch Rd","outcome":"Passed","tally":"4-2"}, {"item":"Lighting regulations CDC amendment — 2nd reading","outcome":"Passed","tally":""}, {"item":"ADU floor-area variance — 500 Benchmark Dr","outcome":"Passed","tally":""}, {"item":"Prop 123 expedited-review resolution correction","outcome":"Passed","tally":""}, {"item":"Stage 2 fire restrictions extension","outcome":"Passed","tally":""}, {"item":"Q2 2026 financials approval","outcome":"Passed","tally":""}, {"item":"VCA Resident Advisory Committee appointments (3)","outcome":"Passed","tally":""}],
-    videoUrl: "https://media.avcaptureall.cloud/meeting/912ff751-d475-434d-ac8f-dd55087c180e"
+    date: "2026-07-21",
+    title: "Mountain Village Town Council — Jul 21, 2026",
+    recap: "Council appointed three new members to the VCA Residents Advisory Committee for two-year terms.\n\nThe main event was a 4-2 vote approving second reading of an ordinance rezoning and authorizing a density transfer at Lot 640A, 306 Adams Ranch Road, allowing 15 additional employee apartment units (all two-bedroom) in a new building on the northeast corner of the existing Mountain View employee housing site. The dissenting votes came from two councilmembers who wanted conditions requiring a formal use-and-maintenance agreement for the adjacent open-space field before the project could proceed. The majority chose to approve without that condition, citing the value of private workforce housing and a desire to extend goodwill toward the developer.\n\nCouncil approved second reading of an ordinance amending the Community Development Code's lighting regulations. A late amendment exempts existing wall-mounted fixtures and sconces attached to a structure from mandatory replacement, while still requiring bulb color temperature at or below 2,700 Kelvin. New construction remains fully subject to the updated rules; the five- and ten-year compliance timelines for other exterior lighting are unchanged. Staff was directed to study a potential fixture-incentive program for the 2027 budget.\n\nOther actions: Q2 2026 financials approved; a resolution correcting application types under Proposition 123 affordable-housing expedited review approved; Stage 2 fire restrictions extended; and an ADU floor-area variance for an existing structure at 500 Benchmark Drive approved.",
+    votes: [{"item":"VCA Residents Advisory Committee appointments (3)","outcome":"Passed","tally":""}, {"item":"Q2 2026 financials approval","outcome":"Passed","tally":""}, {"item":"Rezone & density transfer — 306 Adams Ranch Rd (15 units)","outcome":"Passed","tally":"4-2"}, {"item":"ADU floor-area variance — 500 Benchmark Drive","outcome":"Passed","tally":""}, {"item":"Lighting regulations code amendment (CDC §17.5.12)","outcome":"Passed","tally":""}, {"item":"Prop 123 resolution correction — expedited review types","outcome":"Passed","tally":""}, {"item":"Stage 2 fire restrictions extension","outcome":"Passed","tally":""}, {"item":"Motion to extend meeting beyond time limit","outcome":"Passed","tally":""}],
+    videoUrl: "https://media.avcaptureall.cloud/meeting/cd3f90c7-4db2-46f9-a23e-94cd069ced43"
   },
   {
     sourceKey: "county",
@@ -2073,6 +2046,15 @@ const MEETING_RECAPS = [
     recap: "San Miguel County's Strategic Stakeholders Roundtable held its sixth session focused on proposed land use code changes tied to workforce housing. The group reached informal consensus on two density questions: by-right density in both the low-density and medium-density zone districts will remain at one dwelling unit per 35 acres, with any additional density available only through affordable-housing bonuses.\n\nA side setback reduction from 12.5 to 10 feet in medium and high-density zones was approved by a show of hands with one dissent.\n\nDiscussion on high-density zones and the structure of density-bonus tiers was left unresolved; staff will develop bonus scenarios for a follow-up session scheduled for the morning of Monday, July 28. A joint planning commission and Board of County Commissioners work session is set for July 29.",
     videoUrl: "https://www.youtube.com/watch?v=T8SXtsAOB70",
     votes: []
+  },
+  {
+    sourceKey: "mv",
+    sourceLabel: "Mountain Village",
+    date: "2026-07-16",
+    title: "Mountain Village Town Council — Jul 16, 2026",
+    recap: "Council approved the second reading of an ordinance rezoning and transferring density at Lot 640A, 306 Adams Ranch Road, allowing Telluride Ski & Golf to add 15 employee apartment units to the existing Mountain View workforce housing complex. The vote was 4-2. Conditions require completion of the Class 3 design review by the DRB and approval of a minor subdivision plat. Several councilmembers had pushed for an additional condition tying approval to a formal use-and-maintenance agreement for the adjacent open-space field; that condition was not included in the motion that passed.\n\nCouncil also approved on second reading an ordinance amending the Community Development Code's lighting regulations. A last-minute amendment exempts existing wall-mounted sconces and soffit/covered-roof/under-deck fixtures from mandatory replacement, provided bulbs are 2,700 Kelvin or below; staff was directed to explore an incentive program for the 2027 budget. The vote appeared unanimous.\n\nCouncil approved a resolution correcting application types in a previously adopted Proposition 123 affordable-housing expedited-review resolution, and approved a resolution extending the Stage 2 fire restrictions. Three members were appointed to the VCA Resident Advisory Committee for two-year terms. Q2 2026 financials were approved; the town is roughly $500,000 behind in sales tax year-to-date.",
+    votes: [{"item":"Rezone & density transfer — 306 Adams Ranch Rd","outcome":"Passed","tally":"4-2"}, {"item":"Lighting regulations CDC amendment — 2nd reading","outcome":"Passed","tally":""}, {"item":"ADU floor-area variance — 500 Benchmark Dr","outcome":"Passed","tally":""}, {"item":"Prop 123 expedited-review resolution correction","outcome":"Passed","tally":""}, {"item":"Stage 2 fire restrictions extension","outcome":"Passed","tally":""}, {"item":"Q2 2026 financials approval","outcome":"Passed","tally":""}, {"item":"VCA Resident Advisory Committee appointments (3)","outcome":"Passed","tally":""}],
+    videoUrl: "https://media.avcaptureall.cloud/meeting/912ff751-d475-434d-ac8f-dd55087c180e"
   },
   {
     sourceKey: "telluride",
@@ -2111,15 +2093,6 @@ const MEETING_RECAPS = [
     votes: [{"item":"Tree-removal LUC amendment (recommend)","outcome":"Passed","tally":""}]
   },
   {
-    sourceKey: "mv",
-    sourceLabel: "Mountain Village",
-    date: "2026-06-17",
-    title: "Mountain Village Town Council — Jun 17, 2026",
-    recap: "The council approved two special-event liquor permits: one for the San Miguel Resource Center's Play It Forward event at the Telluride Racquet Club (June 28) and one for the Jaman Family Foundation/Telluride Reserve event (July 31). Mayor Pearson recused himself from those votes.\n\nThe council approved a license agreement with the Telluride Racquet Club for seasonal pickleball use of the town's platform paddle courts, and approved a 2026 sponsorship agreement with the Telluride Film Festival authorizing staff to negotiate a lease of the council chambers as a screening venue during Bluegrass and Film Festival season.\n\nThe council approved a resolution establishing an expedited review policy for affordable housing projects to maintain eligibility for Proposition 123 state funds — potentially unlocking up to $45,000 for the Ilium workforce housing project if adopted before July. The council also authorized the interim town manager to execute a Trout Lake water augmentation lease (~$3,000/year) to secure legal water rights for the Ilium development. Two agenda items — a lighting code amendment and a separate item — were continued to the July 16 meeting.\n\nA work session covered findings of an independent investigation into actions by the former mayor and town manager, with the investigator stating unequivocally that no ethics-code violations, corruption, embezzlement, or personal gain were found, and that the full council had no knowledge of or involvement in the events. A second work session segment reviewed draft recommendations for strengthening the ethics code and procurement procedures; no votes were taken, with council directing staff to return revised language emphasizing clear, fact-based conflict standards over subjective \"appearance\" tests.",
-    votes: [{"item":"Special event permit — San Miguel Resource Center","outcome":"Passed","tally":""}, {"item":"Special event permit — Jaman Family Foundation/Telluride Reserve","outcome":"Passed","tally":""}, {"item":"License agreement — Telluride Racquet Club pickleball","outcome":"Passed","tally":""}, {"item":"Sponsorship/lease agreement — Telluride Film Festival","outcome":"Passed","tally":""}, {"item":"Resolution — Prop 123 expedited affordable housing review","outcome":"Passed","tally":""}, {"item":"Trout Lake water augmentation lease — Ilium project","outcome":"Passed","tally":""}, {"item":"Lighting code amendment — continued to Jul 16","outcome":"Continued","tally":""}],
-    videoUrl: "https://media.avcaptureall.cloud/meeting/978b9375-97e0-4500-82ac-b73e839a14a6"
-  },
-  {
     sourceKey: "telluride",
     sourceLabel: "Town of Telluride",
     date: "2026-06-17",
@@ -2127,6 +2100,15 @@ const MEETING_RECAPS = [
     recap: "For 208 South Fir, a large commercial new-construction project in the warehouse district, HARC granted preliminary approval (4-1) with conditions addressing roof material, building height and depth, wall-plane articulation along the alley, an arborist report, parking payment-in-lieu, and building materials.",
     videoUrl: "https://www.youtube.com/watch?v=3naByhxnyjE",
     votes: [{"item":"208 S Fir commercial — preliminary approval","outcome":"Passed","tally":"4-1"}]
+  },
+  {
+    sourceKey: "mv",
+    sourceLabel: "Mountain Village",
+    date: "2026-06-17",
+    title: "Mountain Village Town Council — Jun 17, 2026",
+    recap: "The council approved two special-event liquor permits: one for the San Miguel Resource Center's Play It Forward event at the Telluride Racquet Club (June 28) and one for the Jaman Family Foundation/Telluride Reserve event (July 31). Mayor Pearson recused himself from those votes.\n\nThe council approved a license agreement with the Telluride Racquet Club for seasonal pickleball use of the town's platform paddle courts, and approved a 2026 sponsorship agreement with the Telluride Film Festival authorizing staff to negotiate a lease of the council chambers as a screening venue during Bluegrass and Film Festival season.\n\nThe council approved a resolution establishing an expedited review policy for affordable housing projects to maintain eligibility for Proposition 123 state funds — potentially unlocking up to $45,000 for the Ilium workforce housing project if adopted before July. The council also authorized the interim town manager to execute a Trout Lake water augmentation lease (~$3,000/year) to secure legal water rights for the Ilium development. Two agenda items — a lighting code amendment and a separate item — were continued to the July 16 meeting.\n\nA work session covered findings of an independent investigation into actions by the former mayor and town manager, with the investigator stating unequivocally that no ethics-code violations, corruption, embezzlement, or personal gain were found, and that the full council had no knowledge of or involvement in the events. A second work session segment reviewed draft recommendations for strengthening the ethics code and procurement procedures; no votes were taken, with council directing staff to return revised language emphasizing clear, fact-based conflict standards over subjective \"appearance\" tests.",
+    votes: [{"item":"Special event permit — San Miguel Resource Center","outcome":"Passed","tally":""}, {"item":"Special event permit — Jaman Family Foundation/Telluride Reserve","outcome":"Passed","tally":""}, {"item":"License agreement — Telluride Racquet Club pickleball","outcome":"Passed","tally":""}, {"item":"Sponsorship/lease agreement — Telluride Film Festival","outcome":"Passed","tally":""}, {"item":"Resolution — Prop 123 expedited affordable housing review","outcome":"Passed","tally":""}, {"item":"Trout Lake water augmentation lease — Ilium project","outcome":"Passed","tally":""}, {"item":"Lighting code amendment — continued to Jul 16","outcome":"Continued","tally":""}],
+    videoUrl: "https://media.avcaptureall.cloud/meeting/978b9375-97e0-4500-82ac-b73e839a14a6"
   },
   {
     sourceKey: "smart",
@@ -2729,10 +2711,82 @@ const MEETING_RECAPS = [
     votes: [{"item":"Resolution 2022-11 — Lease Amendment at 137 Society Drive with Telluride Gymnastics, LLC","outcome":"Passed","tally":""}, {"item":"Resolution 2022-12 — Supplemental FY22 Budget and Capital Plan","outcome":"Passed","tally":""}],
     videoUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART-Board-Packet_August-11th-2022.pdf#minutes-2022-06-09",
     minutesUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART-Board-Packet_August-11th-2022.pdf"
+  },
+  {
+    sourceKey: "smart",
+    sourceLabel: "SMART",
+    date: "2022-05-12",
+    title: "SMART Board of Directors — May 12, 2022",
+    recap: "At its May 12, 2022 virtual regular meeting, the SMART Board of Directors unanimously approved the meeting agenda and prior meeting minutes, and then unanimously approved an intergovernmental agreement with San Miguel County and the Telluride Library District to install a drop-off kiosk at the Lawson Hill Intercept Lot. The board also received first-quarter 2022 performance and financial reports, with staff noting strong ridership growth, rising fuel costs, and an overall strong fiscal position.\n\nThe board reviewed a draft amended FY22 budget and capital plan, which proposes increasing projected revenues by $220,000 to reflect better-than-expected receipts while also accounting for higher operational expenses and capital purchases; formal action on the amendment is planned for the June meeting. Staff also provided operations updates covering off-season service changes to the Lawson Hill and Norwood schedules, a passenger app in development, facility repairs, the Meadows Underpass design project, and progress on the FY21 fiscal audit. The meeting concluded with an executive session regarding a potential real estate transaction.",
+    votes: [{"item":"Resolution 2022-9 — Intergovernmental Agreement with San Miguel County and Telluride Library District for Lawson Hill Intercept Lot Drop Off Kiosk","outcome":"Passed","tally":""}],
+    videoUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART%20Board%20Packet_%20June%202022.pdf#minutes-2022-05-12",
+    minutesUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART%20Board%20Packet_%20June%202022.pdf"
+  },
+  {
+    sourceKey: "smart",
+    sourceLabel: "SMART",
+    date: "2022-03-10",
+    title: "SMART Board of Directors — Mar 10, 2022",
+    recap: "At the March 10, 2022 virtual meeting, the SMART Board of Directors unanimously approved all three resolutions on the agenda. The board adopted its agenda and the prior month's minutes, then approved an amended agreement with the Town of Mountain Village governing maintenance of SMART's vanpool vehicles. The board also committed local matching funds via a Letter of Commitment to support a grant application for the Meadows Trail Underpass construction project.\n\nIn informational updates, staff reported on February ridership figures and flagged potential schedule changes for the Off-Season and Lawson Hill routes, as well as ongoing development of a passenger app. Executive Director David Averill briefed the board on grant activity, repairs at the Lawson facility, progress on the Meadows Underpass design, and the status of the FY2021 fiscal audit. The meeting adjourned at 4:03 p.m.",
+    votes: [{"item":"Resolution 2022-6 — Amended Memorandum of Agreement with Town of Mountain Village for SMART vanpool vehicle maintenance","outcome":"Passed","tally":""}, {"item":"Resolution 2022-7 — Letter of Commitment for local grant matching funds for the Meadows Trail Underpass project","outcome":"Passed","tally":""}],
+    videoUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART-Board-meeting-packet_%20May%202022.pdf#minutes-2022-03-10",
+    minutesUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART-Board-meeting-packet_%20May%202022.pdf"
+  },
+  {
+    sourceKey: "smart",
+    sourceLabel: "SMART",
+    date: "2022-02-10",
+    title: "SMART Board of Directors — Feb 10, 2022",
+    recap: "At its February 10, 2022 regular meeting, the SMART Board unanimously approved the meeting agenda, consented to the January 13 minutes, and formally designated Patrick Berry as the Board's Secretary/Treasurer. No public comment was received.\n\nThe Board received informational updates on several fronts: Executive Director Averill reviewed the 4th Quarter 2021 financial and performance reports, noting ridership figures and cost-per-passenger variances. Operations Manager Distefano reported on potential Off-Season and Lawson Hill schedule changes, progress toward a passenger app, and January ridership. Averill also updated the Board on grant activities, repairs at the Lawson facility, the Meadows Underpass design project, and the status of the FY21 fiscal audit. The meeting adjourned just after 4:00 p.m.",
+    votes: [{"item":"Resolution 2022-4 — Designation of Patrick Berry as SMART Board Secretary/Treasurer","outcome":"Passed","tally":""}],
+    videoUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART%20Board%20Meeting%20Packet_%20March%2010th%202022.pdf#minutes-2022-02-10",
+    minutesUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART%20Board%20Meeting%20Packet_%20March%2010th%202022.pdf"
+  },
+  {
+    sourceKey: "smart",
+    sourceLabel: "SMART",
+    date: "2022-01-13",
+    title: "SMART Board of Directors — Jan 13, 2022",
+    recap: "At the January 13, 2022 regular meeting, the SMART Board of Directors took care of housekeeping items by unanimously approving the meeting agenda and the minutes from the December 9, 2021 meeting. The board then unanimously approved Resolution 2022-2, selecting Fehr and Peers as the lead planning consultant for the FY22 Seniors and Disabled Mobility Gaps Study, following a competitive RFP process. Executive Director Averill was authorized to move forward with contract negotiations and execution.\n\nBeyond the votes, staff provided operational updates covering the SPOT project, the vanpool transition, and the Nucla/Naturita route extension, along with a review of December 2021 ridership trends and marketing efforts. Executive Director Averill also briefed the board on active grant pursuits, facility work, upcoming vehicle deliveries, and the status of the FY21 audit. The meeting adjourned at 4:06 p.m.",
+    votes: [{"item":"Resolution 2022-2 — FY22 Selection of Planning Consultant for the Seniors and Disabled Mobility Gaps Study","outcome":"Passed","tally":""}],
+    videoUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART%20Board%20packet_February%202022.pdf#minutes-2022-01-13",
+    minutesUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART%20Board%20packet_February%202022.pdf"
+  },
+  {
+    sourceKey: "smart",
+    sourceLabel: "SMART",
+    date: "2022-01-12",
+    title: "SMART Board of Directors — Jan 12, 2022",
+    recap: "At its January 12, 2022 regular meeting, the SMART Board unanimously approved three resolutions. The board adopted the meeting agenda and the December 9, 2022 minutes, authorized an extension of a rental lease with Proset Construction, and approved a cooperative purchasing agreement with the Washington State Department of Transportation to acquire large, heavy-duty transit buses recently funded through a federal 5339 grant.\n\nBeyond the votes, staff presented the December 2022 operations report and the Executive Director provided updates on grants, an Audit RFP, the gondola subcommittee, legislative matters affecting SMART, and rolling stock. Board members also held a roundtable discussion touching on Park City Transit's electrification efforts, the Town of Telluride's own electrification planning, and gondola crowding during peak periods — including how SMART might help ease that congestion in the future.",
+    votes: [{"item":"Resolution 2023-2 — Extension of rental lease with Proset Construction","outcome":"Passed","tally":""}, {"item":"Resolution 2023-3 — Cooperative Purchase Agreement with Washington State DOT for heavy-duty transit buses","outcome":"Passed","tally":""}],
+    videoUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART%20Board%20meeting%20packet_February%209th%202023.pdf#minutes-2022-01-12",
+    minutesUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART%20Board%20meeting%20packet_February%209th%202023.pdf"
+  },
+  {
+    sourceKey: "smart",
+    sourceLabel: "SMART",
+    date: "2021-12-09",
+    title: "SMART Board of Directors — Dec 9, 2021",
+    recap: "At its December 9, 2021 regular meeting, the SMART Board of Directors unanimously approved all four resolutions on the agenda. The board certified the FY22 mill levy amounts (Resolution 2021-18) and formally adopted the FY22 budget, capital plan, and appropriations (Resolution 2021-19), with Executive Director David Averill noting meaningful changes in both revenues and expenses compared to the prior fiscal year. The board also set the 2022 board meeting schedule (Resolution 2021-20).\n\nBeyond the formal votes, staff provided informational updates on several ongoing initiatives. Transit Director Kari Distefano reported on November ridership trends, marketing efforts, the SPOT project, and the Nucla/Naturita service expansion. Averill followed with updates on active grants, facility improvements, pending vehicle deliveries, the Meadows Underpass Project, and various interagency meetings. No public comment was received, and the meeting adjourned at 4:12 p.m.",
+    votes: [{"item":"Resolution 2021-18 — FY22 Mill Levy Certifications","outcome":"Passed","tally":""}, {"item":"Resolution 2021-19 — FY22 Budget/Capital Plan and Appropriations","outcome":"Passed","tally":""}, {"item":"Resolution 2021-20 — 2022 SMART Board Meeting Dates","outcome":"Passed","tally":""}],
+    videoUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART%20Board%20Packet_%20January%202022.pdf#minutes-2021-12-09",
+    minutesUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART%20Board%20Packet_%20January%202022.pdf"
   }
 ];
 
 const TELLURIDE_TIMES_ARTICLES = [
+  {
+    title: "New act accelerating infrastructure projects could have local impact",
+    source: "Telluride Times",
+    date: "December 4, 2026",
+    firstSeen: "2026-12-05",
+    newsTopic: "housing",
+    copy: "A new federal law — the Bipartisan American Affordability and Jobs Act — speeds up permitting for major infrastructure projects, including pipelines, mines, power lines, and housing. It scales back environmental and historic preservation reviews and limits public comment windows. Local conservation groups warn it could affect public lands here; a county commissioner is cautiously supportive.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_79ea2b3b-461f-4673-b829-bd1775ff74c4.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/b6/fb64a796-d634-4302-845a-bbaf3442e376/6b12fbefcfe7d.image.jpg",
+    imgHiRes: true
+  },
   {
     title: "'Back for dance' with 'a few tricks up our sleeve'",
     source: "Telluride Times",
@@ -3394,42 +3448,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "Commissioners approve land use code amendment on subdivisions",
-    source: "Telluride Times",
-    date: "November 21, 2026",
-    firstSeen: "2026-11-21",
-    newsTopic: "government",
-    copy: "San Miguel County commissioners approved a land use code amendment Nov. 18 that creates separate standards for major and minor subdivisions outside of PUDs, and adds a review process for condominium and townhouse plats that didn't exist before. The change also clarifies application requirements for splitting parcels. The Ilium Valley housing project isn't expected to be affected.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_8c01589e-3e4f-4b14-babb-cb373c9a65df.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "'We're a base camp for adventure' in Mountain Village",
-    source: "Telluride Times",
-    date: "November 21, 2026",
-    firstSeen: "2026-11-22",
-    newsTopic: "arts-culture",
-    copy: "Mountain Lodge in Mountain Village is packing its winter calendar with live music, signature parties, and illusionist Ty Gallenbeck's Mind Blown show, now relocated from The Peaks into a new 30-seat room with cocktail service. The lodge's restaurant has rebranded as Alloy Kitchen and hosts live music Thursday through Sunday. Big DJ events, pool-deck parties with lasers, and a Cocktails and Cowboys night round out the season.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/arts_and_entertainment/article_f312214d-4741-4341-b47f-d4f23a02abc3.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/4/94/49410c31-cce0-4152-b835-22972094880a/6affa517524dc.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Man charged with felony for allegedly menacing teens",
-    source: "Telluride Times",
-    date: "November 21, 2026",
-    firstSeen: "2026-11-21",
-    newsTopic: "recreation",
-    copy: "A man living in a tent near Bear Creek Trail was arrested in September after allegedly pulling a knife on a group of teenagers at \"Split Rock,\" a wooded hangout spot on the edge of town. Christian Shuford faces felony menacing plus several misdemeanor charges; he told deputies he was protecting himself after the teens damaged his property. A disposition hearing is set for January 5, 2027.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_fb8a060a-8ca2-4f05-9f5d-1ebe554d62ab.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/95/99584031-e4ae-4e7a-ba10-6bcef3d5eb51/6b00876854323.image.jpg",
-    imgHiRes: true
-  },
-  {
     title: "Redvale couple killed last week in crash on Highway 141",
     source: "Telluride Times",
     date: "November 23, 2026",
@@ -3462,20 +3480,20 @@ const TELLURIDE_TIMES_ARTICLES = [
     img: ""
   },
   {
-    title: "Ridgway Sustainability Advisory Board Meeting Agenda",
+    title: "Ridgway Town Council Regular Meeting Agenda",
     source: "Town of Ridgway",
-    date: "December 3, 2026",
-    firstSeen: "2026-11-25",
+    date: "December 9, 2026",
+    firstSeen: "2026-12-05",
     newsTopic: "government",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
     claudeSummary: false,
-    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/SAB-Meeting-Packet---December-3%2C-2026.pdf",
+    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/00-Dec-9-tc-agenda.pdf",
     img: ""
   },
   {
     title: "Notice of Public Hearing of the Ridgway Town Council on Dec. 9, 2026 - Notice dated November 23, 2026",
     source: "Town of Ridgway",
-    date: "December 4, 2026",
+    date: "December 5, 2026",
     firstSeen: "2026-11-24",
     newsTopic: "government",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3486,7 +3504,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Notice and Call of 2027 Fiscal Year Budget Meetings of the Ridgway Town Council - Notice dated September 10, 2026",
     source: "Town of Ridgway",
-    date: "December 4, 2026",
+    date: "December 5, 2026",
     firstSeen: "2026-09-29",
     newsTopic: "government",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3497,7 +3515,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     source: "Town of Ridgway",
-    date: "December 4, 2026",
+    date: "December 5, 2026",
     firstSeen: "2026-10-21",
     newsTopic: "housing",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3519,6 +3537,14 @@ const TELLURIDE_TIMES_ARTICLES = [
 ];
 
 const KOTO_NEWSCASTS = [
+  {
+    title: "Newscast 12-4-26",
+    source: "KOTO Community Radio",
+    date: "December 5, 2026",
+    newsTopic: "community",
+    copy: "Local Photographer Captures \"Where the West Rises\"; Chanukah Celebration Brings Light in the Darkness; Cat Movie Fisher with Risho Unda",
+    href: "https://koto.org/news/newscast-12-4-26/"
+  },
   {
     title: "Newscast 12-3-26",
     source: "KOTO Community Radio",
@@ -3558,14 +3584,6 @@ const KOTO_NEWSCASTS = [
     newsTopic: "housing",
     copy: "Rural Homes and Mountain Village Partner for Ilium Housing; Montrose County Drafts Data Center Regulations",
     href: "https://koto.org/news/newscast-11-23-26/"
-  },
-  {
-    title: "Newscast 11-20-26",
-    source: "KOTO Community Radio",
-    date: "November 21, 2026",
-    newsTopic: "infrastructure",
-    copy: "Telluride and Mountain Village Move Towards Sewer Authority; Geothermal Energy Is Piping Hot in Rico; Cat Movie Fisher with Risho Unda",
-    href: "https://koto.org/news/newscast-11-20-26/"
   }
 ];
 
@@ -4209,28 +4227,6 @@ const KOTO_COMMUNITY_EVENTS = [
     imageUrl: ""
   },
   {
-    title: "Live Music in the Après Lounge at Mountain Lodge Telluride",
-    link: "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-04/",
-    description: "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
-    pubDate: "2026-12-04T16:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Mountain Lodge Telluride, Mountain Village",
-    imageUrl: ""
-  },
-  {
-    title: "Young People's Theater Presents The SpongeBob Musical",
-    link: "https://koto.org/event/young-peoples-theater-presents-the-spongebob-musical/2026-12-04/",
-    description: "The Sheridan Arts Foundation’s Young People’s Theater (YPT) invites audiences to dive into the SpongeBob’s colorful underwater world of Bikini Bottom with its upcoming production of The SpongeBob Musical , December 4–6, 2026 at the historic Sheridan Opera House. Featuring a talented cast of local 6th–8th grade performers, this high-energy musical brings everyone's favorite sea sponge and his friends to the stage for an unforgettable adventure filled with music, laughter, friendship and plenty of undersea surprises. For tickets and additional information, visit sheridanoperahouse.com or call the Sheridan Opera House at 970-728-6363 .",
-    pubDate: "2026-12-04T18:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/11/SpongeBob-Dec.-4-6-2026.jpg"
-  },
-  {
     title: "Dolores Ski Swap",
     link: "https://koto.org/event/dolores-ski-swap/",
     description: "Find your ski and winter outdoor gear at the Dolores Ski Swap on Saturday, December 5th, 9 a.m. – 2 p.m. at the Dolores School Cafeteria. In addition to a robust inventory of gently used skis, snowboards and gear, community members are invited to drop off their donations or consignment items on Friday, December 4th, from 3 – 7 p.m., and shop the Saturday sale to support Dolores Ski Club and Operation Graduation. For more info, email OGDoloresSeniors@gmail.com.",
@@ -4244,7 +4240,7 @@ const KOTO_COMMUNITY_EVENTS = [
   {
     title: "Winter Kick-Off in Mountain Village",
     link: "https://koto.org/event/free-winter-family-activities-in-mountain-village/2026-12-05/",
-    description: "A free family weekend event in Mountain Village's Heritage Plaza, featuring ice skating, a DJ skate party, and holiday crafts with Telluride Theatre among the activities. The Winter Kick-Off celebration spans Saturday and Sunday, December 5th and 6th, with a range of free programming for all ages at Reflection Plaza and surrounding venues.",
+    description: "Check out the FREE family activities on Saturday & Sunday December 5 & 6th, in Mountain Village's Heritage Plaza. Saturday Activities: FREE ICE SKATING ALL DAY @ REFLECTION PLAZA DJ YAK SKATE PARTY 1-5 PM AT REFLECTION PLAZA ELVES & CRAFTS WITH TELLURIDE THEATRE 2-5 PM @ TELLURIDE DISTILLING TOUCH-A-TRUCK WITH SNOWCATS, OPERATORS AND MORE 12-4 PM @ THE BASE OF 4 PROVIDED BY TELLURIDE SKI RESORT Sunday Activities: FREE ICE SKATING ALL DAY @ REFLECTION PLAZA ELVES & CRAFTS WITH TELLURIDE THEATRE 11-2 PM @ TELLURIDE DISTILLING LIVE MUSIC BY BRITLEY & MATT 12-4 PM @ HERITAGE PLAZA LIVE ICE SCULPTURE DEMONSTRATIONS 2-4 PM @ HERITAGE PLAZA ICE SLEIGH & THRONE UNVEILING",
     pubDate: "2026-12-05T11:00:00-07:00",
     source: "koto",
     sourceLabel: "KOTO",
@@ -4277,7 +4273,7 @@ const KOTO_COMMUNITY_EVENTS = [
   {
     title: "Winter Kick-Off in Mountain Village",
     link: "https://koto.org/event/free-winter-family-activities-in-mountain-village/2026-12-06/",
-    description: "A free, family-friendly weekend event at Heritage Plaza in Mountain Village, featuring ice skating, a DJ skate party, crafts with Telluride Theatre, and other seasonal activities. The Winter Kick-Off spans Saturday and Sunday, December 5–6, welcoming the winter season with community programming for all ages.",
+    description: "Check out the FREE family activities on Saturday & Sunday December 5 & 6th, in Mountain Village's Heritage Plaza. Saturday Activities: FREE ICE SKATING ALL DAY @ REFLECTION PLAZA DJ YAK SKATE PARTY 1-5 PM AT REFLECTION PLAZA ELVES & CRAFTS WITH TELLURIDE THEATRE 2-5 PM @ TELLURIDE DISTILLING TOUCH-A-TRUCK WITH SNOWCATS, OPERATORS AND MORE 12-4 PM @ THE BASE OF 4 PROVIDED BY TELLURIDE SKI RESORT Sunday Activities: FREE ICE SKATING ALL DAY @ REFLECTION PLAZA ELVES & CRAFTS WITH TELLURIDE THEATRE 11-2 PM @ TELLURIDE DISTILLING LIVE MUSIC BY BRITLEY & MATT 12-4 PM @ HERITAGE PLAZA LIVE ICE SCULPTURE DEMONSTRATIONS 2-4 PM @ HERITAGE PLAZA ICE SLEIGH & THRONE UNVEILING",
     pubDate: "2026-12-06T11:00:00-07:00",
     source: "koto",
     sourceLabel: "KOTO",
@@ -4407,6 +4403,17 @@ const KOTO_COMMUNITY_EVENTS = [
     imageUrl: ""
   },
   {
+    title: "Moon Bear Jewels' Noel Night @ The Alibi",
+    link: "https://koto.org/event/moon-bear-jewels-noel-night-the-alibi/",
+    description: "Moon Bear Jewels’ annual Noel Night Party is on Wednesday, December 9 th , at The Alibi! The event is free, featuring local artists from 5-8 p.m. and have live music with Corey Hooker starting at 9 p.m.",
+    pubDate: "2026-12-09T17:30:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/12/261201_noel-night-poster.jpeg"
+  },
+  {
     title: "Matchstick Productions ~ The Way Out ~ Presented by The Sherbino",
     link: "https://koto.org/event/matchstick-productions-the-way-out-presented-by-the-sherbino/",
     description: "Wednesday, December 9th Doors: 6:00pm || Film: 6:30pm || $10 students and seniors (18-/ 65+) / $15 General Admission || Matchstick Productions returns with their 34th annual ski film, The Way Out, an action-packed tribute to the culture and lifestyle of skiing. What makes skiing special goes far beyond the fleeting thrill of dropping into a line. It’s the deep, elemental relationship with nature that sets mountain culture apart from any traditional activity. For skiers, this isn’t just a sport; we live to ski, and ski to live. The Way Out drops you right into the action across the globe, from heavy Alaskan spine lines to local backyard laps in Whistler. The Way Out represents a path toward total freedom. …",
@@ -4431,7 +4438,7 @@ const KOTO_COMMUNITY_EVENTS = [
   {
     title: "Telluride Mountain School Open House",
     link: "https://koto.org/event/telluride-mountain-school-open-house-4/",
-    description: "Telluride Mountain School is hosting an open house where prospective families and community members can step directly into the learning environment rather than sit through a formal presentation. Visitors are welcome to explore classrooms, meet teachers and students, and experience firsthand the school's approach to curiosity, connection, and real-world learning.",
+    description: "School In Action Open House! Come experience what learning looks like at Telluride Mountain School. Instead of a presentation about our school, step into the learning. Visit classrooms, meet teachers and students, explore our campus, and see firsthand how curiosity, connection, and real-world experiences shape the TMS experience. Come see: Learning in action – inquiry, hands-on projects, and interdisciplinary exploration Students known and supported – small classes and meaningful relationships School without walls – place-based and outdoor learning woven throughout the experience The TMS difference – a Preschool-8 education designed to cultivate confident, curious, capable learners Our community – meet the people who make TMS such a special place to learn",
     pubDate: "2026-12-10T09:00:00-07:00",
     source: "koto",
     sourceLabel: "KOTO",
@@ -4473,9 +4480,20 @@ const KOTO_COMMUNITY_EVENTS = [
     imageUrl: "https://koto.org/wp-content/uploads/2026/11/DSC02424-scaled.jpg"
   },
   {
+    title: "Telluride Gold Kings Play the Sheridan Historic Bar",
+    link: "https://koto.org/event/telluride-gold-kings-play-the-sheridan-historic-bar-2/2026-12-10/",
+    description: "The Telluride Gold Kings play their weekly show at the Sheridan Historic Bar (note: No show on December 24 or 31)",
+    pubDate: "2026-12-10T18:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Sheridan Historic Bar, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/12/GoldKings_July4-1.jpg"
+  },
+  {
     title: "Ski Film: Warren Miller's Day Off",
     link: "https://koto.org/event/ski-film-warren-millers-day-off/",
-    description: "Warren Miller's *Days Off*, the legendary ski film franchise's 77th installment, comes to the Sheridan Opera House in Telluride. The film follows host Katie Burrell and the world's top snow sports athletes across global destinations, capturing unscripted, competition-free riding from Alaska heli-drops to high-alpine terrain.",
+    description: "Warren Miller's \"Days Off\" This fall, drop in on Warren Miller’s 77th film, Days Off. Follow host Katie Burrell as the world’s best athletes show you what they do on their days off—no agenda, no competition, just pure, unscripted joy.Embark on a global journey from heli-drops in Alaska and high-alpine mountaineering in Chamonix to the legendary powder of Hokkaido, Japan. Take a ride down Banff’s infamous skijoring course, hit the slopes of Deer Valley, and charge Canada’s finest in Revelstoke, Whistler, and Pemberton. Days Off captures the raw, unfiltered heart of mountain culture—a pure celebration of skiing for skiing’s sake and the joy of making time for what matters most. Sponsored by Christy Sports. DOORS 5:00PM/SHOW 5:30PM DOORS 8:00PM/SHOW 8:30PM",
     pubDate: "2026-12-11T00:00:00-07:00",
     source: "koto",
     sourceLabel: "KOTO",
@@ -4651,7 +4669,7 @@ const KOTO_COMMUNITY_EVENTS = [
   {
     title: "Live Music: The Telluride Gold Kings",
     link: "https://koto.org/event/live-music-the-telluride-gold-kings-4/",
-    description: "The Telluride Gold Kings kick off their Thursday evening winter residency with a live music show at the Sheridan Historic Bar. This marks the start of what promises to be a regular series of performances at one of Telluride's most storied venues.",
+    description: "The Telluride Gold Kings start their Thursday evening shows for the winter at the Sheridan Historic Bar",
     pubDate: "2026-12-17T18:00:00-07:00",
     source: "koto",
     sourceLabel: "KOTO",
@@ -4669,6 +4687,17 @@ const KOTO_COMMUNITY_EVENTS = [
     category: "Community Event",
     location: "Sheridan Opera House, Telluride",
     imageUrl: "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
+  },
+  {
+    title: "Telluride Gold Kings Play the Sheridan Historic Bar",
+    link: "https://koto.org/event/telluride-gold-kings-play-the-sheridan-historic-bar-2/2026-12-17/",
+    description: "The Telluride Gold Kings play their weekly show at the Sheridan Historic Bar (note: No show on December 24 or 31)",
+    pubDate: "2026-12-17T18:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Sheridan Historic Bar, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/12/GoldKings_July4-1.jpg"
   },
   {
     title: "Up-Off Gymnastics, Dance, and Spanish",
@@ -4736,20 +4765,7 @@ const WILKINSON_EVENTS = [
 // none of which are advertised as adoptable. The sync filters those out, so
 // this repopulates automatically when THS posts genuinely-available pets.
 const HUMANE_SOCIETY_ANIMALS = [
-  {
-    id: "TEL-A-209",
-    name: "Callie",
-    species: "Dog",
-    breed: "Collie, Border / Cattle Dog, Australian (Red Heeler)",
-    ageGroup: "Young Dog",
-    sex: "Female",
-    photo: "https://new-s3.shelterluv.com/profile-pictures/52102616602c1e1ebef6744ff66b174c/40e31418045aad01388f15003b2c23fd.JPG",
-    profileUrl: "https://www.shelterluv.com/embed/animal/214942170",
-    summary: "Young Dog • Collie, Border / Cattle Dog, Australian (Red Heeler) • Female",
-    firstSeen: "2026-11-25",
-    revealDate: "2026-11-25",
-    lastSeen: "2026-12-04"
-  }
+
 ];
 
 /* The Alibi events — refreshed by syncAlibiEvents() every 6 hours.
@@ -4763,7 +4779,7 @@ const ALIBI_EVENTS = [
   {
     title: "Private Event",
     link: "https://www.alibitelluride.com/calendar#eca-event=private-event-2",
-    description: "A private live music event is taking place at The Alibi in Telluride. The venue is not open to the general public for this occasion; those with questions or inquiries can reach out directly to the venue for more information.",
+    description: "Please contact hello@alibitelluride.com with all event inquiries!",
     pubDate: "2026-12-08",
     time: "5:00 PM",
     source: "alibi",
@@ -4775,7 +4791,7 @@ const ALIBI_EVENTS = [
   {
     title: "Noel Night - Moon Bear Jewels",
     link: "https://www.alibitelluride.com/calendar#eca-event=noel-night-moon-bear-jewels",
-    description: "Noel Night at The Alibi is an annual holiday vendor party featuring local vendors and live music. Moon Bear Jewels is among the vendors participating in this festive evening event.",
+    description: "Join us for our annual Noel Night Vendor Party. Featuring local vendors and live...",
     pubDate: "2026-12-09",
     time: "5:00 PM",
     source: "alibi",
@@ -4787,7 +4803,7 @@ const ALIBI_EVENTS = [
   {
     title: "The Regular",
     link: "https://www.alibitelluride.com/calendar#eca-event=the-regular",
-    description: "The Regular is a folk rock band based in Denver, Colorado, performing live at The Alibi. The band brings their folk rock sound to Telluride for a late-night show.",
+    description: "The Regular is a folk rock band based in Denver, CO. Originally formed in Chicag...",
     pubDate: "2026-12-10",
     time: "9:00 PM",
     source: "alibi",
@@ -4799,7 +4815,7 @@ const ALIBI_EVENTS = [
   {
     title: "Easy Jim Residency Night 1",
     link: "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency",
-    description: "Easy Jim takes the stage at The Alibi for the first night of a residency engagement, bringing live music to this Telluride bar venue. The residency format promises multiple nights of performances in an intimate setting.",
+    description: "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
     pubDate: "2026-12-11",
     time: "9:00 PM",
     source: "alibi",
@@ -4811,7 +4827,7 @@ const ALIBI_EVENTS = [
   {
     title: "Easy Jim Residency Night 2",
     link: "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-1",
-    description: "Easy Jim continues their residency at The Alibi with a late-night performance on the second of what appears to be a multi-night run at the beloved Telluride bar. The residency format promises an intimate, unhurried evening of live music in one of the town's most familiar local venues.",
+    description: "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
     pubDate: "2026-12-12",
     time: "9:00 PM",
     source: "alibi",
@@ -4823,7 +4839,7 @@ const ALIBI_EVENTS = [
   {
     title: "Wild Love Tigress",
     link: "https://www.alibitelluride.com/calendar#eca-event=wild-love-tigress",
-    description: "Wild Love Tigress is a funk band performing live at The Alibi, bringing an expansive sound that includes horns and backing singers. The show starts at 9:00 PM.",
+    description: "An explosive funk band complete with horns, backing singers and the full spectru...",
     pubDate: "2026-12-17",
     time: "9:00 PM",
     source: "alibi",
@@ -4835,7 +4851,7 @@ const ALIBI_EVENTS = [
   {
     title: "Joint Point",
     link: "https://www.alibitelluride.com/calendar#eca-event=joint-point",
-    description: "Joint Point is an original jam band from Colorado known for blending adventurous rock with improvisational, genre-spanning musicianship. The group performs at The Alibi in Telluride, bringing their signature live sound to an intimate late-night setting.",
+    description: "Joint Point is an original jam band from Colorado. They blend adventurous rock, ...",
     pubDate: "2026-12-19",
     time: "9:00 PM",
     source: "alibi",
@@ -4847,7 +4863,7 @@ const ALIBI_EVENTS = [
   {
     title: "Mascolo - NYE DJ Set",
     link: "https://www.alibitelluride.com/calendar#eca-event=mascolo-nye-dj-set",
-    description: "Mascolo, a French-American vocalist, multi-instrumentalist, and producer, takes the decks at The Alibi for a New Year's Eve DJ set. The night offers a live music sendoff to 2026 at one of Telluride's beloved local venues.",
+    description: "Mascolo is a French-American vocalist, multi-instrumentalist, and producer. His ...",
     pubDate: "2026-12-31",
     time: "8:30 PM",
     source: "alibi",
@@ -4859,7 +4875,7 @@ const ALIBI_EVENTS = [
   {
     title: "Easy Jim Residency Night 1",
     link: "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-2",
-    description: "Easy Jim takes the stage at The Alibi for the first night of a residency engagement, bringing live music to the bar in downtown Telluride. The residency format promises multiple nights of performances from the act in the weeks ahead.",
+    description: "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
     pubDate: "2027-01-16",
     time: "9:00 PM",
     source: "alibi",
@@ -4871,7 +4887,7 @@ const ALIBI_EVENTS = [
   {
     title: "Easy Jim Residency Night 2",
     link: "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-3",
-    description: "Easy Jim continues their residency at The Alibi with a second night of live music. The late-night show is part of an ongoing series at the beloved Telluride bar.",
+    description: "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
     pubDate: "2027-01-17",
     time: "9:00 PM",
     source: "alibi",
@@ -4883,7 +4899,7 @@ const ALIBI_EVENTS = [
   {
     title: "Flannel Feedback",
     link: "https://www.alibitelluride.com/calendar#eca-event=flannel-feedback",
-    description: "Flannel Feedback is a four-piece rock band performing live at The Alibi in Telluride. The late-night show begins at 9:00 PM.",
+    description: "Flannel Feedback is a four-piece rock band whose music is heavily influenced by ...",
     pubDate: "2027-01-21",
     time: "9:00 PM",
     source: "alibi",
@@ -4895,7 +4911,7 @@ const ALIBI_EVENTS = [
   {
     title: "JOSH TEED X 5AM TRIO Ft Starfox",
     link: "https://www.alibitelluride.com/calendar#eca-event=josh-teed-x-5am-trio-ft-starfox",
-    description: "Josh Teed joins forces with the 5AM Trio for a late-night live music event at The Alibi, with Starfox also featured on the bill. The 5AM Trio draw from an eclectic mix of dance music, funk, hip-hop, and jazz, promising a genre-blending set for the evening.",
+    description: "Pulling threads from dance music, funk, hip-hop, jazz, and beyond, 5AM Trio blur...",
     pubDate: "2027-01-22",
     time: "9:00 PM",
     source: "alibi",
@@ -4907,7 +4923,7 @@ const ALIBI_EVENTS = [
   {
     title: "Atlas Radio",
     link: "https://www.alibitelluride.com/calendar#eca-event=atlas-radio",
-    description: "Atlas Radio is a funk-forward jam band led by guitarist Blake Beitzel, performing live at The Alibi in Telluride. The group brings an energetic, groove-driven sound rooted in funk and jam band traditions.",
+    description: "Led by guitarist Blake Beitzel, Atlas Radio is a funk-forward jam band based in ...",
     pubDate: "2027-01-24",
     time: "8:00 PM",
     source: "alibi",
@@ -4919,7 +4935,7 @@ const ALIBI_EVENTS = [
   {
     title: "Jammy Buffet - Night 1",
     link: "https://www.alibitelluride.com/calendar#eca-event=jammy-buffet-night-1",
-    description: "A live music night at The Alibi featuring a Jimmy Buffett tribute experience. The event is the first of a multi-night run, bringing Buffett-inspired sounds to Telluride's beloved local venue.",
+    description: "Jimmy Buffett often spoke of “traveling the songlines,” a phrase borrowed from t...",
     pubDate: "2027-01-30",
     time: "9:00 PM",
     source: "alibi",
@@ -4931,7 +4947,7 @@ const ALIBI_EVENTS = [
   {
     title: "Jammy Buffet - Night 2",
     link: "https://www.alibitelluride.com/calendar#eca-event=jammy-buffet-night-2",
-    description: "Jammy Buffet returns to The Alibi for a second night of live music in Telluride. The show begins at 9:00 PM.",
+    description: "Jimmy Buffett often spoke of “traveling the songlines,” a phrase borrowed from t...",
     pubDate: "2027-01-31",
     time: "9:00 PM",
     source: "alibi",
@@ -5587,7 +5603,7 @@ const OURAY_COUNTY_EVENTS = [
   {
     title: "Alpine Ranger Fund Benefit",
     link: "https://ouraycountyco.gov/Calendar.aspx?EID=3868",
-    description: "A fundraising benefit for the Alpine Ranger Fund, held at Floating Lotus Brewery in Ridgway. The event supports ranger programs in the region, with Ouray County Commissioners expected to be in attendance.",
+    description: "Two or more Ouray County Commissioners may attend and participate in this event. https://ouraycountyco.gov/calendar.aspx?EID=3868",
     pubDate: "2026-12-10T17:00:00.000Z",
     source: "ouraycounty",
     sourceLabel: "Ouray County",
@@ -5612,7 +5628,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "🧀🍷 Noël Night at Chloe’s | Hot Cheese & Spiced Wine",
     link: "https://events.ourayridgwayevents.com/event/noel-night-at-chloes-hot-cheese-spiced-wine",
-    description: "A festive winter evening at Chloe's Charcuterie & Wine in Ridgway, featuring melty Dutch Gouda raclette, hot spiced wine, and a spread of capicollo, mortadella, Genoa salami, fruit, and fresh and pickled vegetables. The event is part of Noël Night, offering a warm seasonal gathering for the community.",
+    description: "🧀🍷 Noël Night at Chloe’s Ridgway, come in from the cold! This Friday, December 4, swing by Chloe’s Charcuterie & Wine during Noël Night for melty Dutch Gouda raclette and a mug of hot spiced wine. Pile your plate with hot capicollo, mortadella, Genoa salami, fruit, fresh and pickled veggies, local breads, and rustic crackers. We’ll also have a limited menu of small plates, flatbread pizzas, and panini. Raclette buffet · $24 per person · First come, first served 📍 Chloe’s Charcuterie & Wine · 616 Clinton St., Ridgway WANDER IN → POUR SOMETHING → SEE WHAT HAPPENS. #RidgwayNoelNight #RidgwayColorado #OurayCounty #RidgwayWine #ShopLocal Town-wide Noël Night schedule⁠",
     pubDate: "2026-12-04T18:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -5658,7 +5674,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "23rd Annual Holiday Art & Gift Sale",
     link: "https://events.ourayridgwayevents.com/event/23rd-annual-holiday-art-gift-sale",
-    description: "The 23rd Annual Holiday Art & Gift Sale returns to the Decker Community Room, offering handmade work from local artisans and craftspeople. This long-running community tradition provides an opportunity to find one-of-a-kind, locally made gifts during the holiday season.",
+    description: "Shop local this holiday season at the 23rd Annual Holiday Art & Gift Sale! Browse one-of-a-kind gifts handmade by local artisans and craftspeople and find something special for everyone on your list. Come support local makers, discover unique handmade work, and enjoy a festive holiday shopping tradition in Ridgway. Questions? Ruth Higdon: elrutho@aol.com Nina Rea: nina.rea@icloud.com",
     pubDate: "2026-12-05T00:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -5680,7 +5696,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "First Friday X Noel Night",
     link: "https://events.ourayridgwayevents.com/event/first-friday-art-walk",
-    description: "First Friday Art Walk and Noel Night come together for a festive December evening in downtown Ridgway, combining a holiday parade, a visit from Santa, local shopping, and festive treats. The 23rd Annual Holiday Art and Gift Sale at the Decker Weehawken Youth Art Show is also part of the celebration, alongside live music and seasonal specials at area businesses.",
+    description: "In December, First Friday Art Walk joins forces with Ridgway Area Chamber of Commerce for the beloved Noel Night celebration. Holiday parade & Santa23rd Annual Holiday Art & Gift Sale at the DeckerRootWing Arts open with new workWeehawken Youth Art ShowLife DJ at Ridgway PilatesLocal shopping, festive treats & holiday specialsThe Hip Snacks at the Sherbino, 8:30 PM",
     pubDate: "2026-12-05T00:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -5691,7 +5707,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Noel Night at Ridgway Pilates",
     link: "https://events.ourayridgwayevents.com/event/noel-night-at-ridgway-pilates",
-    description: "Ridgway Pilates hosts a festive holiday evening featuring live DJ sets, pop-up vendors including Scarlet Lily Botanicals, Good Batch, and Poise Society Active Wear, free ice cream samples from Brown Chicken Brown Cow, discounts on Pilates lessons, and an epic raffle.",
+    description: "Celebrate the season with us - live DJs, pop ups, ice cream, discounts and more. LIVE BEATS DJPERIPHERAL DJM2 DISCOUNTS Save 15% on Pilates Lessons Epic Raffle at 8 PM POP UPS BY Scarlet Lily Botanicals Good Batch Poise Society Active Wear FREE SAMPLES Brown Chicken Brown Cow Ice Cream",
     pubDate: "2026-12-05T00:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -5758,7 +5774,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Noel Night Dance Party",
     link: "https://events.ourayridgwayevents.com/event/noel-night-dance-party",
-    description: "A festive holiday dance party at The Adobe Inn, held as an after-event following Noel Night festivities on Main Street. The evening features cocktails and dancing, bringing the community together to celebrate the holiday season.",
+    description: "COCKTAILS AND DANCING AFTER THE MAIN STREET FUN",
     pubDate: "2026-12-05T07:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -5824,7 +5840,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Every Sat. Floating Sound Bath",
     link: "https://events.ourayridgwayevents.com/event/floating-sound-bath-4324",
-    description: "A weekly group float session held every Saturday at Orvis Hot Springs, combining warm water immersion with live sound therapy including vocals and singing bowls. Participants receive gentle aquatic massage while surrounded by healing sound in a sliding-scale session; contact Vanessa W. at 720-470-2823to reserve a spot and arrange advance payment.",
+    description: "Group float in warm, healing waters every Saturday @ 3pm. Receive gentle aquatic massage surrounded by live sound therapy; vocals, bowls and more. Contact Vanessa W. 720-470-2823 to reserve your spot. Sliding Scale: $35-$85/person. Please pay in advance: cash at indoor pool or Venmo: @GOLDENTHREADSTHERAPY *Orvis entry fee pay seperately",
     pubDate: "2026-12-05T22:00:00.000Z",
     endDate: "2027-01-30",
     source: "oray",
@@ -5858,7 +5874,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Live Jazz at Chloe's: Standard Alchemy Jazz",
     link: "https://events.ourayridgwayevents.com/event/live-music-in-the-garden-zan-waller-stefan-davenport-1540",
-    description: "Standard Alchemy brings live swing and cocktail jazz to Chloe's Charcuterie & Wine on Sunday evenings from 4:00 to 7:00 p.m., with Zan Waller on trumpet and Stefan Davenport on guitar performing Great American Songbook standards and classic jazz. Occasional special guest vocalists join the duo, making it a relaxed weekly setting for enjoying live music alongside wine and charcuterie.",
+    description: "LIVE MUSIC! 🎶 Sundays from 4:00–7:00 p.m., Standard Alchemy (Zan Waller on trumpet, Stefan Davenport on guitar) plays swing, cocktail jazz and Great American Songbook standards, with occasional special guest vocalists. Enjoy live cocktail jazz with the perfect wine and scrumptious charcuterie. Sip, savor, and settle in for a relaxed afternoon of music and Colorado magic! 🍷🧀💛 We can’t wait to see you there! Join us! 🎵",
     pubDate: "2026-12-06T23:00:00.000Z",
     endDate: "2027-01-31",
     source: "oray",
@@ -5870,7 +5886,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Healing Hearts Circle: Women Transcending Cancer/Chronic Illness",
     link: "https://events.ourayridgwayevents.com/event/healing-hearts-circle-women-transcending-cancerchronic-illness",
-    description: "Healing Hearts Circle is a recurring support group for women navigating cancer or chronic illness, held at Bee True You Wellness & Creative Studio in the Telluride region. The gathering offers a safe, inclusive space where participants can find community, share their experiences, and receive holistic support for body, mind, and spirit.",
+    description: "Women Transcending Cancer/Chronic Disease with Grit and Grace A safe, supportive circle for women navigating cancer or chronic disease – where every path is honored and the whole woman is supported: body, mind, and spirit. Come as you are. Leave feeling heard, connected and empowered Meeting MOST Sundays. Contact Kate Rolston to check is happening on the Sunday you are interested in: kate@m3.life",
     pubDate: "2026-12-07T00:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -5905,7 +5921,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Monsters & Myths by Challenge Island",
     link: "https://events.ourayridgwayevents.com/event/monsters-myths-by-challenge-island",
-    description: "Monsters & Myths is a Challenge Island program coming to the Voyager Youth Program's Ridgway site, featuring imaginative STEM-based activities themed around mythological creatures and legendary beasts. Projects include themed builds and challenges like a Hydra's Head Launch, Big Foot Treetop Track, Monster Truck Arena, and a Dracula's Blood Drive.",
+    description: "Monsters and Myths by Challenge Island® is coming to Voyager! This monstrously marvelous imaginary island is filled with mythological beasts, legendary creatures and things that go bump in the night. Dracula’s Blood Drive Hydra's Head Launch, Big Foot Treetop Track, and Monster Truck Arena, are just a few of the mystery destinations on Monsters and Myths Island. STEAM Teams will work together to overcome epic engineering challenges using only the materials supplied in their treasure boxes and their imaginations! REGISTRATION: Each week is a different challenge within the same theme - sign up for one or as many as you want. Multiple-day sign-ups are encouraged for more team consistency and skill development. Space is limited. Sign up today by registering for the \"After School Programming\" at voyageryouth.org",
     pubDate: "2026-12-07T22:00:00.000Z",
     endDate: "2026-12-14",
     source: "oray",
@@ -5928,9 +5944,9 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Singer Songwriter Night",
     link: "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
-    description: "A recurring winter music series at The Adobe Inn featuring original music from local and traveling singer-songwriters. The event brings together a rotating cast of artists performing their own work throughout the season.",
+    description: "Enjoy an evening of music with songwriters from near and far all winter long.",
     pubDate: "2026-12-08T12:30:00.000Z",
-    endDate: "2027-02-02",
+    endDate: "2027-02-03",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -5964,7 +5980,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Monthly Welcome Home Alliance Veteran's Coffee @ The Sherbino",
     link: "https://events.ourayridgwayevents.com/event/monthly-welcome-home-alliance-veterans-coffee-the-sherbino",
-    description: "A monthly veterans' gathering hosted by the Welcome Home Alliance at The Sherbino, offering coffee, donuts, and camaraderie for veterans of every branch, era, and ability. Representatives will be on hand to share information on topics including navigating the VA, housing, jobs, and volunteer opportunities.",
+    description: "MONTHLY WELCOME HOME ALLIANCE VETERAN’S COFFEE @ THE SHERBINO Every Branch. Every Era. Every Ability. Offering coffee, donuts and camaraderie. Mike Trickey and April Heard will be there bringing information to you on topics such as: Navigating the VA, Housing, Jobs, Volunteer Opportunities, community resources, VA benefits, recreation and mental health. For more information or to offer support (products or monetary), call 970-765-2210 or visit https://www.whafv.org/ Occurs the 2nd Tuesday of Every Month || 10 am - Noon || Free to attend || Vets Only, Please",
     pubDate: "2026-12-08T17:00:00.000Z",
     endDate: "2027-01-12",
     source: "oray",
@@ -5988,7 +6004,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Britley & Matt",
     link: "https://events.ourayridgwayevents.com/event/britley-matt-8937",
-    description: "Britley & Matt are performing live music at a venue on North Cora Street in Ridgway. The event is listed through the Ouray Ridgway community calendar.",
+    description: "Live Music\\ https://coloradoboydepot.com/calendar/",
     pubDate: "2026-12-08T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6186,7 +6202,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway Wrecking Crew",
     link: "https://events.ourayridgwayevents.com/event/ridgway-wrecking-crew-6009",
-    description: "The Ridgway Wrecking Crew is a live music event taking place at a venue on North Cora Street in Ridgway. It is listed on the Ouray Ridgway community calendar as a local music gathering in the area.",
+    description: "Live Music\\ https://coloradoboydepot.com/calendar/",
     pubDate: "2026-12-11T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6220,7 +6236,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Britley & Matt",
     link: "https://events.ourayridgwayevents.com/event/britley-matt-14",
-    description: "Britley & Matt are performing live music at a venue on North Cora Street in Ridgway. This community event is listed through the Ouray Ridgway Calendar and takes place in mid-December.",
+    description: "Live Music\\ https://coloradoboydepot.com/calendar/",
     pubDate: "2026-12-15T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6298,7 +6314,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Caprock Academy",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-caprock-academy",
-    description: "The Ridgway High School Boys Basketball team hosts Caprock Academy at the Ridgway Secondary School gym. Admission supports the athletic program, and concessions will be available.",
+    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Caprock Academy! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
     pubDate: "2026-12-18T22:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6309,7 +6325,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway Wrecking Crew",
     link: "https://events.ourayridgwayevents.com/event/ridgway-wrecking-crew-1374",
-    description: "The Ridgway Wrecking Crew takes the stage for a live music event at a venue on North Cora Street in Ridgway. The show is listed on the Ouray Ridgway community calendar as an evening performance.",
+    description: "Live Music\\ https://coloradoboydepot.com/calendar/",
     pubDate: "2026-12-18T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6342,7 +6358,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Winter Break - Ridgway Schools",
     link: "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
-    description: "Winter break for Ridgway Schools begins on this date, giving students and families time off during the holiday season. The break is a scheduled pause in the academic calendar for the Ridgway school district.",
+    description: "",
     pubDate: "2026-12-21T07:00:00.000Z",
     endDate: "2027-01-01",
     source: "oray",
@@ -6354,7 +6370,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Brooke White",
     link: "https://events.ourayridgwayevents.com/event/brooke-white-6996",
-    description: "Brooke White performs live at a venue on N Cora Street in Ridgway, with the event listed through the Ouray Ridgway community calendar. It is a live music performance hosted at the Colorado Boy location in Ridgway.",
+    description: "Live Music\\ https://coloradoboydepot.com/calendar/",
     pubDate: "2026-12-22T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6388,7 +6404,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Mamas & Caregivers Connect - Prenatal, Postpartum, and Beyond",
     link: "https://events.ourayridgwayevents.com/event/mamas-caregivers-connect-prenatal-postpartum-and-beyond",
-    description: "A recurring community gathering at the Ridgway Public Library for new and expecting mothers to connect and support one another through the prenatal and postpartum journey. The group focuses on breastfeeding confidence, physical recovery, and emotional wellbeing, and meets both in person and virtually on the first Tuesday of each month.",
+    description: "A supportive skill-building community for new and expecting moms to connect, share, and grow in breastfeeding confidence, physical recovery, and emotional wellbeing throughout the prenatal and postpartum journey. Gathering in person and virtually from 11:00-12:30 pm Ridgway - 1st Tuesday of the month at Ridgway Public Library Telluride - 1st Friday of the month at Wilkinson Public Library Call with ?'s (970)-728-5613",
     pubDate: "2027-01-05T18:00:00.000Z",
     endDate: "2027-02-02",
     source: "oray",
@@ -6423,7 +6439,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Telluride",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-telluride",
-    description: "The Ridgway High School boys basketball team hosts Telluride at Ridgway Secondary School in a league matchup. Admission fees support the athletic program, with concessions available at the gym.",
+    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Telluride! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
     pubDate: "2027-01-12T22:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6436,6 +6452,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/parks-and-recreation-committee-parc",
     description: "The Parks and Recreation Committee (PARC) is made up of community members who volunteer their time to support and enhance recreational opportunities in Ouray. PARC organizes safe, family-friendly events that bring the community together. Events include Broomball, Cabin Fever Days, Dodgeball, Softball, and Game Night, among others. The committee works closely with local organizations, businesses, and other City committees to carry out its mission. Community partners include the Ouray Hot Springs Pool & Fitness Center, the Beautification Committee, and the Ouray School District. PARC also plays an important role in developing and implementing master plans for the City’s park system, helping ensure that Ouray’s parks and recreational spaces serve residents and visitors for years to come. Members of the public are welcome to attend these meetings. Meetings: PARC meets monthly on the first Tuesday at 6:00 p.m. …",
     pubDate: "2027-01-12T23:00:00.000Z",
+    endDate: "2027-02-02",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6454,9 +6471,20 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54666436224123/huge/8d9846577e2d270c90f8fe492802a102ef4f928e.jpg"
   },
   {
+    title: "Ridgway FUSE Creative Main Street Meeting",
+    link: "https://events.ourayridgwayevents.com/event/ridgway-fuse-creative-main-street-meeting",
+    description: "Ridgway FUSE, a Colorado Creative District & Main Street Program, nurtures the cultural and economic vitality of our community. A team of enthusiastic resident volunteers working in partnership with the Town's Community Initiatives Facilitator, the FUSE team provides energy and leadership to the fused Ridgway Creative District and Ridgway Main Street programs within the Town of Ridgway's Community Development department.",
+    pubDate: "2027-01-20T00:30:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Decker Community Room",
+    imageUrl: "https://localist-images.azureedge.net/photos/54694082876987/huge/50afbdf77bb9a579fa7106a08b0c5f9222024905.jpg"
+  },
+  {
     title: "Ridgway HS Boys Basketball vs. Dolores",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-dolores",
-    description: "The Ridgway High School Boys Basketball team hosts Dolores at Ridgway Secondary School. Admission supports the athletic program, with concessions available at the gym.",
+    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Dolores! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
     pubDate: "2027-01-23T18:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6478,7 +6506,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Ouray",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-ouray",
-    description: "A high school boys basketball game between Ridgway and Ouray takes place at the Ridgway Secondary School gym. The event is open to the community, with concessions available and admission proceeds supporting the athletic program.",
+    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Ouray! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
     pubDate: "2027-01-26T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6512,7 +6540,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Nucla",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-nucla",
-    description: "A home boys basketball game at Ridgway Secondary School, with the Ridgway High School boys team facing off against Nucla. Admission supports the athletic program, and concessions will be available for spectators.",
+    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Nucla! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
     pubDate: "2027-01-30T18:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6526,7 +6554,7 @@ const NORWOOD_EVENTS = [
   {
     title: "Senior Meals",
     link: "https://www.norwoodtown.com/2026-12-03-senior-meals",
-    description: "A community meal program for seniors hosted by the Town of Norwood. This midday gathering offers older residents an opportunity to share a meal and connect with neighbors.",
+    description: "",
     pubDate: "2026-12-03T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
@@ -6537,7 +6565,7 @@ const NORWOOD_EVENTS = [
   {
     title: "Noel Night",
     link: "https://www.norwoodtown.com/2026-12-04-noel-night",
-    description: "Noel Night is a community holiday event hosted by the Town of Norwood, bringing residents together to celebrate the season. Held in early December, it offers a festive evening for families and neighbors in the Norwood area.",
+    description: "",
     pubDate: "2026-12-04T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
@@ -6548,7 +6576,7 @@ const NORWOOD_EVENTS = [
   {
     title: "Closed For Christmas Day",
     link: "https://www.norwoodtown.com/2026-12-25-closed-for-christmas-day",
-    description: "The Town of Norwood will be closed on Christmas Day in observance of the holiday. Municipal offices and services will be unavailable, so residents should plan accordingly for any town business needs.",
+    description: "",
     pubDate: "2026-12-25T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
@@ -6560,20 +6588,9 @@ const NORWOOD_EVENTS = [
 
 const MOUNTAIN_VILLAGE_EVENTS = [
   {
-    title: "Live Music at Mountain Lodge",
-    link: "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
-    description: "Live music returns to the Après Lounge at Mountain Lodge Telluride in Mountain Village, with local acts performing most Thursdays from 4 to 7 p.m. throughout the winter season. It's a relaxed après-ski setting for catching live performances from the local music community.",
-    pubDate: "2026-12-03T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
-  },
-  {
     title: "Movies Under the Stars",
     link: "https://townofmountainvillage.com/explore/events/all-events/movies-under-the-stars/",
-    description: "Movies Under the Stars is a recurring outdoor film series hosted at the Conference Center Plaza in Mountain Village, screening on Saturday evenings at dusk. The series runs weekly throughout the summer months, offering a seasonal community gathering under the open sky.",
+    description: "Movies Under the Stars returns to the Conference Center Plaza this summer, running every Saturday at dusk from June 13 through August 15. New this year,",
     pubDate: "2026-12-05T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6595,7 +6612,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Mountain Village Community Dinner",
     link: "https://townofmountainvillage.com/explore/events/all-events/mountain-village-community-dinner/",
-    description: "A community dinner hosted by Mountain Village, now in its fourth year, bringing together residents and workers of the Mountain Village area for an evening of food and neighborly connection.",
+    description: "Do you live or work in Mountain Village? Then this evening is for you! Join your neighbors, coworkers, and friends for our 4th annual Community Dinner,",
     pubDate: "2026-12-07T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6606,7 +6623,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Bike & Brewery Tour",
     link: "https://townofmountainvillage.com/explore/events/all-events/bike-brewery-tour/",
-    description: "A guided bicycle tour originating at the Mountain Lodge in Mountain Village, following the Jurassic Trail and Meadows Trail down to Telluride Brewing Co., where riders receive a complimentary beer. The route offers a scenic descent through Mountain Village and into town.",
+    description: "A guided two-brewery ride from the Mountain Lodge down to town. Route: Jurassic Trail to Meadows Trail to Telluride Brewing Co. for a complimentary beer,",
     pubDate: "2026-12-07T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6617,7 +6634,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Joint Merchant Meeting",
     link: "https://townofmountainvillage.com/explore/events/all-events/joint-merchant-meeting/",
-    description: "A joint merchant meeting bringing together business owners from both Telluride and Mountain Village, hosted by the Town of Telluride. The midday gathering provides an opportunity for local merchants from both communities to connect and engage on shared topics.",
+    description: "Join us Tuesday, December 8 at 1p.m. for a joint Telluride and Mountain Village Merchant Meeting. The meeting will be hosted by the Town of Telluride at",
     pubDate: "2026-12-08T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6639,7 +6656,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
     link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
-    description: "This workshop, hosted in Mountain Village, brings together facilitators from Through the Woods Doula, EcoAction Partners, and the Wilkinson Public Library to explore the emotional terrain of living through environmental change. It offers a guided space to process feelings of ecological grief and loss alongside moments of gratitude and connection to the natural world.",
+    description: "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
     pubDate: "2026-12-08T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6661,7 +6678,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Special Edition Art Walk - Noel Night",
     link: "https://townofmountainvillage.com/explore/events/all-events/special-edition-art-walk-noel-night/",
-    description: "A special holiday edition of the Telluride Art Walk takes place in Mountain Village on Noel Night, featuring art exhibits and gallery receptions throughout the evening. The event brings the community together to celebrate local art and the festive season in a walkable village setting.",
+    description: "Join us Noel Night for the Telluride Art Walk! The evening will be filled with inspiring exhibits, engaging receptions,",
     pubDate: "2026-12-09T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6672,7 +6689,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Live Music at Mountain Lodge",
     link: "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
-    description: "Mountain Lodge Telluride hosts recurring live music in its Après Lounge in Mountain Village, with local acts performing most Thursdays from 4 to 7 p.m. throughout the winter season. It's a relaxed après-ski setting for catching live local music after a day on the mountain.",
+    description: "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 p.m. most Thursdays,",
     pubDate: "2026-12-10T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6683,7 +6700,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Movies Under the Stars",
     link: "https://townofmountainvillage.com/explore/events/all-events/movies-under-the-stars/",
-    description: "Movies Under the Stars is an outdoor film series hosted at the Conference Center Plaza in Mountain Village, screening movies on Saturday evenings at dusk. The series runs weekly from June 13 through August 15, 2026.",
+    description: "Movies Under the Stars returns to the Conference Center Plaza this summer, running every Saturday at dusk from June 13 through August 15. New this year,",
     pubDate: "2026-12-12T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6705,7 +6722,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Après at 9,545 with SUBSHIFT with Snuffy",
     link: "https://townofmountainvillage.com/explore/events/all-events/apres-at-9-545/",
-    description: "An après-ski gathering at Mountain Lodge in Mountain Village, held on the pool deck at 9,545 feet, featuring a performance by SUBSHIFT with Snuffy. The event is part of a Saturday winter series running throughout the season.",
+    description: "Après at 9,545 is back at Mountain Lodge in Telluride, Colorado: five Saturdays this winter on the pool deck, 9,545 feet up in Mountain Village,",
     pubDate: "2026-12-12T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6716,7 +6733,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Bike & Brewery Tour",
     link: "https://townofmountainvillage.com/explore/events/all-events/bike-brewery-tour/",
-    description: "A guided bicycle ride departing from the Mountain Lodge in Mountain Village, following the Jurassic Trail and Meadows Trail down to Telluride Brewing Co., where riders receive a complimentary beer. The route takes participants through scenic mountain terrain between Mountain Village and town.",
+    description: "A guided two-brewery ride from the Mountain Lodge down to town. Route: Jurassic Trail to Meadows Trail to Telluride Brewing Co. for a complimentary beer,",
     pubDate: "2026-12-14T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6727,7 +6744,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
     link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
-    description: "This eco-grief workshop, hosted in Mountain Village, brings together Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners, and the Wilkinson Public Library to explore the emotional experience of living through environmental change. The program offers participants a space to process feelings of grief and gratitude connected to the natural world.",
+    description: "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
     pubDate: "2026-12-15T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6749,7 +6766,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Live Music at Mountain Lodge",
     link: "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
-    description: "Live music returns to the Après Lounge at Mountain Lodge Telluride in Mountain Village, with local acts taking the stage most Thursdays from 4 to 7 p.m. throughout the winter season. It's a relaxed après-ski setting for catching live performances from the local music community.",
+    description: "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 p.m. most Thursdays,",
     pubDate: "2026-12-17T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6760,7 +6777,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Movies Under the Stars",
     link: "https://townofmountainvillage.com/explore/events/all-events/movies-under-the-stars/",
-    description: "Movies Under the Stars is an outdoor film series hosted at the Conference Center Plaza in Mountain Village, screening movies on Saturday evenings at dusk. The series runs weekly on Saturdays from June 13 through August 15.",
+    description: "Movies Under the Stars returns to the Conference Center Plaza this summer, running every Saturday at dusk from June 13 through August 15. New this year,",
     pubDate: "2026-12-19T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6782,7 +6799,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
     link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
-    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. The show runs most Friday and Saturday nights as an ongoing series.",
+    description: "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
     pubDate: "2026-12-19T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6793,7 +6810,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Bike & Brewery Tour",
     link: "https://townofmountainvillage.com/explore/events/all-events/bike-brewery-tour/",
-    description: "A guided bicycle ride originating at the Mountain Lodge in Mountain Village, following the Jurassic and Meadows trails down to Telluride Brewing Co., where participants receive a complimentary beer. The tour offers a scenic two-brewery route connecting Mountain Village to town.",
+    description: "A guided two-brewery ride from the Mountain Lodge down to town. Route: Jurassic Trail to Meadows Trail to Telluride Brewing Co. for a complimentary beer,",
     pubDate: "2026-12-21T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6804,7 +6821,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "The Very Merry Market",
     link: "https://townofmountainvillage.com/explore/events/all-events/the-very-merry-market/",
-    description: "A one-day holiday makers' market held inside the Telluride Conference Center in Mountain Village, offering locally made and one-of-a-kind goods in a festive seasonal setting. The event brings together the community to celebrate the holiday season.",
+    description: "Celebrate the season at The Very Merry Market — a cozy, one-day holiday makers’ market inside the Telluride Conference Center. Discover one-of-a-kind,",
     pubDate: "2026-12-22T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6815,7 +6832,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
     link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
-    description: "This community workshop in Mountain Village brings together facilitators from Through the Woods Doula, EcoAction Partners, and the Wilkinson Public Library to explore the emotional landscape of living through environmental change. The program offers participants a space to hold both grief and gratitude as intertwined responses to a shifting natural world.",
+    description: "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
     pubDate: "2026-12-22T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6826,7 +6843,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Live Music at Mountain Lodge",
     link: "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
-    description: "Live music returns to the Après Lounge at Mountain Lodge Telluride in Mountain Village, with local acts performing most Thursdays from 4 to 7 p.m. throughout the winter season. It's a relaxed après-ski setting for catching live performances from the local music community.",
+    description: "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 p.m. most Thursdays,",
     pubDate: "2026-12-24T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6837,7 +6854,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Christmas Day Buffet at Alloy Kitchen",
     link: "https://townofmountainvillage.com/explore/events/all-events/christmas-day-buffet-at-alloy-kitchen/",
-    description: "Alloy Kitchen at Mountain Lodge Telluride in Mountain Village is hosting a Christmas Day buffet on Friday, December 25, from 3 to 7 PM. The event is priced at $85 for adults.",
+    description: "Christmas Day buffet at Alloy Kitchen in Mountain Lodge Telluride, Mountain Village, on Friday, December 25, from 3 to 7 PM. $85 for adults,",
     pubDate: "2026-12-25T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6848,7 +6865,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Movies Under the Stars",
     link: "https://townofmountainvillage.com/explore/events/all-events/movies-under-the-stars/",
-    description: "Movies Under the Stars is a recurring outdoor film series held at the Conference Center Plaza in Mountain Village, screening on Saturday evenings at dusk. The series runs weekly from June 13 through August 15, bringing community members together for movies shown under the open sky.",
+    description: "Movies Under the Stars returns to the Conference Center Plaza this summer, running every Saturday at dusk from June 13 through August 15. New this year,",
     pubDate: "2026-12-26T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6870,7 +6887,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Bike & Brewery Tour",
     link: "https://townofmountainvillage.com/explore/events/all-events/bike-brewery-tour/",
-    description: "A guided bicycle ride departing from the Mountain Lodge in Mountain Village, following the Jurassic Trail and Meadows Trail down to Telluride Brewing Co., where riders receive a complimentary beer. The route offers a scenic two-brewery experience connecting Mountain Village to town.",
+    description: "A guided two-brewery ride from the Mountain Lodge down to town. Route: Jurassic Trail to Meadows Trail to Telluride Brewing Co. for a complimentary beer,",
     pubDate: "2026-12-28T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6881,7 +6898,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
     link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
-    description: "This eco-grief workshop, hosted in Mountain Village, brings together Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners, and the Wilkinson Public Library to explore the emotional experience of living through environmental change. The program offers a space to sit with feelings of grief and gratitude connected to the natural world.",
+    description: "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
     pubDate: "2026-12-29T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6903,7 +6920,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Live Music at Mountain Lodge",
     link: "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
-    description: "Mountain Lodge Telluride hosts live music in its Après Lounge in Mountain Village, with local acts performing most Thursdays from 4 to 7 p.m. throughout the winter season. It's a relaxed après-ski setting for catching live local music at the end of the day.",
+    description: "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 p.m. most Thursdays,",
     pubDate: "2026-12-31T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6914,7 +6931,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Movies Under the Stars",
     link: "https://townofmountainvillage.com/explore/events/all-events/movies-under-the-stars/",
-    description: "Movies Under the Stars returns to the Conference Center Plaza in Mountain Village, offering free outdoor film screenings every Saturday evening at dusk from June 13 through August 15. The beloved community series brings residents and visitors together for a summer of movies in the open air.",
+    description: "Movies Under the Stars returns to the Conference Center Plaza this summer, running every Saturday at dusk from June 13 through August 15. New this year,",
     pubDate: "2027-01-02T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6995,17 +7012,6 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/64458/tdp4468.800x533.webp"
-  },
-  {
-    title: "Wreaths for Rescues",
-    link: "https://www.telluride.com/event/wreaths-for-rescues/",
-    description: "Celebrate your beloved pets, past & present, by making a festive pet-themed holiday wreath. Adela Floral will lead …",
-    pubDate: "2026-12-03",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/64277/wreaths_for_rescues_square.800x533.webp"
   },
   {
     title: "Free Tasting",
@@ -7252,7 +7258,7 @@ const TELLURIDE_COM_EVENTS = [
   {
     title: "From Mozart to Piazzolla",
     link: "https://www.telluride.com/event/from-mozart-to-piazzolla-an-evening-of-piano-and-violin/",
-    description: "A piano and violin recital featuring works by Mozart, Piazzolla, Villa-Lobos, Elgar, and other composers, spanning classical and tango traditions. The program traces a musical journey from the elegance of the classical era to the passionate rhythms of 20th-century Latin American composition.",
+    description: "Piano and violin recital with works by Mozart, Villa-Lobos, Elgar and more.",
     pubDate: "2026-12-20",
     source: "telluride-com",
     sourceLabel: "Telluride.com",
@@ -7552,6 +7558,17 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/64430/screenshot_2026-11-19_at_3_05_08_pm.800x533.webp"
+  },
+  {
+    title: "Stewart Goodyear",
+    link: "https://www.telluride.com/event/stewart-goodyear/",
+    description: "One of the acclaimed pianists of this generation will perform a beautiful program of Beethoven, Ravel and Gershwin’s …",
+    pubDate: "2027-02-03",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/64119/ezgif-stewart-goodyear-1.800x533.webp"
   }
 ];
 
@@ -8052,6 +8069,23 @@ const LEGAL_NOTICES = [
     url: "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
     address: "Town of Telluride, Colorado (project roadways subject to 2026 Mill & Overlay contract)",
     noticeKey: "telluride-2026-mill-overlay-substantial-completion"
+  },
+  {
+    title: "Request for Proposal -- County Jail Medical Provider",
+    entity: "San Miguel County",
+    entityClass: "ent-county",
+    entityLogo: "county",
+    icon: "🏛️",
+    iconClass: "type-rfp",
+    type: "Request for Proposal",
+    filterTag: "public-entity",
+    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
+    deadline: "Closes 2/20/2026",
+    expires: "2026-02-20",
+    dates: "12/5",
+    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
+    address: "",
+    smcBidID: "212"
   }
 ];
 
@@ -8175,6 +8209,9 @@ const HOUSING_LISTINGS = [
 ];
 
 const RIDGWAY_AGENDA_MAP = {
+  "December 9, 2026":
+    "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Town-Council-Regular-Meeting-Packet---December-9%2C-2026.pdf",
+
   "November 30, 2026":
     "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Town-Council-Special-Meeting-Packet---November-30%2C-2026.pdf",
 
@@ -9582,32 +9619,24 @@ function getTownAgendaLink(title, eventDate) {
 // next content-refresh run. Each entry: {date,title,agendaUrl,hasAgenda,location,time}.
 const TELLURIDE_BOARD_MEETINGS = [
   {
-    date: "December 4, 2026",
-    title: "Special Town Council",
-    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8324",
-    hasAgenda: true,
-    location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-    time: "10:00 AM",
-    civicwebId: 8324,
-    packetUrl: "https://telluride-co.civicweb.net/document/448285/"
-  },
-  {
     date: "December 7, 2026",
     title: "Open Space Commission",
     agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8134",
-    hasAgenda: false,
+    hasAgenda: true,
     location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     time: "4:00 PM",
-    civicwebId: 8134
+    civicwebId: 8134,
+    packetUrl: "https://telluride-co.civicweb.net/document/450188/"
   },
   {
     date: "December 8, 2026",
-    title: "Telluride Housing Authority Subcommittee Special Meeting",
+    title: "Special Telluride Housing Authority Subcommittee Meeting",
     agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8364",
-    hasAgenda: false,
+    hasAgenda: true,
     location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     time: "9:00 AM",
-    civicwebId: 8364
+    civicwebId: 8364,
+    packetUrl: "https://telluride-co.civicweb.net/document/450184/"
   },
   {
     date: "December 11, 2026",

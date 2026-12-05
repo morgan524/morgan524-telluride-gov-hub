@@ -1,5 +1,13 @@
 [
   {
+    "title": "Newscast 12-4-26",
+    "source": "KOTO Community Radio",
+    "date": "December 5, 2026",
+    "newsTopic": "community",
+    "copy": "Local Photographer Captures \"Where the West Rises\"; Chanukah Celebration Brings Light in the Darkness; Cat Movie Fisher with Risho Unda",
+    "href": "https://koto.org/news/newscast-12-4-26/"
+  },
+  {
     "title": "Newscast 12-3-26",
     "source": "KOTO Community Radio",
     "date": "December 4, 2026",
@@ -38,13 +46,5 @@
     "newsTopic": "housing",
     "copy": "Rural Homes and Mountain Village Partner for Ilium Housing; Montrose County Drafts Data Center Regulations",
     "href": "https://koto.org/news/newscast-11-23-26/"
-  },
-  {
-    "title": "Newscast 11-20-26",
-    "source": "KOTO Community Radio",
-    "date": "November 21, 2026",
-    "newsTopic": "infrastructure",
-    "copy": "Telluride and Mountain Village Move Towards Sewer Authority; Geothermal Energy Is Piping Hot in Rico; Cat Movie Fisher with Risho Unda",
-    "href": "https://koto.org/news/newscast-11-20-26/"
   }
 ]

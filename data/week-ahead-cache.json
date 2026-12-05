@@ -1,18 +1,30 @@
 {
-  "hash": "88cad03efd89cf123ac4e3d8193a7f6da9d1a263",
-  "lede": "The week's sharpest moment is Thursday's Special Town Council meeting, where council sits as an appellate body on a neighbor's challenge to HARC's approval of a three-story, 34.88-foot addition at 208 S Fir Street — the kind of decision that sets real precedent for what gets built next to whose backyard. Over in Ouray County on Monday, the Board of County Commissioners holds public hearings to adopt the 2027 budget, set the property tax levy, and dissolve Loghill Improvement District 5A. Closer to home, the week also brings the Winter Kick-Off, the Holiday Arts Bazaar, and Young People's Theater running SpongeBob through the weekend.",
+  "hash": "db214cc18d79aa7084805b5aafffd239eb7a55a1",
+  "lede": "The biggest thing on the government calendar this week is the San Miguel County BOCC meeting on December 9, where commissioners are set to vote on the 2027 county budget, fund appropriations, and the property tax levy — decisions that touch every property owner and every county service. Ouray County's BOCC has its own budget and tax-levy adoption on December 8, plus a termination-for-cause appeal that puts the board in the seat of judge. Closer to home, the Telluride Housing Authority Subcommittee meets in special session December 8 to hear an income-eligibility appeal tied to the Spruce House H lottery, and the Open Space Commission takes up camping requests from Planet Bluegrass for Bear Creek Preserve.",
   "notable": [
     {
       "id": 0,
-      "stake": "Council votes on neighbor's appeal of approved three-story addition at 208 S Fir."
+      "stake": "Commission votes on 400-camper access to Bear Creek Preserve for two festivals."
     },
     {
-      "id": 3,
-      "stake": "First reading of fire department ordinance and multiple formal action items up for vote."
+      "id": 2,
+      "stake": "First reading of fire department ordinance and water-use agreement amendment up for action."
+    },
+    {
+      "id": 7,
+      "stake": "Public hearing on Ouray County's 2027 budget, appropriations, and property tax levy."
     },
     {
       "id": 8,
-      "stake": "Public hearing to adopt 2027 Ouray County budget and set the property tax levy."
+      "stake": "Board rules on housing lottery disqualification affecting a local working household."
+    },
+    {
+      "id": 9,
+      "stake": "Code amendment redefining B&B and lodging uses could reshape short-term rental rules."
+    },
+    {
+      "id": 12,
+      "stake": "San Miguel County votes on 2027 budget adoption and 2026 property tax levy."
     }
   ]
 }
