@@ -6891,12 +6891,20 @@ function parseMVWhenText(whenText, fromMs, toMs) {
   const wMatch = weeklyRe.exec(text);
   if (wMatch) {
     const weekday = weekdayMap[(wMatch[1] || wMatch[2]).toLowerCase()];
+    // A weekly series the page itself scopes to summer ("Every Monday, 5:30
+    // p.m. departure, summer season" — the Bike & Brewery Tour) has no winter
+    // occurrences: MV's own calendar shows none, but projecting "every Monday"
+    // through the 30-day window put the ride on Dec 7 2026 (Sunday review
+    // 2026-12-06; Morgan pulled the same card from a Nov draft). Keep summer-
+    // only series to May–Oct. "Winter" text is left alone — those pages carry
+    // a real date range ("November 26, 2026 to April 4, 2027").
+    const summerOnly = /\bsummer\b/i.test(text) && !/\bwinter\b/i.test(text);
     const cur = new Date(fromMs);
     // Advance to first matching weekday
     while (cur.getDay() !== weekday) cur.setDate(cur.getDate() + 1);
     cur.setHours(12, 0, 0, 0);
     while (cur.getTime() <= toMs) {
-      dates.push(new Date(cur));
+      if (!summerOnly || (cur.getMonth() >= 4 && cur.getMonth() <= 9)) dates.push(new Date(cur));
       cur.setDate(cur.getDate() + 7);
     }
     return dates;

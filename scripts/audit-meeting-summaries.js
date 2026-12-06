@@ -72,7 +72,7 @@ for (const fn of MEETING_FNS) {
     // Same two-signal test the digest uses: the scraper's own "agenda hasn't
     // been posted yet" wording beats any URL, and an index/portal-root URL is
     // not an agenda.
-    const agendaPending = /not posted|hasn['’]?t been posted|hasn['’]?t posted (?:an? |its |the )?agenda|not available|not yet/i.test(sm);
+    const agendaPending = /not posted|hasn['’]?t been posted|hasn['’]?t posted (?:an? |its |the )?agenda|no agenda (?:has been|was|is) posted|not available|not yet/i.test(sm);
     const rawAgenda = m.agendaLink || (m.hasAgenda ? m.link : '') || '';
     const AGENDA_DOC_URL = /\.(?:pdf|docx?)(?:[?#]|$)|\/(?:files?|documents?|assets)\//i;
     const agendaUnverified = isWeak(sm) && !AGENDA_DOC_URL.test(rawAgenda);

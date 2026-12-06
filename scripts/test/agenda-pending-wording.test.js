@@ -30,6 +30,9 @@ const PENDING = [
   "The November 9 San Miguel Basin Fair Board agenda hasn't been posted yet.",
   'Regular public meeting. The agenda hasn’t been posted yet — details will follow closer to the meeting.',
   'Agenda not yet available.',
+  // Dec 8 2026 county Historical Commission stub: noun-first with "no". The
+  // card carried HARC's body text and no pending note (Sunday review 2026-12-06).
+  'The San Miguel County Historical Commission meets December 8, but no agenda has been posted yet.',
 ];
 const REAL = [
   'The board will consider procurement matters including proposals for a multi-jurisdictional hazard mitigation plan update.',

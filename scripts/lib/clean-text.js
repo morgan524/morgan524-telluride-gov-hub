@@ -36,7 +36,9 @@ function isPlaceholderSummary(s) {
   // is the same message; without it Gov-Hub showed an agenda button on a card
   // whose text said there was none.
   // Both apostrophes: weekly-email.js writes its stub with a curly ’.
-  return /agenda[^.]{0,140}?\b(?:hasn['’]?t|has not)\s+been posted yet|(?:hasn['’]?t|has not)\s+posted\s+(?:an?|its|the)\s+agenda|agenda not yet available|no agenda(?:\s+text)?\s+available|agenda\s+(?:details\s+)?(?:tbd|pending|forthcoming|to be (?:determined|announced|posted))|meeting information unavailable|meeting scheduled for|list of past meetings|agenda content for this/i.test(s);
+  // "no agenda has been posted yet" (Dec 8 2026 county Historical Commission
+  // stub) is the same message again, noun-first with "no".
+  return /agenda[^.]{0,140}?\b(?:hasn['’]?t|has not)\s+been posted yet|(?:hasn['’]?t|has not)\s+posted\s+(?:an?|its|the)\s+agenda|no agenda (?:has been|was|is) posted|agenda not yet available|no agenda(?:\s+text)?\s+available|agenda\s+(?:details\s+)?(?:tbd|pending|forthcoming|to be (?:determined|announced|posted))|meeting information unavailable|meeting scheduled for|list of past meetings|agenda content for this/i.test(s);
 }
 
 // Fingerprint of the ONLY two inputs a meeting summary is derived from. Stored

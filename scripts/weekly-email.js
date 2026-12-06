@@ -78,6 +78,13 @@ function featuredScore(e) {
   if (/\b(festival|concert|live music|nightgrass|headlin|party|celebrat|fundrais|gala|benefit|kick-?off|premiere|bluegrass|jazz|comedy|showcase|block party|street fair|season opener|grand opening)\b/.test(text)) s += 30;
   else if (/\b(market|show|performance|tour|screening|exhibit|talk|lecture|trivia|open mic|tasting|reading|art walk|game night|dance)\b/.test(text)) s += 10;
   if (/\b(meeting|drop-?in|office hours|story ?time|tech time|clinic|support group|mahjongg|knitting|book club|playgroup|toddler|preschool|rehab|sewing|pilates|zumba)\b/.test(text)) s -= 25;
+  // A standing series described generically ("most Thursdays, Fridays and
+  // Saturdays all winter") is filler next to a dated event: the Dec 11 2026 pick
+  // was Mountain Lodge's après-lounge listing while the Choral Society's
+  // WinterSing concert that night went unlisted (Sunday review 2026-12-06).
+  // Keep it eligible — it still fills an otherwise-empty day — but let any
+  // one-off beat it.
+  if (/\b(?:most|every|each)\s+(?:sun|mon|tues|wednes|thurs|fri|satur)days?\b|\b(?:all|throughout the)\s+(?:winter|summer|season)\b/.test(text)) s -= 20;
   if (/sheridan|opera house|palm theat|telluride theatre/.test(src)) s += 15;
   else if (/alibi|sherbino|fly me to the moon|club red/.test(src)) s += 10;
   const h = featuredStartHour(e.time); if (h != null && h >= 16) s += 8;
@@ -203,16 +210,26 @@ const resolveEmailImg = (e) => {
 // ── Collect events from the source arrays ──
 const EVENT_ARRAYS = ['WILKINSON_EVENTS','SHERIDAN_EVENTS','ALIBI_EVENTS','SHERBINO_EVENTS','NUCLA_NATURITA_EVENTS','CLUB_RED_SHOWS','FRESH_FOOD_HUB_EVENTS','COMMUNITY_EVENTS','MUSIC_ON_THE_GREEN','TELLURIDE_FARMERS_MARKET','BEACON_EVENTS','CHAMBER_MUSIC_EVENTS','TELLURIDE_SCIENCE_EVENTS','TELLURIDE_FOUNDATION_EVENTS','TELLURIDE_VENTURE_EVENTS','OURAY_COUNTY_EVENTS','NORWOOD_EVENTS','MOUNTAIN_VILLAGE_EVENTS','TELLURIDE_COM_EVENTS','KOTO_COMMUNITY_EVENTS','OURAY_RIDGWAY_EVENTS','SHERIDAN_OPERA_EVENTS'];
 const SITE = 'https://livabletelluride.org';
-const isoMT = (v) => { if (!v) return ''; const s = String(v); if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s; const d = new Date(s); return isNaN(d) ? '' : d.toLocaleDateString('en-CA', { timeZone: 'America/Denver' }); };
+// A timestamp with NO zone ("2026-12-08 00:00:00", the Sherbino's Tribe API
+// shape; Telluride Foundation's "T12:00:00") is a Mountain wall-clock time, so
+// its date prefix IS the calendar day — same rule as localDate() in
+// gov-helpers.js. new Date() reads it in the runner's zone (UTC on GitHub), and
+// converting that back to Denver rolled midnight events to the day before:
+// Colorado Gives Day (Dec 8 2026) ran under MON, DEC 7 (Sunday review
+// 2026-12-06). Only a value carrying Z or an offset is an instant to convert.
+const isoMT = (v) => { if (!v) return ''; const s = String(v).trim(); if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s; const wall = s.match(/^(\d{4}-\d{2}-\d{2})[T ]\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?$/); if (wall) return wall[1]; const d = new Date(s); return isNaN(d) ? '' : d.toLocaleDateString('en-CA', { timeZone: 'America/Denver' }); };
 // A summer series whose calendar recurrence outlived the season: Mountain
 // Village's "Movies Under the Stars" ("Saturday evenings at dusk throughout
 // the summer") landed on Nov 7 2026, the same class as the summer-only Bike &
 // Brewery Tour Morgan pulled from that draft. When the event's own text says
 // "throughout the summer" and the date is Nov–Mar, it's a stale repeat: skip
 // it rather than feature it (Sunday review 2026-11-01).
+// "summer season" is Mountain Village's own "When" wording for the Bike &
+// Brewery Tour, which the MV sync now gates by season at ingest
+// (parseMVWhenText); this is the belt to that suspenders.
 function outOfSeasonRepeat(desc, date) {
   const mon = +String(date).slice(5, 7);
-  return /\bthroughout the summer\b/i.test(String(desc || '')) && (mon >= 11 || mon <= 3);
+  return /\bthroughout the summer\b|\bsummer season\b/i.test(String(desc || '')) && (mon >= 11 || mon <= 3);
 }
 let evts = [];
 for (const name of EVENT_ARRAYS) {
@@ -411,6 +428,11 @@ function bodyDesc(name, src) {
   if (/town council/.test(n) && /mountain village/.test(n)) return 'Mountain Village’s governing council addresses ordinances, budget and town policy.';
   if (/town council/.test(n)) return 'The town council addresses ordinances, budget and local policy.';
   if (/planning|zoning|p&z/.test(n)) return 'The land-use board reviews development, subdivision and zoning applications.';
+  // San Miguel County's Historical Commission is NOT HARC: it advises the BOCC
+  // on County Historic Register landmark designations (sanmiguelcountyco.gov/250)
+  // and has nothing to do with Telluride's historic district. Checked before the
+  // generic /historic/ line, which gave it HARC's text (Sunday review 2026-12-06).
+  if (/historical commission/.test(n) && /county/.test(n)) return 'The county’s historic-preservation board advises the commissioners on landmark designations for the County Historic Register.';
   if (/historic|architectural|harc/.test(n)) return 'Reviews exterior changes and new construction in the historic district.';
   if (/parks|recreation/.test(n)) return 'Advises on parks, trails and recreation programs and facilities.';
   if (/fire/.test(n)) return 'The Fire Protection District board oversees budget, staffing and fire/EMS operations.';
@@ -546,7 +568,11 @@ for (const fn of MEETING_FNS) {
     // fills in on its own once the agenda posts (the digest re-renders daily).
     // Keep this literal identical to the one in audit-meeting-summaries.js (the
     // parity test compares them character for character).
-    const agendaPending = /not posted|hasn['’]?t been posted|hasn['’]?t posted (?:an? |its |the )?agenda|not available|not yet/i.test(sm);
+    // "no agenda has been posted yet" (Dec 8 2026 county Historical Commission
+    // stub) is the same message as "hasn't been posted": without it the card
+    // showed only the body description and no pending note, while the intro
+    // said no agenda was posted (Sunday review 2026-12-06).
+    const agendaPending = /not posted|hasn['’]?t been posted|hasn['’]?t posted (?:an? |its |the )?agenda|no agenda (?:has been|was|is) posted|not available|not yet/i.test(sm);
     // Captured BEFORE sm is overwritten by the bodyDesc fallback: true means we
     // hold no agenda-derived content for this meeting at all.
     const noAgendaContent = isWeak(sm);
