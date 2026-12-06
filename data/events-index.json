@@ -24,7 +24,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours…",
     "type": "Community",
-    "endDate": "2027-02-02"
+    "endDate": "2027-02-03"
   },
   {
     "title": "Yoga With/con Lauren",
@@ -66,19 +66,6 @@
     "type": "Food & Drink"
   },
   {
-    "title": "Winter Kick-Off in Mountain Village",
-    "href": "https://koto.org/event/free-winter-family-activities-in-mountain-village/2026-12-05/",
-    "date": "2026-12-05",
-    "time": "11:00 AM",
-    "location": "Heritage Plaza, Mountain Village",
-    "town": "Mountain Village",
-    "img": "https://koto.org/wp-content/uploads/2026/12/EarlyDecTMVOA-3x4-1.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "A free family weekend event in Mountain Village's Heritage Plaza, featuring ice skating, a DJ skate party, and holiday crafts with Telluride Theatre among the activities. The Winter Kick-Off celebration spans Saturday and Sunday, December…",
-    "type": "Outdoors & Sports"
-  },
-  {
     "title": "6th Annual Festival of Trees",
     "href": "https://events.ourayridgwayevents.com/event/6th-annual-festival-of-trees",
     "date": "2026-12-05",
@@ -104,19 +91,6 @@
     "desc": "A weekly group float session held every Saturday at Orvis Hot Springs, combining warm water immersion with live sound therapy including vocals and singing bowls. Participants receive gentle aquatic massage while surrounded by healing sound…",
     "type": "Wellness",
     "endDate": "2027-01-30"
-  },
-  {
-    "title": "Live Music in the Après Lounge at Mountain Lodge Telluride",
-    "href": "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-05/",
-    "date": "2026-12-05",
-    "time": "4:00 PM",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "town": "Mountain Village",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
-    "type": "Music"
   },
   {
     "title": "Ouray Yule! Jeep Raffle • Tree Lighting • Holiday Parade",
@@ -170,19 +144,6 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Paint & Sip with Nicole 6:00pm-8:00pm Weehawken Montrose $49 incl. all supplies and an adult beverage Unwind, sip, and create! Join us for a relaxed painting session designed for all skill levels—no experience needed. Nicole will guide you…",
     "type": "Arts & Film"
-  },
-  {
-    "title": "Dolores Ski Swap",
-    "href": "https://koto.org/event/dolores-ski-swap/",
-    "date": "2026-12-05",
-    "time": "9:00 AM",
-    "location": "Dolores School",
-    "town": "",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-5.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Find your ski and winter outdoor gear at the Dolores Ski Swap on Saturday, December 5th, 9 a.m. – 2 p.m. at the Dolores School Cafeteria. In addition to a robust inventory of gently used skis, snowboards and gear, community members are…",
-    "type": "Community"
   },
   {
     "title": "23rd Annual Holiday Art & Gift Sale",
@@ -674,7 +635,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Group Float in warm healing waters every Wednesday @ 1:30pm. Receive gentle aquatic massage while listening to live sound therapy, vocals, bowls and more. Contact Christian 303-807-1039 to reserve your spot in advance. Please pay in…",
     "type": "Wellness",
-    "endDate": "2027-01-27"
+    "endDate": "2027-02-03"
   },
   {
     "title": "Toddler Storytime Art for Ages 2.5-5",
@@ -3148,6 +3109,19 @@
     "category": "Live Music",
     "source": "The Alibi",
     "desc": "Brainstory is a live music act performing at The Alibi in Telluride. The show begins at 9:00 PM.",
+    "type": "Music"
+  },
+  {
+    "title": "Private Event",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=private-event-1",
+    "date": "2027-02-03",
+    "time": "5:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/85f937b5-0ba2-4537-bb21-855c0fc1b2b6/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "A private live music event is taking place at The Alibi in Telluride. The venue is not open to the general public for this occasion, and those with inquiries can reach out directly to the venue for more information.",
     "type": "Music"
   },
   {

@@ -190,5 +190,17 @@
     "category": "Live Music",
     "location": "The Alibi • Telluride, CO",
     "imageUrl": "https://1v09t9hszk.ucarecd.net/d54f42ea-754a-46f7-8516-2b7656610144/-/crop/1012x506/0,139/-/preview/"
+  },
+  {
+    "title": "Private Event",
+    "link": "https://www.alibitelluride.com/calendar#eca-event=private-event-1",
+    "description": "A private live music event is taking place at The Alibi in Telluride. The venue is not open to the general public for this occasion, and those with inquiries can reach out directly to the venue for more information.",
+    "pubDate": "2027-02-03",
+    "time": "5:00 PM",
+    "source": "alibi",
+    "sourceLabel": "The Alibi",
+    "category": "Live Music",
+    "location": "The Alibi • Telluride, CO",
+    "imageUrl": "https://1v09t9hszk.ucarecd.net/85f937b5-0ba2-4537-bb21-855c0fc1b2b6/"
   }
 ]

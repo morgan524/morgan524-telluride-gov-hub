@@ -1,10 +1,10 @@
 {
-  "hash": "a760d7865f9b4157176ee04bd18dc4210abf2233",
-  "lede": "Mountain Village votes Wednesday on whether to move the Alexander Parcel project into entitlements — a real decision point for community housing in Ilium Valley — and that same night San Miguel County's BOCC adopts its 2027 budget and sets the property tax levy. Ridgway Town Council does the same Tuesday, working through a budget that leans on reserves to cover a $1.6 million gap. Meanwhile, the Open Space Commission takes up Planet Bluegrass's request to camp up to 400 people per festival in Bear Creek Preserve, and Noel Night brings the Art Walk and holiday bustle to town on Wednesday.",
+  "hash": "b146401f5bc64ba7185550e5e23d9547f325fe3b",
+  "lede": "The biggest thing on the government calendar this week is a cluster of budget and tax votes — Mountain Village takes up second readings and public hearings on its 2027 budget and property tax levy on December 10, San Miguel County adopts its 2027 budget and property tax levy on December 9, and Ouray County holds a public hearing on its 2027 budget and property tax levy on December 8. In between, the THA Subcommittee meets in special session to rule on a housing lottery disqualification appeal, Ouray's planning commission weighs code changes that would redraw the line between B&Bs and short-term rentals, and Telluride's Open Space Commission considers letting up to 400 campers into Bear Creek Preserve for two major festivals. Noel Night lands Wednesday if you need a reason to get out of the house.",
   "notable": [
     {
       "id": 0,
-      "stake": "Vote on allowing 400 festival campers per event in Bear Creek Preserve."
+      "stake": "Commission votes on festival camping in Bear Creek Preserve for 2027."
     },
     {
       "id": 2,
@@ -12,27 +12,27 @@
     },
     {
       "id": 7,
-      "stake": "Public hearing to adopt Ouray County's 2027 budget and set property tax levy."
+      "stake": "Public hearing and vote to adopt Ouray County's 2027 budget and property tax levy."
     },
     {
       "id": 8,
-      "stake": "Appeal hearing could reinstate disqualified applicants into Spruce House lottery."
+      "stake": "Subcommittee decides whether disqualified lottery applicants can compete for Spruce House."
     },
     {
       "id": 9,
-      "stake": "Code amendment redefining B&B and lodging uses shapes short-term rental rules."
+      "stake": "Code amendment redefines B&B vs. lodging business, reshaping what's allowed where."
     },
     {
       "id": 11,
-      "stake": "Ridgway adopts 2027 budget drawing on reserves to cover $1.6M shortfall."
+      "stake": "Council adopts 2027 budget drawing on reserves and sets property tax mill levies."
     },
     {
       "id": 12,
-      "stake": "San Miguel County adopts 2027 budget and sets 2026 property tax levy."
+      "stake": "BOCC votes on 2027 San Miguel County budget, appropriations, and property tax levy."
     },
     {
       "id": 14,
-      "stake": "Vote on whether to pursue entitlements for affordable housing on Alexander Parcel."
+      "stake": "Council votes on Alexander Parcel housing entitlement and 2027 budget public hearing."
     }
   ]
 }

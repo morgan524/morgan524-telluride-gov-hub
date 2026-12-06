@@ -146,12 +146,6 @@ function resolveEventImage(e, opts) {
 // stays current automatically; the static config is the fallback for
 // sources without a PDF agenda.
 const MEETING_AGENDA_META = {
-  "telluride|2026-11-05|Special Meeting - Planning & Zoning Commission - Nov 05 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8312","sv":4,"ph":"930623a06e6efd7f"},
-
-  "telluride|2026-11-05|Town Council Budget - Nov 05 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8054","sv":4,"ph":"6dd7ca52c2d0336e"},
-
   "tmvoa|2026-11-06|TMVOA Board of Directors Budget Meeting #1":
     {"sv":4,"agendaUrl":"https://tmvoa.org/site/assets/files/4890/tmvoa_board_meeting_agenda_11_06_26_revised_pl.pdf","zoomUrl":"https://us02web.zoom.us/meeting/register/Zl-93MeNQwyWYiRsQ3YGAA","meetingId":"871 5717 3224","passcode":"186923","phone":"970) 728-1904"},
 
@@ -208,9 +202,6 @@ const MEETING_AGENDA_META = {
 
   "smart|2026-11-16|SMART Gondola Advisory Committee":
     {"sv":4,"ph":"b858cb282617fb09"},
-
-  "mv|2026-11-05|Design Review Board":
-    {"sv":4,"agendaUrl":"https://townofmountainvillage.com/site/assets/files/50155/november_5-_2026_design_review_board_meeting_agenda.pdf","zoomUrl":"https://us06web.zoom.us/j/82514604948?pwd=i0xGIqUZB5sk4vpv27kGSDMUpyzbNU.1","meetingId":"825 1460 4948"},
 
   "mv|2026-11-19|Town Council Meeting":
     {"sv":4,"agendaUrl":"https://townofmountainvillage.com/site/assets/files/50275/november_19-_2026_town_council_meeting_agenda.pdf","zoomUrl":"https://us06web.zoom.us/webinar/register/WN_t5hWlTN2Qvy0rx0NxKKR6g","phone":"970-369-6429"},
@@ -815,6 +806,16 @@ const REGIONAL_NEWS_ARTICLES = [
     img: ""
   },
   {
+    title: "All Parish Holy Mass-Sunday, Dec. 6 with potluck",
+    source: "St. Patrick's Catholic Church",
+    sourceKey: "stpatricks",
+    date: "December 6, 2026",
+    newsTopic: "community",
+    copy: "Sunday, Dec. 6- 2nd Sunday of Advent and the Consecration of our Parish to the Most Sacred Heart of Jesus- Please join us for Holy Adoration tomorrow at 8:30 AM. - Immediately, after the 9 am Holy Mass, please join us for a potluck. Bring a ...",
+    href: "https://stpatrickstelluride.com/2026/parish-news/all-parish-holy-mass-sunday-dec-6-with-potluck/",
+    img: ""
+  },
+  {
     title: "Family loses home in Thanksgiving day fire",
     source: "Ouray County Plaindealer",
     sourceKey: "ouray-plaindealer",
@@ -831,7 +832,7 @@ const REGIONAL_NEWS_ARTICLES = [
     date: "December 3, 2026",
     newsTopic: "infrastructure",
     copy: "Next to a green utility box tucked among fading willows, the water flows quick, cold and cloudy over rocks stained the color of terracotta. Running past an orderly tailings pile, the relic of a long-abandoned mine, the creek has the acidity of orange juice and carries forth between 35 and 70 pounds ",
-    href: "https://www.ouraynews.com/2026/12/02/theres-no-beautiful-easy-solution/?ta_paidstory",
+    href: "https://www.ouraynews.com/2026/12/02/theres-no-beautiful-easy-solution/",
     img: ""
   },
   {
@@ -871,7 +872,7 @@ const REGIONAL_NEWS_ARTICLES = [
     date: "December 3, 2026",
     newsTopic: "public-safety",
     copy: "Dear Editor: The wildfires and subsequent flooding we experienced this past summer and fall exceeded anything our community could have anticipated. Historically, natural disasters of this magnitude seem to happen elsewhere, yet this year, they became a deeply personal reality for the residents of Po",
-    href: "https://www.ouraynews.com/2026/12/02/local-officials-met-fire-flood-crisis-head/?ta_paidstory",
+    href: "https://www.ouraynews.com/2026/12/02/local-officials-met-fire-flood-crisis-head/",
     img: ""
   },
   {
@@ -953,26 +954,6 @@ const REGIONAL_NEWS_ARTICLES = [
     copy: "PLEASE JOIN US! Reminder to begin the prayers of the Novena to the Most Sacred Heart of Jesus today on your own and/or with your family as we prepare to consecrate our St. Patrick Parish to the Most Sacred Heart of Jesus at the Sunday 9 am Holy Mass on...",
     href: "https://stpatrickstelluride.com/2026/parish-news/parish-novena-begins-comienza-la-novena-parroquial/",
     img: ""
-  },
-  {
-    title: "Corrected: Parish Bulletin for Nov 22",
-    source: "St. Patrick's Catholic Church",
-    sourceKey: "stpatricks",
-    date: "November 21, 2026",
-    newsTopic: "community",
-    copy: "This week's parish bulletin for November 22 is attached. As always, please check the Parish Calendar for the most updated information.REMINDERS, PARISH NOVENA, and HELP NEEDEDTuesday evenings – Candlelight Holy Adoration at 6:00PMand Holy Mass at...",
-    href: "https://stpatrickstelluride.com/2026/parish-news/corrected-parish-bulletin-for-nov-22/",
-    img: ""
-  },
-  {
-    title: "Parish Bulletin November 22nd",
-    source: "St. Patrick's Catholic Church",
-    sourceKey: "stpatricks",
-    date: "November 21, 2026",
-    newsTopic: "community",
-    copy: "This week's parish bulletin is attached. As always, please check the Parish Calendar for the most updated information.REMINDERS, PARISH NOVENA, and HELP NEEDEDTuesday evenings – Candlelight Holy Adoration at 6:00PMand Holy Mass at 7:00 PM.Novembe...",
-    href: "https://stpatrickstelluride.com/2026/parish-news/parish-bulletin-november-22nd/",
-    img: ""
   }
 ];  // 7 regional feeds (West End, Ouray, …)
 const SMC_ALERTS = [
@@ -988,16 +969,10 @@ const ENGAGE_MEETINGS = [
     dateUrl: "https://engagetelluride.org/facilities-master-plan/widgets/99345/key_dates#43153"
   }
 ];         // Engage Telluride project key dates
-const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-05';
-const LEGAL_NOTICES_CACHE_DATE = '2026-12-05';
+const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-06';
+const LEGAL_NOTICES_CACHE_DATE = '2026-12-06';
 
 const MANUAL_SUMMARIES = {
-  "telluride|2026-11-05|Special Meeting - Planning & Zoning Commission - Nov 05 2026":
-    "The November 5, 2026 Special Meeting – Planning & Zoning Commission agenda hasn't been posted yet.",
-
-  "telluride|2026-11-05|Town Council Budget - Nov 05 2026":
-    "The November 5, 2026 Town Council Budget agenda hasn't been posted yet.",
-
   "tmvoa|2026-11-06|TMVOA Board of Directors Budget Meeting #1":
     "The Telluride Mountain Village Owners Association opens its three-meeting budget cycle for 2027 with this first session on November 6. The bulk of the afternoon goes to two substantive items: a presentation of the completed 2025 audit and tax return by CLA (Clifton, Larson, Allen LP), and a first look at the 2027 draft budget. Two more budget sessions follow — November 19 and December 3 — before the Members Meeting on December 17, where the budget is expected to be finalized. Routine minutes approval and public comment round out the agenda.",
 
@@ -1054,9 +1029,6 @@ const MANUAL_SUMMARIES = {
 
   "smart|2026-11-16|SMART Gondola Advisory Committee":
     "The November 16 SMART Gondola Advisory Committee agenda hasn't been posted yet.",
-
-  "mv|2026-11-05|Design Review Board":
-    "The November 5 Design Review Board agenda is made up entirely of single-family residence items — an easement encroachment work session at 120 Vischer Dr., an easement encroachment quasi-judicial review at 112 Stevens Dr., and three linked items for a new home at Lot 98 on Mountain Village Blvd. (height variance, initial architecture review, and vested property rights, the latter two going to Town Council as recommendations). Nothing of broad public consequence is on the agenda.",
 
   "mv|2026-11-19|Town Council Meeting":
     "A full agenda this Thursday. The budget cycle is front and center: Council opens a public hearing on the Mountain Village Metro District's proposed 2027 budget, then takes up first readings on both the 2027 Town budget ordinance and the 2026 property tax levy ordinance, followed by adoption of the 2027 fee schedules. On the land use side, a minor subdivision for Lots 640A and OSP-35-A gets a resolution vote. Items 14 and 15 — a height variance and vested property right for a single-family home on Lot 98 — are both continued to January. Two work sessions carry real weight: one on the draft sewer authority agreement between Mountain Village and Telluride for a new regional wastewater treatment plant, and one checking in on the Rural Homes Ilium affordable housing feasibility study. Council also considers a letter of support for the Colorado Association of Ski Towns' 2027 legislative agenda, votes on a Public Art Commission appointment, and reviews third-quarter financials. The evening closes with an executive session on the ongoing Sunset Concert litigation.",
@@ -2718,6 +2690,18 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "'A moment to stop, reflect, connect and embrace'",
+    source: "Telluride Times",
+    date: "December 5, 2026",
+    firstSeen: "2026-12-06",
+    newsTopic: "arts-culture",
+    copy: "The Telluride Choral Society holds its WinterSing concerts Dec. 11 and 13 at Christ Church, themed \"Rise Up & Sing\" — a program built around peace, healing, and home. The show spans six languages and multiple centuries, from a 1500s Spanish carol to Handel's Hallelujah Chorus. The youth group, now 18 singers strong, performs under a new name: Singing Sensation.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/arts_and_entertainment/article_c9da6bf2-5e86-48b7-8892-72c01a520913.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/06/f06c99f3-2777-4950-aa0c-e9f007d2ab0e/6b1353597f3ac.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "Florie Kane honored with a lifetime achievement award",
     source: "Telluride Times",
     date: "December 5, 2026",
@@ -3378,30 +3362,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "A ski bum’s holy grail",
-    source: "Telluride Times",
-    date: "November 22, 2026",
-    firstSeen: "2026-11-23",
-    newsTopic: "recreation",
-    copy: "Telluride's opening day 2026 is set for Dec. 5, and the race for first chair remains a real local tradition. Snowboarder Dustin Hinde has grabbed it many times, saying it's shifted from bragging rights to simply loving the start of a season. The tradition also carries weight for the Spencer family, who rode first chair together after losing Scott Spencer — a dedicated skier with over 100 days a year — to an avalanche in 2019.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_c6bc5cbc-6941-49c9-a11d-c797201513cb.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/4/c6/4c615a43-5049-4825-84c5-8f3210ed6697/6b02c34d55fc9.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "'Skiing is much more than what happens on the mountain'",
-    source: "Telluride Times",
-    date: "November 22, 2026",
-    firstSeen: "2026-11-22",
-    newsTopic: "recreation",
-    copy: "A documentary called \"Will Ski 4 Food\" screens at the Sheridan Opera House on Nov. 28, tracing the roots of freestyle skiing through the lens of Warren Miller cameraman Gary Nate, who filmed in Telluride for decades before his death in 2024. His son Colby directed the film after discovering boxes of his dad's old slides and footage. No streaming platform yet — for now it's showing live to ski communities.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/arts_and_entertainment/article_7892a5e9-ce25-464e-8e36-2b1a3017872e.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/3b/93b6b223-24f9-49cd-b4a0-bf51cf9184a0/6afe3c6052e1a.image.jpg",
-    imgHiRes: true
-  },
-  {
     title: "Redvale couple killed last week in crash on Highway 141",
     source: "Telluride Times",
     date: "November 23, 2026",
@@ -3447,7 +3407,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Notice of Public Hearing of the Ridgway Town Council on Dec. 9, 2026 - Notice dated November 23, 2026",
     source: "Town of Ridgway",
-    date: "December 5, 2026",
+    date: "December 6, 2026",
     firstSeen: "2026-11-24",
     newsTopic: "government",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3458,7 +3418,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Notice and Call of 2027 Fiscal Year Budget Meetings of the Ridgway Town Council - Notice dated September 10, 2026",
     source: "Town of Ridgway",
-    date: "December 5, 2026",
+    date: "December 6, 2026",
     firstSeen: "2026-09-29",
     newsTopic: "government",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3469,7 +3429,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     source: "Town of Ridgway",
-    date: "December 5, 2026",
+    date: "December 6, 2026",
     firstSeen: "2026-10-21",
     newsTopic: "housing",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -4181,39 +4141,6 @@ const KOTO_COMMUNITY_EVENTS = [
     imageUrl: ""
   },
   {
-    title: "Dolores Ski Swap",
-    link: "https://koto.org/event/dolores-ski-swap/",
-    description: "Find your ski and winter outdoor gear at the Dolores Ski Swap on Saturday, December 5th, 9 a.m. – 2 p.m. at the Dolores School Cafeteria. In addition to a robust inventory of gently used skis, snowboards and gear, community members are invited to drop off their donations or consignment items on Friday, December 4th, from 3 – 7 p.m., and shop the Saturday sale to support Dolores Ski Club and Operation Graduation. For more info, email OGDoloresSeniors@gmail.com.",
-    pubDate: "2026-12-05T09:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Dolores School",
-    imageUrl: ""
-  },
-  {
-    title: "Winter Kick-Off in Mountain Village",
-    link: "https://koto.org/event/free-winter-family-activities-in-mountain-village/2026-12-05/",
-    description: "A free family weekend event in Mountain Village's Heritage Plaza, featuring ice skating, a DJ skate party, and holiday crafts with Telluride Theatre among the activities. The Winter Kick-Off celebration spans Saturday and Sunday, December 5th and 6th, with a range of free programming for all ages at Reflection Plaza and surrounding venues.",
-    pubDate: "2026-12-05T11:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Heritage Plaza, Mountain Village",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/EarlyDecTMVOA-3x4-1.png"
-  },
-  {
-    title: "Live Music in the Après Lounge at Mountain Lodge Telluride",
-    link: "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-05/",
-    description: "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
-    pubDate: "2026-12-05T16:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Mountain Lodge Telluride, Mountain Village",
-    imageUrl: ""
-  },
-  {
     title: "Young People's Theater Presents The SpongeBob Musical",
     link: "https://koto.org/event/young-peoples-theater-presents-the-spongebob-musical/2026-12-05/",
     description: "The Sheridan Arts Foundation’s Young People’s Theater (YPT) invites audiences to dive into the SpongeBob’s colorful underwater world of Bikini Bottom with its upcoming production of The SpongeBob Musical , December 4–6, 2026 at the historic Sheridan Opera House. Featuring a talented cast of local 6th–8th grade performers, this high-energy musical brings everyone's favorite sea sponge and his friends to the stage for an unforgettable adventure filled with music, laughter, friendship and plenty of undersea surprises. For tickets and additional information, visit sheridanoperahouse.com or call the Sheridan Opera House at 970-728-6363 .",
@@ -4709,7 +4636,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Pyrenees, Great • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-05",
-    lastSeen: "2026-12-05"
+    lastSeen: "2026-12-06"
   },
   {
     id: "TEL-A-216",
@@ -4723,7 +4650,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Puppy • Bernese Mountain Dog / Poodle, Standard • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-07",
-    lastSeen: "2026-12-05"
+    lastSeen: "2026-12-06"
   },
   {
     id: "TEL-A-217",
@@ -4737,7 +4664,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Senior • Bengal • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-05",
-    lastSeen: "2026-12-05"
+    lastSeen: "2026-12-06"
   }
 ];
 
@@ -4940,6 +4867,18 @@ const ALIBI_EVENTS = [
     category: "Live Music",
     location: "The Alibi • Telluride, CO",
     imageUrl: "https://1v09t9hszk.ucarecd.net/d54f42ea-754a-46f7-8516-2b7656610144/-/crop/1012x506/0,139/-/preview/"
+  },
+  {
+    title: "Private Event",
+    link: "https://www.alibitelluride.com/calendar#eca-event=private-event-1",
+    description: "A private live music event is taking place at The Alibi in Telluride. The venue is not open to the general public for this occasion, and those with inquiries can reach out directly to the venue for more information.",
+    pubDate: "2027-02-03",
+    time: "5:00 PM",
+    source: "alibi",
+    sourceLabel: "The Alibi",
+    category: "Live Music",
+    location: "The Alibi • Telluride, CO",
+    imageUrl: "https://1v09t9hszk.ucarecd.net/85f937b5-0ba2-4537-bb21-855c0fc1b2b6/"
   }
 ];
 
@@ -5681,7 +5620,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
     description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
     pubDate: "2026-12-05T20:30:00.000Z",
-    endDate: "2027-02-02",
+    endDate: "2027-02-03",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -5927,7 +5866,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/floating-sound-bath",
     description: "Group Float in warm healing waters every Wednesday @ 1:30pm. Receive gentle aquatic massage while listening to live sound therapy, vocals, bowls and more. Contact Christian 303-807-1039 to reserve your spot in advance. Please pay in advance. Sliding scale: $35-$85/person.Pay Cash at indoor pool or Venmo to @GOLDENTHREADSTHERAPY. *Orvis entry fee pay seperately.",
     pubDate: "2026-12-09T20:30:00.000Z",
-    endDate: "2027-01-27",
+    endDate: "2027-02-03",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -7944,6 +7883,23 @@ const LEGAL_NOTICES = [
     url: "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
     address: "Town of Telluride, Colorado (project roadways subject to 2026 Mill & Overlay contract)",
     noticeKey: "telluride-2026-mill-overlay-substantial-completion"
+  },
+  {
+    title: "Request for Proposal -- County Jail Medical Provider",
+    entity: "San Miguel County",
+    entityClass: "ent-county",
+    entityLogo: "county",
+    icon: "🏛️",
+    iconClass: "type-rfp",
+    type: "Request for Proposal",
+    filterTag: "public-entity",
+    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
+    deadline: "Closes 2/20/2026",
+    expires: "2026-02-20",
+    dates: "12/6",
+    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
+    address: "",
+    smcBidID: "212"
   }
 ];
 
