@@ -1,52 +1,65 @@
-# Review follow-up: 2026-11-29 (Week Ahead, Nov 30 – Dec 6)
+# Review follow-up: 2026-12-06 (Week Ahead, Dec 7 – 13)
 
-The Week Ahead is John's approved draft, locked Saturday (`digest/weekly.lock.json`).
-Any change to it breaks the approval hash and the Monday 7 AM send is skipped until
-you re-approve, so I left the file alone and fixed the causes in code/data instead.
-Everything below is one decision: **re-approve with these edits on the Review Desk,
-or send as is.** If you re-approve, the first three are the ones worth making.
+The Week Ahead is John's held copy (`digest/freeze.json` has `editor: true`) and
+the approved draft is sha256-locked (`digest/weekly.lock.json`). I did not touch
+`digest/week.html` and did not re-render. Every real problem below is fixed at
+the source so next week's draft is right; what's left is whether to edit THIS
+week's copy. **One decision: apply these edits on the Review Desk and
+re-approve, or send as is.** If you re-approve, the first two are the ones worth
+making.
 
-1. **Intro — "the proposed resale sits at 57%…"** (Housing Authority Subcommittee).
-   The agenda item is a request for an exception to the capital-improvement limit:
-   a $160,000 roof replacement that equals 57% of the purchase price. Nothing is
-   being resold. The body card is right; the intro recasts it.
-   Recommended edit: replace
-   "a high-stakes deed-restriction dispute over a Colorado Avenue unit at Gold Run — the proposed resale sits at 57% of the original $279,200 purchase price, nearly double the hard 30% absolute appreciation cap written into the older restriction,"
-   with
-   "a request for an exception to the capital-improvement limits under a deed restriction at Gold Run — the proposed $160,000 roof replacement equals 57% of the original $279,200 purchase price, well beyond the 30% absolute cap written into the older restriction,".
+1. **Mon Dec 7 — Bike & Brewery Tour** (East End and West End regional copies).
+   A summer-only event in December. Mountain Village's page says "Every Monday,
+   5:30 p.m. departure, summer season" and its December calendar shows no dates;
+   our sync projected "every Monday" into winter. You pulled the same card from
+   the Nov 7 draft. Recommend deleting the card in both regional copies.
 
-2. **Intro — "two related appeals"** (Friday's Special Town Council). The packet
-   lists one appeal (Pascal Villiger, 208 S Fir Street) argued on two grounds. The
-   bot's own summary ended "Council will hear both appeals", which the intro picked
-   up; I corrected that summary at the source. Recommended edit: replace
-   "to hear two related appeals over a building" with
-   "to hear a single appeal over a building".
+2. **Tue Dec 8 — San Miguel County Historical Commission card.** The line
+   "Reviews exterior changes and new construction in the historic district." is
+   HARC's description (Telluride's body). The county commission advises the
+   BOCC on County Historic Register landmark designations and has nothing to do
+   with the historic district. It is also the only meeting with no agenda that
+   lacks the "agenda hasn't been posted yet" note, which is why the reviewer saw
+   it contradicting the intro. Recommended edit: replace the line with
+   "The county's historic-preservation board advises the commissioners on
+   landmark designations for the County Historic Register. The agenda hasn't
+   been posted yet — details will follow closer to the meeting."
 
-3. **Sunday Dec 6 — Ridgway Film Club card.** The event is gone from the
-   Ouray/Ridgway calendar and its link returns 404. Recommend deleting the card
-   (it appears in the main What to Attend list and again in the Ridgway/Ouray
-   regional copy).
-
-4. **Thursday's BOCC card — "two distinct parts. First, …"** The card shows only the
-   first part because the digest cuts the summary at ~520 characters. Cosmetic.
-   If editing anyway: replace "A special BOCC session with two distinct parts. First, budget adjustments for 2027:"
-   with "A special BOCC session covering budget adjustments for 2027:".
-
-5. **Thursday's Alibi "Private Event" — "…can reach out to:"** The source text ends
-   "reach out directly to the venue for more information"; the dangling colon came
-   in with the hand edits. If editing anyway: replace "can reach out to:" with
-   "can reach out to the venue directly."
+3. **Mon Dec 7 — Colorado Gives Day 2026** (main list and Ridgway/Ouray copy).
+   The Sherbino's event is Dec 8; a timezone bug put the card under Monday. The
+   card text itself is accurate ("Early giving is open now, and Colorado Gives
+   Day is December 8"), so a Monday reminder is defensible. Your call: leave it,
+   or move it to Tue Dec 8 (Chanukah in Mountain Village would then be the
+   Tuesday card in the main list; one of them has to go).
 
 Already handled, no action needed:
 
-- P&Z Dec 3 card says no agenda yet but shows "View agenda →". Real, and a code
-  bug: the stub wording "hasn't posted an agenda yet" slipped past the
-  agenda-pending test. Fixed at the source (digest, audit script, Gov-Hub
-  placeholder detector, new test). The link in this email just opens the empty
-  CivicWeb meeting page, so I left it.
-- "Zach Cartya" is spelled that way in the Retreat agenda. Not an error.
-- "Also at 10:00 AM" for the BOCC after the 9:00 AM retreat reads as "also on
-  Thursday"; the BOCC does start at 10:00. Not an error.
+- Reviewer items 1 and 9 (intro omits a second Ouray work-session item / the
+  Ouray County appeal hearing): the intro summarizes; the body cards have both.
+  Not errors.
+- Item 4 (WinterSing only under Sun Dec 13): the Sunday card names both
+  performances (Fri Dec 11 7 PM and Sun Dec 13 4 PM). The Friday slot went to
+  Mountain Lodge's generic "most Thursdays, Fridays and Saturdays all winter"
+  listing (item 6) because it tied WinterSing on score. Standing series now
+  score 20 points lower in `weekly-email.js`, so a dated event wins the day.
+  The Friday card is accurate as written.
+- Item 5 (intro mentions the EPA methane item, card doesn't): the card is the
+  summary trimmed to ~520 characters at a sentence break. Not an error.
+- Items 7 and 8 ("The town council", "governing council"): the Town of Ridgway
+  tag sits above the line, and the Mountain Village sentence names the town.
+  Not errors.
 
-No re-render was run: the only digest is your locked draft, which the render job
-preserves, so a re-render would have changed nothing.
+Source fixes committed today (all tests pass, 455/455):
+
+- `scripts/weekly-email.js` — zone-less timestamps ("2026-12-08 00:00:00") are
+  Mountain wall-clock, not UTC (Colorado Gives Day); county Historical
+  Commission gets its own body description; "no agenda has been posted yet"
+  reads as agenda-pending; standing-series listings score lower; "summer
+  season" copy is skipped in Nov–Mar.
+- `scripts/audit-meeting-summaries.js`, `scripts/lib/clean-text.js` — the same
+  agenda-pending wording, so the audit, Gov-Hub and the digest agree.
+- `scripts/content-refresh.js` — a Mountain Village weekly series whose "When"
+  says "summer" is no longer projected into Nov–Apr. The Dec 7 Bike & Brewery
+  rows drop out of `MOUNTAIN_VILLAGE_EVENTS` on the next content refresh.
+- New test `scripts/test/weekly-email-event-dates.test.js`; the Historical
+  Commission stub added to `agenda-pending-wording.test.js`.

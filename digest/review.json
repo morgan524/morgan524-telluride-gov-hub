@@ -14,7 +14,9 @@
           "where": "Intro paragraph (The Week Ahead Outlook)",
           "quote": "At 4:00 PM, the Telluride Open Space Commission takes up",
           "problem": "The intro says the Open Space Commission meets at 4:00 PM on Monday, but the actual listing shows it at 4:00 PM on Monday — that part is consistent. However, the intro says the Ouray City Council Work Session 'opens at 3:30 PM with an hour on Ice Park operations' only, omitting the second work-session item (deed restriction templates with Evan Henson) that appears in the body listing. The intro misrepresents the Work Session agenda.",
-          "suggestion": "Either add the deed restriction templates discussion to the intro description of the Work Session, or note there are two agenda items."
+          "suggestion": "Either add the deed restriction templates discussion to the intro description of the Work Session, or note there are two agenda items.",
+          "resolved": true,
+          "resolution": "not an error: the intro is a summary, not the agenda; the body card lists both work-session items"
         },
         {
           "check": "editorial",
@@ -22,7 +24,9 @@
           "where": "TUE, DEC 8 · 9:00 AM · San Miguel County Historical Commission — intro vs listing",
           "quote": "The San Miguel County Historical Commission meets at 5:30 PM with no agenda posted.",
           "problem": "The intro says no agenda is posted for the Historical Commission, but the body listing has no 'agenda not posted' note and instead gives a brief description ('Reviews exterior changes and new construction in the historic district'), implying agenda content is known. These two treatments are contradictory.",
-          "suggestion": "If no agenda is posted, remove the descriptive sentence from the body listing; if an agenda is available, remove 'no agenda posted' from the intro."
+          "suggestion": "If no agenda is posted, remove the descriptive sentence from the body listing; if an agenda is available, remove 'no agenda posted' from the intro.",
+          "resolved": false,
+          "resolution": "real error in the held copy — the body line is HARC’s (Telluride historic district); the county Historical Commission advises the BOCC on County Historic Register landmarks. Fixed at the source: bodyDesc() in weekly-email.js now has a county-specific line, and agendaPending (weekly-email.js, audit-meeting-summaries.js, clean-text.js) now reads “no agenda has been posted yet” as pending so the card carries the pending note. This week’s card needs Morgan (editor hold)"
         },
         {
           "check": "editorial",
@@ -30,7 +34,9 @@
           "where": "What to Attend · MON, DEC 7 · Colorado Gives Day 2026",
           "quote": "Colorado Gives Day is December 8.",
           "problem": "The event is listed under MON, DEC 7 (as an early-giving prompt), but the text says Colorado Gives Day is December 8 (Tuesday). The listing date and the stated date of the actual day are inconsistent and will confuse readers.",
-          "suggestion": "Clarify that the listing on Dec 7 is for early giving and that Colorado Gives Day itself falls on December 8, or move the listing to Dec 8."
+          "suggestion": "Clarify that the listing on Dec 7 is for early giving and that Colorado Gives Day itself falls on December 8, or move the listing to Dec 8.",
+          "resolved": false,
+          "resolution": "real error: the Sherbino feed stamps the event “2026-12-08 00:00:00” with no zone; isoMT() in weekly-email.js read it as UTC on the GitHub runner and rolled it to Dec 7. Fixed at the source (zone-less timestamps are Mountain wall-clock) + test. Moving this week’s card is Morgan’s call (editor hold)"
         },
         {
           "check": "editorial",
@@ -38,7 +44,9 @@
           "where": "What to Attend · SUN, DEC 13 · Telluride Choral Society's WinterSing 2026 Concert",
           "quote": "The Telluride Choral Society presents WinterSing Friday, December 11 at 7:00 pm",
           "problem": "The listing is placed under SUN, DEC 13, but the description mentions a Friday, December 11 performance as well. December 11 falls within this week's range and should have its own listing or be cross-referenced; listing only under Dec 13 means readers may miss the Dec 11 concert.",
-          "suggestion": "Add a separate listing for the Friday, December 11 performance, or note both dates clearly under a single listing placed at the earlier date."
+          "suggestion": "Add a separate listing for the Friday, December 11 performance, or note both dates clearly under a single listing placed at the earlier date.",
+          "resolved": true,
+          "resolution": "not an error a reader would miss: the Dec 13 card names both performances (Fri Dec 11 7 PM, Sun Dec 13 4 PM). The Friday slot went to a generic standing-series listing because it tied WinterSing on score; featuredScore() in weekly-email.js now docks standing series so a dated event wins"
         },
         {
           "check": "editorial",
@@ -46,7 +54,9 @@
           "where": "Intro paragraph · Wednesday section",
           "quote": "takes up whether to oppose a federal planning and budgeting regulation revision and the EPA's proposed rollback of methane rules",
           "problem": "The intro mentions the San Miguel County BOCC taking up the EPA methane rules item, but this item does not appear in the body listing for that meeting, which omits it entirely.",
-          "suggestion": "Either add the EPA methane rules item to the body listing or remove it from the intro."
+          "suggestion": "Either add the EPA methane rules item to the body listing or remove it from the intro.",
+          "resolved": true,
+          "resolution": "not an error: the card is the full summary trimmed to ~520 characters at a sentence break; the intro draws on the whole summary"
         },
         {
           "check": "editorial",
@@ -54,7 +64,9 @@
           "where": "What to Attend · FRI, DEC 11 · Live Music in the Après Lounge at Mountain Lodge Telluride",
           "quote": "on most Thursdays, Fridays and Saturdays all winter",
           "problem": "This is a recurring weekly event described generically rather than as a specific Dec 11 event; it appears to be filler/template text ('most Thursdays, Fridays and Saturdays') rather than a confirmed specific event for Dec 11.",
-          "suggestion": "Confirm this is a specifically scheduled Dec 11 event and rewrite to reflect that, or remove if it is just a standing generic listing."
+          "suggestion": "Confirm this is a specifically scheduled Dec 11 event and rewrite to reflect that, or remove if it is just a standing generic listing.",
+          "resolved": true,
+          "resolution": "accurate (Mountain Lodge lists live music most Thu–Sat 4–7 PM through April) but filler as a pick; featuredScore() in weekly-email.js now docks “most/every <weekday>” and “all winter” listings 20 points so a dated event beats them"
         },
         {
           "check": "editorial",
@@ -66,7 +78,9 @@
           "fix": {
             "find": "The town council — ordinances, budget and local policy.",
             "replace": "The Ridgway Town Council — ordinances, budget and local policy."
-          }
+          },
+          "resolved": true,
+          "resolution": "not an error: the Town of Ridgway tag sits directly above the line"
         },
         {
           "check": "editorial",
@@ -74,7 +88,9 @@
           "where": "THU, DEC 10 · Mountain Village Town Council Meeting",
           "quote": "Mountain Village's governing council addresses ordinances, budget and town policy.",
           "problem": "The description says 'addresses' (present tense implying ongoing/habitual), which is fine for a standing description, but more importantly 'governing council' is a vague bare reference when 'Mountain Village Town Council' is available and consistent with the tag.",
-          "suggestion": "Consider replacing 'governing council' with 'Town Council' for clarity, though this is minor."
+          "suggestion": "Consider replacing 'governing council' with 'Town Council' for clarity, though this is minor.",
+          "resolved": true,
+          "resolution": "not an error: the sentence names Mountain Village"
         },
         {
           "check": "editorial",
@@ -82,14 +98,26 @@
           "where": "TUE, DEC 8 · 9:00 AM · Ouray County Board of County Commissioners",
           "quote": "The first is the adoption of the 2027 Ouray County budget — five resolutions covering cost allocations, appropriations, and the property tax levy, plus the dissolution of Loghill Improvement District 5A. The second is a termination-for-cause appeal hearing for county employee Joseph Bunn",
           "problem": "The intro paragraph for Tuesday's Ouray County BOCC meeting mentions only the budget adoption and the Loghill dissolution; it omits the termination-for-cause appeal hearing for Joseph Bunn that appears in the body listing.",
-          "suggestion": "Add a mention of the termination-for-cause appeal to the intro paragraph's description of this meeting."
+          "suggestion": "Add a mention of the termination-for-cause appeal to the intro paragraph's description of this meeting.",
+          "resolved": true,
+          "resolution": "not an error: the intro is a summary; the body card has the appeal hearing"
+        },
+        {
+          "check": "editorial",
+          "severity": "high",
+          "where": "What to Attend · East End and West End regional copies · MON, DEC 7 · Bike & Brewery Tour",
+          "quote": "A guided two-brewery ride from the Mountain Lodge down to town.",
+          "problem": "Found during the Sunday follow-up (not flagged by the reviewer): a summer-only Mountain Village event listed on Dec 7. MV’s page reads “Every Monday, 5:30 p.m. departure, summer season” and its own December calendar shows no dates; the MV sync projected “every Monday” through the 30-day window. Morgan pulled the same card from the Nov 7 draft.",
+          "suggestion": "Delete the card from both regional copies (the next-best East End / West End event for Monday fills in).",
+          "resolved": false,
+          "resolution": "real error in the held copy. Fixed at the source: parseMVWhenText() in content-refresh.js keeps a “summer” weekly series to May–Oct (+ test), and outOfSeasonRepeat() in weekly-email.js also skips “summer season” copy. This week’s cards need Morgan (editor hold)"
         }
       ],
       "note": "Approved on the Review Desk — nothing was changed; apply any fix there and re-approve."
     }
   ],
   "errors": [],
-  "total": 9,
+  "total": 10,
   "linksChecked": 58,
   "fixed": 0
 }
