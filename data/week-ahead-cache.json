@@ -1,38 +1,38 @@
 {
-  "hash": "b146401f5bc64ba7185550e5e23d9547f325fe3b",
-  "lede": "The biggest thing on the government calendar this week is a cluster of budget and tax votes — Mountain Village takes up second readings and public hearings on its 2027 budget and property tax levy on December 10, San Miguel County adopts its 2027 budget and property tax levy on December 9, and Ouray County holds a public hearing on its 2027 budget and property tax levy on December 8. In between, the THA Subcommittee meets in special session to rule on a housing lottery disqualification appeal, Ouray's planning commission weighs code changes that would redraw the line between B&Bs and short-term rentals, and Telluride's Open Space Commission considers letting up to 400 campers into Bear Creek Preserve for two major festivals. Noel Night lands Wednesday if you need a reason to get out of the house.",
+  "hash": "d7600153ab8a9d7fd5efa630047a70e4ebd1b350",
+  "lede": "The Mountain Village Town Council meeting on December 10 is the one to watch this week — they're voting on whether to move the Alexander Parcel project into the entitlement phase for community housing in Ilium Valley, and also holding public hearings on the 2027 budget and property tax levy. San Miguel County commissioners are doing the same kind of budget and mill-levy work on December 9, and over in Ouray County the BOCC holds public hearings Monday on adopting their 2027 budget and setting the property tax levy. Noel Night lands on Wednesday and brings the Art Walk with it.",
   "notable": [
     {
       "id": 0,
-      "stake": "Commission votes on festival camping in Bear Creek Preserve for 2027."
+      "stake": "Commission votes on 400 campers per festival inside Bear Creek Preserve."
     },
     {
       "id": 2,
-      "stake": "First reading of ordinance amending Ouray's fire department municipal code."
+      "stake": "First reading of fire department ordinance and water-use agreement amendment up for vote."
     },
     {
       "id": 7,
-      "stake": "Public hearing and vote to adopt Ouray County's 2027 budget and property tax levy."
+      "stake": "Public hearing to adopt 2027 Ouray County budget and set property tax levy."
     },
     {
       "id": 8,
-      "stake": "Subcommittee decides whether disqualified lottery applicants can compete for Spruce House."
+      "stake": "Appeal hearing could reinstate applicants disqualified from affordable housing lottery."
     },
     {
       "id": 9,
-      "stake": "Code amendment redefines B&B vs. lodging business, reshaping what's allowed where."
+      "stake": "Code amendment redefining B&B and lodging uses shapes short-term rental rules."
     },
     {
       "id": 11,
-      "stake": "Council adopts 2027 budget drawing on reserves and sets property tax mill levies."
+      "stake": "Council adopts 2027 budget and mill levies, drawing $1.6M from reserves."
     },
     {
       "id": 12,
-      "stake": "BOCC votes on 2027 San Miguel County budget, appropriations, and property tax levy."
+      "stake": "BOCC adopts 2027 San Miguel County budget and sets property tax levy."
     },
     {
       "id": 14,
-      "stake": "Council votes on Alexander Parcel housing entitlement and 2027 budget public hearing."
+      "stake": "Council votes to advance community housing project on Alexander Parcel in Ilium Valley."
     }
   ]
 }

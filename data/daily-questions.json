@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "Should a consultant rewrite the housing rulebook?",
+    "body": "The Telluride Housing Authority Subcommittee is meeting to discuss hiring outside consultants to do a comprehensive review of the Town's employee rental housing policies. That's the item — and it cuts both ways up here. Supporters would say the policies need a fresh, expert eye; local insiders get too close to the problem. Critics would say consultants cost money, take time, and hand the work to people who don't live with the consequences. Nothing's been decided yet — this is a discussion, not a vote.\n\nSo: is outside expertise the right tool for this, or should the community be doing this work itself?",
+    "choices": [
+      "Bring in the consultant",
+      "Keep it local",
+      "Depends on the scope",
+      "It's complicated"
+    ],
+    "sourceUrl": "/gov-hub.html",
+    "topics": [
+      "meeting"
+    ]
+  },
+  {
     "date": "2026-12-05",
     "title": "A new trail through Lawson Hill — wanted or not?",
     "body": "The Open Space Commission is set to discuss the proposed Lawson Hill Connector Trail Project on December 14, with the county already seeking qualified respondents to move it forward. Connector trails mean easier access — fewer cars, more ways to get around without them. But new trails through open space also mean more foot traffic, more erosion risk, and pressure on land that was set aside partly to stay quiet. Up here, those two things are always in tension. Where do you come down?",
@@ -421,21 +436,6 @@
       "Bring in the consultants",
       "Keep it in-house",
       "Need more info first"
-    ],
-    "sourceUrl": "/gov-hub.html",
-    "topics": [
-      "meeting"
-    ]
-  },
-  {
-    "date": "2026-11-06",
-    "title": "Should the county have an AI policy — and what should it say?",
-    "body": "Commissioners are expected to dig into a draft AI resolution and policy, alongside Senate Bill 26-189, at a work session. It's not a final vote — just a conversation. But the tension is real. Some residents will want the county ahead of this, with clear rules before AI tools become routine in government work. Others will wonder why a small mountain county needs a formal AI policy at all, or worry that outside legislation like SB 26-189 is already doing the steering for them. Where do you come down?",
-    "choices": [
-      "Get the policy in place now",
-      "Overkill for a county this size",
-      "Let the state law handle it",
-      "It's complicated"
     ],
     "sourceUrl": "/gov-hub.html",
     "topics": [
