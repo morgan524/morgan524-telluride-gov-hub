@@ -1,5 +1,17 @@
 [
   {
+    "title": "What does a thriving Telluride look like to you?",
+    "source": "Telluride Times",
+    "date": "December 6, 2026",
+    "firstSeen": "2026-12-07",
+    "newsTopic": "health",
+    "copy": "\"When Dishwashers Were Kings\" — the 17-minute doc about Telluride's ski bum culture — has screened from Laguna Beach to Martha's Vineyard since its September 2025 local premiere. A feature-length follow-up, targeting a 2027 release, will dig deeper into housing, mental health, and wealth inequality in mountain towns.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news/article_16cc123a-5a33-4ba2-9dbd-117a7d81cd2e.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/1/d4/1d418b07-6fbd-41bf-a79f-e8c04939b606/6b157d76b952a.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "'It's my job': Deputy County Manager Jarrod Biggs named ‘Rising Star’",
     "source": "Telluride Times",
     "date": "December 6, 2026",
@@ -648,54 +660,6 @@
     "imgHiRes": true
   },
   {
-    "title": "Speaking volumes: Locals voice concerns about CommonSpirit partnership",
-    "source": "Telluride Times",
-    "date": "November 23, 2026",
-    "firstSeen": "2026-11-23",
-    "newsTopic": "health",
-    "copy": "The Telluride Hospital District held a packed Nov. 19 meeting where residents raised pointed questions about a potential partnership with CommonSpirit Health — formerly Catholic Health Initiatives Colorado. Community members voiced concerns about reproductive care, transgender services, end-of-life care, and care for undocumented patients under a Catholic health system. The four-month due diligence period is about one month in.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/news/article_533bb8c3-7fc4-4f6f-827c-d813933d3dbe.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/96/b969a636-c32c-4429-9760-356ec5afacac/6b01f71cd4377.image.jpg",
-    "imgHiRes": true
-  },
-  {
-    "title": "Redvale couple killed last week in crash on Highway 141",
-    "source": "Telluride Times",
-    "date": "November 23, 2026",
-    "firstSeen": "2026-11-24",
-    "newsTopic": "public-safety",
-    "copy": "Larry and Angela Carter of Redvale were killed November 18 on Highway 141 when a cattle hauler attempted to pass in a no-passing zone and struck their turning Toyota Tacoma. The couple leaves behind two children. Norwood schools and local counselors have been providing grief support, and a GoFundMe is active at tinyurl.com/nw83ysh9.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/news/article_63b40a6d-641e-4414-ae25-02203cd681c8.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/1/98/198e7882-7d32-4222-bd28-e179d4c9d761/6b0462e518292.image.png",
-    "imgHiRes": true
-  },
-  {
-    "title": "Ilium housing development makes progress",
-    "source": "Telluride Times",
-    "date": "November 23, 2026",
-    "firstSeen": "2026-11-23",
-    "newsTopic": "housing",
-    "copy": "Rural Homes updated Mountain Village Town Council on plans for 49 deed-restricted for-sale townhomes in Ilium Valley, priced at $701K–$765K per unit with an estimated total cost of $34.3–$37.5M. Prop 123 grants and home sales are expected to cover most costs. A feasibility report is due by end of November.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/news/article_b53fb950-b769-4928-8ff8-78f5a17e0ea8.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/bd/bbdd5c81-4a4f-4eed-8c0f-59031168d691/6b00968e4eb52.image.jpg",
-    "imgHiRes": true
-  },
-  {
-    "title": "Redvale couple killed last week in crash on Highway 141",
-    "source": "Telluride Times",
-    "date": "November 23, 2026",
-    "firstSeen": "2026-11-23",
-    "newsTopic": "education",
-    "copy": "Larry and Angela Carter of Redvale were killed November 18 on Highway 141 when a cattle hauler attempted to pass in a no-passing zone and struck their turning Toyota Tacoma. The couple leaves behind two children. Norwood Public School and local counselors have been providing grief support to students, staff, and first responders.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/norwood_post/article_63b40a6d-641e-4414-ae25-02203cd681c8.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/1/98/198e7882-7d32-4222-bd28-e179d4c9d761/6b0462e518292.image.png",
-    "imgHiRes": true
-  },
-  {
     "title": "Town Council adopts 2027 fees and charges",
     "source": "Town of Telluride",
     "date": "November 24, 2026",
@@ -729,7 +693,7 @@
   {
     "title": "Notice of Public Hearing of the Ridgway Town Council on Dec. 9, 2026 - Notice dated November 23, 2026",
     "source": "Town of Ridgway",
-    "date": "December 6, 2026",
+    "date": "December 7, 2026",
     "firstSeen": "2026-11-24",
     "newsTopic": "government",
     "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -740,7 +704,7 @@
   {
     "title": "Notice and Call of 2027 Fiscal Year Budget Meetings of the Ridgway Town Council - Notice dated September 10, 2026",
     "source": "Town of Ridgway",
-    "date": "December 6, 2026",
+    "date": "December 7, 2026",
     "firstSeen": "2026-09-29",
     "newsTopic": "government",
     "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -751,7 +715,7 @@
   {
     "title": "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     "source": "Town of Ridgway",
-    "date": "December 6, 2026",
+    "date": "December 7, 2026",
     "firstSeen": "2026-10-21",
     "newsTopic": "housing",
     "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",

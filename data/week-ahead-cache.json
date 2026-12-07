@@ -1,38 +1,38 @@
 {
-  "hash": "2ff305ff0de0c2c965e17c19bd2f960267d461ce",
-  "lede": "The Mountain Village Town Council meeting on December 10 is the one to watch this week — they're voting on whether to move the Alexander Parcel project into the entitlement phase for community housing in Ilium Valley, and they're also holding public hearings on the 2027 budget and property tax mill levy. Meanwhile, San Miguel County commissioners are adopting their own 2027 budget and tax resolutions on December 9, Ridgway is doing the same with a budget that leans hard on reserves, and Noel Night brings the valley together on Wednesday.",
+  "hash": "a88704e29a43cf28bb19ce247f99d497e0c85c75",
+  "lede": "Mountain Village votes Wednesday on whether to move the Alexander Parcel into the entitlement phase for community housing in Ilium Valley — a real step forward, or not, for affordable inventory in the valley. The same day, Ridgway adopts its 2027 budget with a $1.6 million spending gap it plans to cover from reserves, and San Miguel County's BOCC takes up its own budget and property tax levy resolutions. Spruce House H lottery applicants Connor Krell and Desirae Tarris get their income-disqualification appeal heard Tuesday, a reminder of how fine the lines are in local housing eligibility.",
   "notable": [
     {
       "id": 0,
-      "stake": "Commission votes on 400-camper access to Bear Creek Preserve for two festivals."
+      "stake": "Commission votes on 400-camper access to Bear Creek Preserve for 2027 festivals."
     },
     {
       "id": 2,
-      "stake": "First reading of fire department ordinance and water-use agreement amendment up for vote."
+      "stake": "First reading of fire department ordinance and Mineral Farms water agreement amendment."
     },
     {
       "id": 7,
-      "stake": "Public hearing on Ouray County's 2027 budget, tax levy, and an employee termination appeal."
+      "stake": "Public hearing on Ouray County's 2027 budget, tax levy, and district dissolution."
     },
     {
       "id": 8,
-      "stake": "Subcommittee decides whether disqualified lottery applicants can compete for affordable housing."
+      "stake": "THA subcommittee decides income-disqualification appeal affecting Spruce House H lottery."
     },
     {
       "id": 9,
-      "stake": "Code amendment redefines B&B and lodging — shapes what short-term rentals are permitted."
+      "stake": "Code amendment redefines B&B and lodging use, reshaping what's allowed where in Ouray."
     },
     {
       "id": 11,
-      "stake": "Ridgway adopts 2027 budget drawing $1.6M from reserves and sets property tax mill levies."
+      "stake": "Ridgway adopts 2027 budget with $1.6M gap and sets property tax mill levies."
     },
     {
       "id": 12,
-      "stake": "San Miguel County votes on 2027 budget adoption, appropriations, and property tax levy."
+      "stake": "San Miguel County adopts 2027 budget and sets 2026 property tax levy."
     },
     {
       "id": 14,
-      "stake": "Council votes on proceeding with affordable housing entitlement in Ilium Valley; budget hearing."
+      "stake": "Council votes on proceeding with Alexander Parcel entitlement for Ilium Valley housing."
     }
   ]
 }

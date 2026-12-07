@@ -898,5 +898,25 @@
     "livestream": "",
     "commentEmail": "clerk@cityofouray.com",
     "hook": ""
+  },
+  {
+    "source": "county",
+    "sourceLabel": "San Miguel County",
+    "title": "Board of County Commissioners Meeting",
+    "date": "2027-01-06",
+    "time": "9:30 AM",
+    "location": "333 West Colorado Ave, 3rd floor, Telluride, CO 81435",
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1122/files",
+    "packetUrl": "",
+    "link": "https://sanmiguelcoco.portal.civicclerk.com/event/1122/files",
+    "hasAgenda": true,
+    "summary": "",
+    "zoomLink": "",
+    "zoomMeetingId": "",
+    "zoomPasscode": "",
+    "zoomPhone": "",
+    "livestream": "https://www.youtube.com/@sanmiguelcountyco/streams",
+    "commentEmail": "bocc@sanmiguelcountyco.gov",
+    "hook": ""
   }
 ]
