@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "Who gets a key — and on what terms?",
+    "body": "The Town Council is set to discuss hiring a consultant to do a comprehensive review of Telluride's employee rental housing policies. That sounds procedural until you remember what those policies actually govern: who qualifies, who stays, and what the rules look like when someone's situation changes. Some residents will say the system needs an outside set of eyes to make it fairer and more sustainable. Others will worry that a top-to-bottom review opens the door to tightening eligibility or shifting priorities away from the workers who depend on it most. Nothing has been decided yet. So what do you want to come out of a review like this?",
+    "choices": [
+      "Make the policies stricter and clearer",
+      "Protect access for current residents",
+      "Open it up to more workers",
+      "It's complicated"
+    ],
+    "sourceUrl": "/gov-hub.html",
+    "topics": [
+      "meeting"
+    ]
+  },
+  {
     "date": "2026-12-06",
     "title": "Should a consultant rewrite the housing rulebook?",
     "body": "The Telluride Housing Authority Subcommittee is meeting to discuss hiring outside consultants to do a comprehensive review of the Town's employee rental housing policies. That's the item — and it cuts both ways up here. Supporters would say the policies need a fresh, expert eye; local insiders get too close to the problem. Critics would say consultants cost money, take time, and hand the work to people who don't live with the consequences. Nothing's been decided yet — this is a discussion, not a vote.\n\nSo: is outside expertise the right tool for this, or should the community be doing this work itself?",
@@ -422,20 +437,6 @@
       "Plans lead to real change",
       "Another doc, same problem",
       "Depends what's in it"
-    ],
-    "sourceUrl": "/gov-hub.html",
-    "topics": [
-      "meeting"
-    ]
-  },
-  {
-    "date": "2026-11-07",
-    "title": "Who reviews the rent rules — and does it matter who does it?",
-    "body": "Council is moving toward hiring outside consultants to do a comprehensive review of Telluride's employee rental housing policies. Some residents will see that as a smart move — fresh eyes, no local baggage, a real audit of whether the policies are actually working. Others will push back: local housing is a local problem, and paying consultants to study it can feel like a way to delay hard decisions the town already has the information to make. No contract has been approved yet — this is still at the discussion stage.\n\nSo where do you land: is outside expertise the right tool here, or is this one the town should work out itself?",
-    "choices": [
-      "Bring in the consultants",
-      "Keep it in-house",
-      "Need more info first"
     ],
     "sourceUrl": "/gov-hub.html",
     "topics": [
