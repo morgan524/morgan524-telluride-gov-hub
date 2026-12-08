@@ -332,7 +332,7 @@
   },
   "smart|2026-12-10|SMART Board of Directors": {
     "sv": 4,
-    "ph": "b858cb282617fb09"
+    "agendaUrl": "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART_Board_Special_Meeting_Agenda_December_7th_2026.pdf"
   },
   "med|2026-11-19|Regular Board Meeting": {
     "sv": 4,
@@ -585,5 +585,9 @@
     "zoomUrl": "https://us06web.zoom.us/j/86032753782?pwd=ueaeMO2DitYxgzc4gHfeMmKep0EdZl.1",
     "phone": "970-728-2496",
     "sv": 4
+  },
+  "county|2027-01-07|Lodging Tax Panel Meeting": {
+    "sv": 4,
+    "ph": "1f577e951aaf55d2"
   }
 }

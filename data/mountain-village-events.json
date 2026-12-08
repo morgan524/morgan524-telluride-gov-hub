@@ -1,16 +1,5 @@
 [
   {
-    "title": "Mountain Village Community Dinner",
-    "link": "https://townofmountainvillage.com/explore/events/all-events/mountain-village-community-dinner/",
-    "description": "A community dinner hosted by Mountain Village, now in its fourth year, bringing together residents and workers of the Mountain Village area for an evening of food and neighborly connection.",
-    "pubDate": "2026-12-07T12:00:00.000Z",
-    "source": "mv",
-    "sourceLabel": "Mountain Village",
-    "category": "Community Event",
-    "location": "Mountain Village, CO",
-    "imageUrl": "https://townofmountainvillage.com/site/assets/files/42542/copy_of_2024_community_dinner_-_blog_header_2.png"
-  },
-  {
     "title": "Joint Merchant Meeting",
     "link": "https://townofmountainvillage.com/explore/events/all-events/joint-merchant-meeting/",
     "description": "A joint merchant meeting bringing together business owners from both Telluride and Mountain Village, hosted by the Town of Telluride. The midday gathering provides an opportunity for local merchants from both communities to connect and engage on shared topics.",
@@ -306,5 +295,27 @@
     "category": "Community Event",
     "location": "Mountain Village, CO",
     "imageUrl": "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
+  },
+  {
+    "title": "Design Review Board Meeting January 2027",
+    "link": "https://townofmountainvillage.com/explore/events/all-events/january-design-review-board-meeting/",
+    "description": "The Mountain Village Design Review Board meets for its monthly meeting. Meeting material is typically posted on the Friday before a scheduled meeting.",
+    "pubDate": "2027-01-07T12:00:00.000Z",
+    "source": "mv",
+    "sourceLabel": "Mountain Village",
+    "category": "Community Event",
+    "location": "Mountain Village, CO",
+    "imageUrl": "https://townofmountainvillage.com/site/assets/files/31709/drb-event-new.png"
+  },
+  {
+    "title": "Live Music at Mountain Lodge",
+    "link": "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
+    "description": "Live music returns to the Après Lounge at Mountain Lodge Telluride in Mountain Village, with local acts performing most Thursdays from 4 to 7 p.m. throughout the winter season. It's a relaxed après-ski setting for catching live performances from the local music community.",
+    "pubDate": "2027-01-07T12:00:00.000Z",
+    "source": "mv",
+    "sourceLabel": "Mountain Village",
+    "category": "Community Event",
+    "location": "Mountain Village, CO",
+    "imageUrl": "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
   }
 ]

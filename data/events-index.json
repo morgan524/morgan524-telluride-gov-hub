@@ -1,125 +1,5 @@
 [
   {
-    "title": "Savvy Seniors-Open Tech",
-    "href": "https://telluridelibrary.libcal.com/event/17857301?hs=a",
-    "date": "2026-12-07",
-    "time": "1:30 PM",
-    "location": "Meeting Room #6 - large",
-    "town": "Telluride",
-    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_17_16_03_43.png",
-    "category": "Library Event",
-    "source": "Wilkinson Public Library",
-    "desc": "1:30 PM – 2:30 PM · Join us every Monday for \"Savvy Seniors,\" an exciting and interactive class designed for senior citizens who are curious about the world around them! This unique program goes beyond basic tech lessons to explore a wide…",
-    "type": "Talks & Classes"
-  },
-  {
-    "title": "Musik 4 Kinders",
-    "href": "https://telluridelibrary.libcal.com/event/17874567?hs=a",
-    "date": "2026-12-07",
-    "time": "10:30 AM",
-    "location": "Kids Area",
-    "town": "Telluride",
-    "img": "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755632545.png",
-    "category": "Library Event",
-    "source": "Wilkinson Public Library",
-    "desc": "10:30 AM – 11:30 AM · Music, Movement, and Joyful Learning for Kids! This program will be in the program room. M sica, Movimiento, y Aprendizaje Alegre para ni os! Este programa ser en la sala de programas.",
-    "type": "Family & Kids"
-  },
-  {
-    "title": "Senior Lunch by Neighbor to Neighbor",
-    "href": "https://events.ourayridgwayevents.com/event/senior-lunch-by-neighbor-to-neighbor",
-    "date": "2026-12-07",
-    "time": "12:00 PM",
-    "location": "",
-    "town": "Ridgway",
-    "img": "https://localist-images.azureedge.net/photos/51631061496012/huge/ef9e5facb2d933bc015ffe261fc1ecd0508088c8.jpg",
-    "category": "Community Event",
-    "source": "Ouray Ridgway Calendar",
-    "desc": "Senior Lunch Every Monday Seniors meet to share a wonderful lunch, have a chance to socialize and enjoy an entertaining program. Transportation is provided. Neighbor to Neighbor, 970-325-4586.",
-    "type": "Community",
-    "endDate": "2027-02-01"
-  },
-  {
-    "title": "Monsters & Myths by Challenge Island",
-    "href": "https://events.ourayridgwayevents.com/event/monsters-myths-by-challenge-island",
-    "date": "2026-12-07",
-    "time": "3:00 PM",
-    "location": "Voyager Youth Program - Ridgway Site",
-    "town": "Ridgway",
-    "img": "https://localist-images.azureedge.net/photos/54543483397623/huge/4f3401f8c9cf844d59fb883a46f09a6ba3e5011a.jpg",
-    "category": "Community Event",
-    "source": "Ouray Ridgway Calendar",
-    "desc": "Monsters & Myths is a Challenge Island program coming to the Voyager Youth Program's Ridgway site, featuring imaginative STEM-based activities themed around mythological creatures and legendary beasts. Projects include themed builds and…",
-    "type": "Family & Kids",
-    "endDate": "2026-12-14"
-  },
-  {
-    "title": "Crafts & Cocoa / Manualidades Y Chocolate Caliente",
-    "href": "https://telluridelibrary.libcal.com/event/18068246?hs=a",
-    "date": "2026-12-07",
-    "time": "4:00 PM",
-    "location": "Wilkinson Public Library",
-    "town": "Telluride",
-    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_12_37_54.png",
-    "category": "Library Event",
-    "source": "Wilkinson Public Library",
-    "desc": "A weekly drop-in program at Wilkinson Public Library inviting teens to spend an afternoon making crafts and enjoying cocoa, with all supplies and cocoa provided. The program is offered in both English and Spanish.",
-    "type": "Community"
-  },
-  {
-    "title": "Monthly Karate in Ouray County",
-    "href": "https://events.ourayridgwayevents.com/event/monthly-karate-in-ouray-county",
-    "date": "2026-12-07",
-    "time": "5:00 PM",
-    "location": "Decker Community Room",
-    "town": "Ouray",
-    "img": "https://localist-images.azureedge.net/photos/52253033564264/huge/ef12b5792bac47932752278d68230c7704389412.jpg",
-    "category": "Community Event",
-    "source": "Ouray Ridgway Calendar",
-    "desc": "Join Weehawken Creative Arts for Karate with Sensei Kay Briggs. We offer unlimited monthly classes in Ouray County (meaning you can attend each week in Ouray and/or Ridgway — or both). Tuition/registration is DUE the 1st week of the month.…",
-    "type": "Talks & Classes"
-  },
-  {
-    "title": "Undercurrents - Carmella Wilson and Ron Hoeksama",
-    "href": "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
-    "date": "2026-12-07",
-    "time": "5:00 PM",
-    "location": "Space to Create Gallery",
-    "town": "Ridgway",
-    "img": "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg",
-    "category": "Community Event",
-    "source": "Ouray Ridgway Calendar",
-    "desc": "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an…",
-    "type": "Arts & Film",
-    "endDate": "2027-01-21"
-  },
-  {
-    "title": "Let&#039;s Get Witchy: Make Your Own Yule Log",
-    "href": "https://telluridelibrary.libcal.com/event/17816317?hs=a",
-    "date": "2026-12-07",
-    "time": "5:30 PM",
-    "location": "Program Room",
-    "town": "Telluride",
-    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_20_15_31_23.jpg",
-    "category": "Library Event",
-    "source": "Wilkinson Public Library",
-    "desc": "5:30 PM – 6:30 PM · Celebrate the season with a little magic, creativity, and the comforting scents of winter! Join Kate Newell of Spirited Earth for a cozy evening exploring the ancient traditions of the Yule log. Rooted in pre-Christian…",
-    "type": "Community"
-  },
-  {
-    "title": "Mountain Village Community Dinner",
-    "href": "https://townofmountainvillage.com/explore/events/all-events/mountain-village-community-dinner/",
-    "date": "2026-12-07",
-    "time": "",
-    "location": "Mountain Village, CO",
-    "town": "Mountain Village",
-    "img": "https://townofmountainvillage.com/site/assets/files/42542/copy_of_2024_community_dinner_-_blog_header_2.png",
-    "category": "Community Event",
-    "source": "Mountain Village",
-    "desc": "A community dinner hosted by Mountain Village, now in its fourth year, bringing together residents and workers of the Mountain Village area for an evening of food and neighborly connection.",
-    "type": "Food & Drink"
-  },
-  {
     "title": "Guided Tour: Historic Beaumont Hotel & Spa",
     "href": "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
     "date": "2026-12-08",
@@ -131,7 +11,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours…",
     "type": "Community",
-    "endDate": "2027-02-04"
+    "endDate": "2027-02-05"
   },
   {
     "title": "Monthly Welcome Home Alliance Veteran's Coffee @ The Sherbino",
@@ -159,6 +39,45 @@
     "source": "KOTO Community Calendar",
     "desc": "The Telluride High School Mentorship Expo will take place in the THS lobby on Tuesday, December 8th, 11 a.m.- noon, and Wednesday, December 9th, 12:30-1:00 p.m. Stop by to see what these students learned this semester in areas including…",
     "type": "Community"
+  },
+  {
+    "title": "Online Author Talk with Ana Haber Flaster",
+    "href": "https://telluridelibrary.libcal.com/event/18071659?hs=a",
+    "date": "2026-12-08",
+    "time": "12:00 PM",
+    "location": "Wilkinson Public Library",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_13_21_39.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "12:00 PM – 1:00 PM · What happens when the country you love forces you out, leaving you just two days to abandon everything you've ever known? Join us online for an extraordinary conversation with author and essayist Ana Hebra Flaster as…",
+    "type": "Talks & Classes"
+  },
+  {
+    "title": "Teen Cook",
+    "href": "https://telluridelibrary.libcal.com/event/17486127?hs=a",
+    "date": "2026-12-08",
+    "time": "2:00 PM",
+    "location": "Teen Area",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_08_21_15_27_00.png",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "2:00 PM – 3:00 PM · Join the WPL Every Tuesday after school for Teen Cook. We will cook a different recipe from scratch, and have enough to share with those around!",
+    "type": "Community"
+  },
+  {
+    "title": "I Heart Art",
+    "href": "https://telluridelibrary.libcal.com/event/17292113?hs=a",
+    "date": "2026-12-08",
+    "time": "2:30 PM",
+    "location": "Kids Area",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_07_29_17_39_32.png",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "2:30 PM – 4:00 PM · Looking for a fun and enriching way to spend your afternoons? Join us Tuesdays for I Heart Art, designed especially for kids aged 5-12! Buscas una manera divertida de pasar tus tardes? Unete a nuestro programa…",
+    "type": "Arts & Film"
   },
   {
     "title": "JUST ADDED: After School Art Now Also on Tuesdays for Ages 5-8",
@@ -225,20 +144,6 @@
     "source": "The Alibi",
     "desc": "A private live music event is taking place at The Alibi in Telluride. The venue is not open to the general public for this occasion; those with questions or inquiries can reach out directly to the venue for more information.",
     "type": "Music"
-  },
-  {
-    "title": "Singer Songwriter Night",
-    "href": "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
-    "date": "2026-12-08",
-    "time": "5:30 AM",
-    "location": "The Adobe Inn",
-    "town": "Ridgway",
-    "img": "https://localist-images.azureedge.net/photos/54598024244665/huge/700b24ef8a9d8d38ff0de4ff40a0b473ff7c7b12.jpg",
-    "category": "Community Event",
-    "source": "Ouray Ridgway Calendar",
-    "desc": "A recurring winter music series at The Adobe Inn featuring original music from local and traveling singer-songwriters. The event brings together a rotating cast of artists performing their own work throughout the season.",
-    "type": "Music",
-    "endDate": "2027-02-03"
   },
   {
     "title": "Ouray Public Library Culinary Club Event",
@@ -456,6 +361,19 @@
     "endDate": "2026-12-16"
   },
   {
+    "title": "Ouray Public Library Art Opening Reception for Sunny Wick",
+    "href": "https://events.ourayridgwayevents.com/event/ouray-public-library-art-opening-reception-for-sunny-wick",
+    "date": "2026-12-09",
+    "time": "4:00 PM",
+    "location": "Ouray Public Library",
+    "town": "Ouray",
+    "img": "https://localist-images.azureedge.net/photos/54569031917994/huge/5733e1f1ba7d0b53fe6c6e6aaa534abc50c58db3.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "The Ouray Public Library will be hosting an exhibition and sale for the artist, Sunny Wick. An opening reception will take place on Wednesday, December 9 at 4:00 PM in the library.",
+    "type": "Arts & Film"
+  },
+  {
     "title": "Sewing 101 with Melissa",
     "href": "https://koto.org/event/sewing-101-with-melissa/2026-12-09/",
     "date": "2026-12-09",
@@ -480,6 +398,20 @@
     "source": "The Alibi",
     "desc": "Noel Night at The Alibi is an annual holiday vendor party featuring local vendors and live music. Moon Bear Jewels is among the vendors participating in this festive evening event.",
     "type": "Music"
+  },
+  {
+    "title": "Undercurrents - Carmella Wilson and Ron Hoeksama",
+    "href": "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
+    "date": "2026-12-09",
+    "time": "5:00 PM",
+    "location": "Space to Create Gallery",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an…",
+    "type": "Arts & Film",
+    "endDate": "2027-01-21"
   },
   {
     "title": "Telluride Art Walk",
@@ -533,19 +465,6 @@
     "source": "KOTO Community Calendar",
     "desc": "Moon Bear Jewels’ annual Noel Night Party is on Wednesday, December 9 th , at The Alibi! The event is free, featuring local artists from 5-8 p.m. and have live music with Corey Hooker starting at 9 p.m.",
     "type": "Music"
-  },
-  {
-    "title": "Ouray Public Library Art Opening Reception for Sunny Wick",
-    "href": "https://events.ourayridgwayevents.com/event/ouray-public-library-art-opening-reception-for-sunny-wick",
-    "date": "2026-12-09",
-    "time": "5:30 PM",
-    "location": "Ouray Public Library",
-    "town": "Ouray",
-    "img": "https://localist-images.azureedge.net/photos/54569031917994/huge/5733e1f1ba7d0b53fe6c6e6aaa534abc50c58db3.jpg",
-    "category": "Community Event",
-    "source": "Ouray Ridgway Calendar",
-    "desc": "The Ouray Public Library will be hosting an exhibition and sale for the artist, Sunny Wick. An opening reception will take place on Wednesday, December 9 at 5:30 in the library.",
-    "type": "Arts & Film"
   },
   {
     "title": "Zumba Fitness with Tamra",
@@ -1249,6 +1168,33 @@
     "source": "KOTO Community Calendar",
     "desc": "Live music in the lounge at Mountain Lodge Telluride in Mountain Village, Sundays from 6 to 9 PM all winter.",
     "type": "Music"
+  },
+  {
+    "title": "Senior Lunch by Neighbor to Neighbor",
+    "href": "https://events.ourayridgwayevents.com/event/senior-lunch-by-neighbor-to-neighbor",
+    "date": "2026-12-14",
+    "time": "12:00 PM",
+    "location": "",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/51631061496012/huge/ef9e5facb2d933bc015ffe261fc1ecd0508088c8.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Senior Lunch Every Monday Seniors meet to share a wonderful lunch, have a chance to socialize and enjoy an entertaining program. Transportation is provided. Neighbor to Neighbor, 970-325-4586.",
+    "type": "Community",
+    "endDate": "2027-02-01"
+  },
+  {
+    "title": "Monsters & Myths by Challenge Island",
+    "href": "https://events.ourayridgwayevents.com/event/monsters-myths-by-challenge-island",
+    "date": "2026-12-14",
+    "time": "3:00 PM",
+    "location": "Voyager Youth Program - Ridgway Site",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54543483397623/huge/4f3401f8c9cf844d59fb883a46f09a6ba3e5011a.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "A Challenge Island program centered on monsters and mythology comes to Voyager Youth Program's Ridgway site, featuring imaginative STEM-based activities inspired by legendary creatures and mythological beasts. Themed challenges include…",
+    "type": "Family & Kids"
   },
   {
     "title": "Authors Uncovered: Amy Irvine and Rosemerry Wahtola Trommer",
@@ -2342,10 +2288,10 @@
     "time": "12:00 PM",
     "location": "Ouray Hot Springs",
     "town": "Ouray",
-    "img": "https://localist-images.azureedge.net/photos/54673953779137/huge/7d13569c144ef2269c641216282971ce0b49f272.jpg",
+    "img": "https://localist-images.azureedge.net/photos/54673953779137/huge/468bea6b210602771f722aa0c5e967a7499201de.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "Ring in 2027 with a Polar Plunge at Ouray Hot Springs! Join us on January 1 at 12 PM for a chilly leap into the new year. Be brave, get cold, then warm up in our hot geothermal pools. Freeze off the old year and start fresh!",
+    "desc": "Ring in 2027 with a Polar Plunge at Ouray Hot Springs! Join us on January 1 at 12 PM for a chilly leap into the new year. For the hour of the Polar Plunge event, entry into the Ouray Hot Springs will be $5 and all proceeds will go towards…",
     "type": "Community"
   },
   {
@@ -2532,6 +2478,32 @@
     "source": "Telluride Science",
     "desc": "What does a changing climate mean for the fish on our plates? Join Telluride Science for an evening with Chef Jordan Rubin of Portland, Maine. He is the chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai. He was…",
     "type": "Food & Drink"
+  },
+  {
+    "title": "Design Review Board Meeting January 2027",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/january-design-review-board-meeting/",
+    "date": "2027-01-07",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/31709/drb-event-new.png",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "The Mountain Village Design Review Board meets for its monthly meeting. Meeting material is typically posted on the Friday before a scheduled meeting.",
+    "type": "Community"
+  },
+  {
+    "title": "Live Music at Mountain Lodge",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
+    "date": "2027-01-07",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "Live music returns to the Après Lounge at Mountain Lodge Telluride in Mountain Village, with local acts performing most Thursdays from 4 to 7 p.m. throughout the winter season. It's a relaxed après-ski setting for catching live…",
+    "type": "Music"
   },
   {
     "title": "Ski and Board Days",

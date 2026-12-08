@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "The housing rulebook goes under the microscope — again",
+    "body": "The Telluride Housing Authority Subcommittee is set to discuss bringing in outside consultants to do a comprehensive review of the town's employee rental housing policies. Some residents will say it's overdue — the rules have quirks, and a fresh set of eyes could tighten things up for the people who actually need a place to live and work up here. Others will wonder whether hired consultants will reflect local priorities, or just produce a report that sits on a shelf. Nothing's decided yet — this is still at the proposal stage.\n\nSo: is a comprehensive outside review of employee rental housing policies a good use of time and money, or not?",
+    "choices": [
+      "Worth the outside look",
+      "Keep it in-house",
+      "Depends on who they hire",
+      "It's complicated"
+    ],
+    "sourceUrl": "/gov-hub.html",
+    "topics": [
+      "meeting"
+    ]
+  },
+  {
     "date": "2026-12-07",
     "title": "Who gets a key — and on what terms?",
     "body": "The Town Council is set to discuss hiring a consultant to do a comprehensive review of Telluride's employee rental housing policies. That sounds procedural until you remember what those policies actually govern: who qualifies, who stays, and what the rules look like when someone's situation changes. Some residents will say the system needs an outside set of eyes to make it fairer and more sustainable. Others will worry that a top-to-bottom review opens the door to tightening eligibility or shifting priorities away from the workers who depend on it most. Nothing has been decided yet. So what do you want to come out of a review like this?",
@@ -423,20 +438,6 @@
       "Too many hoops for businesses",
       "State plus town is about right",
       "It's complicated"
-    ],
-    "sourceUrl": "/gov-hub.html",
-    "topics": [
-      "meeting"
-    ]
-  },
-  {
-    "date": "2026-11-08",
-    "title": "The county wants a housing action plan",
-    "body": "The Board of County Commissioners is set to consider creating a housing action plan at its November 18 meeting. No details on what that plan would contain are available yet — it's still a proposal.\n\nThat's where the tension lives. Some residents will say a formal plan is long overdue and that without one, housing decisions stay reactive. Others will wonder whether another plan just produces a document that sits on a shelf while the actual problem doesn't move.\n\nSo — does a housing action plan change anything, or is the county already past the point where planning helps?",
-    "choices": [
-      "Plans lead to real change",
-      "Another doc, same problem",
-      "Depends what's in it"
     ],
     "sourceUrl": "/gov-hub.html",
     "topics": [
