@@ -116,8 +116,8 @@ const COUNTY_CACHED_DATA = [
     location: "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
     civicClerkId: 980,
     note: null,
-    agendaUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2087",
-    packetUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2088"
+    agendaUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2091",
+    packetUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2092"
   },
   {
     date: "December 10, 2026",
@@ -660,7 +660,7 @@ const FIRE_CACHED_DATA = [
     date: "December 8, 2026",
     time: "5:30 PM",
     title: "Board of Directors Meeting",
-    agendaUrl: "https://www.telluridefire.com/files/9111166e4/Agenda+-December+8th%2C+2026.pdf",
+    agendaUrl: "https://www.telluridefire.com/files/5e0dff113/Agenda+-December+8th%2C+2026.pdf",
     packetUrl: null,
     special: false,
     location: "131 W Columbia Ave, Telluride, CO 81435"
@@ -756,11 +756,10 @@ const NORWOOD_CACHED_DATA = [
     date: "December 9, 2026",
     time: null,
     title: "Board of Trustees Meeting",
-    agendaUrl: null,
-    packetUrl: null,
+    agendaUrl: "https://www.norwoodtown.com/files/6023f6b38/12.09.2026+Board+of+Trustee+Agenda+ADA.pdf",
+    packetUrl: "https://www.norwoodtown.com/files/406c3ac38/12.09.2026+BOT+Supporting+Documents.pdf",
     special: false,
-    board: "bot",
-    note: "Next scheduled meeting -- agenda posted before the meeting."
+    board: "bot"
   },
   {
     date: "December 21, 2026",

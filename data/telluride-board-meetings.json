@@ -13,10 +13,11 @@
     "date": "December 11, 2026",
     "title": "Telluride Housing Authority Subcommittee Special Meeting",
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8365",
-    "hasAgenda": false,
+    "hasAgenda": true,
     "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     "time": "10:00 AM",
-    "civicwebId": 8365
+    "civicwebId": 8365,
+    "packetUrl": "https://telluride-co.civicweb.net/document/450412/"
   },
   {
     "date": "December 14, 2026",
@@ -86,6 +87,15 @@
     "time": "5:30 PM",
     "civicwebId": 8110,
     "packetUrl": "https://telluride-co.civicweb.net/document/450243/"
+  },
+  {
+    "date": "January 6, 2027",
+    "title": "Telluride Housing Authority Subcommittee",
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8434",
+    "hasAgenda": false,
+    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+    "time": "9:00 AM",
+    "civicwebId": 8434
   },
   {
     "date": "January 12, 2027",

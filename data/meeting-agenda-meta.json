@@ -298,7 +298,7 @@
   },
   "county|2026-12-09|Board of County Commissioners Regular Meeting": {
     "sv": 4,
-    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2087",
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2091",
     "zoomUrl": "https://us02web.zoom.us/meeting/register/qAhATxGWShGMp21Qb41qJw",
     "meetingId": "841 6156 7806",
     "passcode": "503884",
@@ -422,7 +422,10 @@
   "telluride|2026-12-11|Telluride Housing Authority Subcommittee Special Meeting - Dec 11 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8365",
     "sv": 4,
-    "ph": "d4751e23b4bf775b"
+    "zoomUrl": "https://us06web.zoom.us/meeting/register/WmcWTPOJRNiwxuLURBZRWQ",
+    "meetingId": "889 2625 6937",
+    "passcode": "332381.",
+    "phone": "719) 359-4580"
   },
   "telluride|2026-12-08|Telluride Housing Authority Subcommittee Special Meeting - Dec 08 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8364",
@@ -589,5 +592,15 @@
   "county|2027-01-07|Lodging Tax Panel Meeting": {
     "sv": 4,
     "ph": "1f577e951aaf55d2"
+  },
+  "telluride|2027-01-06|Commission for Community Assistance, Arts & Special Events - Jan 06 2027": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8420",
+    "sv": 4,
+    "ph": "e75d0b5484f3327f"
+  },
+  "telluride|2027-01-06|Telluride Housing Authority Subcommittee - Jan 06 2027": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8434",
+    "sv": 4,
+    "ph": "29b1f0abf8c40c8d"
   }
 }

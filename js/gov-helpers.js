@@ -297,7 +297,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"agendaUrl":"https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Town-Council-Regular-Meeting-Packet---December-9%2C-2026.pdf","zoomUrl":"https://us02web.zoom.us/j/87826142942?pwd=LnlsziWUnGZBR1k1tEO2pCDbeJ8odl.1","meetingId":"878 2614 2942","passcode":"041459","phone":"346 248 7799"},
 
   "county|2026-12-09|Board of County Commissioners Regular Meeting":
-    {"sv":4,"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2087","zoomUrl":"https://us02web.zoom.us/meeting/register/qAhATxGWShGMp21Qb41qJw","meetingId":"841 6156 7806","passcode":"503884","phone":"719-359-4580"},
+    {"sv":4,"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2091","zoomUrl":"https://us02web.zoom.us/meeting/register/qAhATxGWShGMp21Qb41qJw","meetingId":"841 6156 7806","passcode":"503884","phone":"719-359-4580"},
 
   "telluride|2026-11-17|(Master Lease Lottery) Telluride Housing Authority - Nov 17 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8329","sv":4},
@@ -366,7 +366,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"a12dfd2ce826475e"},
 
   "telluride|2026-12-11|Telluride Housing Authority Subcommittee Special Meeting - Dec 11 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8365","sv":4,"ph":"d4751e23b4bf775b"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8365","sv":4,"zoomUrl":"https://us06web.zoom.us/meeting/register/WmcWTPOJRNiwxuLURBZRWQ","meetingId":"889 2625 6937","passcode":"332381.","phone":"719) 359-4580"},
 
   "telluride|2026-12-08|Telluride Housing Authority Subcommittee Special Meeting - Dec 08 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8364","sv":4,"ph":"2f3612d70d8225e4"},
@@ -459,7 +459,13 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8419","zoomUrl":"https://us06web.zoom.us/j/86032753782?pwd=ueaeMO2DitYxgzc4gHfeMmKep0EdZl.1","phone":"970-728-2496","sv":4},
 
   "county|2027-01-07|Lodging Tax Panel Meeting":
-    {"sv":4,"ph":"1f577e951aaf55d2"}
+    {"sv":4,"ph":"1f577e951aaf55d2"},
+
+  "telluride|2027-01-06|Commission for Community Assistance, Arts & Special Events - Jan 06 2027":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8420","sv":4,"ph":"e75d0b5484f3327f"},
+
+  "telluride|2027-01-06|Telluride Housing Authority Subcommittee - Jan 06 2027":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8434","sv":4,"ph":"29b1f0abf8c40c8d"}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -788,20 +794,23 @@ const MEETING_PREVIEWS = {
   "smart|2026-12-10|SMART Board of Directors":
     "The SMART Board of Directors will hold a special meeting to receive public comment on non-agendized items and conduct an executive session to interview finalists and discuss personnel matters related to the Executive Director position.",
 
-  "telluride|2026-12-08|Special Telluride Housing Authority Subcommittee Meeting - Dec 08 2026":
-    "The Telluride Housing Authority Subcommittee will consider an appeal from Connor Krell and Desirae Tarris challenging a staff determination that declared their household unqualified for the December 11, 2026 housing lottery drawing.",
-
-  "county|2026-12-08|Historical Commission":
-    "The Historical Commission is expected to introduce a new Parks and Open Space Manager, discuss interpretive signs for Bridal Veil Trail and Placerville Cemetery, review preservation projects including the Trout Lake Water Tank and Lewis Mill repairs, consider adding the Ophir Jail to the County Historic Register, and review the 2026/2027 workplan.",
-
   "county|2027-01-07|Lodging Tax Panel Meeting":
     "The Lodging Tax Panel is expected to discuss matters related to lodging tax revenues and allocations in San Miguel County. Related procurement activity includes proposals for a Housing Action Plan, a Connector Trail project, material hauling, fuel island canopy construction, and jail painting.",
 
+  "telluride|2027-01-06|Commission for Community Assistance, Arts & Special Events - Jan 06 2027":
+    "The Commission for Community Assistance, Arts & Special Events is expected to address funding allocations for community support organizations, arts groups, and special events. The meeting may also touch on recently passed ordinances updating Telluride's Energy Mitigation Program and suspending the Open Space Fund dedication from real estate transfer taxes for 2027.",
+
+  "telluride|2027-01-06|Telluride Housing Authority Subcommittee - Jan 06 2027":
+    "The Telluride Housing Authority Subcommittee is expected to convene on January 6, 2027, though no specific agenda items have been disclosed. Related recent ordinances include updates to the Telluride Energy Mitigation Program and a suspension of the Open Space Fund dedication from real estate transfer tax revenues for 2027.",
+
+  "telluride|2026-12-08|Special Telluride Housing Authority Subcommittee Meeting - Dec 08 2026":
+    "The Telluride Housing Authority Subcommittee will consider an appeal from Connor Krell and Desirae Tarris challenging a staff determination that disqualified their household from the December 11, 2026 housing lottery drawing.",
+
   "ouray|2026-12-08|Board of County Commissioners":
-    "Board will consider approving expenditures and minutes from June 2026, including records from two special emergency meetings related to the Gold Mountain Fire. The meeting will also include a public comment period and general business items involving the Chair and Finance Director.",
+    "Board will consider approving expenditures and minutes from June 2026, including records from two special emergency meetings related to the Gold Mountain Fire. The meeting will also include a public comment period and general business items involving authorization by the Chair and Finance Director.",
 
   "ouraycity|2026-12-08|Ouray Planning Commission Regular Meeting":
-    "The Ouray Planning Commission is expected to consider amending the municipal code to define \"bed and breakfast\" and \"principal use\" and update definitions for lodging businesses. Commissioners will also discuss whether conflict of interest should become a standing agenda item."
+    "The Ouray Planning Commission is expected to consider amending the municipal code to define \"bed and breakfast\" and \"principal use\" and update definitions for lodging businesses. Commissioners will also discuss whether conflict of interest should be added as a standing agenda item."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -1212,7 +1221,7 @@ const MANUAL_SUMMARIES = {
     "The December 16 Board of County Commissioners agenda hasn't been posted yet.",
 
   "telluride|2026-12-11|Telluride Housing Authority Subcommittee Special Meeting - Dec 11 2026":
-    "The December 11, 2026 Telluride Housing Authority Subcommittee Special Meeting agenda hasn't been posted yet.",
+    "A single affordable ownership unit is on the line — Spruce House Unit H at 226 East Pacific Avenue goes through a formal lottery drawing under the Affordable Housing Guidelines. Seven households qualified, with entries ranging from one to three based on eligibility criteria. The drawing determines who gets the opportunity to purchase the unit.",
 
   "telluride|2026-12-08|Telluride Housing Authority Subcommittee Special Meeting - Dec 08 2026":
     "The December 8 Telluride Housing Authority Subcommittee Special Meeting agenda hasn't been posted yet.",
@@ -1305,7 +1314,13 @@ const MANUAL_SUMMARIES = {
     "The Ecology Commission meets in work session to develop its recommendations for the 2027 update to Telluride's Climate Action Plan. The original CAP was adopted in April 2022 — itself an update to plans from 2006 and 2014 — and set a goal of carbon neutrality by 2040 across six focus areas: municipal operations, buildings and energy, transportation and land use, materials and consumption, natural systems and water, and community resilience. The commission will work from a December 4 draft and review copy to shape what it wants to bring forward in the next iteration.",
 
   "county|2027-01-07|Lodging Tax Panel Meeting":
-    "The agenda for this Lodging Tax Panel meeting hasn't been posted yet."
+    "The agenda for this Lodging Tax Panel meeting hasn't been posted yet.",
+
+  "telluride|2027-01-06|Commission for Community Assistance, Arts & Special Events - Jan 06 2027":
+    "The January 6 Commission for Community Assistance, Arts & Special Events agenda hasn't been posted yet.",
+
+  "telluride|2027-01-06|Telluride Housing Authority Subcommittee - Jan 06 2027":
+    "The January 6 Telluride Housing Authority Subcommittee agenda hasn't been posted yet."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -2717,6 +2732,18 @@ const MEETING_RECAPS = [
 ];
 
 const TELLURIDE_TIMES_ARTICLES = [
+  {
+    title: "Ski resort provides terrain info for opening day",
+    source: "Telluride Times",
+    date: "December 8, 2026",
+    firstSeen: "2026-12-08",
+    newsTopic: "recreation",
+    copy: "Snowbird is opening limited terrain for the weekend, with Gad Pocket Park likely Friday and Big Billie's area Saturday–Sunday Dec. 12–13 as hike-to only via the 4-to-6 Road from Lift 4 top. Groomed runs limited to Woozleys down to Phir Loop. Meadows, Lift 5, Lift 10 uphill access, and most lifts remain closed.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_f5e8b203-e426-474a-841e-bc3669aa2894.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    imgHiRes: true
+  },
   {
     title: "Ski ev'ry mountain, delve ev'ry dungeon: 'Don't be shy' at Gay Ski Week",
     source: "Telluride Times",
@@ -5902,6 +5929,17 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54631467293880/huge/1cc72a138254347665e87c2462345214a7784cfa.jpg"
   },
   {
+    title: "Movie Night @ The Wright:The Nutcracker and the Four Realms",
+    link: "https://events.ourayridgwayevents.com/event/movie-night-the-wrightthe-nutcracker-and-the-four-realms",
+    description: "The Nutcracker and the Four Realms (2018) follows Clara, a curious, clever girl who misses her mother during her first Christmas without her. On Christmas Eve, she receives a gift from her mother, a beautiful egg-shaped box that is locked tight, and the key is nowhere to be found. At her godfather Drosselmeyer’s holiday party, a golden thread leads Clara into a mysterious parallel world. There she meets a brave soldier named Phillip and discovers the Land of Snowflakes, the Land of Flowers, the Land of Sweets, and the shadowy Fourth Realm. To find her key, Clara will have to trust herself and help bring peace to a world that is falling apart. A sparkling, imaginative holiday adventure inspired by the classic story and Tchaikovsky’s beloved ballet, with a dance performance by Misty Copeland, and one the whole family can enjoy together. WHY SEE IT? …",
+    pubDate: "2026-12-11T01:30:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "The Wright Opera House",
+    imageUrl: "https://localist-images.azureedge.net/photos/54727364402494/huge/2231abd3554aa8a69a6adc5ad0670cf777beb04c.jpg"
+  },
+  {
     title: "Floating Lotus Music Bingo – November & December 2026",
     link: "https://events.ourayridgwayevents.com/event/floating-lotus-music-bingo-november-december-2026",
     description: "Music Bingo at Floating Lotus Brewery! Join us Thursday, November 26 and Thursday, December 10 from 7–9 PM for a high-energy night of music, drinks and bingo-style fun. Listen, mark your card and sing along. Learn more at floatinglotusbrewery.com.",
@@ -6362,6 +6400,17 @@ const NORWOOD_EVENTS = [
     link: "https://www.norwoodtown.com/2026-12-08-nwc-meeting",
     description: "A regular meeting of the Norwood Water Commission, held under the Town of Norwood. Community members with interests in local water management and municipal water services are welcome to attend.",
     pubDate: "2026-12-08T12:00:00.000Z",
+    source: "norwood",
+    sourceLabel: "Town of Norwood",
+    category: "Government Meeting",
+    location: "Norwood, CO",
+    imageUrl: ""
+  },
+  {
+    title: "Board Of Trustees Meeting",
+    link: "https://www.norwoodtown.com/2026-12-09-board-of-trustees-meeting",
+    description: "The Town of Norwood Board of Trustees will hold a regular meeting in Norwood, CO. Members of the public are welcome to attend this local government session, where elected trustees conduct the official business of the town.",
+    pubDate: "2026-12-09T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
     category: "Government Meeting",
@@ -9413,10 +9462,11 @@ const TELLURIDE_BOARD_MEETINGS = [
     date: "December 11, 2026",
     title: "Telluride Housing Authority Subcommittee Special Meeting",
     agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8365",
-    hasAgenda: false,
+    hasAgenda: true,
     location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     time: "10:00 AM",
-    civicwebId: 8365
+    civicwebId: 8365,
+    packetUrl: "https://telluride-co.civicweb.net/document/450412/"
   },
   {
     date: "December 14, 2026",
@@ -9486,6 +9536,15 @@ const TELLURIDE_BOARD_MEETINGS = [
     time: "5:30 PM",
     civicwebId: 8110,
     packetUrl: "https://telluride-co.civicweb.net/document/450243/"
+  },
+  {
+    date: "January 6, 2027",
+    title: "Telluride Housing Authority Subcommittee",
+    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8434",
+    hasAgenda: false,
+    location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+    time: "9:00 AM",
+    civicwebId: 8434
   },
   {
     date: "January 12, 2027",
