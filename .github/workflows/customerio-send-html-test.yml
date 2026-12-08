@@ -1,0 +1,36 @@
+name: Customer.io — Send Test of a Newsletter HTML
+
+# Manual-only. Sends ONE copy of a committed, hand-authored newsletter HTML
+# (e.g. Claude Files/Newsletters/<name>.html) to a single address, via the
+# Customer.io App API (Transactional), so it can be proofed in a real inbox
+# before the broadcast goes out from the Customer.io UI. The Liquid
+# unsubscribe tag renders as '#' in the test (see customerio-send-test.js).
+on:
+  workflow_dispatch:
+    inputs:
+      html_path:
+        description: Repo path of the newsletter HTML
+        required: true
+      subject:
+        description: Subject line
+        required: true
+      to:
+        description: Recipient (an address you control)
+        required: true
+        default: info@livabletelluride.org
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - name: Send via Customer.io
+        env:
+          CUSTOMERIO_APP_API_KEY: ${{ secrets.CUSTOMERIO_APP_API_KEY }}
+          CIO_TEST_TO: ${{ github.event.inputs.to }}
+          CIO_HTML: ${{ github.event.inputs.html_path }}
+          CIO_SUBJECT: "[TEST] ${{ github.event.inputs.subject }}"
+        run: node scripts/customerio-send-test.js
