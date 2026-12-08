@@ -263,7 +263,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
+    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
     "type": "Food & Drink"
   },
   {
@@ -743,7 +743,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A community clothing swap event.",
+    "desc": "A clothing swap event hosted at Billies Restaurant.",
     "type": "Community"
   },
   {
@@ -849,7 +849,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Once a week, young adults gather over lunch to ski and board together.",
+    "desc": "Once a week young adults gather over lunch to ski and board together.",
     "type": "Community"
   },
   {
@@ -933,19 +933,6 @@
     "endDate": "2027-03-13"
   },
   {
-    "title": "Meal Prep/Cooking Classes",
-    "href": "https://www.beacontelluride.com/upcoming-events",
-    "date": "2026-12-11",
-    "time": "5:00-8:00 PM",
-    "location": "AH HAA School for the Arts",
-    "town": "Telluride",
-    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
-    "category": "Community Event",
-    "source": "Beacon",
-    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary: Dec 11 5-8 pm, Jan 6 6-8 pm, Jan 24 5-8 pm, Feb 3 5-8 pm, Feb 16 5:30-8:30 pm.",
-    "type": "Community"
-  },
-  {
     "title": "Telluride Choral Society's WinterSing 2026 Concert",
     "href": "https://koto.org/event/telluride-choral-societys-wintersing-2026-concert/2026-12-11/",
     "date": "2026-12-11",
@@ -970,6 +957,19 @@
     "source": "The Alibi",
     "desc": "Easy Jim takes the stage at The Alibi for the first night of a residency engagement, bringing live music to this Telluride bar venue. The residency format promises multiple nights of performances in an intimate setting.",
     "type": "Music"
+  },
+  {
+    "title": "Meal Prep/Cooking Classes",
+    "href": "https://www.beacontelluride.com/upcoming-events",
+    "date": "2026-12-11",
+    "time": "",
+    "location": "AH HAA School for the Arts",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
+    "category": "Community Event",
+    "source": "Beacon",
+    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary by date: Dec 11 5–8 pm, Jan 6 6–8 pm, Jan 24 5–8 pm, Feb 3 5–8 pm, Feb 16 5:30–8:30 pm.",
+    "type": "Community"
   },
   {
     "title": "Ski Film: Warren Miller's Day Off",
@@ -1093,16 +1093,16 @@
     "type": "Music"
   },
   {
-    "title": "Coffee House Nights",
+    "title": "Coffeehouse Nights",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2026-12-12",
     "time": "7:00-9:00 PM",
-    "location": "Beacon, Telluride",
-    "town": "Telluride",
+    "location": "The Coffee Cowboy / The Well",
+    "town": "",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "An evening of good coffee, games, and local community. Hosted at The Coffee Cowboy (Dec 12) and The Well (Jan 15 and Jan 29).",
+    "desc": "Good coffee, games, and local community. Held at The Coffee Cowboy (Dec 12) and The Well (Jan 15, Jan 29).",
     "type": "Community"
   },
   {
@@ -1326,7 +1326,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
+    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
     "type": "Food & Drink"
   },
   {
@@ -1521,7 +1521,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Once a week, young adults gather over lunch to ski and board together.",
+    "desc": "Once a week young adults gather over lunch to ski and board together.",
     "type": "Community"
   },
   {
@@ -1564,7 +1564,7 @@
     "type": "Music"
   },
   {
-    "title": "Friday Feast",
+    "title": "Bi-Weekly Friday Feast",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2026-12-18",
     "time": "5:00 PM",
@@ -1573,7 +1573,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A twice-a-month free home cooked dinner for lifties and all other seasonal workers, provided by The Alpine Chapel. April 2nd is a Luau at Lift Ops, 11-1 pm.",
+    "desc": "A twice-a-month free home cooked dinner for lifties and all other seasonal workers, provided by The Alpine Chapel.",
     "type": "Food & Drink"
   },
   {
@@ -1834,7 +1834,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
+    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
     "type": "Food & Drink"
   },
   {
@@ -1899,7 +1899,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Once a week, young adults gather over lunch to ski and board together.",
+    "desc": "Once a week young adults gather over lunch to ski and board together.",
     "type": "Community"
   },
   {
@@ -1916,16 +1916,16 @@
     "type": "Community"
   },
   {
-    "title": "Moonlight Skin and Ski",
+    "title": "Moonlight Skin and Skis",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2026-12-25",
     "time": "",
-    "location": "Beacon, Telluride",
+    "location": "Lift 10, Telluride",
     "town": "Telluride",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "An uphill skin to the top of lift 10; no experience necessary. $10 equipment rentals available.",
+    "desc": "Uphill skin to the top of lift 10; no experience necessary. $10 equipment rentals available.",
     "type": "Community"
   },
   {
@@ -1965,7 +1965,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
     "category": "",
     "source": "Telluride.com",
-    "desc": "Join the Sheridan Arts Foundation for five nights of world-class entertainment at the historic Sheridan Opera House.",
+    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
     "type": "Music"
   },
   {
@@ -2004,7 +2004,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
     "category": "",
     "source": "Telluride.com",
-    "desc": "Join the Sheridan Arts Foundation for five nights of world-class entertainment at the historic Sheridan Opera House.",
+    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
     "type": "Music"
   },
   {
@@ -2030,7 +2030,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
     "category": "",
     "source": "Telluride.com",
-    "desc": "Join the Sheridan Arts Foundation for five nights of world-class entertainment at the historic Sheridan Opera House.",
+    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
     "type": "Music"
   },
   {
@@ -2070,7 +2070,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
+    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
     "type": "Food & Drink"
   },
   {
@@ -2083,7 +2083,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
     "category": "",
     "source": "Telluride.com",
-    "desc": "Join the Sheridan Arts Foundation for five nights of world-class entertainment at the historic Sheridan Opera House.",
+    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
     "type": "Music"
   },
   {
@@ -2122,7 +2122,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
     "category": "",
     "source": "Telluride.com",
-    "desc": "Join the Sheridan Arts Foundation for five nights of world-class entertainment at the historic Sheridan Opera House.",
+    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
     "type": "Music"
   },
   {
@@ -2187,7 +2187,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
     "category": "",
     "source": "Telluride.com",
-    "desc": "The largest fundraiser of the year for our non-profit ends with our New Year's Eve Gala, the place to be in Telluride as you count down to the New Year.",
+    "desc": "The New Year's Eve Gala is the place to be in Telluride as you count down to the New Year.",
     "type": "Music"
   },
   {
@@ -2226,7 +2226,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Once a week, young adults gather over lunch to ski and board together.",
+    "desc": "Once a week young adults gather over lunch to ski and board together.",
     "type": "Community"
   },
   {
@@ -2266,7 +2266,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/theater.jpg",
     "category": "",
     "source": "Telluride.com",
-    "desc": "Join the Sheridan Arts Foundation for five nights of world-class entertainment at the historic Sheridan Opera House.",
+    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
     "type": "Arts & Film"
   },
   {
@@ -2305,7 +2305,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/theater.jpg",
     "category": "",
     "source": "Telluride.com",
-    "desc": "Join the Sheridan Arts Foundation for five nights of world-class entertainment at the historic Sheridan Opera House.",
+    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
     "type": "Arts & Film"
   },
   {
@@ -2336,20 +2336,6 @@
     "type": "Music"
   },
   {
-    "title": "Augment Music at the SHOW Bar",
-    "href": "https://www.telluride.com/event/augment-music-at-the-show-bar/",
-    "date": "2027-01-05",
-    "time": "5:00 PM",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/64385/augment-at-show-bar-1.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "The Sheridan Arts Foundation is teaming up with Augment Music to present four free evenings of live music at SHOW Bar …",
-    "type": "Music",
-    "endDate": "2027-03-30"
-  },
-  {
     "title": "Weekly Young Adult Gathering",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-05",
@@ -2359,8 +2345,21 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A weekly gathering for food, conversation, and bible study held downstairs at The Well.",
+    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
     "type": "Food & Drink"
+  },
+  {
+    "title": "Augment Music at the SHOW Bar: Travis Fisher",
+    "href": "https://www.telluride.com/event/augment-music-at-the-show-bar/",
+    "date": "2027-01-05",
+    "time": "7:00 PM",
+    "location": "SHOW Bar",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-10.jpg",
+    "category": "",
+    "source": "Telluride.com",
+    "desc": "The series celebrates our Telluride-area musicians in an intimate setting and offers shows that are free to the community.",
+    "type": "Community"
   },
   {
     "title": "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
@@ -2374,19 +2373,6 @@
     "source": "Mountain Village",
     "desc": "This community workshop in Mountain Village brings together Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners, and the Wilkinson Public Library to explore the emotional experience of living through environmental…",
     "type": "Talks & Classes"
-  },
-  {
-    "title": "Meal Prep/Cooking Classes",
-    "href": "https://www.beacontelluride.com/upcoming-events",
-    "date": "2027-01-06",
-    "time": "5:00-8:00 PM",
-    "location": "AH HAA School for the Arts",
-    "town": "Telluride",
-    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
-    "category": "Community Event",
-    "source": "Beacon",
-    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary: Dec 11 5-8 pm, Jan 6 6-8 pm, Jan 24 5-8 pm, Feb 3 5-8 pm, Feb 16 5:30-8:30 pm.",
-    "type": "Community"
   },
   {
     "title": "Telluride Rotary Club Meeting",
@@ -2416,6 +2402,19 @@
     "endDate": "2027-02-03"
   },
   {
+    "title": "Meal Prep/Cooking Classes",
+    "href": "https://www.beacontelluride.com/upcoming-events",
+    "date": "2027-01-06",
+    "time": "",
+    "location": "AH HAA School for the Arts",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
+    "category": "Community Event",
+    "source": "Beacon",
+    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary by date: Dec 11 5–8 pm, Jan 6 6–8 pm, Jan 24 5–8 pm, Feb 3 5–8 pm, Feb 16 5:30–8:30 pm.",
+    "type": "Community"
+  },
+  {
     "title": "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
     "href": "https://telluridescience.org/event/sustainable-seafood/",
     "date": "2027-01-07",
@@ -2438,11 +2437,11 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Once a week, young adults gather over lunch to ski and board together.",
+    "desc": "Once a week young adults gather over lunch to ski and board together.",
     "type": "Community"
   },
   {
-    "title": "Friday Feast",
+    "title": "Bi-Weekly Friday Feast",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-08",
     "time": "5:00 PM",
@@ -2451,7 +2450,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A twice-a-month free home cooked dinner for lifties and all other seasonal workers, provided by The Alpine Chapel. April 2nd is a Luau at Lift Ops, 11-1 pm.",
+    "desc": "A twice-a-month free home cooked dinner for lifties and all other seasonal workers, provided by The Alpine Chapel.",
     "type": "Food & Drink"
   },
   {
@@ -2522,6 +2521,19 @@
     "endDate": "2027-02-02"
   },
   {
+    "title": "Weekly Young Adult Gathering",
+    "href": "https://www.beacontelluride.com/upcoming-events",
+    "date": "2027-01-12",
+    "time": "6:00 PM",
+    "location": "The Well, 122 S Aspen",
+    "town": "",
+    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
+    "category": "Community Event",
+    "source": "Beacon",
+    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
+    "type": "Food & Drink"
+  },
+  {
     "title": "2nd Annual AI Summit for Rural Communities: The Agentic Era: From Chatbots to Coworkers",
     "href": "https://events.ourayridgwayevents.com/event/2nd-annual-ai-summit-for-rural-communities-the-agentic-era-from-chatbots-to-coworkers",
     "date": "2027-01-13",
@@ -2533,6 +2545,19 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "AI has entered the agentic era. Tools that once answered questions can now plan, act, and complete multi-step work. The Telluride Foundation and Telluride Science invite local leaders, business owners, nonprofits, and residents to explore…",
     "type": "Outdoors & Sports"
+  },
+  {
+    "title": "Ski and Board Days",
+    "href": "https://www.beacontelluride.com/upcoming-events",
+    "date": "2027-01-15",
+    "time": "11:00 AM-1:00 PM",
+    "location": "Beacon, Telluride",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
+    "category": "Community Event",
+    "source": "Beacon",
+    "desc": "Once a week young adults gather over lunch to ski and board together.",
+    "type": "Community"
   },
   {
     "title": "Tips Up Fri-Yay",
@@ -2549,16 +2574,16 @@
     "endDate": "2027-03-26"
   },
   {
-    "title": "Coffee House Nights",
+    "title": "Coffeehouse Nights",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-15",
     "time": "7:00-9:00 PM",
-    "location": "Beacon, Telluride",
-    "town": "Telluride",
+    "location": "The Coffee Cowboy / The Well",
+    "town": "",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "An evening of good coffee, games, and local community. Hosted at The Coffee Cowboy (Dec 12) and The Well (Jan 15 and Jan 29).",
+    "desc": "Good coffee, games, and local community. Held at The Coffee Cowboy (Dec 12) and The Well (Jan 15, Jan 29).",
     "type": "Community"
   },
   {
@@ -2640,16 +2665,16 @@
     "type": "Family & Kids"
   },
   {
-    "title": "Moonlight Skin and Ski",
+    "title": "Moonlight Skin and Skis",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-20",
     "time": "",
-    "location": "Beacon, Telluride",
+    "location": "Lift 10, Telluride",
     "town": "Telluride",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "An uphill skin to the top of lift 10; no experience necessary. $10 equipment rentals available.",
+    "desc": "Uphill skin to the top of lift 10; no experience necessary. $10 equipment rentals available.",
     "type": "Community"
   },
   {
@@ -2706,7 +2731,7 @@
     "type": "Music"
   },
   {
-    "title": "Friday Feast",
+    "title": "Bi-Weekly Friday Feast",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-22",
     "time": "5:00 PM",
@@ -2715,7 +2740,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A twice-a-month free home cooked dinner for lifties and all other seasonal workers, provided by The Alpine Chapel. April 2nd is a Luau at Lift Ops, 11-1 pm.",
+    "desc": "A twice-a-month free home cooked dinner for lifties and all other seasonal workers, provided by The Alpine Chapel.",
     "type": "Food & Drink"
   },
   {
@@ -2771,19 +2796,6 @@
     "type": "Music"
   },
   {
-    "title": "Meal Prep/Cooking Classes",
-    "href": "https://www.beacontelluride.com/upcoming-events",
-    "date": "2027-01-24",
-    "time": "5:00-8:00 PM",
-    "location": "AH HAA School for the Arts",
-    "town": "Telluride",
-    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
-    "category": "Community Event",
-    "source": "Beacon",
-    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary: Dec 11 5-8 pm, Jan 6 6-8 pm, Jan 24 5-8 pm, Feb 3 5-8 pm, Feb 16 5:30-8:30 pm.",
-    "type": "Community"
-  },
-  {
     "title": "Atlas Radio",
     "href": "https://www.alibitelluride.com/calendar#eca-event=atlas-radio",
     "date": "2027-01-24",
@@ -2795,6 +2807,19 @@
     "source": "The Alibi",
     "desc": "Atlas Radio is a funk-forward jam band led by guitarist Blake Beitzel, performing live at The Alibi in Telluride. The group brings an energetic, groove-driven sound rooted in funk and jam band traditions.",
     "type": "Music"
+  },
+  {
+    "title": "Meal Prep/Cooking Classes",
+    "href": "https://www.beacontelluride.com/upcoming-events",
+    "date": "2027-01-24",
+    "time": "",
+    "location": "AH HAA School for the Arts",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
+    "category": "Community Event",
+    "source": "Beacon",
+    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary by date: Dec 11 5–8 pm, Jan 6 6–8 pm, Jan 24 5–8 pm, Feb 3 5–8 pm, Feb 16 5:30–8:30 pm.",
+    "type": "Community"
   },
   {
     "title": "Ridgway HS Boys Basketball vs. Ouray",
@@ -2863,16 +2888,16 @@
     "endDate": "2027-01-31"
   },
   {
-    "title": "Coffee House Nights",
+    "title": "Coffeehouse Nights",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-29",
     "time": "7:00-9:00 PM",
-    "location": "Beacon, Telluride",
-    "town": "Telluride",
+    "location": "The Coffee Cowboy / The Well",
+    "town": "",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "An evening of good coffee, games, and local community. Hosted at The Coffee Cowboy (Dec 12) and The Well (Jan 15 and Jan 29).",
+    "desc": "Good coffee, games, and local community. Held at The Coffee Cowboy (Dec 12) and The Well (Jan 15, Jan 29).",
     "type": "Community"
   },
   {
@@ -2954,19 +2979,6 @@
     "type": "Music"
   },
   {
-    "title": "Meal Prep/Cooking Classes",
-    "href": "https://www.beacontelluride.com/upcoming-events",
-    "date": "2027-02-03",
-    "time": "5:00-8:00 PM",
-    "location": "AH HAA School for the Arts",
-    "town": "Telluride",
-    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
-    "category": "Community Event",
-    "source": "Beacon",
-    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary: Dec 11 5-8 pm, Jan 6 6-8 pm, Jan 24 5-8 pm, Feb 3 5-8 pm, Feb 16 5:30-8:30 pm.",
-    "type": "Community"
-  },
-  {
     "title": "Telluride Rotary Club Meeting",
     "href": "https://portal.clubrunner.ca/3291",
     "date": "2027-02-03",
@@ -2993,7 +3005,20 @@
     "type": "Community"
   },
   {
-    "title": "Friday Feast",
+    "title": "Meal Prep/Cooking Classes",
+    "href": "https://www.beacontelluride.com/upcoming-events",
+    "date": "2027-02-03",
+    "time": "",
+    "location": "AH HAA School for the Arts",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
+    "category": "Community Event",
+    "source": "Beacon",
+    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary by date: Dec 11 5–8 pm, Jan 6 6–8 pm, Jan 24 5–8 pm, Feb 3 5–8 pm, Feb 16 5:30–8:30 pm.",
+    "type": "Community"
+  },
+  {
+    "title": "Bi-Weekly Friday Feast",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-02-05",
     "time": "5:00 PM",
@@ -3002,7 +3027,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A twice-a-month free home cooked dinner for lifties and all other seasonal workers, provided by The Alpine Chapel. April 2nd is a Luau at Lift Ops, 11-1 pm.",
+    "desc": "A twice-a-month free home cooked dinner for lifties and all other seasonal workers, provided by The Alpine Chapel.",
     "type": "Food & Drink"
   },
   {
