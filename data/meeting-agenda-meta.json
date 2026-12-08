@@ -385,7 +385,10 @@
   "telluride|2026-12-15|Town Council - Dec 15 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047",
     "sv": 4,
-    "ph": "124da5fa6586ab7f"
+    "zoomUrl": "https://us06web.zoom.us/meeting/register/55nIyGdSRnGwsxXHqtuOyQ",
+    "meetingId": "895 9023 1516",
+    "passcode": "907948.",
+    "phone": "719) 359-4580"
   },
   "rico|2026-12-16|Rico Board of Trustees Regular Meeting": {
     "sv": 4,
@@ -458,7 +461,10 @@
   "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
     "sv": 4,
-    "ph": "7ca0290946c897bb"
+    "zoomUrl": "https://us06web.zoom.us/meeting/register/OC4r5SGcR6S0q5DBnXPh8Q",
+    "meetingId": "893 9320 2174",
+    "passcode": "963785",
+    "phone": "301-715-8592"
   },
   "telluride|2026-12-17|Planning & Zoning Commission Chair - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8109",
@@ -478,18 +484,15 @@
   },
   "telluride|2026-12-15|Special Joint Town Council - Dec 15 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8366",
-    "sv": 4,
-    "ph": "057310c1bdf7122a"
+    "sv": 4
   },
   "telluride|2026-12-15|Special Joint Historic & Architectural Review Commission - Dec 15 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8367",
-    "sv": 4,
-    "ph": "3fa53e53f05069e0"
+    "sv": 4
   },
   "telluride|2026-12-15|Special Joint Planning & Zoning Commission - Dec 15 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8368",
-    "sv": 4,
-    "ph": "c1c4f37751358dc3"
+    "sv": 4
   },
   "norwood|2026-12-21|Planning and Zoning Commission Meeting": {
     "sv": 4,
@@ -515,7 +518,11 @@
   },
   "county|2026-12-08|Historical Commission": {
     "sv": 4,
-    "ph": "cf596bb56b4653b3"
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1121/files/agenda/2090",
+    "zoomUrl": "https://zoom.us/j/91378202293?pwd=6n5NdjrGQVzcsdJbtlc2gfvU3LMuJ8.1",
+    "meetingId": "913 7820 2293",
+    "passcode": "225530",
+    "phone": "970-728-3844"
   },
   "med|2026-12-10|Regular Board Meeting": {
     "sv": 4,
@@ -568,5 +575,15 @@
   "county|2027-01-06|Board of County Commissioners Meeting": {
     "sv": 4,
     "ph": "a12dfd2ce826475e"
+  },
+  "mv|2027-01-07|Design Review Board": {
+    "sv": 4,
+    "ph": "b858cb282617fb09"
+  },
+  "telluride|2026-12-14|Ecology Commission Work Session - Dec 14 2026": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8419",
+    "zoomUrl": "https://us06web.zoom.us/j/86032753782?pwd=ueaeMO2DitYxgzc4gHfeMmKep0EdZl.1",
+    "phone": "970-728-2496",
+    "sv": 4
   }
 }

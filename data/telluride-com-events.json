@@ -175,6 +175,18 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/64280/dsc02424.800x533.webp"
   },
   {
+    "title": "Telluride Gold Kings",
+    "link": "https://www.telluride.com/event/telluride-gold-kings/",
+    "description": "The Telluride Gold Kings play at the Sheridan Historic Bar from 6pm to 8pm. Free admission.",
+    "pubDate": "2026-12-10",
+    "endDate": "2026-12-17",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/58285/download_9.800x533.webp"
+  },
+  {
     "title": "Telluride Ski Resort Opening Day 2026",
     "link": "https://www.telluride.com/event/telluride-ski-resort-opening-day/",
     "description": "Telluride Ski Resort has pushed its opening to Friday, December 11. Join us for opening weekend with plenty to do on …",
@@ -208,6 +220,17 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/52961/easy_jim_gotoheaven_eventbrite-ezgif_com-webp-to-jpg-converter.800x533.webp"
+  },
+  {
+    "title": "Warren Miller&#039;s \"Days Off\"",
+    "link": "https://www.telluride.com/event/warren-millers-days-off/",
+    "description": "Celebrate the season with Warren Miller’s 77th annual ski and snowboard film, Days Off, coming to the Sheridan Opera …",
+    "pubDate": "2026-12-11",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/63712/1789488966-daysoff.800x533.webp"
   },
   {
     "title": "Mountain Village Holiday Prelude",
@@ -244,17 +267,6 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/64374/neverland_2026_pr_image_4_93_x_3_87_in.800x533.webp"
-  },
-  {
-    "title": "Warren Miller&#039;s \"Days Off\"",
-    "link": "https://www.telluride.com/event/warren-millers-days-off/",
-    "description": "Celebrate the season with Warren Miller’s 77th annual ski and snowboard film, Days Off, coming to the Sheridan Opera …",
-    "pubDate": "2026-12-12",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/63712/1789488966-daysoff.800x533.webp"
   },
   {
     "title": "Backcountry Mingle",
@@ -344,6 +356,18 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/64201/maddyb-2026-alloy-women-toast-wide-6ab42305e0333.800x533.webp"
+  },
+  {
+    "title": "Holiday Programming",
+    "link": "https://www.telluride.com/event/holiday-programming/",
+    "description": "Back by popular demand, the Telluride Mountain Village Owners Association (TMVOA) is bringing six days of holiday magic …",
+    "pubDate": "2026-12-26",
+    "endDate": "2027-01-01",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64634/bb78c058-5455-cdfe-20aa-acbfede1a7f0-7ea79a6151ce3151.800x533.webp"
   },
   {
     "title": "Sheridan Arts Foundation Holiday Rewind: A Tribute Concert Series",
@@ -515,6 +539,17 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/63802/the-lone-bellow-ezgif_com-webp-to-jpg-converter.800x533.webp"
+  },
+  {
+    "title": "Let’s Make It Snow: Can We Engineer a Better Water Future?",
+    "link": "https://www.telluride.com/event/lets-make-it-snow-can-we-engineer-a-better-water-future/",
+    "description": "Snowpack is the West’s water bank, feeding our rivers, ranches, ski economy and communities downstream. As winters …",
+    "pubDate": "2027-01-20",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64626/rainmaker_telluride_com.800x533.webp"
   },
   {
     "title": "Community Concert",

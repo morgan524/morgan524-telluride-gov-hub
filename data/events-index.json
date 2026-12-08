@@ -321,6 +321,19 @@
     "type": "Community"
   },
   {
+    "title": "Norwood Water Commission Meeting",
+    "href": "https://www.norwoodtown.com/2026-12-08-nwc-meeting",
+    "date": "2026-12-08",
+    "time": "",
+    "location": "Norwood, CO",
+    "town": "Norwood",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-5.jpg",
+    "category": "Government Meeting",
+    "source": "Town of Norwood",
+    "desc": "A regular meeting of the Norwood Water Commission, held under the Town of Norwood. Community members with interests in local water management and municipal water services are welcome to attend.",
+    "type": "Community"
+  },
+  {
     "title": "Joint Merchant Meeting",
     "href": "https://townofmountainvillage.com/explore/events/all-events/joint-merchant-meeting/",
     "date": "2026-12-08",
@@ -562,17 +575,17 @@
     "type": "Arts & Film"
   },
   {
-    "title": "Live Music: The Telluride Gold Kings",
-    "href": "https://koto.org/event/live-music-the-telluride-gold-kings-5/",
+    "title": "Adult Barrel Kickball in Norwood",
+    "href": "https://koto.org/event/adult-barrel-kickball-in-norwood/",
     "date": "2026-12-09",
     "time": "6:00 PM",
-    "location": "Sheridan Historic Bar, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/11/GoldKings_July4-1.jpg",
+    "location": "San Miguel County Fairgrounds, Norwood",
+    "town": "Norwood",
+    "img": "https://koto.org/wp-content/uploads/2026/12/NPRD-Kickball-2026.jpg",
     "category": "Community Event",
     "source": "KOTO Community Calendar",
-    "desc": "The Telluride Gold Kings play a special Noel Night show at the Sheridan Historic Bar.",
-    "type": "Music"
+    "desc": "Norwood Park & Rec District and the San Miguel County Fairgrounds invite you the first ever session of Adult Barrel Kickball, a new hybrid sport that weaves heritage and recreation, indoors at the Event Center (aka horse arena), on Wed,…",
+    "type": "Community"
   },
   {
     "title": "Weehawken Dance Presents The Nutcracker – Remixed",
@@ -653,6 +666,20 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Break out the flannel and bring your trail crew. On Thursday, December 10, from 5–9 PM, Flannel Feedback brings live ’90s rock and grunge covers to Floating Lotus Brewery & Taproom, 144 Campbell Lane, Ridgway, CO. We’re teaming up with the…",
     "type": "Outdoors & Sports"
+  },
+  {
+    "title": "Telluride Gold Kings",
+    "href": "https://www.telluride.com/event/telluride-gold-kings/",
+    "date": "2026-12-10",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/58285/download_9.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "The Telluride Gold Kings play at the Sheridan Historic Bar from 6pm to 8pm. Free admission.",
+    "type": "Arts & Film",
+    "endDate": "2026-12-17"
   },
   {
     "title": "Booze and Books",
@@ -933,6 +960,19 @@
     "endDate": "2027-03-13"
   },
   {
+    "title": "Warren Miller&#039;s \"Days Off\"",
+    "href": "https://www.telluride.com/event/warren-millers-days-off/",
+    "date": "2026-12-11",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/63712/1789488966-daysoff.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Celebrate the season with Warren Miller’s 77th annual ski and snowboard film, Days Off, coming to the Sheridan Opera …",
+    "type": "Arts & Film"
+  },
+  {
     "title": "Telluride Choral Society's WinterSing 2026 Concert",
     "href": "https://koto.org/event/telluride-choral-societys-wintersing-2026-concert/2026-12-11/",
     "date": "2026-12-11",
@@ -1052,19 +1092,6 @@
     "desc": "Palm Arts Dance presents Neverland at the Michael D. Palm Theatre. From age three to eighteen, this performance will …",
     "type": "Arts & Film",
     "endDate": "2026-12-14"
-  },
-  {
-    "title": "Warren Miller&#039;s \"Days Off\"",
-    "href": "https://www.telluride.com/event/warren-millers-days-off/",
-    "date": "2026-12-12",
-    "time": "5:00 PM",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/63712/1789488966-daysoff.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "Celebrate the season with Warren Miller’s 77th annual ski and snowboard film, Days Off, coming to the Sheridan Opera …",
-    "type": "Arts & Film"
   },
   {
     "title": "The Sherbino Presents: Before Words There Were Birds: An Old Caw Medicine Show with Poetry, Storytelling, Music & More",
@@ -1798,6 +1825,19 @@
     "type": "Music"
   },
   {
+    "title": "Elf – The Musical",
+    "href": "https://koto.org/event/elf-the-musical/2026-12-20/",
+    "date": "2026-12-20",
+    "time": "6:00 PM",
+    "location": "Sheridan Opera House, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts…",
+    "type": "Arts & Film"
+  },
+  {
     "title": "Winter Break - Ridgway Schools",
     "href": "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
     "date": "2026-12-21",
@@ -1838,6 +1878,19 @@
     "type": "Food & Drink"
   },
   {
+    "title": "Elf – The Musical",
+    "href": "https://koto.org/event/elf-the-musical/2026-12-22/",
+    "date": "2026-12-22",
+    "time": "6:00 PM",
+    "location": "Sheridan Opera House, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts…",
+    "type": "Arts & Film"
+  },
+  {
     "title": "The Very Merry Market",
     "href": "https://townofmountainvillage.com/explore/events/all-events/the-very-merry-market/",
     "date": "2026-12-22",
@@ -1862,6 +1915,45 @@
     "source": "Mountain Village",
     "desc": "This community workshop in Mountain Village brings together facilitators from Through the Woods Doula, EcoAction Partners, and the Wilkinson Public Library to explore the emotional landscape of living through environmental change. The…",
     "type": "Talks & Classes"
+  },
+  {
+    "title": "Elf – The Musical",
+    "href": "https://koto.org/event/elf-the-musical/2026-12-23/",
+    "date": "2026-12-23",
+    "time": "6:00 PM",
+    "location": "Sheridan Opera House, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts…",
+    "type": "Arts & Film"
+  },
+  {
+    "title": "Elf – The Musical",
+    "href": "https://koto.org/event/elf-the-musical/2026-12-24/",
+    "date": "2026-12-24",
+    "time": "2:00 PM",
+    "location": "Sheridan Opera House, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts…",
+    "type": "Arts & Film"
+  },
+  {
+    "title": "Live Music in the Après Lounge at Mountain Lodge Telluride",
+    "href": "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-24/",
+    "date": "2026-12-24",
+    "time": "4:00 PM",
+    "location": "Mountain Lodge Telluride, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
+    "type": "Music"
   },
   {
     "title": "Christmas Eve Torchlight Parade",
@@ -1940,6 +2032,20 @@
     "source": "Mountain Village",
     "desc": "Alloy Kitchen at Mountain Lodge Telluride in Mountain Village is hosting a Christmas Day buffet on Friday, December 25, from 3 to 7 PM. The event is priced at $85 for adults.",
     "type": "Community"
+  },
+  {
+    "title": "Holiday Programming",
+    "href": "https://www.telluride.com/event/holiday-programming/",
+    "date": "2026-12-26",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/64634/bb78c058-5455-cdfe-20aa-acbfede1a7f0-7ea79a6151ce3151.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Back by popular demand, the Telluride Mountain Village Owners Association (TMVOA) is bringing six days of holiday magic …",
+    "type": "Community",
+    "endDate": "2027-01-01"
   },
   {
     "title": "Tease the Season: A Holiday Burlesque",
@@ -2639,16 +2745,16 @@
     "type": "Community"
   },
   {
-    "title": "Let's Make It Snow: Can We Engineer a Better Water Future?",
-    "href": "https://telluridescience.org/event/cloud-seeding/",
+    "title": "Let’s Make It Snow: Can We Engineer a Better Water Future?",
+    "href": "https://www.telluride.com/event/lets-make-it-snow-can-we-engineer-a-better-water-future/",
     "date": "2027-01-20",
-    "time": "6:00 PM – 7:00 PM",
-    "location": "Telluride Innovation Center, Telluride",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
     "town": "Telluride",
-    "img": "https://telluridescience.org/wp-content/uploads/2026/12/rainmaker_1080x1080.jpg",
-    "category": "",
-    "source": "Telluride Science",
-    "desc": "A conversation with Rainmaker, the Cloud Seeding Leaders Snowpack is the West’s water bank, feeding our rivers, ranches, ski economy and communities downstream. As winters grow less predictable, cloud seeding, the practice of coaxing more…",
+    "img": "https://www.telluride.com/site/assets/files/64626/rainmaker_telluride_com.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Snowpack is the West’s water bank, feeding our rivers, ranches, ski economy and communities downstream. As winters …",
     "type": "Community"
   },
   {
@@ -3043,5 +3149,18 @@
     "desc": "This intriguing and beautiful folk opera delivers a deeply resonant and defiantly hopeful theatrical experience. …",
     "type": "Arts & Film",
     "endDate": "2027-02-08"
+  },
+  {
+    "title": "Trestles",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=trestles-1",
+    "date": "2027-02-05",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/aaba049c-36e6-45c7-90a4-3c31a2693666/-/crop/2624x1311/0,1191/-/preview/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "Trestles, a surf and psych outfit from Santa Cruz, California, takes the stage at The Alibi for a night of live music. The band, formed in 2021, brings their California-rooted sound to Telluride.",
+    "type": "Music"
   }
 ]

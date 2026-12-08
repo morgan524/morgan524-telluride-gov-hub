@@ -1,15 +1,5 @@
 [
   {
-    "date": "December 7, 2026",
-    "title": "Open Space Commission",
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8134",
-    "hasAgenda": true,
-    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-    "time": "4:00 PM",
-    "civicwebId": 8134,
-    "packetUrl": "https://telluride-co.civicweb.net/document/450188/"
-  },
-  {
     "date": "December 8, 2026",
     "title": "Special Telluride Housing Authority Subcommittee Meeting",
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8364",
@@ -29,40 +19,54 @@
     "civicwebId": 8365
   },
   {
+    "date": "December 14, 2026",
+    "title": "Ecology Commission Work Session",
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8419",
+    "hasAgenda": true,
+    "location": "Wilkinson Public Library Meeting Room #6/Hybrid",
+    "time": "10:00 AM",
+    "civicwebId": 8419,
+    "packetUrl": "https://telluride-co.civicweb.net/document/450281/"
+  },
+  {
     "date": "December 15, 2026",
     "title": "Town Council",
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047",
-    "hasAgenda": false,
+    "hasAgenda": true,
     "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     "time": "9:30 AM",
-    "civicwebId": 8047
+    "civicwebId": 8047,
+    "packetUrl": "https://telluride-co.civicweb.net/document/450218/"
   },
   {
     "date": "December 15, 2026",
     "title": "Special Joint Town Council",
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8366",
-    "hasAgenda": false,
+    "hasAgenda": true,
     "location": "Ah Haa School For the Arts - Launch Pad",
     "time": "5:00 PM",
-    "civicwebId": 8366
+    "civicwebId": 8366,
+    "packetUrl": "https://telluride-co.civicweb.net/document/450231/"
   },
   {
     "date": "December 15, 2026",
     "title": "Special Joint Historic & Architectural Review Commission",
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8367",
-    "hasAgenda": false,
+    "hasAgenda": true,
     "location": "Ah Haa School For the Arts - Launch Pad",
     "time": "5:00 PM",
-    "civicwebId": 8367
+    "civicwebId": 8367,
+    "packetUrl": "https://telluride-co.civicweb.net/document/450235/"
   },
   {
     "date": "December 15, 2026",
     "title": "Special Joint Planning & Zoning Commission",
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8368",
-    "hasAgenda": false,
+    "hasAgenda": true,
     "location": "Ah Haa School For the Arts - Launch Pad",
     "time": "5:00 PM",
-    "civicwebId": 8368
+    "civicwebId": 8368,
+    "packetUrl": "https://telluride-co.civicweb.net/document/450239/"
   },
   {
     "date": "December 16, 2026",
@@ -77,10 +81,11 @@
     "date": "December 17, 2026",
     "title": "Planning & Zoning Commission",
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
-    "hasAgenda": false,
+    "hasAgenda": true,
     "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     "time": "5:30 PM",
-    "civicwebId": 8110
+    "civicwebId": 8110,
+    "packetUrl": "https://telluride-co.civicweb.net/document/450243/"
   },
   {
     "date": "January 12, 2027",

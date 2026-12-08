@@ -348,7 +348,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "telluride|2026-12-15|Town Council - Dec 15 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047","sv":4,"ph":"124da5fa6586ab7f"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047","sv":4,"zoomUrl":"https://us06web.zoom.us/meeting/register/55nIyGdSRnGwsxXHqtuOyQ","meetingId":"895 9023 1516","passcode":"907948.","phone":"719) 359-4580"},
 
   "rico|2026-12-16|Rico Board of Trustees Regular Meeting":
     {"sv":4,"ph":"b858cb282617fb09"},
@@ -387,7 +387,7 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8123","sv":4,"ph":"e8c092d7dc733b1f"},
 
   "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110","sv":4,"ph":"7ca0290946c897bb"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110","sv":4,"zoomUrl":"https://us06web.zoom.us/meeting/register/OC4r5SGcR6S0q5DBnXPh8Q","meetingId":"893 9320 2174","passcode":"963785","phone":"301-715-8592"},
 
   "telluride|2026-12-17|Planning & Zoning Commission Chair - Dec 17 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8109","sv":4,"ph":"0454c5807aedf511"},
@@ -399,13 +399,13 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://files.smartsites.parentsquare.com/3403/112026_sm_packet.pdf","zoomUrl":"https://telluridek12.zoom.us/j/86585124120?pwd=TGd6c3A3WFMvRTI2blBnUStwdVI5Zz09","meetingId":"865 8512 4120","passcode":"468668","sv":4},
 
   "telluride|2026-12-15|Special Joint Town Council - Dec 15 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8366","sv":4,"ph":"057310c1bdf7122a"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8366","sv":4},
 
   "telluride|2026-12-15|Special Joint Historic & Architectural Review Commission - Dec 15 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8367","sv":4,"ph":"3fa53e53f05069e0"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8367","sv":4},
 
   "telluride|2026-12-15|Special Joint Planning & Zoning Commission - Dec 15 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8368","sv":4,"ph":"c1c4f37751358dc3"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8368","sv":4},
 
   "norwood|2026-12-21|Planning and Zoning Commission Meeting":
     {"sv":4,"ph":"b858cb282617fb09"},
@@ -420,7 +420,7 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/1120/files/agenda/2084","zoomUrl":"https://us02web.zoom.us/meeting/register/ZX_PyCyTS0Oj4fzOTO9w2g","meetingId":"886 4762 0336","passcode":"118664","phone":"719-359-4580","sv":4},
 
   "county|2026-12-08|Historical Commission":
-    {"sv":4,"ph":"cf596bb56b4653b3"},
+    {"sv":4,"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/1121/files/agenda/2090","zoomUrl":"https://zoom.us/j/91378202293?pwd=6n5NdjrGQVzcsdJbtlc2gfvU3LMuJ8.1","meetingId":"913 7820 2293","passcode":"225530","phone":"970-728-3844"},
 
   "med|2026-12-10|Regular Board Meeting":
     {"sv":4,"ph":"b858cb282617fb09"},
@@ -450,7 +450,13 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://meetings.boardbook.org/Public/Agenda/2503?meeting=781408","sv":4},
 
   "county|2027-01-06|Board of County Commissioners Meeting":
-    {"sv":4,"ph":"a12dfd2ce826475e"}
+    {"sv":4,"ph":"a12dfd2ce826475e"},
+
+  "mv|2027-01-07|Design Review Board":
+    {"sv":4,"ph":"b858cb282617fb09"},
+
+  "telluride|2026-12-14|Ecology Commission Work Session - Dec 14 2026":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8419","zoomUrl":"https://us06web.zoom.us/j/86032753782?pwd=ueaeMO2DitYxgzc4gHfeMmKep0EdZl.1","phone":"970-728-2496","sv":4}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -740,9 +746,6 @@ const MEETING_PREVIEWS = {
   "telluride|2026-12-11|Telluride Housing Authority Subcommittee Special Meeting - Dec 11 2026":
     "The Telluride Housing Authority Subcommittee is expected to discuss a Request for Proposals seeking qualified consultants to conduct a comprehensive review of the Town of Telluride's employee rental housing policies.",
 
-  "telluride|2026-12-08|Telluride Housing Authority Subcommittee Special Meeting - Dec 08 2026":
-    "The Telluride Housing Authority Subcommittee is expected to discuss a Request for Proposal for consulting services to conduct a comprehensive review of the Town of Telluride's employee rental housing policies.",
-
   "telluride|2026-12-17|Liquor Licensing Authority - Dec 17 2026":
     "The Telluride Liquor Licensing Authority is expected to convene its regular monthly meeting on December 17, 2026. Specific agenda items have not been detailed, but the authority typically reviews liquor license applications and modifications requiring local approval in coordination with the Colorado Department of Revenue.",
 
@@ -764,20 +767,8 @@ const MEETING_PREVIEWS = {
   "telluride|2026-12-15|Special Joint Planning & Zoning Commission - Dec 15 2026":
     "The Planning & Zoning Commission is expected to discuss a comprehensive review of Telluride's employee rental housing policies, including consideration of consulting services to evaluate and potentially update the town's existing framework governing employee rental housing.",
 
-  "county|2026-12-08|Historical Commission":
-    "The Historical Commission is expected to meet on December 8, 2026, though no specific agenda items are detailed in the available notices. Related county activity includes requests for proposals on hazard mitigation planning and a housing action plan, which may inform future commission discussions.",
-
-  "ouray|2026-12-08|Board of County Commissioners":
-    "Board will consider approving expenditures and minutes from June 2026, including records from two special emergency meetings related to the Gold Mountain Fire. The meeting will also include a public comment period and general business items involving the Chair and Finance Director.",
-
   "ouray|2026-12-09|Board of County Commissioners Work Session":
     "Commissioners are expected to review 2026 goals and discuss priorities for 2027. They will also receive an update from the Trust for Land Restoration on the Silver Mountain Mine Acquisition Project, including a Phase 1 Environmental Site Assessment, followed by a commissioner and administrative report.",
-
-  "telluride|2026-12-08|Special Telluride Housing Authority Subcommittee Meeting - Dec 08 2026":
-    "The Telluride Housing Authority Subcommittee will consider an appeal from Connor Krell and Desirae Tarris challenging staff's determination that their household is unqualified for the December 11, 2026 housing lottery drawing.",
-
-  "ouraycity|2026-12-08|Ouray Planning Commission Regular Meeting":
-    "The Ouray Planning Commission will consider amending the municipal code to define \"bed and breakfast\" and \"principal use\" and update definitions for lodging businesses. Commissioners will also discuss adding conflict of interest as a standing agenda item and approve minutes from the November meeting.",
 
   "mv|2026-12-10|Town Council Meeting":
     "Council is expected to approve meeting minutes, consider a post office expansion lease, and receive department updates. Members will also act on the Mountain Village Metro District's 2027 budget, appropriations, and mill levy, followed by a public hearing and vote on the town's own 2027 budget ordinance.",
@@ -785,17 +776,26 @@ const MEETING_PREVIEWS = {
   "ridgway|2026-12-09|Ridgway Town Council Regular Meeting":
     "Council is expected to approve minutes from recent meetings, including a budget retreat and two November sessions. The meeting will be held both in person at the Ridgway Community Center and virtually via Zoom.",
 
-  "telluride|2026-12-07|Open Space Commission - Dec 07 2026":
-    "The Open Space Commission is expected to consider camping requests from the Telluride Bluegrass Festival and Blues & Brews Festival for Zone 1 of the Bear Creek Preserve, and review and approve the 2026/2027 Annual Winter Use Operational Plan for the Valley Floor Open Space.",
-
   "county|2027-01-06|Board of County Commissioners Meeting":
     "Board will consider proposals related to a county Housing Action Plan, material hauling, a Lawson Hill Connector Trail project, fuel island canopy construction, and jail painting. Commissioners may also note the Certificate of Substantial Completion for Telluride's 2026 Mill & Overlay paving project.",
 
-  "ouraycity|2026-12-07|Ouray City Council Work Session":
-    "Council is expected to discuss operations of the Ouray Ice Park, including council and public comments and staff direction, and review deed restriction templates for affordable housing, examining various covenant models and guidelines with input from staff and citizens.",
+  "telluride|2026-12-14|Ecology Commission Work Session - Dec 14 2026":
+    "The Ecology Commission is expected to review and discuss proposed updates to Telluride's Climate Action Plan, focusing on recommendations for the 2027 update. Members will work from draft revisions to the original 2022 plan during this hybrid work session at the Wilkinson Public Library.",
 
-  "ouraycity|2026-12-07|Ouray City Council Regular Meeting":
-    "Council is expected to discuss OHV policy and sustainable recreation management, appoint a new Parks and Recreation Committee member, and address fire department governance through amended bylaws and a municipal code update. Council will also consider a water use agreement amendment and a legal retention agreement for a wastewater expansion project."
+  "telluride|2026-12-08|Special Telluride Housing Authority Subcommittee Meeting - Dec 08 2026":
+    "The Telluride Housing Authority Subcommittee will consider an appeal from Connor Krell and Desirae Tarris challenging a staff determination that found their household unqualified for the December 11, 2026 housing lottery drawing. The meeting will also include a public comment period.",
+
+  "telluride|2026-12-07|Open Space Commission - Dec 07 2026":
+    "The Open Space Commission will consider camping requests from the Telluride Bluegrass Festival and Blues & Brews Festival for Zone 1 of the Bear Creek Preserve, and review and approve the 2026/2027 Annual Winter Use Operational Plan for the Valley Floor Open Space.",
+
+  "county|2026-12-08|Historical Commission":
+    "The Historical Commission is expected to introduce a new Parks and Open Space Manager, discuss interpretive signs for Bridal Veil Trail and Placerville Cemetery, review preservation projects including the Trout Lake Water Tank and Lewis Mill, consider adding the Ophir Jail to the County Historic Register, and review the 2026/2027 workplan.",
+
+  "ouray|2026-12-08|Board of County Commissioners":
+    "Board will consider approving expenditures and meeting minutes, including records from a June 2026 special emergency session related to the Gold Mountain Fire. Community members may also address commissioners during a public comment period on topics not otherwise listed on the agenda.",
+
+  "ouraycity|2026-12-08|Ouray Planning Commission Regular Meeting":
+    "The Ouray Planning Commission is expected to consider amending the municipal code to define \"bed and breakfast\" and \"principal use\" and update definitions related to lodging businesses. Commissioners will also discuss adding conflict of interest as a standing agenda item."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -806,6 +806,16 @@ const REGIONAL_NEWS_ARTICLES = [
     newsTopic: "community",
     copy: "Monthly Chamber of Commerce meeting open to all.",
     href: "https://norwoodcolorado.com/event/2026-chamber-meeting-december/",
+    img: ""
+  },
+  {
+    title: "Solemnity Immaculate Conception-Mass/Hour of Grace",
+    source: "St. Patrick's Catholic Church",
+    sourceKey: "stpatricks",
+    date: "December 7, 2026",
+    newsTopic: "community",
+    copy: "Reminder that Tuesday, Dec. 8 is the Solemnity of Immaculate Conception of the Blessed Virgin Mary and is a holy day of obligation. Please come and take advantage of this holy opportunity of prayer during this advent season. Here are the eve...",
+    href: "https://stpatrickstelluride.com/2026/parish-news/solemnity-immaculate-conception-mass-hour-of-grace/",
     img: ""
   },
   {
@@ -982,7 +992,7 @@ const ENGAGE_MEETINGS = [
     dateUrl: "https://engagetelluride.org/facilities-master-plan/widgets/99345/key_dates#43153"
   }
 ];         // Engage Telluride project key dates
-const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-07';
+const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-08';
 const LEGAL_NOTICES_CACHE_DATE = '2026-12-08';
 
 const MANUAL_SUMMARIES = {
@@ -1188,7 +1198,7 @@ const MANUAL_SUMMARIES = {
     "The December 15 Ophir General Assembly Meeting agenda hasn't been posted yet.",
 
   "telluride|2026-12-15|Town Council - Dec 15 2026":
-    "The December 15 Town Council agenda hasn't been posted yet.",
+    "The big structural item is a resolution to establish a Sewer Authority — a governance move that could reshape how wastewater infrastructure gets managed and funded in town. Council also takes up an intergovernmental agreement with Norwood on affordable housing unit allocation for Proposition 123 compliance, which speaks to the ongoing regional scramble to meet state housing mandates. A third IGA covers the Southwestern Colorado Opioid Regional Council. The public hearing involves a temporary-structures permit for patio tents at 138 E Colorado (The Patio, Historic Commercial zone). A work session examines seed funding for creating a Chamber of Commerce. Executive session covers a town manager quarterly personnel check-in and a real property matter.",
 
   "rico|2026-12-16|Rico Board of Trustees Regular Meeting":
     "The December 16, 2026 Rico Board of Trustees Regular Meeting agenda hasn't been posted yet.",
@@ -1227,7 +1237,7 @@ const MANUAL_SUMMARIES = {
     "The Dec 17 2026 Liquor Licensing Authority agenda hasn't been posted yet.",
 
   "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026":
-    "The December 17, 2026 Planning & Zoning Commission agenda hasn't been posted yet.",
+    "Two public hearing items are on the docket. First is a preliminary small-scale subdivision at 335 W Colorado Avenue, where San Miguel County — the owner — is asking to consolidate three existing lots in the Historic Commercial zone into a single 9,375-square-foot lot. Second is the long-running Shandoka Lot Redevelopment preliminary PUD at 860 Black Bear Road, which has traveled a winding road since September — continued from the September 24 meeting to October 22, then again to tonight. The PUD application seeks to increase certain dimensional limits and deliver public benefits on Town-owned property in the Accommodations 2 zone.",
 
   "telluride|2026-12-17|Planning & Zoning Commission Chair - Dec 17 2026":
     "The December 17, 2026 Planning & Zoning Commission Chair agenda hasn't been posted yet.",
@@ -1239,13 +1249,13 @@ const MANUAL_SUMMARIES = {
     "A special meeting with a lot packed into one Friday morning. The board takes up a first reading of Policy JJJ — a revised extracurricular eligibility policy that incorporates Colorado's statutory definitions of male and female for athletic team participation, along with updated rules for homeschooled, charter, and nonpublic-school students seeking to participate in district activities. Then the meeting moves into executive session on two fronts: selecting a superintendent search consultant (with reference-check materials protected under CORA's mandatory nondisclosure provisions), and a personnel matter involving Superintendent John Pandolfo. Coming out of executive session, the board votes on approving the search consultant and any investigative action tied to the Pandolfo matter. The board also conducts a self-assessment under GP-4-E.",
 
   "telluride|2026-12-15|Special Joint Town Council - Dec 15 2026":
-    "The December 15, 2026 Special Joint Town Council agenda hasn't been posted yet.",
+    "Town Council sits down jointly with HARC and Planning & Zoning for a three-hour training session led by Sam Light of CIRSA — covering public hearing procedure and the roles, responsibilities and liability of elected and appointed officials. No land-use decisions or code changes are on the table. The meeting is in person only at Ah Haa School for the Arts; remote attendance is not available.",
 
   "telluride|2026-12-15|Special Joint Historic & Architectural Review Commission - Dec 15 2026":
-    "The December 15 Special Joint Historic & Architectural Review Commission agenda hasn't been posted yet.",
+    "HARC, Town Council and the Planning & Zoning Commission are convening together at Ah Haa School for a three-hour joint work session — no applications on the table tonight. The session is a training with CIRSA's Sam Light focused on public hearing procedure and the roles, responsibilities and liability of council and commission members. In-person only; no remote attendance.",
 
   "telluride|2026-12-15|Special Joint Planning & Zoning Commission - Dec 15 2026":
-    "The December 15, 2026 Special Joint Planning & Zoning Commission agenda hasn't been posted yet.",
+    "Town Council, Planning & Zoning and HARC are convening together at the Ah Haa School's Launch Pad for a joint training session led by Sam Light of CIRSA. The three-hour work session covers public hearing procedure and the roles, responsibilities and liability of elected and appointed officials. No development applications are on the docket — this is groundwork, the kind of session that tends to happen before a heavy land-use calendar.",
 
   "norwood|2026-12-21|Planning and Zoning Commission Meeting":
     "The December 21, 2026 Norwood Planning and Zoning Commission Meeting agenda hasn't been posted yet.",
@@ -1260,7 +1270,7 @@ const MANUAL_SUMMARIES = {
     "A special BOCC session with two distinct parts. First, budget adjustments for 2027: the board will work through potential amendments including clarifying the wildfire mitigation budget, a $50,000 seed-money request from the Chamber of Commerce, and an additional cost contribution tied to a Youth Hangout project. The consent agenda covers routine items — a planning commission reappointment, surplus declaration for three aging Road and Bridge trucks, the annual HUTF mileage sheet, an amended deed restriction in Two Rivers Subdivision, and a Proposition 123 MOU with the City of Montrose. Then, starting around 11:05, the commissioners move into closed executive sessions for personnel reviews of the County Manager and County Attorney, both of whom requested the closed meetings.",
 
   "county|2026-12-08|Historical Commission":
-    "The agenda for this Historical Commission meeting hasn't been posted yet.",
+    "The County Historical Commission takes up a full slate of preservation work at its December 8 meeting. Active restoration projects get updates — roof replacement at Trout Lake Water Tank, window and framing repairs at Lewis Mill, and the potential acquisition of Matterhorn Mill. The Commission will also consider an application to add the Ophir Jail to the County Historic Register, continue its discussion of the Ilium Flume Trail, and review interpretive sign proposals for the Bridal Veil Trail Overlook and Placerville Cemetery. A new Parks and Open Space Manager will be introduced, and the Commission will work through its 2026/2027 workplan, including a review of its county website pages.",
 
   "med|2026-12-10|Regular Board Meeting":
     "The December 10 Mountain Village Metropolitan District Regular Board Meeting agenda hasn't been posted yet.",
@@ -1290,7 +1300,13 @@ const MANUAL_SUMMARIES = {
     "The Ouray Planning Commission takes up a code amendment to Chapter 7, Section 7-4 of the Municipal Code — adding definitions for bed and breakfast and principal use, and revising the definitions of lodging business and use. Getting the definitions right matters: how a municipality draws the line between a B&B, a short-term rental, and a lodging business shapes what's allowed where, and those distinctions tend to follow a place for a long time. The commission also has a discussion item on adding conflict-of-interest disclosures as a standing agenda item.",
 
   "county|2027-01-06|Board of County Commissioners Meeting":
-    "The January 6 agenda hasn't been posted yet."
+    "The January 6 agenda hasn't been posted yet.",
+
+  "mv|2027-01-07|Design Review Board":
+    "The January 7 Design Review Board agenda hasn't been posted yet.",
+
+  "telluride|2026-12-14|Ecology Commission Work Session - Dec 14 2026":
+    "The Ecology Commission meets in work session to develop its recommendations for the 2027 update to Telluride's Climate Action Plan. The original CAP was adopted in April 2022 — itself an update to plans from 2006 and 2014 — and set a goal of carbon neutrality by 2040 across six focus areas: municipal operations, buildings and energy, transportation and land use, materials and consumption, natural systems and water, and community resilience. The commission will work from a December 4 draft and review copy to shape what it wants to bring forward in the next iteration."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -2703,6 +2719,31 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "What to know about San Miguel County’s 2027 budget",
+    source: "Telluride Times",
+    date: "December 8, 2026",
+    firstSeen: "2026-12-08",
+    newsTopic: "government",
+    copy: "San Miguel County's 2027 draft budget projects $40.2 million in revenue against $40.7 million in expenses — a small gap of about $477,000. Road and Bridge, Public Health, and Human Services funds face deficits, while the General Fund stays in the black. Property tax collections will come in lower due to state-mandated levy limits.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/opinion/columnists/article_7a1150af-7bec-42e7-b815-6e44c14d3834.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/7a/97a3729b-0dfa-44d5-a395-9a00983944b6/6b16d826353b1.image.jpg",
+    isLetter: true,
+    imgHiRes: true
+  },
+  {
+    title: "Lady Miners lose their 2026-27 debut at Crested Butte",
+    source: "Telluride Times",
+    date: "December 7, 2026",
+    firstSeen: "2026-12-08",
+    newsTopic: "community",
+    copy: "Telluride's girls basketball team dropped their season opener 22-13 at Crested Butte on Dec. 5, with CBCS senior Lola Wright (10 pts, 7 steals) controlling the game from the start. New head coach Chelsea Christ's Lady Miners never led after the first quarter. They head to Plateau Valley's Grand Mesa Classic on Dec. 11-12.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/sports/article_75725b64-e464-4919-a96b-33d9e60c5807.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/8/36/83681d4e-f98e-4c04-980c-24e901604697/6b1727fc5f309.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "December health insurance reminder: important enrollment deadlines are coming",
     source: "Telluride Times",
     date: "December 7, 2026",
@@ -3327,6 +3368,26 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
+    title: "Town Council adopts 2027 fees and charges",
+    source: "Town of Telluride",
+    date: "November 24, 2026",
+    newsTopic: "government",
+    copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
+    href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
+    img: ""
+  },
+  {
+    title: "Town Manager's Report",
+    source: "Town of Ridgway",
+    date: "December 7, 2026",
+    firstSeen: "2026-12-08",
+    newsTopic: "community",
+    copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
+    claudeSummary: false,
+    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Town-Manager%27s-Report---December-7%2C-2026.pdf",
+    img: ""
+  },
+  {
     title: "Ridgway Town Council Regular Meeting Agenda",
     source: "Town of Ridgway",
     date: "December 9, 2026",
@@ -3340,7 +3401,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Notice of Public Hearing of the Ridgway Town Council on Dec. 9, 2026 - Notice dated November 23, 2026",
     source: "Town of Ridgway",
-    date: "December 7, 2026",
+    date: "December 8, 2026",
     firstSeen: "2026-11-24",
     newsTopic: "government",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3351,7 +3412,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Notice and Call of 2027 Fiscal Year Budget Meetings of the Ridgway Town Council - Notice dated September 10, 2026",
     source: "Town of Ridgway",
-    date: "December 7, 2026",
+    date: "December 8, 2026",
     firstSeen: "2026-09-29",
     newsTopic: "government",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3362,7 +3423,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     source: "Town of Ridgway",
-    date: "December 7, 2026",
+    date: "December 8, 2026",
     firstSeen: "2026-10-21",
     newsTopic: "housing",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3384,6 +3445,14 @@ const TELLURIDE_TIMES_ARTICLES = [
 ];
 
 const KOTO_NEWSCASTS = [
+  {
+    title: "Newscast 12-7-26",
+    source: "KOTO Community Radio",
+    date: "December 8, 2026",
+    newsTopic: "housing",
+    copy: "Montrose Helps County Meet Housing Goals; Backcountry Chats are Back",
+    href: "https://koto.org/news/newscast-12-7-26/"
+  },
   {
     title: "Newscast 12-4-26",
     source: "KOTO Community Radio",
@@ -4154,15 +4223,15 @@ const KOTO_COMMUNITY_EVENTS = [
     imageUrl: "https://koto.org/wp-content/uploads/2026/11/Way-out-Matchstick-Dec-9.png"
   },
   {
-    title: "Live Music: The Telluride Gold Kings",
-    link: "https://koto.org/event/live-music-the-telluride-gold-kings-5/",
-    description: "The Telluride Gold Kings play a special Noel Night show at the Sheridan Historic Bar.",
+    title: "Adult Barrel Kickball in Norwood",
+    link: "https://koto.org/event/adult-barrel-kickball-in-norwood/",
+    description: "Norwood Park & Rec District and the San Miguel County Fairgrounds invite you the first ever session of Adult Barrel Kickball, a new hybrid sport that weaves heritage and recreation, indoors at the Event Center (aka horse arena), on Wed, December 9th and again on the 30th, 6-9pm. Who needs bases when we’ve got barrels to cleanly circle? Format is drop-in or teams of 8. Dress warmly, wear sturdy shoes. Kiddos allowed but only to cheer YOU on for a change. Free to play or watch!",
     pubDate: "2026-12-09T18:00:00-07:00",
     source: "koto",
     sourceLabel: "KOTO",
     category: "Community Event",
-    location: "Sheridan Historic Bar, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/11/GoldKings_July4-1.jpg"
+    location: "San Miguel County Fairgrounds, Norwood",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/12/NPRD-Kickball-2026.jpg"
   },
   {
     title: "Telluride Mountain School Open House",
@@ -4548,6 +4617,61 @@ const KOTO_COMMUNITY_EVENTS = [
     category: "Community Event",
     location: "Mountain Lodge Telluride, Mountain Village",
     imageUrl: ""
+  },
+  {
+    title: "Elf – The Musical",
+    link: "https://koto.org/event/elf-the-musical/2026-12-20/",
+    description: "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
+    pubDate: "2026-12-20T18:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Sheridan Opera House, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
+  },
+  {
+    title: "Elf – The Musical",
+    link: "https://koto.org/event/elf-the-musical/2026-12-22/",
+    description: "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
+    pubDate: "2026-12-22T18:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Sheridan Opera House, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
+  },
+  {
+    title: "Elf – The Musical",
+    link: "https://koto.org/event/elf-the-musical/2026-12-23/",
+    description: "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
+    pubDate: "2026-12-23T18:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Sheridan Opera House, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
+  },
+  {
+    title: "Elf – The Musical",
+    link: "https://koto.org/event/elf-the-musical/2026-12-24/",
+    description: "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
+    pubDate: "2026-12-24T14:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Sheridan Opera House, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
+  },
+  {
+    title: "Live Music in the Après Lounge at Mountain Lodge Telluride",
+    link: "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-24/",
+    description: "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
+    pubDate: "2026-12-24T16:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Mountain Lodge Telluride, Mountain Village",
+    imageUrl: ""
   }
 ];
 
@@ -4616,7 +4740,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Pyrenees, Great • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-05",
-    lastSeen: "2026-12-07"
+    lastSeen: "2026-12-08"
   },
   {
     id: "TEL-A-216",
@@ -4630,7 +4754,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Puppy • Bernese Mountain Dog / Poodle, Standard • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-07",
-    lastSeen: "2026-12-07"
+    lastSeen: "2026-12-08"
   },
   {
     id: "TEL-A-217",
@@ -4644,7 +4768,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Senior • Bengal • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-05",
-    lastSeen: "2026-12-07"
+    lastSeen: "2026-12-08"
   }
 ];
 
@@ -4859,6 +4983,18 @@ const ALIBI_EVENTS = [
     category: "Live Music",
     location: "The Alibi • Telluride, CO",
     imageUrl: "https://1v09t9hszk.ucarecd.net/85f937b5-0ba2-4537-bb21-855c0fc1b2b6/"
+  },
+  {
+    title: "Trestles",
+    link: "https://www.alibitelluride.com/calendar#eca-event=trestles-1",
+    description: "Trestles, a surf and psych outfit from Santa Cruz, California, takes the stage at The Alibi for a night of live music. The band, formed in 2021, brings their California-rooted sound to Telluride.",
+    pubDate: "2027-02-05",
+    time: "9:00 PM",
+    source: "alibi",
+    sourceLabel: "The Alibi",
+    category: "Live Music",
+    location: "The Alibi • Telluride, CO",
+    imageUrl: "https://1v09t9hszk.ucarecd.net/aaba049c-36e6-45c7-90a4-3c31a2693666/-/crop/2624x1311/0,1191/-/preview/"
   }
 ];
 
@@ -6226,6 +6362,17 @@ const NORWOOD_EVENTS = [
     imageUrl: ""
   },
   {
+    title: "Norwood Water Commission Meeting",
+    link: "https://www.norwoodtown.com/2026-12-08-nwc-meeting",
+    description: "A regular meeting of the Norwood Water Commission, held under the Town of Norwood. Community members with interests in local water management and municipal water services are welcome to attend.",
+    pubDate: "2026-12-08T12:00:00.000Z",
+    source: "norwood",
+    sourceLabel: "Town of Norwood",
+    category: "Government Meeting",
+    location: "Norwood, CO",
+    imageUrl: ""
+  },
+  {
     title: "Closed For Christmas Day",
     link: "https://www.norwoodtown.com/2026-12-25-closed-for-christmas-day",
     description: "The Town of Norwood will be closed on Christmas Day in observance of the holiday. Municipal offices and services will be unavailable, so residents should plan accordingly for any town business needs.",
@@ -6726,6 +6873,18 @@ const TELLURIDE_COM_EVENTS = [
     imageUrl: "https://www.telluride.com/site/assets/files/64280/dsc02424.800x533.webp"
   },
   {
+    title: "Telluride Gold Kings",
+    link: "https://www.telluride.com/event/telluride-gold-kings/",
+    description: "The Telluride Gold Kings play at the Sheridan Historic Bar from 6pm to 8pm. Free admission.",
+    pubDate: "2026-12-10",
+    endDate: "2026-12-17",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/58285/download_9.800x533.webp"
+  },
+  {
     title: "Telluride Ski Resort Opening Day 2026",
     link: "https://www.telluride.com/event/telluride-ski-resort-opening-day/",
     description: "Telluride Ski Resort has pushed its opening to Friday, December 11. Join us for opening weekend with plenty to do on …",
@@ -6759,6 +6918,17 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/52961/easy_jim_gotoheaven_eventbrite-ezgif_com-webp-to-jpg-converter.800x533.webp"
+  },
+  {
+    title: "Warren Miller&#039;s \"Days Off\"",
+    link: "https://www.telluride.com/event/warren-millers-days-off/",
+    description: "Celebrate the season with Warren Miller’s 77th annual ski and snowboard film, Days Off, coming to the Sheridan Opera …",
+    pubDate: "2026-12-11",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/63712/1789488966-daysoff.800x533.webp"
   },
   {
     title: "Mountain Village Holiday Prelude",
@@ -6795,17 +6965,6 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/64374/neverland_2026_pr_image_4_93_x_3_87_in.800x533.webp"
-  },
-  {
-    title: "Warren Miller&#039;s \"Days Off\"",
-    link: "https://www.telluride.com/event/warren-millers-days-off/",
-    description: "Celebrate the season with Warren Miller’s 77th annual ski and snowboard film, Days Off, coming to the Sheridan Opera …",
-    pubDate: "2026-12-12",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/63712/1789488966-daysoff.800x533.webp"
   },
   {
     title: "Backcountry Mingle",
@@ -6895,6 +7054,18 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/64201/maddyb-2026-alloy-women-toast-wide-6ab42305e0333.800x533.webp"
+  },
+  {
+    title: "Holiday Programming",
+    link: "https://www.telluride.com/event/holiday-programming/",
+    description: "Back by popular demand, the Telluride Mountain Village Owners Association (TMVOA) is bringing six days of holiday magic …",
+    pubDate: "2026-12-26",
+    endDate: "2027-01-01",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/64634/bb78c058-5455-cdfe-20aa-acbfede1a7f0-7ea79a6151ce3151.800x533.webp"
   },
   {
     title: "Sheridan Arts Foundation Holiday Rewind: A Tribute Concert Series",
@@ -7066,6 +7237,17 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/63802/the-lone-bellow-ezgif_com-webp-to-jpg-converter.800x533.webp"
+  },
+  {
+    title: "Let’s Make It Snow: Can We Engineer a Better Water Future?",
+    link: "https://www.telluride.com/event/lets-make-it-snow-can-we-engineer-a-better-water-future/",
+    description: "Snowpack is the West’s water bank, feeding our rivers, ranches, ski economy and communities downstream. As winters …",
+    pubDate: "2027-01-20",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/64626/rainmaker_telluride_com.800x533.webp"
   },
   {
     title: "Community Concert",
@@ -7661,6 +7843,23 @@ const LEGAL_NOTICES = [
     url: "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
     address: "Town of Telluride, Colorado (project roadways subject to 2026 Mill & Overlay contract)",
     noticeKey: "telluride-2026-mill-overlay-substantial-completion"
+  },
+  {
+    title: "Request for Proposal -- County Jail Medical Provider",
+    entity: "San Miguel County",
+    entityClass: "ent-county",
+    entityLogo: "county",
+    icon: "🏛️",
+    iconClass: "type-rfp",
+    type: "Request for Proposal",
+    filterTag: "public-entity",
+    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
+    deadline: "Closes 2/20/2026",
+    expires: "2026-02-20",
+    dates: "12/8",
+    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
+    address: "",
+    smcBidID: "212"
   }
 ];
 
@@ -9194,16 +9393,6 @@ function getTownAgendaLink(title, eventDate) {
 // next content-refresh run. Each entry: {date,title,agendaUrl,hasAgenda,location,time}.
 const TELLURIDE_BOARD_MEETINGS = [
   {
-    date: "December 7, 2026",
-    title: "Open Space Commission",
-    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8134",
-    hasAgenda: true,
-    location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-    time: "4:00 PM",
-    civicwebId: 8134,
-    packetUrl: "https://telluride-co.civicweb.net/document/450188/"
-  },
-  {
     date: "December 8, 2026",
     title: "Special Telluride Housing Authority Subcommittee Meeting",
     agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8364",
@@ -9223,40 +9412,54 @@ const TELLURIDE_BOARD_MEETINGS = [
     civicwebId: 8365
   },
   {
+    date: "December 14, 2026",
+    title: "Ecology Commission Work Session",
+    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8419",
+    hasAgenda: true,
+    location: "Wilkinson Public Library Meeting Room #6/Hybrid",
+    time: "10:00 AM",
+    civicwebId: 8419,
+    packetUrl: "https://telluride-co.civicweb.net/document/450281/"
+  },
+  {
     date: "December 15, 2026",
     title: "Town Council",
     agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047",
-    hasAgenda: false,
+    hasAgenda: true,
     location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     time: "9:30 AM",
-    civicwebId: 8047
+    civicwebId: 8047,
+    packetUrl: "https://telluride-co.civicweb.net/document/450218/"
   },
   {
     date: "December 15, 2026",
     title: "Special Joint Town Council",
     agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8366",
-    hasAgenda: false,
+    hasAgenda: true,
     location: "Ah Haa School For the Arts - Launch Pad",
     time: "5:00 PM",
-    civicwebId: 8366
+    civicwebId: 8366,
+    packetUrl: "https://telluride-co.civicweb.net/document/450231/"
   },
   {
     date: "December 15, 2026",
     title: "Special Joint Historic & Architectural Review Commission",
     agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8367",
-    hasAgenda: false,
+    hasAgenda: true,
     location: "Ah Haa School For the Arts - Launch Pad",
     time: "5:00 PM",
-    civicwebId: 8367
+    civicwebId: 8367,
+    packetUrl: "https://telluride-co.civicweb.net/document/450235/"
   },
   {
     date: "December 15, 2026",
     title: "Special Joint Planning & Zoning Commission",
     agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8368",
-    hasAgenda: false,
+    hasAgenda: true,
     location: "Ah Haa School For the Arts - Launch Pad",
     time: "5:00 PM",
-    civicwebId: 8368
+    civicwebId: 8368,
+    packetUrl: "https://telluride-co.civicweb.net/document/450239/"
   },
   {
     date: "December 16, 2026",
@@ -9271,10 +9474,11 @@ const TELLURIDE_BOARD_MEETINGS = [
     date: "December 17, 2026",
     title: "Planning & Zoning Commission",
     agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
-    hasAgenda: false,
+    hasAgenda: true,
     location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     time: "5:30 PM",
-    civicwebId: 8110
+    civicwebId: 8110,
+    packetUrl: "https://telluride-co.civicweb.net/document/450243/"
   },
   {
     date: "January 12, 2027",

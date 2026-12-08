@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T12:58:27.248Z",
+ "generated": "2026-12-08T04:12:53.604Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -15,6 +15,18 @@
      "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028",
      "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028",
      "zoomLink": "https://us06web.zoom.us/meeting/register/KKzcuKFdTuyXzpw65k2aAA",
+     "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams"
+    },
+    {
+     "source": "telluride",
+     "sourceLabel": "Town of Telluride",
+     "title": "Planning & Zoning Commission",
+     "date": "2026-12-17",
+     "time": "5:30 PM",
+     "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
+     "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
+     "zoomLink": "https://us06web.zoom.us/meeting/register/OC4r5SGcR6S0q5DBnXPh8Q",
      "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams"
     }
    ],
@@ -48,6 +60,30 @@
      "link": "https://sanmiguelcoco.portal.civicclerk.com/event/1079/files/agenda/2081",
      "zoomLink": "https://us06web.zoom.us/j/85095578704?pwd=OOSbmnUKj5tHkjTXYS15TV55G1PNiv.1",
      "livestream": "https://www.youtube.com/@sanmiguelcountyco/streams"
+    },
+    {
+     "source": "telluride",
+     "sourceLabel": "Town of Telluride",
+     "title": "Town Council",
+     "date": "2026-12-15",
+     "time": "9:30 AM",
+     "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047",
+     "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047",
+     "zoomLink": "https://us06web.zoom.us/meeting/register/55nIyGdSRnGwsxXHqtuOyQ",
+     "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams"
+    },
+    {
+     "source": "telluride",
+     "sourceLabel": "Town of Telluride",
+     "title": "Special Joint Town Council",
+     "date": "2026-12-15",
+     "time": "5:00 PM",
+     "location": "Ah Haa School For the Arts - Launch Pad",
+     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8366",
+     "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8366",
+     "zoomLink": "https://us06web.zoom.us/meeting/register/55nIyGdSRnGwsxXHqtuOyQ",
+     "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams"
     }
    ],
    "recent": [
@@ -157,7 +193,7 @@
      "time": "",
      "location": "1670 Naturita St, Norwood CO 81423",
      "agendaUrl": "",
-     "link": "https://www.norwoodtown.com/nwc-meetings",
+     "link": "https://www.norwoodtown.com/files/34b08d2dd/12.08.26++NWC+Meeting+Agenda+.pdf",
      "zoomLink": "",
      "livestream": ""
     }

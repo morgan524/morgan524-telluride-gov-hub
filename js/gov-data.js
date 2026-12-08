@@ -56,7 +56,7 @@ const COUNTY_CIVICCLERK_AGENDA_FILES = {
   919:  1705,  // Planning Commission May 14 2026
 };
 
-const COUNTY_CACHE_DATE = '2026-12-07';
+const COUNTY_CACHE_DATE = '2026-12-08';
 
 const COUNTY_CACHED_DATA = [
   {
@@ -297,7 +297,7 @@ const COUNTY_CACHED_DATA = [
 
 const SMART_BOARD_URL = 'https://smarttelluride.colorado.gov/board-meetings';
 
-const SMART_CACHE_DATE = '2026-12-07';
+const SMART_CACHE_DATE = '2026-12-08';
 
 const SMART_CACHED_DATA = [
   {
@@ -314,7 +314,7 @@ const SMART_CACHED_DATA = [
     time: "4:00 PM",
     title: "SMART Board of Directors",
     location: "SMART Office, Lawson Hill (also virtual — see agenda)",
-    agendaUrl: null,
+    agendaUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART_Board_Special_Meeting_Agenda_December_7th_2026.pdf",
     packetUrl: null
   },
   {
@@ -325,12 +325,20 @@ const SMART_CACHED_DATA = [
     agendaUrl: null,
     packetUrl: null,
     note: "Gondola Advisory Committee (Gsub) — advises SMART on the gondola replacement project. Agenda, packet and Zoom link post at least 24 hours before."
+  },
+  {
+    date: "January 14, 2027",
+    time: "4:00 PM",
+    title: "SMART Board of Directors",
+    location: "SMART Office, Lawson Hill (also virtual — see agenda)",
+    agendaUrl: null,
+    packetUrl: null
   }
 ];
 
 const TMVOA_URL = 'https://tmvoa.org/meetings-events/meeting-materials/';
 
-const TMVOA_CACHE_DATE = '2026-12-07';
+const TMVOA_CACHE_DATE = '2026-12-08';
 
 // TMVOA (Telluride Mountain Village Owners Association) — a private HOA, not
 // a government body, but its Gondola Leadership/Subcommittee meetings and
@@ -417,7 +425,7 @@ const MV_TC_URL = 'https://townofmountainvillage.com/government/town-council/tow
 
 const MV_DRB_URL = 'https://townofmountainvillage.com/business/planning/design-review-board/';
 
-const MV_CACHE_DATE = '2026-12-07';
+const MV_CACHE_DATE = '2026-12-08';
 
 const MV_CACHED_DATA = [
   {
@@ -489,18 +497,9 @@ const MV_CACHED_DATA = [
 
 const SCHOOL_BOARD_URL = 'https://www.tellurideschool.org/agendasandminutes';
 
-const SCHOOL_CACHE_DATE = '2026-12-07';
+const SCHOOL_CACHE_DATE = '2026-12-08';
 
 const SCHOOL_CACHED_DATA = [
-  {
-    date: "November 17, 2026",
-    time: null,
-    title: "Telluride Board of Education Monthly Meeting",
-    agendaUrl: "https://files.smartsites.parentsquare.com/3403/111726_mm_packet.pdf",
-    packetUrl: null,
-    special: false,
-    location: "Bridal Veil District Conference Room / Zoom"
-  },
   {
     date: "November 20, 2026",
     time: null,
@@ -654,14 +653,14 @@ const SCHOOL_CACHED_DATA = [
 
 const FIRE_BOARD_URL = 'https://www.telluridefire.com/board-meetings';
 
-const FIRE_CACHE_DATE = '2026-12-07';
+const FIRE_CACHE_DATE = '2026-12-08';
 
 const FIRE_CACHED_DATA = [
   {
-    date: "November 17, 2026",
+    date: "December 8, 2026",
     time: "5:30 PM",
     title: "Board of Directors Meeting",
-    agendaUrl: "https://www.telluridefire.com/files/db88b55e6/Agenda+-November+17th%2C+2026.pdf",
+    agendaUrl: "https://www.telluridefire.com/files/9111166e4/Agenda+-December+8th%2C+2026.pdf",
     packetUrl: null,
     special: false,
     location: "131 W Columbia Ave, Telluride, CO 81435"
@@ -690,7 +689,7 @@ const FIRE_CACHED_DATA = [
 
 const MED_BOARD_URL = 'https://www.tellmed.org/board-meetings';
 
-const MED_CACHE_DATE = '2026-12-07';
+const MED_CACHE_DATE = '2026-12-08';
 
 const MED_CACHED_DATA = [
   {
@@ -741,18 +740,17 @@ const NORWOOD_NWC_URL = 'https://www.norwoodtown.com/nwc-meetings';
 
 const NORWOOD_SAN_URL = 'https://www.norwoodtown.com/norwood-sanitation-district-meeting';
 
-const NORWOOD_CACHE_DATE = '2026-12-07';
+const NORWOOD_CACHE_DATE = '2026-12-08';
 
 const NORWOOD_CACHED_DATA = [
   {
     date: "December 8, 2026",
     time: null,
     title: "Norwood Water Commission Meeting",
-    agendaUrl: null,
-    packetUrl: null,
+    agendaUrl: "https://www.norwoodtown.com/files/34b08d2dd/12.08.26++NWC+Meeting+Agenda+.pdf",
+    packetUrl: "https://www.norwoodtown.com/files/9da07359a/12.08.2026+NWC+Supporting+Documents.pdf",
     special: false,
-    board: "nwc",
-    note: "Next scheduled meeting -- agenda posted before the meeting."
+    board: "nwc"
   },
   {
     date: "December 9, 2026",
@@ -810,19 +808,9 @@ const OPHIR_GA_URL = 'https://townofophir.colorado.gov/general-assembly-2';
 
 const OPHIR_PZ_URL = 'https://townofophir.colorado.gov/planning-and-zoning';
 
-const OPHIR_CACHE_DATE = '2026-12-07';
+const OPHIR_CACHE_DATE = '2026-12-08';
 
 const OPHIR_CACHED_DATA = [
-  {
-    date: "November 17, 2026",
-    time: null,
-    title: "General Assembly Meeting",
-    agendaUrl: null,
-    packetUrl: null,
-    special: false,
-    board: "ga",
-    note: "Next scheduled meeting -- agenda posted closer to the date."
-  },
   {
     date: "December 15, 2026",
     time: null,
@@ -889,15 +877,6 @@ const OURAY_COUNTY_CACHED_DATA = [
     title: "Board of County Commissioners",
     location: "Ouray County 4-H Event Center, 22739 Highway 550, Ridgway, CO 81432",
     civicClerkId: 1083,
-    note: null,
-    board: "bocc"
-  },
-  {
-    date: "December 15, 2026",
-    time: "1:30 PM",
-    title: "Board of County Commissioners Work Session",
-    location: "Ouray County 4-H Event Center, 22739 Highway 550, Ridgway, CO 81432",
-    civicClerkId: 1107,
     note: null,
     board: "bocc"
   },
@@ -1132,7 +1111,7 @@ const OURAY_CITY_CACHED_DATA = [
   }
 ];
 
-const RIDGWAY_CACHE_DATE = '2026-12-07';
+const RIDGWAY_CACHE_DATE = '2026-12-08';
 
 // Ridgway meeting stubs. Town Council = 2nd Wednesday @ 6:00 PM; Planning
 // Commission = 3rd Wednesday @ 5:30 PM. The agenda/packet PDF for each date is
@@ -1179,7 +1158,7 @@ const TOWN_CIVICWEB_IDS = {
 
 const TELLURIDE_HARC_URL = 'https://telluride.gov/100/Historic-and-Architectural-Review-Commis';
 
-const TELLURIDE_CACHE_DATE = '2026-12-07';
+const TELLURIDE_CACHE_DATE = '2026-12-08';
 
 const TELLURIDE_CACHED_DATA = [
   {
@@ -1188,7 +1167,9 @@ const TELLURIDE_CACHED_DATA = [
     board: "harc",
     location: "Rebekah Hall, 113 W Columbia Ave",
     civicWebId: 8367,
-    time: "5:00 PM"
+    time: "5:00 PM",
+    packetUrl: "https://telluride-co.civicweb.net/document/450235/",
+    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8367"
   },
   {
     date: "December 16, 2026",
@@ -1260,7 +1241,7 @@ const TELLURIDE_CACHED_DATA = [
 
 const AIRPORT_BOARD_URL = 'https://tellurideairport.com/traa-board-information/';
 
-const AIRPORT_CACHE_DATE = '2026-12-07';
+const AIRPORT_CACHE_DATE = '2026-12-08';
 
 const AIRPORT_CACHED_DATA = [
   {

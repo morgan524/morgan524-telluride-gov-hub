@@ -13,7 +13,7 @@
     "time": "4:00 PM",
     "title": "SMART Board of Directors",
     "location": "SMART Office, Lawson Hill (also virtual — see agenda)",
-    "agendaUrl": null,
+    "agendaUrl": "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART_Board_Special_Meeting_Agenda_December_7th_2026.pdf",
     "packetUrl": null
   },
   {
@@ -24,5 +24,13 @@
     "agendaUrl": null,
     "packetUrl": null,
     "note": "Gondola Advisory Committee (Gsub) — advises SMART on the gondola replacement project. Agenda, packet and Zoom link post at least 24 hours before."
+  },
+  {
+    "date": "January 14, 2027",
+    "time": "4:00 PM",
+    "title": "SMART Board of Directors",
+    "location": "SMART Office, Lawson Hill (also virtual — see agenda)",
+    "agendaUrl": null,
+    "packetUrl": null
   }
 ]
