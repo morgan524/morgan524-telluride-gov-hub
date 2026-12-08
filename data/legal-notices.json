@@ -13,23 +13,6 @@
     "url": "https://townofridgway.colorado.gov/resources/requests-for-proposals/bids"
   },
   {
-    "title": "Request for Proposal -- 2028 Multi-Jurisdictional All-Hazard Mitigation Plan Update",
-    "entity": "San Miguel County",
-    "entityClass": "ent-county",
-    "entityLogo": "county",
-    "icon": "🏛️",
-    "iconClass": "type-rfp",
-    "type": "Request for Proposal",
-    "filterTag": "public-entity",
-    "summary": "San Miguel County is seeking qualified respondents for: 2028 Multi-Jurisdictional All-Hazard Mitigation Plan Update.",
-    "deadline": "Closes 0/12/2026",
-    "expires": "2026-12-06",
-    "dates": "9/7",
-    "url": "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=210",
-    "address": "",
-    "smcBidID": "210"
-  },
-  {
     "title": "Request for Proposal -- Consulting Services for a Comprehensive Review of the Telluride Employee Rental Housing Policies",
     "entity": "Town of Telluride",
     "entityClass": "ent-county",

@@ -1,3 +1,4 @@
-Maintenance Issues — 2026-12-03T15:12:34.970Z
+Maintenance Issues — 2026-12-08T02:25:43.071Z
 
-feed.xml is STALE — lastBuildDate was 24.2h ago (threshold: 12h). Either content-refresh.yml stopped running, build-rss-feed.js is failing silently, or GitHub Pages isn't picking up commits. Check Actions tab for the most recent Content Refresh run.
+Dead link: https://events.ourayridgwayevents.com/event/ridgway-fuse-creative-main-street-meeting ()
+feed.xml is STALE — lastBuildDate was 13.5h ago (threshold: 12h). Either content-refresh.yml stopped running, build-rss-feed.js is failing silently, or GitHub Pages isn't picking up commits. Check Actions tab for the most recent Content Refresh run.
