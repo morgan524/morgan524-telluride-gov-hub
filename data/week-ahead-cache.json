@@ -1,38 +1,30 @@
 {
-  "hash": "7f9fdb49b4fc3976dbea452688dbd42b921482d6",
-  "lede": "Mountain Village Council votes Wednesday on whether to move the Alexander Parcel project into the entitlement phase — a real step toward community housing in Ilium Valley — and that same meeting carries second readings and public hearings on the 2027 budget and property tax levy. San Miguel County's BOCC does much the same on Tuesday, with six resolutions covering the county budget, appropriations, and the 2026 property tax levy. Noel Night fills downtown Wednesday if you need a reason to step away from the screen.",
+  "hash": "d2be4f60d46f70de79bbdf9f37a49441f5b48b2c",
+  "lede": "Mountain Village votes Wednesday on whether to move the Alexander Parcel project into the entitlement phase — a real step toward affordable housing in Ilium Valley — and that same night takes up public hearings on its 2027 budget and property tax levy. Meanwhile, Ridgway and San Miguel County are both adopting their 2027 budgets and setting mill levies, the county Planning Commission weighs changes to the Affordable Housing Impact Mitigation Fee, and SMART Transit is certifying its FY27 mill levy and budget. Friday also brings Telluride Ski Resort Opening Day, if you need a reason to get outside.",
   "notable": [
     {
-      "id": 5,
-      "stake": "Subcommittee decides income-disqualified couple's eligibility for Spruce House H lottery."
+      "id": 1,
+      "stake": "Council adopts 2027 budget and sets property tax mill levies for Ridgway."
     },
     {
-      "id": 6,
-      "stake": "Code amendment redefines B&B and lodging use, reshaping short-term rental rules in Ouray."
-    },
-    {
-      "id": 9,
-      "stake": "Ridgway adopts 2027 budget drawing $1.6M from reserves and sets property tax mill levies."
-    },
-    {
-      "id": 10,
-      "stake": "BOCC votes on six resolutions adopting San Miguel County's 2027 budget and property tax levy."
-    },
-    {
-      "id": 12,
-      "stake": "Council votes on Alexander Parcel entitlement phase and holds public hearing on 2027 budget and tax levy."
-    },
-    {
-      "id": 13,
-      "stake": "Planning Commission weighs changes to the county's Affordable Housing Impact Mitigation Fee structure."
+      "id": 2,
+      "stake": "BOCC adopts 2027 county budget, fund appropriations, and 2026 property tax levy."
     },
     {
       "id": 4,
-      "stake": "Ouray County adopts 2027 budget, sets property tax levy, and hears employee termination appeal."
+      "stake": "Council votes on Alexander Parcel housing entitlement and holds 2027 budget public hearing."
     },
     {
-      "id": 3,
-      "stake": "Commission considers adding Ophir Jail to county historic register and potential Matterhorn Mill acquisition."
+      "id": 5,
+      "stake": "Planning Commission recommends changes to the county's Affordable Housing Impact Mitigation Fee."
+    },
+    {
+      "id": 8,
+      "stake": "Regional transit board certifies FY27 mill levy and adopts budget and capital plan."
+    },
+    {
+      "id": 9,
+      "stake": "Lottery drawing determines who gets to purchase affordable ownership unit Spruce House H."
     }
   ]
 }

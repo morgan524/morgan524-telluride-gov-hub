@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-08T17:59:13.906Z",
+ "generated": "2026-12-09T03:33:34.660Z",
  "pinned": false,
- "topic": "norwoodwater",
- "topicLabel": "Norwood Water",
- "headline": "Norwood Water goes before Norwood Water Commission Meeting on Tuesday, December 8",
- "blurb": "The December 8, 2026 Norwood Water Commission Meeting agenda hasn't been posted yet.",
+ "topic": "wildfire",
+ "topicLabel": "Wildfire Resiliency",
+ "headline": "Wildfire Resiliency goes before Board of County Commissioners Regular Meeting on Wednesday, December 9",
+ "blurb": "The December 9 BOCC regular meeting is anchored by budget and tax resolutions for 2027. Finance Director Ramona Rummel brings six resolutions covering San Miguel County's budget adoption, fund appropriations, and 2026 property tax levy — along with the parallel set for the Solid Waste Disposal District.",
  "images": [],
  "deepDive": {
-  "label": "Norwood Water",
-  "href": "/deep-dive-norwoodwater.html"
+  "label": "Wildfire Resiliency",
+  "href": "/deep-dive-wildfire.html"
  },
  "meeting": {
-  "title": "Norwood Water Commission Meeting",
-  "sourceLabel": "Town of Norwood",
-  "date": "2026-12-08",
-  "humanDate": "Tuesday, December 8",
-  "time": "",
-  "location": "1670 Naturita St, Norwood CO 81423",
-  "agendaUrl": "",
-  "hasAgenda": false,
-  "packetUrl": "https://www.norwoodtown.com/files/9da07359a/12.08.2026+NWC+Supporting+Documents.pdf",
-  "link": "https://www.norwoodtown.com/files/34b08d2dd/12.08.26++NWC+Meeting+Agenda+.pdf",
-  "zoomLink": "",
-  "livestream": ""
+  "title": "Board of County Commissioners Regular Meeting",
+  "sourceLabel": "San Miguel County",
+  "date": "2026-12-09",
+  "humanDate": "Wednesday, December 9",
+  "time": "9:30 AM",
+  "location": "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
+  "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2091",
+  "hasAgenda": true,
+  "packetUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2092",
+  "link": "https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2091",
+  "zoomLink": "https://us02web.zoom.us/meeting/register/qAhATxGWShGMp21Qb41qJw",
+  "livestream": "https://www.youtube.com/@sanmiguelcountyco/streams"
  }
 }

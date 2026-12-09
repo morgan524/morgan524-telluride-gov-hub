@@ -56,5 +56,15 @@
     "special": false,
     "board": "pz",
     "note": "Projected date falls on Martin Luther King Jr. Day; the board may reschedule. Confirm when the agenda posts."
+  },
+  {
+    "date": "February 9, 2027",
+    "time": null,
+    "title": "Norwood Water Commission Meeting",
+    "agendaUrl": null,
+    "packetUrl": null,
+    "special": false,
+    "board": "nwc",
+    "note": "Next scheduled meeting -- agenda posted before the meeting."
   }
 ]

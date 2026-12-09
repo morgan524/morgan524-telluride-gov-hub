@@ -413,7 +413,7 @@
   "telluride|2026-12-16|Parks & Recreation Commission - Dec 16 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8085",
     "sv": 4,
-    "ph": "0875ac690f9acac0"
+    "ph": "d32aa32240c388f5"
   },
   "county|2026-12-16|Board of County Commissioners Meeting": {
     "sv": 4,
@@ -602,5 +602,10 @@
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8434",
     "sv": 4,
     "ph": "29b1f0abf8c40c8d"
+  },
+  "telluride|2026-12-10|San Miguel Authority for Regional Transportation - Dec 10 2026": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8435",
+    "zoomUrl": "https://us02web.zoom.us/j/84711578783?pwd=LLSPKrmJEHneDNZj6Bk4TgbnewdRbj.1",
+    "sv": 4
   }
 }

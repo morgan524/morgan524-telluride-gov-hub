@@ -360,7 +360,7 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028","sv":4,"zoomUrl":"https://us06web.zoom.us/meeting/register/KKzcuKFdTuyXzpw65k2aAA","meetingId":"812 9136 3866","passcode":"440860.","phone":"301-715-8592"},
 
   "telluride|2026-12-16|Parks & Recreation Commission - Dec 16 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8085","sv":4,"ph":"0875ac690f9acac0"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8085","sv":4,"ph":"d32aa32240c388f5"},
 
   "county|2026-12-16|Board of County Commissioners Meeting":
     {"sv":4,"ph":"a12dfd2ce826475e"},
@@ -465,7 +465,10 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8420","sv":4,"ph":"e75d0b5484f3327f"},
 
   "telluride|2027-01-06|Telluride Housing Authority Subcommittee - Jan 06 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8434","sv":4,"ph":"29b1f0abf8c40c8d"}
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8434","sv":4,"ph":"29b1f0abf8c40c8d"},
+
+  "telluride|2026-12-10|San Miguel Authority for Regional Transportation - Dec 10 2026":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8435","zoomUrl":"https://us02web.zoom.us/j/84711578783?pwd=LLSPKrmJEHneDNZj6Bk4TgbnewdRbj.1","sv":4}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -728,9 +731,6 @@ const DAILY_QUESTIONS = [
 // target, and these seeds let the data start landing again. No page renders
 // them yet — restoring (or retiring) the reader UIs is tracked separately.
 const MEETING_PREVIEWS = {
-  "county|2026-12-09|Board of County Commissioners Regular Meeting":
-    "Board will consider procurement matters including proposals for a multi-jurisdictional hazard mitigation plan update, a housing action plan, and material hauling services. Related legal notices include several foreclosure sales and a proposed 2027 budget from the Southwestern Water Conservation District.",
-
   "county|2026-12-10|Planning Commission Meeting":
     "The San Miguel County Planning Commission is expected to meet on December 10, 2026. Related notices suggest the county is actively pursuing planning initiatives, including an all-hazard mitigation plan update and a housing action plan, which may inform discussions around land use, development, and community resilience priorities.",
 
@@ -776,14 +776,8 @@ const MEETING_PREVIEWS = {
   "telluride|2026-12-15|Special Joint Planning & Zoning Commission - Dec 15 2026":
     "The Planning & Zoning Commission is expected to discuss a comprehensive review of Telluride's employee rental housing policies, including consideration of consulting services to evaluate and potentially update the town's existing framework governing employee rental housing.",
 
-  "ouray|2026-12-09|Board of County Commissioners Work Session":
-    "Commissioners are expected to review 2026 goals and discuss priorities for 2027. They will also receive an update from the Trust for Land Restoration on the Silver Mountain Mine Acquisition Project, including a Phase 1 Environmental Site Assessment, followed by a commissioner and administrative report.",
-
   "mv|2026-12-10|Town Council Meeting":
     "Council is expected to approve meeting minutes, consider a post office expansion lease, and receive department updates. Members will also act on the Mountain Village Metro District's 2027 budget, appropriations, and mill levy, followed by a public hearing and vote on the town's own 2027 budget ordinance.",
-
-  "ridgway|2026-12-09|Ridgway Town Council Regular Meeting":
-    "Council is expected to approve minutes from recent meetings, including a budget retreat and two November sessions. The meeting will be held both in person at the Ridgway Community Center and virtually via Zoom.",
 
   "county|2027-01-06|Board of County Commissioners Meeting":
     "Board will consider proposals related to a county Housing Action Plan, material hauling, a Lawson Hill Connector Trail project, fuel island canopy construction, and jail painting. Commissioners may also note the Certificate of Substantial Completion for Telluride's 2026 Mill & Overlay paving project.",
@@ -803,16 +797,29 @@ const MEETING_PREVIEWS = {
   "telluride|2027-01-06|Telluride Housing Authority Subcommittee - Jan 06 2027":
     "The Telluride Housing Authority Subcommittee is expected to convene on January 6, 2027, though no specific agenda items have been disclosed. Related recent ordinances include updates to the Telluride Energy Mitigation Program and a suspension of the Open Space Fund dedication from real estate transfer tax revenues for 2027.",
 
+  "telluride|2026-12-10|San Miguel Authority for Regional Transportation - Dec 10 2026":
+    "Board will consider adopting the FY2027 budget, capital plan, and mill levy certification, along with electing board officers and setting the 2027 meeting schedule. Directors will also discuss projected gondola operations and maintenance costs beyond 2027. An executive session on personnel matters is planned.",
+
   "telluride|2026-12-08|Special Telluride Housing Authority Subcommittee Meeting - Dec 08 2026":
-    "The Telluride Housing Authority Subcommittee will consider an appeal from Connor Krell and Desirae Tarris challenging a staff determination that disqualified their household from the December 11, 2026 housing lottery drawing.",
+    "The Telluride Housing Authority Subcommittee will consider an appeal from Connor Krell and Desirae Tarris challenging a staff determination that disqualified their household from participating in the December 11, 2026 housing lottery drawing.",
 
-  "ouray|2026-12-08|Board of County Commissioners":
-    "Board will consider approving expenditures and minutes from June 2026, including records from two special emergency meetings related to the Gold Mountain Fire. The meeting will also include a public comment period and general business items involving authorization by the Chair and Finance Director.",
+  "county|2026-12-09|Board of County Commissioners Regular Meeting":
+    "Board will consider a range of county matters at its December 9 regular meeting in Telluride, including housing action plan procurement, material hauling contracts, and budget-related items. Public comment will be accepted on agenda items, with attendance available in person, by phone, or via Zoom.",
 
-  "ouraycity|2026-12-08|Ouray Planning Commission Regular Meeting":
-    "The Ouray Planning Commission is expected to consider amending the municipal code to define \"bed and breakfast\" and \"principal use\" and update definitions for lodging businesses. Commissioners will also discuss whether conflict of interest should be added as a standing agenda item."
+  "ouray|2026-12-09|Board of County Commissioners Work Session":
+    "Commissioners are expected to review 2026 goals and discuss priorities for 2027. The board will also receive an update from the Trust for Land Restoration on the Silver Mountain Mine Acquisition Project, including a Phase 1 Environmental Site Assessment, followed by commissioner and administrative reports."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
+  {
+    title: "TMtC Events Schedule",
+    source: "Telluride Mountain Club",
+    sourceKey: "tmc",
+    date: "December 7, 2026",
+    newsTopic: "community",
+    copy: "Telluride Mountain Club Events Backcountry Mingle Tuesday, December 15th 6 PM 8 PM Christy Sports Telluride Main Street Looking for someone to skin up with this winter?... The post TMtC Events Schedule appeared first on Telluride Mountain Club .",
+    href: "https://www.telluridemountainclub.org/events-schedule/",
+    img: ""
+  },
   {
     title: "Solemnity Immaculate Conception-Mass/Hour of Grace",
     source: "St. Patrick's Catholic Church",
@@ -841,106 +848,6 @@ const REGIONAL_NEWS_ARTICLES = [
     newsTopic: "community",
     copy: "Sunday, Dec. 6- 2nd Sunday of Advent and the Consecration of our Parish to the Most Sacred Heart of Jesus- Please join us for Holy Adoration tomorrow at 8:30 AM. - Immediately, after the 9 am Holy Mass, please join us for a potluck. Bring a ...",
     href: "https://stpatrickstelluride.com/2026/parish-news/all-parish-holy-mass-sunday-dec-6-with-potluck/",
-    img: ""
-  },
-  {
-    title: "Family loses home in Thanksgiving day fire",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 3, 2026",
-    newsTopic: "public-safety",
-    copy: "Garnet Bird s phone kept sending him notifications during Thanksgiving dinner. What he found weren t the mundane things that usually set off the motion- sensing camera at his house. Outside his family s home near Orvis Hot Springs, he could see firefighters walking around, but he couldn t tell what ",
-    href: "https://www.ouraynews.com/2026/12/02/family-loses-home-thanksgiving-fire/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "‘There’s no beautiful and easy solution’",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 3, 2026",
-    newsTopic: "infrastructure",
-    copy: "Next to a green utility box tucked among fading willows, the water flows quick, cold and cloudy over rocks stained the color of terracotta. Running past an orderly tailings pile, the relic of a long-abandoned mine, the creek has the acidity of orange juice and carries forth between 35 and 70 pounds ",
-    href: "https://www.ouraynews.com/2026/12/02/theres-no-beautiful-easy-solution/",
-    img: ""
-  },
-  {
-    title: "Ouray to sue over sewer problems",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 3, 2026",
-    newsTopic: "infrastructure",
-    copy: "The city of Ouray will file a lawsuit seeking remedies for its problematic wastewater treatment plant, but the exact details of its legal claims remain to be determined. Following a Nov. 16 executive session, the Ouray City Council directed staff to file a lawsuit after the city completes the proces",
-    href: "https://www.ouraynews.com/2026/12/02/ouray-sue-sewer-problems/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "New year’s gift to Ridgway residents: free recycling",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 3, 2026",
-    newsTopic: "community",
-    copy: "Ridgway residents will soon see recycling charges removed from their monthly waste bills, as the town is expected to join a statewide program next year shifting the cost of recycling to packaging producers. Beginning Jan. 1, Ridgway is expected to sign on to Colorado’s Extended Producer Responsibili",
-    href: "https://www.ouraynews.com/2026/12/02/new-years-gift-ridgway-residents-free-recycling/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "Water year off to promising start, but true test to come",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 3, 2026",
-    newsTopic: "community",
-    copy: "Two months into the 2027 water year, the arrival of an exceptionally strong El Niño has thrown a lifeline to southwest Colorado in the shape of a series of early season storms as the region tries to bounce back from a brutally dry summer. By Thanksgiving, most of Ouray County and the San Juans had a",
-    href: "https://www.ouraynews.com/2026/12/02/water-year-off-promising-start-true-test-come/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "Local officials met fire, flood crisis head-on",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 3, 2026",
-    newsTopic: "public-safety",
-    copy: "Dear Editor: The wildfires and subsequent flooding we experienced this past summer and fall exceeded anything our community could have anticipated. Historically, natural disasters of this magnitude seem to happen elsewhere, yet this year, they became a deeply personal reality for the residents of Po",
-    href: "https://www.ouraynews.com/2026/12/02/local-officials-met-fire-flood-crisis-head/",
-    img: ""
-  },
-  {
-    title: "Reflecting on three decades’ worth of change",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 3, 2026",
-    newsTopic: "infrastructure",
-    copy: "Dear Editor: About 30 years ago, while building our home in Ouray County, I learned an important lesson about local customs. On Sept. 2, completely without notice or explanation, no one showed up for work. No advance warning, no telephone calls, nothing! Our construction project had come to a comple",
-    href: "https://www.ouraynews.com/2026/12/02/reflecting-three-decades-worth-change/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "When will county repay loan to Log Hill residents?",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 3, 2026",
-    newsTopic: "government",
-    copy: "Dear Editor: I kept telling myself to stay out of it, Ouray County is hurting. But I cannot help it, they did it to themselves. Two years ago, I was at a Board of County Commissioners meeting where then-Road and Bridge Supervisor Ty Barger was asking the BOCC to let him take $223,000 of money collec",
-    href: "https://www.ouraynews.com/2026/12/02/will-county-repay-loan-log-hill-residents/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "UpstART",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 3, 2026",
-    newsTopic: "arts-culture",
-    copy: "Year established as a nonprofit: 2015 What does your organization do for Ouray County? UpstART Theater creates professional theater productions for Ouray County. Our vision is of a collaboration between local artists and theater professionals from all over the country, collaborating together to crea",
-    href: "https://www.ouraynews.com/2026/12/02/upstart-20261203-0216-192799/",
-    img: ""
-  },
-  {
-    title: "Home Trust of Ouray County",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 3, 2026",
-    newsTopic: "housing",
-    copy: "Year established as a nonprofit: 2018 What does your organization do for Ouray County? The Home Trust of Ouray County provides permanently affordable housing and housing-related resources to households with modest incomes in Ouray County. As a community land trust, we develop and manage affordable h",
-    href: "https://www.ouraynews.com/2026/12/02/home-trust-ouray-county-20261203-0216-348397/",
     img: ""
   },
   {
@@ -997,8 +904,8 @@ const ENGAGE_MEETINGS = [
     dateUrl: "https://engagetelluride.org/facilities-master-plan/widgets/99345/key_dates#43153"
   }
 ];         // Engage Telluride project key dates
-const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-08';
-const LEGAL_NOTICES_CACHE_DATE = '2026-12-08';
+const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-09';
+const LEGAL_NOTICES_CACHE_DATE = '2026-12-09';
 
 const MANUAL_SUMMARIES = {
   "telluride|2026-11-09|Open Space Commission - Nov 09 2026":
@@ -1215,7 +1122,7 @@ const MANUAL_SUMMARIES = {
     "The December 16 HARC meeting is dominated by the Carhenge Redevelopment Project — three separate preliminary large-scale applications covering Buildings E1/E2/E3, D1/D2, and C/B/A at 700 W Pacific Ave, all carried forward from July, August, and September hearings. Also on the docket: 335 W Colorado, a Town-owned Historic Commercial site where HOK is proposing large-scale new construction alongside demolition of a non-rated structure and relocation of two historic sheds — continued without discussion from November 18. HARC will also review a new construction application at 448 Tomboy Road (2,500+ sq ft on a 25%+ slope site in the Hillside Developing District) and a Certificate of Appropriateness extension for 228 W Columbia. The commission wraps with its 2026 Annual Report and scheduling its 2027 strategic planning retreat.",
 
   "telluride|2026-12-16|Parks & Recreation Commission - Dec 16 2026":
-    "The December 16, 2026 Parks & Recreation Commission agenda hasn't been posted yet.",
+    "The December 16 Parks & Recreation Commission agenda hasn't been posted yet.",
 
   "county|2026-12-16|Board of County Commissioners Meeting":
     "The December 16 Board of County Commissioners agenda hasn't been posted yet.",
@@ -1320,7 +1227,10 @@ const MANUAL_SUMMARIES = {
     "The January 6 Commission for Community Assistance, Arts & Special Events agenda hasn't been posted yet.",
 
   "telluride|2027-01-06|Telluride Housing Authority Subcommittee - Jan 06 2027":
-    "The January 6 Telluride Housing Authority Subcommittee agenda hasn't been posted yet."
+    "The January 6 Telluride Housing Authority Subcommittee agenda hasn't been posted yet.",
+
+  "telluride|2026-12-10|San Miguel Authority for Regional Transportation - Dec 10 2026":
+    "The regional transit authority board takes up its full year-end slate: certifying the FY27 mill levy, adopting the FY27 budget and capital plan, and electing new board officers. The board also sets its 2027 meeting calendar. A discussion of projected gondola operations and maintenance costs after 2027 is on the agenda — that number will matter as the region continues to work through the financial commitments tied to the gondola tax. The meeting closes with an executive session on the Executive Director position."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -2733,6 +2643,18 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "What’s a wet-bulb temperature? And why does it matter?",
+    source: "Telluride Times",
+    date: "December 8, 2026",
+    firstSeen: "2026-12-09",
+    newsTopic: "community",
+    copy: "Snowmaking doesn't depend on the air temperature you see on your phone — it relies on \"wet-bulb\" temperature, which factors in humidity. In November, only about 20–27% of nights met usable snowmaking conditions, with the best days clustered in the final week. A Grand Junction NWS meteorologist confirmed the month ran warmer and wetter than the historical norm this region is used to.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_52ca4ba0-3844-42c8-912d-c9f80533b4e3.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/7/b4/7b481e2c-0092-452c-ba36-385dab30c19e/6b17eeadbd625.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "Ski resort provides terrain info for opening day",
     source: "Telluride Times",
     date: "December 8, 2026",
@@ -3382,93 +3304,12 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "At season’s end, Miner boys’ soccer receives All-League love",
-    source: "Telluride Times",
-    date: "November 25, 2026",
-    firstSeen: "2026-11-26",
-    newsTopic: "community",
-    copy: "Telluride boys' soccer wrapped its season 13-4 overall, falling to St. John Paul the Great in the state semifinals. Senior defender Gunnar Drew earned First Team All-SJBL honors and finished as a Player-of-the-Year runner-up. Clarke, Raible, and Montano also made First Team; Mahoney and Zago Carolei earned Second Team recognition.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/sports/article_5a707c1c-a96b-45a1-984a-9809cc1b595c.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/fb/dfb13b9a-72a2-46fb-b2f5-3e8831bf96b0/6b049a8a4867a.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "County discusses deed-restricted housing covenant changes",
-    source: "Telluride Times",
-    date: "November 25, 2026",
-    firstSeen: "2026-11-25",
-    newsTopic: "housing",
-    copy: "San Miguel County is updating its deed-restricted housing covenant, with key changes including a 3% annual appreciation cap to keep units affordable after some have sold for $750,000 or more. Capital improvement limits would be tied to current sales prices rather than original purchase price. Eligibility and foreclosure provisions are also under review.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_43979468-325f-44cf-85b2-6853972a4ad0.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/a1/5a166416-4f5e-41a4-ab91-2c1e86db0263/6b05d10fa1165.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Town Manager's Report",
-    source: "Town of Ridgway",
-    date: "December 7, 2026",
-    firstSeen: "2026-12-08",
-    newsTopic: "community",
-    copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
-    claudeSummary: false,
-    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Town-Manager%27s-Report---December-7%2C-2026.pdf",
-    img: ""
-  },
-  {
-    title: "Ridgway Town Council Regular Meeting Agenda",
-    source: "Town of Ridgway",
-    date: "December 9, 2026",
-    firstSeen: "2026-12-05",
+    title: "Town Council adopts 2027 fees and charges",
+    source: "Town of Telluride",
+    date: "November 24, 2026",
     newsTopic: "government",
-    copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
-    claudeSummary: false,
-    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/00-Dec-9-tc-agenda.pdf",
-    img: ""
-  },
-  {
-    title: "Notice of Public Hearing of the Ridgway Town Council on Dec. 9, 2026 - Notice dated November 23, 2026",
-    source: "Town of Ridgway",
-    date: "December 8, 2026",
-    firstSeen: "2026-11-24",
-    newsTopic: "government",
-    copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
-    claudeSummary: false,
-    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/2026.12.09_TC-public-hearing-notice-acc.pdf",
-    img: ""
-  },
-  {
-    title: "Notice and Call of 2027 Fiscal Year Budget Meetings of the Ridgway Town Council - Notice dated September 10, 2026",
-    source: "Town of Ridgway",
-    date: "December 8, 2026",
-    firstSeen: "2026-09-29",
-    newsTopic: "government",
-    copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
-    claudeSummary: false,
-    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Budget-meetings-notice-2026.pdf",
-    img: ""
-  },
-  {
-    title: "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
-    source: "Town of Ridgway",
-    date: "December 8, 2026",
-    firstSeen: "2026-10-21",
-    newsTopic: "housing",
-    copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
-    claudeSummary: false,
-    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Prop-123-Opt-In-Unit-Count-NewsRelease_FINAL-10.20.26-acc.pdf",
-    img: ""
-  },
-  {
-    title: "Ridgway Bank Building Officially Added to the National Register of Historic Places",
-    source: "Town of Ridgway",
-    date: "October 9, 2027",
-    firstSeen: "2026-10-09",
-    newsTopic: "community",
-    copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
-    claudeSummary: false,
-    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Bank-Building-PR-2026-10-09.pdf",
+    copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
+    href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
     img: ""
   }
 ];
@@ -4162,39 +4003,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 
 const KOTO_COMMUNITY_EVENTS = [
   {
-    title: "THS Mentorship Expo",
-    link: "https://koto.org/event/ths-mentorship-expo/2026-12-08/",
-    description: "The Telluride High School Mentorship Expo will take place in the THS lobby on Tuesday, December 8th, 11 a.m.- noon, and Wednesday, December 9th, 12:30-1:00 p.m. Stop by to see what these students learned this semester in areas including EMS, Education, Theology, Journalism, Technical Theater, finance, and law enforcement.",
-    pubDate: "2026-12-08T11:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "",
-    imageUrl: ""
-  },
-  {
-    title: "Free Legal Clinic – Clínica Jurídica Gratuita",
-    link: "https://koto.org/event/free-legal-clinic-clinica-juridica-gratuita/2026-12-08/",
-    description: "A FREE legal clinic for parties who have no attorney. Sign up today because spots are limited. Volunteer attorneys will answer questions, help fill out forms, and explain the process and procedure for legalissues. The volunteer attorneys do not represent you and this clinic is information only. BY APPOINTMENT ONLY. Call 970-728-4519 for more information and to sign up. Una clínica de asesoramiento jurídico GRATUITO para las personas que notienen abogado. Abogados voluntarios responderán a preguntas, ayudarán a llenar formularios y explicarán el proceso y el procedimiento de cuestiones jurídicas. Los abogados voluntarios no te representan y esta clínica es sólo informativa. CON CITA PREVIA. Llame a 970-728-4519 para más información y para registrarse.",
-    pubDate: "2026-12-08T16:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "",
-    imageUrl: ""
-  },
-  {
-    title: "Chanukah in Telluride Mountain Village",
-    link: "https://koto.org/event/chanukah-in-telluride-mountain-village-2/",
-    description: "Celebrate the Festival of Lights in Telluride at Chabad’s 5th Annual Menorah Lighting and Chanukah Celebration! Join locals and visitors for an uplifting holiday event featuring live music, a 10-foot menorah lighting, children’s crafts, and delicious kosher latkes. Set against Telluride’s stunning mountain backdrop, this free community celebration welcomes people of all ages to experience the warmth, joy, and spirit of Chanukah. RSVP is kindly requested.",
-    pubDate: "2026-12-08T16:30:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Heritage Plaza, Mountain Village",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/11/Telluride-WebBanner.jpg"
-  },
-  {
     title: "Mountainfilm Noel Night Local Pass Sale",
     link: "https://koto.org/event/mountainfilm-noel-night-local-pass-sale/",
     description: "Mountainfilm is holding a pass sale on Noel Night, Wednesday, December 9, from 11 AM to 8 PM at the Mountainfilm office, 122 S. Oak St. in Telluride. Palmyra Passes to the 2027 festival will be buy one, get one free, in person only . The festival is May 27-31, 2027.",
@@ -4778,7 +4586,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Pyrenees, Great • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-05",
-    lastSeen: "2026-12-08"
+    lastSeen: "2026-12-09"
   },
   {
     id: "TEL-A-216",
@@ -4792,7 +4600,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Puppy • Bernese Mountain Dog / Poodle, Standard • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-07",
-    lastSeen: "2026-12-08"
+    lastSeen: "2026-12-09"
   },
   {
     id: "TEL-A-217",
@@ -4806,7 +4614,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Senior • Bengal • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-05",
-    lastSeen: "2026-12-08"
+    lastSeen: "2026-12-09"
   }
 ];
 
@@ -5713,7 +5521,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
     description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
     pubDate: "2026-12-08T20:30:00.000Z",
-    endDate: "2027-02-05",
+    endDate: "2027-02-06",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -5742,6 +5550,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "687 N Cora Street, Ridgway, CO 81432",
     imageUrl: "https://localist-images.azureedge.net/photos/52577810192311/huge/0773d8a866e30d9392f3bfb00a66acb1613d8a4b.jpg"
+  },
+  {
+    title: "Singer Songwriter Night",
+    link: "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
+    description: "A recurring Singer Songwriter Night at The Adobe Inn brings together local and traveling musicians for an evening of original music. The event is part of an ongoing winter series celebrating the singer-songwriter format.",
+    pubDate: "2026-12-09T00:00:00.000Z",
+    endDate: "2027-02-03",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "The Adobe Inn",
+    imageUrl: "https://localist-images.azureedge.net/photos/54598024244665/huge/700b24ef8a9d8d38ff0de4ff40a0b473ff7c7b12.jpg"
   },
   {
     title: "Ouray Public Library Culinary Club Event",
@@ -5965,6 +5785,17 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/52577810192311/huge/0773d8a866e30d9392f3bfb00a66acb1613d8a4b.jpg"
   },
   {
+    title: "Live Music - Cory Hooker",
+    link: "https://events.ourayridgwayevents.com/event/live-music-cory-hooker",
+    description: "Cory Hooker brings live music to Steps Tavern on Friday, December 11! Gather your friends, settle in, and make a night of it with our featured Maple Old Fashioned for $8. Save the date. Who’s coming with you? Steps Tavern • Ridgway, Colorado 21+ • www.thestepstavern.com . #RidgwayColorado #MontroseColorado #WesternSlope #LiveMusic #StepsTavern.",
+    pubDate: "2026-12-12T05:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Steps Tavern",
+    imageUrl: "https://localist-images.azureedge.net/photos/54721767001804/huge/db6f730b26df5c8d8873fbd54e187574c513867d.jpg"
+  },
+  {
     title: "Happy Little Trees: Classes @ the Wright",
     link: "https://events.ourayridgwayevents.com/event/happy-little-trees-classes-the-wright-6743",
     description: "\"ARIZONA SPLENDOR\" Join Emma Kalff for a morning of coffee and painting at the Wright Opera House Community Room. Participants will follow along with a classic Bob Ross episode and create their own Bob Ross–style landscape painting. All supplies are included, and no prior painting experience is necessary. Just bring your curiosity and enjoy a relaxed, creative morning inspired by the joy of painting. FULL SCHEDULE April 11 — Horizons West May 9 — Barn at Sunset June 13 — LIttle House by the Road July 11 — Mountain Splendor August 8 — Quiet Woods September 12 — Arizona Splendor October 3 — Meadow Stream November 7 — Lonely Retreat December 12 — Snow Trail Part of Classes @ the Wright, bringing creativity, learning, and community together in downtown Ouray since Letitia Wright first dreamed it up.",
@@ -5973,14 +5804,14 @@ const OURAY_RIDGWAY_EVENTS = [
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
     location: "The Wright Opera House",
-    imageUrl: "https://localist-images.azureedge.net/photos/53644731506912/huge/89ae9ae8e058db83a936dd643f6af477841cd019.jpg"
+    imageUrl: "https://localist-images.azureedge.net/photos/54727814935779/huge/cf12417cb6c7e3c37d8f49e46e40377434455e33.jpg"
   },
   {
     title: "Every Sat. Floating Sound Bath",
     link: "https://events.ourayridgwayevents.com/event/floating-sound-bath-4324",
     description: "A weekly Saturday group float session held at Orvis Hot Springs, combining warm-water aquatic massage with live sound therapy including vocals and singing bowls. The experience is offered on a sliding scale and reservations are required in advance through the event organizer.",
     pubDate: "2026-12-12T22:00:00.000Z",
-    endDate: "2027-01-30",
+    endDate: "2027-02-06",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6243,6 +6074,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/ridgway-film-club-8555",
     description: "Free film screening with discussion afterwards. For movie details, sign up here (movie names released via email the week prior) www.ridgwayfilmclub.wordpress.com Sponsored by Ridgway Public Library.",
     pubDate: "2027-01-10T02:00:00.000Z",
+    endDate: "2027-02-07",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6360,6 +6192,17 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ridgway Secondary School",
     imageUrl: "https://localist-images.azureedge.net/photos/54471156063889/huge/6a5a2462bf08a166cd2ccfe4b121a051706d226b.jpg"
+  },
+  {
+    title: "Ridgway HS Boys Basketball vs. Dove Creek",
+    link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-dove-creek",
+    description: "The Ridgway High School Boys Basketball team hosts Dove Creek at Ridgway Secondary School in an evening home game. Admission supports the school's athletic program, and concessions will be available for spectators.",
+    pubDate: "2027-02-06T18:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ridgway Secondary School",
+    imageUrl: "https://localist-images.azureedge.net/photos/54471176611639/huge/0c6b986117e853c750f71e4d972e50af373822fe.jpg"
   }
 ];
 
@@ -6815,42 +6658,6 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/62697/screenshot_2026-06-03_at_1_50_16_pm.800x533.webp"
-  },
-  {
-    title: "Holiday Arts Bazaar",
-    link: "https://www.telluride.com/event/holiday-arts-bazaar/",
-    description: "A LOCAL HOLIDAY TRADITION SINCE 1983 Shop local. Find something one-of-a-kind. Give handmade this holiday season. The …",
-    pubDate: "2026-12-04",
-    endDate: "2026-12-07",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/36627/hab-2026-2200x1237-w-sponsor.800x533.webp"
-  },
-  {
-    title: "Spongebob the Musical",
-    link: "https://www.telluride.com/event/spongebob-the-musical/",
-    description: "Local 6th–8th graders dive into a singing, dancing adventure under the sea! When the citizens of Bikini Bottom …",
-    pubDate: "2026-12-04",
-    endDate: "2026-12-07",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/63715/telluride_event_images_2200_x_1237_px.800x533.webp"
-  },
-  {
-    title: "Winter Kick-Off",
-    link: "https://www.telluride.com/event/winter-kick-off/",
-    description: "Kick-start your winter season in Mountain Village this weekend with FREE and fun family activities Saturday & …",
-    pubDate: "2026-12-05",
-    endDate: "2026-12-07",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/64584/screenshot_2026-12-02_at_1_58_59_pm.800x533.webp"
   },
   {
     title: "Chanukah in Telluride/Mountain Village",
@@ -7890,6 +7697,23 @@ const LEGAL_NOTICES = [
     url: "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
     address: "Town of Telluride, Colorado (project roadways subject to 2026 Mill & Overlay contract)",
     noticeKey: "telluride-2026-mill-overlay-substantial-completion"
+  },
+  {
+    title: "Request for Proposal -- County Jail Medical Provider",
+    entity: "San Miguel County",
+    entityClass: "ent-county",
+    entityLogo: "county",
+    icon: "🏛️",
+    iconClass: "type-rfp",
+    type: "Request for Proposal",
+    filterTag: "public-entity",
+    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
+    deadline: "Closes 2/20/2026",
+    expires: "2026-02-20",
+    dates: "12/9",
+    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
+    address: "",
+    smcBidID: "212"
   }
 ];
 
@@ -9422,16 +9246,6 @@ function getTownAgendaLink(title, eventDate) {
 // MeetingsService (HARC stays in TELLURIDE_CACHED_DATA above). Empty until the
 // next content-refresh run. Each entry: {date,title,agendaUrl,hasAgenda,location,time}.
 const TELLURIDE_BOARD_MEETINGS = [
-  {
-    date: "December 8, 2026",
-    title: "Special Telluride Housing Authority Subcommittee Meeting",
-    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8364",
-    hasAgenda: true,
-    location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-    time: "9:00 AM",
-    civicwebId: 8364,
-    packetUrl: "https://telluride-co.civicweb.net/document/450184/"
-  },
   {
     date: "December 11, 2026",
     title: "Telluride Housing Authority Subcommittee Special Meeting",

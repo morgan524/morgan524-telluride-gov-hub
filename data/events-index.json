@@ -11,7 +11,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours…",
     "type": "Community",
-    "endDate": "2027-02-05"
+    "endDate": "2027-02-06"
   },
   {
     "title": "Monthly Welcome Home Alliance Veteran's Coffee @ The Sherbino",
@@ -26,19 +26,6 @@
     "desc": "A monthly veterans' gathering hosted by the Welcome Home Alliance at The Sherbino, offering coffee, donuts, and camaraderie for veterans of every branch, era, and ability. Representatives will be on hand to share information on topics…",
     "type": "Community",
     "endDate": "2027-01-12"
-  },
-  {
-    "title": "THS Mentorship Expo",
-    "href": "https://koto.org/event/ths-mentorship-expo/2026-12-08/",
-    "date": "2026-12-08",
-    "time": "11:00 AM",
-    "location": "",
-    "town": "",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-5.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "The Telluride High School Mentorship Expo will take place in the THS lobby on Tuesday, December 8th, 11 a.m.- noon, and Wednesday, December 9th, 12:30-1:00 p.m. Stop by to see what these students learned this semester in areas including…",
-    "type": "Community"
   },
   {
     "title": "Online Author Talk with Ana Haber Flaster",
@@ -94,16 +81,16 @@
     "endDate": "2026-12-15"
   },
   {
-    "title": "Free Legal Clinic – Clínica Jurídica Gratuita",
-    "href": "https://koto.org/event/free-legal-clinic-clinica-juridica-gratuita/2026-12-08/",
+    "title": "Free Legal Clinic - Clínica Jurídica Gratuita (Zoom)",
+    "href": "https://telluridelibrary.libcal.com/event/16009656?hs=a",
     "date": "2026-12-08",
     "time": "4:00 PM",
-    "location": "",
-    "town": "",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/talk.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "A FREE legal clinic for parties who have no attorney. Sign up today because spots are limited. Volunteer attorneys will answer questions, help fill out forms, and explain the process and procedure for legalissues. The volunteer attorneys…",
+    "location": "Meeting Room #5 - small",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1760996664.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "4:00 PM – 5:40 PM · A FREE legal clinic for parties who have no attorney. Sign up today because spots are limited. Volunteer attorneys will answer questions, help fill out forms, and explain the process and procedure for legalissues. The…",
     "type": "Talks & Classes"
   },
   {
@@ -120,19 +107,6 @@
     "type": "Music"
   },
   {
-    "title": "Chanukah in Telluride Mountain Village",
-    "href": "https://koto.org/event/chanukah-in-telluride-mountain-village-2/",
-    "date": "2026-12-08",
-    "time": "4:30 PM",
-    "location": "Heritage Plaza, Mountain Village",
-    "town": "Mountain Village",
-    "img": "https://koto.org/wp-content/uploads/2026/11/Telluride-WebBanner.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Celebrate the Festival of Lights in Telluride at Chabad’s 5th Annual Menorah Lighting and Chanukah Celebration! Join locals and visitors for an uplifting holiday event featuring live music, a 10-foot menorah lighting, children’s crafts,…",
-    "type": "Family & Kids"
-  },
-  {
     "title": "Private Event",
     "href": "https://www.alibitelluride.com/calendar#eca-event=private-event-2",
     "date": "2026-12-08",
@@ -144,6 +118,20 @@
     "source": "The Alibi",
     "desc": "A private live music event is taking place at The Alibi in Telluride. The venue is not open to the general public for this occasion; those with questions or inquiries can reach out directly to the venue for more information.",
     "type": "Music"
+  },
+  {
+    "title": "Singer Songwriter Night",
+    "href": "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
+    "date": "2026-12-08",
+    "time": "5:00 PM",
+    "location": "The Adobe Inn",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54598024244665/huge/700b24ef8a9d8d38ff0de4ff40a0b473ff7c7b12.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "A recurring Singer Songwriter Night at The Adobe Inn brings together local and traveling musicians for an evening of original music. The event is part of an ongoing winter series celebrating the singer-songwriter format.",
+    "type": "Music",
+    "endDate": "2027-02-03"
   },
   {
     "title": "Ouray Public Library Culinary Club Event",
@@ -250,6 +238,19 @@
     "source": "Mountain Village",
     "desc": "A joint merchant meeting bringing together business owners from both Telluride and Mountain Village, hosted by the Town of Telluride. The midday gathering provides an opportunity for local merchants from both communities to connect and…",
     "type": "Community"
+  },
+  {
+    "title": "Chanukah in Telluride Mountain Village",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/chanukah-in-telluride-1/",
+    "date": "2026-12-08",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/47366/chanukah_in_the_rockies_2025_telluride_-_16_9.png",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "Celebrate the Festival of Lights in Telluride at Chabad’s 5th Annual Menorah Lighting and Chanukah Celebration!",
+    "type": "Festivals"
   },
   {
     "title": "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
@@ -799,6 +800,19 @@
     "type": "Music"
   },
   {
+    "title": "Live Music - Cory Hooker",
+    "href": "https://events.ourayridgwayevents.com/event/live-music-cory-hooker",
+    "date": "2026-12-11",
+    "time": "10:00 PM",
+    "location": "Steps Tavern",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54721767001804/huge/db6f730b26df5c8d8873fbd54e187574c513867d.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Cory Hooker brings live music to Steps Tavern on Friday, December 11! Gather your friends, settle in, and make a night of it with our featured Maple Old Fashioned for $8. Save the date. Who’s coming with you? Steps Tavern • Ridgway,…",
+    "type": "Music"
+  },
+  {
     "title": "Ski and Board Days",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2026-12-11",
@@ -963,7 +977,7 @@
     "time": "10:30 AM",
     "location": "The Wright Opera House",
     "town": "Ridgway",
-    "img": "https://localist-images.azureedge.net/photos/53644731506912/huge/89ae9ae8e058db83a936dd643f6af477841cd019.jpg",
+    "img": "https://localist-images.azureedge.net/photos/54727814935779/huge/cf12417cb6c7e3c37d8f49e46e40377434455e33.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
     "desc": "\"ARIZONA SPLENDOR\" Join Emma Kalff for a morning of coffee and painting at the Wright Opera House Community Room. Participants will follow along with a classic Bob Ross episode and create their own Bob Ross–style landscape painting. All…",
@@ -981,7 +995,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "A weekly Saturday group float session held at Orvis Hot Springs, combining warm-water aquatic massage with live sound therapy including vocals and singing bowls. The experience is offered on a sliding scale and reservations are required in…",
     "type": "Wellness",
-    "endDate": "2027-01-30"
+    "endDate": "2027-02-06"
   },
   {
     "title": "Mountain Village Holiday Prelude",
@@ -2582,7 +2596,8 @@
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
     "desc": "Free film screening with discussion afterwards. For movie details, sign up here (movie names released via email the week prior) www.ridgwayfilmclub.wordpress.com Sponsored by Ridgway Public Library.",
-    "type": "Arts & Film"
+    "type": "Arts & Film",
+    "endDate": "2027-02-07"
   },
   {
     "title": "Ridgway HS Boys Basketball vs. Telluride",
@@ -3147,5 +3162,31 @@
     "source": "The Alibi",
     "desc": "Trestles, a surf and psych outfit from Santa Cruz, California, takes the stage at The Alibi for a night of live music. The band, formed in 2021, brings their California-rooted sound to Telluride.",
     "type": "Music"
+  },
+  {
+    "title": "Ridgway HS Boys Basketball vs. Dove Creek",
+    "href": "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-dove-creek",
+    "date": "2027-02-06",
+    "time": "11:00 AM",
+    "location": "Ridgway Secondary School",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54471176611639/huge/0c6b986117e853c750f71e4d972e50af373822fe.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "The Ridgway High School Boys Basketball team hosts Dove Creek at Ridgway Secondary School in an evening home game. Admission supports the school's athletic program, and concessions will be available for spectators.",
+    "type": "Outdoors & Sports"
+  },
+  {
+    "title": "Dodgeball Tournament",
+    "href": "https://www.beacontelluride.com/upcoming-events",
+    "date": "2027-02-07",
+    "time": "7:00-9:00 PM",
+    "location": "Beacon, Telluride",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
+    "category": "Community Event",
+    "source": "Beacon",
+    "desc": "A dodgeball tournament open to the community.",
+    "type": "Community"
   }
 ]

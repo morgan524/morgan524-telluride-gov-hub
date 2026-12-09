@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:59:13.904Z",
+ "generated": "2026-12-09T03:33:34.658Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -184,20 +184,7 @@
   "norwoodwater": {
    "label": "Norwood Water",
    "lastUpdated": "2026-07-23",
-   "upcoming": [
-    {
-     "source": "norwood",
-     "sourceLabel": "Town of Norwood",
-     "title": "Norwood Water Commission Meeting",
-     "date": "2026-12-08",
-     "time": "",
-     "location": "1670 Naturita St, Norwood CO 81423",
-     "agendaUrl": "",
-     "link": "https://www.norwoodtown.com/files/34b08d2dd/12.08.26++NWC+Meeting+Agenda+.pdf",
-     "zoomLink": "",
-     "livestream": ""
-    }
-   ],
+   "upcoming": [],
    "recent": [],
    "developments": [],
    "stale": []
