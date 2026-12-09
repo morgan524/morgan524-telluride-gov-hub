@@ -1,5 +1,17 @@
 [
   {
+    "title": "Miner boys fall to Crested Butte Community School in season opener",
+    "source": "Telluride Times",
+    "date": "December 9, 2026",
+    "firstSeen": "2026-12-09",
+    "newsTopic": "education",
+    "copy": "Telluride boys basketball dropped their season opener to Crested Butte 52-36 on Dec. 5. The Miners cut a 20-9 first-quarter deficit to 24-19 before CBCS pulled away in the fourth. Silbergeld led THS with 12 points, Wilson added nine.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/sports/article_16a23d07-0539-42ad-9c61-ac6ecadbb36c.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/b4/db445a1a-fc24-4198-a3d6-057b0137ed67/6b1729589cdfc.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "What’s a wet-bulb temperature? And why does it matter?",
     "source": "Telluride Times",
     "date": "December 8, 2026",
@@ -661,12 +673,69 @@
     "imgHiRes": true
   },
   {
-    "title": "Town Council adopts 2027 fees and charges",
-    "source": "Town of Telluride",
-    "date": "November 24, 2026",
+    "title": "Town Manager's Report",
+    "source": "Town of Ridgway",
+    "date": "December 7, 2026",
+    "firstSeen": "2026-12-09",
+    "newsTopic": "community",
+    "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
+    "claudeSummary": false,
+    "href": "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Town-Manager%27s-Report---December-7%2C-2026.pdf",
+    "img": ""
+  },
+  {
+    "title": "Ridgway Town Council Regular Meeting Agenda",
+    "source": "Town of Ridgway",
+    "date": "December 9, 2026",
+    "firstSeen": "2026-12-09",
     "newsTopic": "government",
-    "copy": "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
-    "href": "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
+    "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
+    "claudeSummary": false,
+    "href": "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/00-Dec-9-tc-agenda-UPDATED.pdf",
+    "img": ""
+  },
+  {
+    "title": "Notice of Public Hearing of the Ridgway Town Council on Dec. 9, 2026 - Notice dated November 23, 2026",
+    "source": "Town of Ridgway",
+    "date": "December 9, 2026",
+    "firstSeen": "2026-12-09",
+    "newsTopic": "government",
+    "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
+    "claudeSummary": false,
+    "href": "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/2026.12.09_TC-public-hearing-notice-acc.pdf",
+    "img": ""
+  },
+  {
+    "title": "Notice and Call of 2027 Fiscal Year Budget Meetings of the Ridgway Town Council - Notice dated September 10, 2026",
+    "source": "Town of Ridgway",
+    "date": "December 9, 2026",
+    "firstSeen": "2026-12-09",
+    "newsTopic": "government",
+    "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
+    "claudeSummary": false,
+    "href": "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Budget-meetings-notice-2026.pdf",
+    "img": ""
+  },
+  {
+    "title": "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
+    "source": "Town of Ridgway",
+    "date": "December 9, 2026",
+    "firstSeen": "2026-12-09",
+    "newsTopic": "housing",
+    "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
+    "claudeSummary": false,
+    "href": "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Prop-123-Opt-In-Unit-Count-NewsRelease_FINAL-10.20.26-acc.pdf",
+    "img": ""
+  },
+  {
+    "title": "Ridgway Bank Building Officially Added to the National Register of Historic Places",
+    "source": "Town of Ridgway",
+    "date": "October 9, 2027",
+    "firstSeen": "2026-12-09",
+    "newsTopic": "community",
+    "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
+    "claudeSummary": false,
+    "href": "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Bank-Building-PR-2026-10-09.pdf",
     "img": ""
   }
 ]

@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Old walls, new plans",
+    "body": "The Historic and Architectural Review Commission meets December 16 to weigh in on proposed construction, renovation, demolition, and alterations to structures in town. Up here, that mandate puts two real values in the same room. Historic preservation keeps the character that made people want to live here in the first place. But it also means a commission can slow or reshape what a property owner does with their own building — and in a place short on housing and struggling with costs, that friction has consequences. So where do you land?\n\nDoes historic review protect what matters most, or does it get in the way?",
+    "choices": [
+      "Protect the historic character",
+      "It slows things we need",
+      "Depends on the project"
+    ],
+    "sourceUrl": "/gov-hub.html",
+    "topics": [
+      "meeting"
+    ]
+  },
+  {
     "date": "2026-12-08",
     "title": "The housing rulebook goes under the microscope — again",
     "body": "The Telluride Housing Authority Subcommittee is set to discuss bringing in outside consultants to do a comprehensive review of the town's employee rental housing policies. Some residents will say it's overdue — the rules have quirks, and a fresh set of eyes could tighten things up for the people who actually need a place to live and work up here. Others will wonder whether hired consultants will reflect local priorities, or just produce a report that sits on a shelf. Nothing's decided yet — this is still at the proposal stage.\n\nSo: is a comprehensive outside review of employee rental housing policies a good use of time and money, or not?",
@@ -423,21 +437,6 @@
       "The fuel island canopy",
       "The jail painting",
       "All deserve a closer look"
-    ],
-    "sourceUrl": "/gov-hub.html",
-    "topics": [
-      "meeting"
-    ]
-  },
-  {
-    "date": "2026-11-09",
-    "title": "Who gets to pour — and who decides?",
-    "body": "The Liquor Licensing Authority meets to act on license applications or modifications for local establishments. A hearing officer presides, but new licenses require Town Council approval on top of that — and state sign-off too. Some residents think layered oversight protects the character of a small town. Others figure it slows things down and adds hoops for businesses that already face long odds up here. Both camps have a point.\n\nSo where do you land — is multi-level liquor licensing oversight the right call for Telluride, or is it more process than the situation warrants?",
-    "choices": [
-      "Oversight protects the community",
-      "Too many hoops for businesses",
-      "State plus town is about right",
-      "It's complicated"
     ],
     "sourceUrl": "/gov-hub.html",
     "topics": [

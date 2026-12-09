@@ -1,14 +1,14 @@
 {
-  "hash": "d2be4f60d46f70de79bbdf9f37a49441f5b48b2c",
-  "lede": "Mountain Village votes Wednesday on whether to move the Alexander Parcel project into the entitlement phase — a real step toward affordable housing in Ilium Valley — and that same night takes up public hearings on its 2027 budget and property tax levy. Meanwhile, Ridgway and San Miguel County are both adopting their 2027 budgets and setting mill levies, the county Planning Commission weighs changes to the Affordable Housing Impact Mitigation Fee, and SMART Transit is certifying its FY27 mill levy and budget. Friday also brings Telluride Ski Resort Opening Day, if you need a reason to get outside.",
+  "hash": "20f66ce5c4edf973d5d64f6aea0e6977d509d4aa",
+  "lede": "Mountain Village votes Wednesday on whether to move the Alexander Parcel project into the entitlement phase — a real step toward affordable housing in Ilium Valley — and that same night the council holds public hearings on its 2027 budget and property tax levy. Meanwhile, Ridgway adopts its own fiscal year budget and sets mill levies, San Miguel County does the same with six budget and tax resolutions, and the regional transit authority certifies its FY27 mill levy and takes up gondola cost projections that will shape transit funding for years ahead.",
   "notable": [
     {
       "id": 1,
-      "stake": "Council adopts 2027 budget and sets property tax mill levies for Ridgway."
+      "stake": "Ridgway adopts 2027 budget drawing $1.6M from reserves, sets mill levies."
     },
     {
       "id": 2,
-      "stake": "BOCC adopts 2027 county budget, fund appropriations, and 2026 property tax levy."
+      "stake": "County votes on 2027 budget adoption, fund appropriations, and property tax levy."
     },
     {
       "id": 4,
@@ -16,15 +16,15 @@
     },
     {
       "id": 5,
-      "stake": "Planning Commission recommends changes to the county's Affordable Housing Impact Mitigation Fee."
+      "stake": "Planning Commission recommends changes to Affordable Housing Impact Mitigation Fee structure."
     },
     {
       "id": 8,
-      "stake": "Regional transit board certifies FY27 mill levy and adopts budget and capital plan."
+      "stake": "Regional transit board certifies FY27 mill levy and discusses post-2027 gondola costs."
     },
     {
       "id": 9,
-      "stake": "Lottery drawing determines who gets to purchase affordable ownership unit Spruce House H."
+      "stake": "Lottery drawing determines who gets to purchase affordable ownership unit on East Pacific."
     }
   ]
 }

@@ -286,7 +286,7 @@ const COUNTY_CACHED_DATA = [
 
 const SMART_BOARD_URL = 'https://smarttelluride.colorado.gov/board-meetings';
 
-const SMART_CACHE_DATE = '2026-12-08';
+const SMART_CACHE_DATE = '2026-12-09';
 
 const SMART_CACHED_DATA = [
   {
@@ -304,7 +304,7 @@ const SMART_CACHED_DATA = [
     title: "SMART Board of Directors",
     location: "SMART Office, Lawson Hill (also virtual — see agenda)",
     agendaUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART_Board_Special_Meeting_Agenda_December_7th_2026.pdf",
-    packetUrl: null
+    packetUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART-Board-Packet_December-10th-2026.pdf"
   },
   {
     date: "December 21, 2026",
