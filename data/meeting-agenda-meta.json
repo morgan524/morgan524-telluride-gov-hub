@@ -1,12 +1,4 @@
 {
-  "telluride|2026-11-09|Open Space Commission - Nov 09 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8133",
-    "sv": 4,
-    "zoomUrl": "https://us06web.zoom.us/meeting/register/ePrh_CzmTLKqp0syEbUesw",
-    "meetingId": "894 7506 0147",
-    "passcode": "314276.",
-    "phone": "719) 359-4580"
-  },
   "norwood|2026-11-10|Norwood Water Commission Meeting": {
     "sv": 4,
     "ph": "b858cb282617fb09"
@@ -93,14 +85,6 @@
     "zoomUrl": "https://us02web.zoom.us/meeting/register/3oa6IAwwScu2-a0JGVOl8Q",
     "meetingId": "845 8283 9046",
     "passcode": "556147",
-    "phone": "719-359-4580"
-  },
-  "county|2026-11-09|Intergovernmental Meeting - San Miguel County Hosts": {
-    "sv": 4,
-    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1077/files/agenda/2067",
-    "zoomUrl": "https://us02web.zoom.us/meeting/register/-Xc7XRV5QtSEK4_gcCq7Hw",
-    "meetingId": "816 7927 3686",
-    "passcode": "275604",
     "phone": "719-359-4580"
   },
   "smart|2026-11-16|SMART Gondola Advisory Committee": {
@@ -221,10 +205,6 @@
     "passcode": "604217.",
     "phone": "719) 359-4580"
   },
-  "county|2026-11-09|San Miguel Basin Fair Board": {
-    "sv": 4,
-    "ph": "6825174845a5ec0c"
-  },
   "county|2026-11-16|Open Space Commission Meeting": {
     "sv": 4,
     "ph": "1ff606174e68cca5"
@@ -236,13 +216,6 @@
     "meetingId": "830 8270 2436",
     "passcode": "535925.",
     "phone": "719) 359-4580"
-  },
-  "telluride|2026-11-09|Intergovernmental Meeting - Nov 09 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8360",
-    "meetingId": "816 7927 3686",
-    "passcode": "275604",
-    "phone": "719-359-4580",
-    "sv": 4
   },
   "ouray|2026-11-10|Board of County Commissioners": {
     "agendaUrl": "https://ouraycoco.portal.civicclerk.com/event/1070/files/agenda/7579",
@@ -459,7 +432,7 @@
   "telluride|2026-12-17|Liquor Licensing Authority - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8123",
     "sv": 4,
-    "ph": "e8c092d7dc733b1f"
+    "ph": "9009295eda2c5794"
   },
   "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",

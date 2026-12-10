@@ -459,5 +459,103 @@
     "url": "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
     "address": "Town of Telluride, Colorado (project roadways subject to 2026 Mill & Overlay contract)",
     "noticeKey": "telluride-2026-mill-overlay-substantial-completion"
+  },
+  {
+    "title": "RFP -- Slash Pile Burning, Community Scale Shaded Fuel Break Project (Town of Mountain Village)",
+    "entity": "Town of Mountain Village",
+    "entityClass": "ent-county",
+    "entityLogo": "county",
+    "icon": "🏛️",
+    "iconClass": "type-rfp",
+    "type": "Public Notice",
+    "filterTag": "public-entity",
+    "summary": "The Town of Mountain Village is seeking proposals from contractors to burn slash piles in the Community Scale Shaded Fuel Break Project area during the 2027 winter season (January–April 2027, with possible fall 2027 burning). A mandatory site walk is required on December 21, 2026 at 9:00 AM before a proposal can be submitted. Proposals must be submitted by December 31, 2026 at 11:59 PM; contact Town Forester Rodney Walters at rwalters@mtnvillage.org or 970-369-8603 for the RFP packet.",
+    "deadline": "2026-12-31",
+    "expires": "2026-12-31",
+    "dates": "12/10",
+    "papers": [
+      "ttimes_1210"
+    ],
+    "url": "https://www.telluridenews.com/news/legals/article_c42b55b3-ceba-4b3b-9155-cb94762bf47f.html",
+    "address": "Town of Mountain Village Community Scale Shaded Fuel Break Project area, Mountain Village, CO 81435",
+    "noticeKey": "rfp-mtnvillage-fuel-break-burn-2027"
+  },
+  {
+    "title": "RFP -- Slash Pile Burning, Village Court Apartments Wildfire Mitigation Project (Town of Mountain Village)",
+    "entity": "Town of Mountain Village",
+    "entityClass": "ent-county",
+    "entityLogo": "county",
+    "icon": "🏛️",
+    "iconClass": "type-rfp",
+    "type": "Public Notice",
+    "filterTag": "public-entity",
+    "summary": "The Town of Mountain Village is seeking proposals from contractors to burn slash piles in the Village Court Apartments Wildfire Mitigation Project area during the 2027 winter season (January–April 2027, with possible fall 2027 burning); this project was supported by the Colorado Natural Disaster Mitigation Enterprise. A mandatory site walk is required on December 22, 2026 at 9:00 AM before a proposal can be submitted. Proposals must be submitted by December 31, 2026 at 11:59 PM; contact Town Forester Rodney Walters at rwalters@mtnvillage.org or 970-369-8603 for the RFP packet.",
+    "deadline": "2026-12-31",
+    "expires": "2026-12-31",
+    "dates": "12/10",
+    "papers": [
+      "ttimes_1210"
+    ],
+    "url": "https://www.telluridenews.com/news/legals/article_c42b55b3-ceba-4b3b-9155-cb94762bf47f.html",
+    "address": "Village Court Apartments Wildfire Mitigation Project area, Mountain Village, CO 81435",
+    "noticeKey": "rfp-mtnvillage-village-court-burn-2027"
+  },
+  {
+    "title": "Public Hearing -- Proposed 2026 Supplemental Budget Requests (San Miguel County & Solid Waste Disposal District)",
+    "entity": "San Miguel County Board of County Commissioners / San Miguel County Solid Waste Disposal District",
+    "entityClass": "ent-county",
+    "entityLogo": "assessor",
+    "icon": "💰",
+    "iconClass": "type-tax",
+    "type": "Tax & Finance",
+    "filterTag": "tax-finance",
+    "summary": "San Miguel County and the San Miguel County Solid Waste Disposal District have published proposed 2026 supplemental budget requests for public review. A public hearing will be held on Friday, December 18, 2026 at 9:35 AM during the regular Board of County Commissioners meeting at 333 W. Colorado Avenue, Telluride, CO 81435. Any interested elector may inspect the proposed requests at the County Commissioners' office, the Finance Office in Norwood, or at www.sanmiguelcountyco.gov, and may file objections prior to final adoption on December 18, 2026.",
+    "deadline": "2026-12-18",
+    "expires": "2026-12-18",
+    "dates": "12/10",
+    "papers": [
+      "ttimes_1210"
+    ],
+    "url": "https://www.telluridenews.com/news/legals/article_c42b55b3-ceba-4b3b-9155-cb94762bf47f.html",
+    "address": "333 W. Colorado Avenue, Telluride, CO 81435 / 1120 Summit Street, Norwood, CO 81423",
+    "noticeKey": "san-miguel-county-2026-supplemental-budget"
+  },
+  {
+    "title": "Water Court Application -- Findings of Reasonable Diligence, Skyline Ranch Water Rights (26CW3061)",
+    "entity": "Colorado District Court, Water Division No. 4",
+    "entityClass": "ent-county",
+    "entityLogo": "water_court",
+    "icon": "💧",
+    "iconClass": "type-bid",
+    "type": "Water Court",
+    "filterTag": "water-court",
+    "summary": "Skyline Ranch Trust, LLC has filed an application in Colorado Water Division No. 4 for Findings of Reasonable Diligence on conditional water rights originally decreed in Case No. 10CW204 (October 15, 2013) on the South Fork of the San Miguel River in San Miguel County. The water rights at issue include the Skyline Ranch South Turkey Creek Diversion (up to 1.25 cfs conditional), Horse Pond (2.7 AF conditional, 6.0 AF total), and the Skyline Creek Exchange, with uses including irrigation, stock and wildlife watering, piscatorial, firefighting, and augmentation. Owners of affected water rights must appear and object within the statutory protest period or be permanently barred; the application was filed during November 2026.",
+    "deadline": "2027-01-31",
+    "expires": "2027-01-31",
+    "dates": "12/10",
+    "papers": [
+      "ttimes_1210"
+    ],
+    "url": "https://www.telluridenews.com/news/legals/article_c42b55b3-ceba-4b3b-9155-cb94762bf47f.html",
+    "address": "South Fork of San Miguel River; NE1/4 NE1/4 Sec. 20, T. 42 N., R. 9 W., N.M.P.M. (diversion); SW1/4 SE1/4 Sec. 17, T. 42 N., R. 9 W., N.M.P.M. (Horse Pond); San Miguel County, CO",
+    "noticeKey": "26CW3061",
+    "caseNumber": "26CW3061"
+  },
+  {
+    "title": "Request for Proposal -- County Jail Medical Provider",
+    "entity": "San Miguel County",
+    "entityClass": "ent-county",
+    "entityLogo": "county",
+    "icon": "🏛️",
+    "iconClass": "type-rfp",
+    "type": "Request for Proposal",
+    "filterTag": "public-entity",
+    "summary": "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
+    "deadline": "Closes 2/20/2026",
+    "expires": "2026-02-20",
+    "dates": "12/10",
+    "url": "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
+    "address": "",
+    "smcBidID": "212"
   }
 ]

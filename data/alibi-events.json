@@ -1,17 +1,5 @@
 [
   {
-    "title": "Noel Night - Moon Bear Jewels",
-    "link": "https://www.alibitelluride.com/calendar#eca-event=noel-night-moon-bear-jewels",
-    "description": "Noel Night at The Alibi is an annual holiday vendor party featuring local vendors and live music. Moon Bear Jewels is among the vendors participating in this festive evening event.",
-    "pubDate": "2026-12-09",
-    "time": "5:00 PM",
-    "source": "alibi",
-    "sourceLabel": "The Alibi",
-    "category": "Live Music",
-    "location": "The Alibi • Telluride, CO",
-    "imageUrl": "https://1v09t9hszk.ucarecd.net/f9752f4d-1fc9-4e2d-99dc-a56d51035c71/-/crop/1224x612/0,972/-/preview/"
-  },
-  {
     "title": "The Regular",
     "link": "https://www.alibitelluride.com/calendar#eca-event=the-regular",
     "description": "The Regular is a folk rock band based in Denver, Colorado, performing live at The Alibi. The band brings their folk rock sound to Telluride for a late-night show.",
@@ -202,5 +190,17 @@
     "category": "Live Music",
     "location": "The Alibi • Telluride, CO",
     "imageUrl": "https://1v09t9hszk.ucarecd.net/aaba049c-36e6-45c7-90a4-3c31a2693666/-/crop/2624x1311/0,1191/-/preview/"
+  },
+  {
+    "title": "Hunter Archer & the Quiver",
+    "link": "https://www.alibitelluride.com/calendar#eca-event=hunter-archer-and-the-quiver",
+    "description": "Hunter Archer & the Quiver take the stage at The Alibi for a late-night live music set. The band has been described as \"acoustically electric and eclectic,\" suggesting a dynamic sound that blends multiple influences.",
+    "pubDate": "2027-02-07",
+    "time": "9:00 PM",
+    "source": "alibi",
+    "sourceLabel": "The Alibi",
+    "category": "Live Music",
+    "location": "The Alibi • Telluride, CO",
+    "imageUrl": "https://1v09t9hszk.ucarecd.net/3f3193e5-52d6-4bd5-9cef-2ea5822747c1/-/crop/3407x1705/0,1785/-/preview/"
   }
 ]

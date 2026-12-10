@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "The county's got a full plate — which item actually matters most?",
+    "body": "The Board of County Commissioners has a stack of procurement items on the table: a Housing Action Plan, a trail connector project, fuel island canopy construction, and a material hauling quote — all up for consideration at once. That's a lot of county spending moving at the same time. Some residents will say the Housing Action Plan is the one thing that actually shapes life up here long-term. Others will push back that trails and infrastructure keep the place functioning. None of this is a final vote yet — just proposals moving forward.\n\nWhich of these county priorities would you put at the top of the list?",
+    "choices": [
+      "Housing Action Plan first",
+      "Trails and infrastructure first",
+      "They're all equally urgent",
+      "It's complicated"
+    ],
+    "sourceUrl": "/gov-hub.html",
+    "topics": [
+      "meeting"
+    ]
+  },
+  {
     "date": "2026-12-09",
     "title": "Old walls, new plans",
     "body": "The Historic and Architectural Review Commission meets December 16 to weigh in on proposed construction, renovation, demolition, and alterations to structures in town. Up here, that mandate puts two real values in the same room. Historic preservation keeps the character that made people want to live here in the first place. But it also means a commission can slow or reshape what a property owner does with their own building — and in a place short on housing and struggling with costs, that friction has consequences. So where do you land?\n\nDoes historic review protect what matters most, or does it get in the way?",
@@ -422,21 +437,6 @@
       "We know our own problems",
       "Depends on the cost",
       "It's complicated"
-    ],
-    "sourceUrl": "/gov-hub.html",
-    "topics": [
-      "meeting"
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "title": "A trail, a canopy, and a fresh coat for the jail",
-    "body": "The Planning Commission has a mixed plate: a connector trail, a fuel island canopy, and painting the county jail are all on the table. Each one sounds routine until you think about what it competes with. Trail access is something a lot of people here care about. Jail upkeep is a public obligation. A fuel canopy is infrastructure. The question is whether these get weighed against each other — or just rubber-stamped one by one.\n\nWhich of these would you most want the commission to slow down and scrutinize?",
-    "choices": [
-      "The connector trail",
-      "The fuel island canopy",
-      "The jail painting",
-      "All deserve a closer look"
     ],
     "sourceUrl": "/gov-hub.html",
     "topics": [

@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-09T20:23:47.949Z",
+ "generated": "2026-12-10T09:20:31.280Z",
  "pinned": false,
- "topic": "wildfire",
- "topicLabel": "Wildfire Resiliency",
- "headline": "Wildfire Resiliency goes before Board of County Commissioners Regular Meeting on Wednesday, December 9",
- "blurb": "The December 9 BOCC regular meeting is anchored by budget and tax resolutions for 2027. Finance Director Ramona Rummel brings six resolutions covering San Miguel County's budget adoption, fund appropriations, and 2026 property tax levy — along with the parallel set for the Solid Waste Disposal District.",
+ "topic": "code",
+ "topicLabel": "Code Changes & Accelerated Review",
+ "headline": "Code Changes & Accelerated Review goes before Planning Commission Meeting on Thursday, December 10",
+ "blurb": "One substantive item on the December 10 agenda: the Planning Commission takes up proposed amendments to Land Use Code Section 5-1303 G, the county's Affordable Housing Impact Mitigation Fee. The commission will consider and make a recommendation — meaning this goes to the BOCC before anything is final.",
  "images": [],
  "deepDive": {
-  "label": "Wildfire Resiliency",
-  "href": "/deep-dive-wildfire.html"
+  "label": "Code Changes & Accelerated Review",
+  "href": "/deep-dive-code.html"
  },
  "meeting": {
-  "title": "Board of County Commissioners Regular Meeting",
+  "title": "Planning Commission Meeting",
   "sourceLabel": "San Miguel County",
-  "date": "2026-12-09",
-  "humanDate": "Wednesday, December 9",
-  "time": "9:30 AM",
-  "location": "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
-  "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2091",
+  "date": "2026-12-10",
+  "humanDate": "Thursday, December 10",
+  "time": "9:00 AM",
+  "location": "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
+  "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1079/files/agenda/2081",
   "hasAgenda": true,
-  "packetUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2092",
-  "link": "https://sanmiguelcoco.portal.civicclerk.com/event/980/files/agenda/2091",
-  "zoomLink": "https://us02web.zoom.us/meeting/register/qAhATxGWShGMp21Qb41qJw",
+  "packetUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1079/files/agenda/2086",
+  "link": "https://sanmiguelcoco.portal.civicclerk.com/event/1079/files/agenda/2081",
+  "zoomLink": "https://us06web.zoom.us/j/85095578704?pwd=OOSbmnUKj5tHkjTXYS15TV55G1PNiv.1",
   "livestream": "https://www.youtube.com/@sanmiguelcountyco/streams"
  }
 }
