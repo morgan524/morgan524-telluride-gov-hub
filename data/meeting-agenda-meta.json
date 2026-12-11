@@ -317,7 +317,11 @@
   },
   "county|2026-12-14|Open Space Commission Meeting": {
     "sv": 4,
-    "ph": "1ff606174e68cca5"
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1060/files/agenda/2097",
+    "zoomUrl": "https://zoom.us/j/99513788660?pwd=V4AV23Pta7sLwYv3sDwJCrOtbouRya.1",
+    "meetingId": "995 1378 8660",
+    "passcode": "866803",
+    "phone": "970-728-3174"
   },
   "fire|2026-12-15|Board of Directors Meeting": {
     "sv": 4,
@@ -362,7 +366,7 @@
   "telluride|2026-12-16|Parks & Recreation Commission - Dec 16 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8085",
     "sv": 4,
-    "ph": "d32aa32240c388f5"
+    "zoomUrl": "https://us06web.zoom.us/meeting/register/tZIufu6srzwsH9X0sfxgA_In-LUt0azBIi8Z"
   },
   "county|2026-12-16|Board of County Commissioners Meeting": {
     "sv": 4,
@@ -562,7 +566,7 @@
   },
   "county|2026-12-14|San Miguel Basin Fair Board": {
     "sv": 4,
-    "ph": "99e9a86d7bd58926"
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1187/files/agenda/2099"
   },
   "ouray|2026-12-15|Board of County Commissioners": {
     "agendaUrl": "https://ouraycoco.portal.civicclerk.com/event/1083/files/agenda/7622",

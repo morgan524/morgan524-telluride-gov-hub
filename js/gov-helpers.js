@@ -312,7 +312,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "county|2026-12-14|Open Space Commission Meeting":
-    {"sv":4,"ph":"1ff606174e68cca5"},
+    {"sv":4,"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/1060/files/agenda/2097","zoomUrl":"https://zoom.us/j/99513788660?pwd=V4AV23Pta7sLwYv3sDwJCrOtbouRya.1","meetingId":"995 1378 8660","passcode":"866803","phone":"970-728-3174"},
 
   "fire|2026-12-15|Board of Directors Meeting":
     {"sv":4,"ph":"b858cb282617fb09"},
@@ -336,7 +336,7 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028","sv":4,"zoomUrl":"https://us06web.zoom.us/meeting/register/KKzcuKFdTuyXzpw65k2aAA","meetingId":"812 9136 3866","passcode":"440860.","phone":"301-715-8592"},
 
   "telluride|2026-12-16|Parks & Recreation Commission - Dec 16 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8085","sv":4,"ph":"d32aa32240c388f5"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8085","sv":4,"zoomUrl":"https://us06web.zoom.us/meeting/register/tZIufu6srzwsH9X0sfxgA_In-LUt0azBIi8Z"},
 
   "county|2026-12-16|Board of County Commissioners Meeting":
     {"sv":4,"ph":"a12dfd2ce826475e"},
@@ -447,7 +447,7 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8435","zoomUrl":"https://us02web.zoom.us/j/84711578783?pwd=LLSPKrmJEHneDNZj6Bk4TgbnewdRbj.1","sv":4},
 
   "county|2026-12-14|San Miguel Basin Fair Board":
-    {"sv":4,"ph":"99e9a86d7bd58926"},
+    {"sv":4,"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/1187/files/agenda/2099"},
 
   "ouray|2026-12-15|Board of County Commissioners":
     {"agendaUrl":"https://ouraycoco.portal.civicclerk.com/event/1083/files/agenda/7622","zoomUrl":"https://us06web.zoom.us/j/87606375697?pwd=F4epE8XNbLwY5HjLUYeETbwoQsL0ps.1","meetingId":"876 0637 5697","passcode":"946299","phone":"346-248-7799","sv":4},
@@ -467,6 +467,14 @@ const DEEP_DIVE_UPDATES = [];
 //   sourceUrl, topics: [] }. Rendered by hub-bub.html from the JSON mirror
 // (data/daily-questions.json); votes live in Firestore daily_questions/{date}.
 const DAILY_QUESTIONS = [
+  {
+    date: "2026-12-11",
+    title: "The employee housing rulebook — worth a second look?",
+    body: "The Planning & Zoning Commission is expected to take up a comprehensive review of Telluride's Employee Rental Housing Policies. The Town is seeking consulting services to evaluate the program — so nothing's been rewritten yet, just examined.\n\nSome residents will say the policies need updating to actually house the workforce that keeps this place running. Others will wonder whether bringing in outside consultants opens the door to changes that chip away at what little affordable inventory exists. Both concerns are real.\n\nWhat should a review like this prioritize?",
+    choices: ["Protect existing affordable units", "Modernize the whole program", "Let locals lead it, not consultants", "It's complicated"],
+    sourceUrl: "/gov-hub.html",
+    topics: ["meeting"]
+  },
   {
     date: "2026-12-10",
     title: "The county's got a full plate — which item actually matters most?",
@@ -698,14 +706,6 @@ const DAILY_QUESTIONS = [
     choices: ["The checkpoints make sense", "Too many hoops", "Depends on the applicant", "It's complicated"],
     sourceUrl: "/gov-hub.html",
     topics: ["meeting"]
-  },
-  {
-    date: "2026-11-11",
-    title: "Should the town hire a consultant to review its employee housing rules?",
-    body: "Town Council is expected to discuss bringing in consulting services for a comprehensive review of Telluride's employee rental housing policies. That sounds procedural — until you think about what it means.\n\nSome residents will say outside expertise is exactly what's needed: fresh eyes, no local politics, a real audit of whether the rules are working. Others will push back — consultants cost money, and the people who know how employee housing actually functions up here are already in town.\n\nIs outside help the right move for something this local?",
-    choices: ["Fresh eyes are worth it", "We know our own problems", "Depends on the cost", "It's complicated"],
-    sourceUrl: "/gov-hub.html",
-    topics: ["meeting"]
   }
 ];
 
@@ -770,12 +770,6 @@ const MEETING_PREVIEWS = {
   "telluride|2027-01-06|Telluride Housing Authority Subcommittee - Jan 06 2027":
     "The Telluride Housing Authority Subcommittee is expected to convene on January 6, 2027, though no specific agenda items have been disclosed. Related recent ordinances include updates to the Telluride Energy Mitigation Program and a suspension of the Open Space Fund dedication from real estate transfer tax revenues for 2027.",
 
-  "telluride|2026-12-11|Telluride Housing Authority Subcommittee Special Meeting - Dec 11 2026":
-    "The Telluride Housing Authority Subcommittee will conduct a lottery drawing to select a qualified buyer for Spruce House Unit H, an affordable ownership condominium at 226 East Pacific Avenue. Seven households are entered in the drawing, with some holding multiple entries per the Telluride Affordable Housing Guidelines.",
-
-  "telluride|2026-12-10|San Miguel Authority for Regional Transportation - Dec 10 2026":
-    "Board will consider resolutions certifying the FY2027 mill levy, adopting the FY2027 budget and capital plan, electing board officers, and setting the 2027 meeting schedule. Directors will also discuss projected gondola operations and maintenance costs beyond 2027, followed by an executive session on personnel matters.",
-
   "county|2026-12-14|San Miguel Basin Fair Board":
     "The San Miguel Basin Fair Board is expected to meet on December 14, 2026. No specific agenda items for this board are detailed in the available notices, which primarily cover county foreclosures, budget hearings, and municipal RFPs unrelated to fair board business.",
 
@@ -783,7 +777,10 @@ const MEETING_PREVIEWS = {
     "Board will consider certification of mill levies, approval of a pine beetle mitigation project involving pheromone packets and removal of beetle-kill trees in the Top of the Pines area, and routine financial matters including expenditure approval and a November Public Trustee Report.",
 
   "ouray|2026-12-16|Board of County Commissioners Work Session":
-    "Commissioners are expected to hear an annual report from Brad Wallis of Top of the Pines, followed by commissioner and administrative reports. No formal actions will be taken, as work sessions are deliberative in nature, though commissioners may provide staff direction on future agenda items."
+    "Commissioners are expected to hear an annual report from Brad Wallis of Top of the Pines, followed by commissioner and administrative reports. No formal actions will be taken, as work sessions are deliberative in nature, though commissioners may provide staff direction on future agenda items.",
+
+  "telluride|2026-12-11|Telluride Housing Authority Subcommittee Special Meeting - Dec 11 2026":
+    "The Telluride Housing Authority Subcommittee will conduct a lottery drawing to select a qualified applicant for Spruce House Unit H, an affordable ownership condominium at 226 East Pacific Avenue. Seven households are entered, with varying numbers of entries, per the Telluride Affordable Housing Guidelines."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -944,26 +941,6 @@ const REGIONAL_NEWS_ARTICLES = [
     newsTopic: "community",
     copy: "This week's bulletin is attached. As always, please check the parish calendar for updated schedule of events. Advent and Christmas Schedule of events can be found here. Reminders:--Continue to pray daily the Novena Prayers to the...",
     href: "https://stpatrickstelluride.com/2026/parish-news/parish-bulletin-and-novena-prayers/",
-    img: ""
-  },
-  {
-    title: "Volunteers needed-Saturday, Nov. 28 at 10 am",
-    source: "St. Patrick's Catholic Church",
-    sourceKey: "stpatricks",
-    date: "November 27, 2026",
-    newsTopic: "community",
-    copy: "Please come and help change out our parish song books on this Saturday, November 28 at 10 am. Volunteer hours are able to be earned.",
-    href: "https://stpatrickstelluride.com/2026/parish-news/volunteers-needed-saturday-nov-28-at-10-am/",
-    img: ""
-  },
-  {
-    title: "Parish novena begins/Comienza la novena parroquial",
-    source: "St. Patrick's Catholic Church",
-    sourceKey: "stpatricks",
-    date: "November 27, 2026",
-    newsTopic: "community",
-    copy: "PLEASE JOIN US! Reminder to begin the prayers of the Novena to the Most Sacred Heart of Jesus today on your own and/or with your family as we prepare to consecrate our St. Patrick Parish to the Most Sacred Heart of Jesus at the Sunday 9 am Holy Mass on...",
-    href: "https://stpatrickstelluride.com/2026/parish-news/parish-novena-begins-comienza-la-novena-parroquial/",
     img: ""
   }
 ];  // 7 regional feeds (West End, Ouray, …)
@@ -1150,7 +1127,7 @@ const MANUAL_SUMMARIES = {
     "The December 14 Telluride Board of Education Work Session agenda hasn't been posted yet.",
 
   "county|2026-12-14|Open Space Commission Meeting":
-    "The December 14 Open Space Commission agenda hasn't been posted yet.",
+    "The Open Space Commission wraps up the year with housekeeping and planning: minutes from three prior meetings go up for approval, then the commission turns to mapping out its 2027 work plan and setting next year's meeting dates and topics. Nothing consequential is on the docket — this is the kind of end-of-year session where the real work is deciding what the real work will be.",
 
   "fire|2026-12-15|Board of Directors Meeting":
     "The December 15 fire Board of Directors Meeting agenda hasn't been posted yet.",
@@ -1174,7 +1151,7 @@ const MANUAL_SUMMARIES = {
     "The December 16 HARC meeting is dominated by the Carhenge Redevelopment Project — three separate preliminary large-scale applications covering Buildings E1/E2/E3, D1/D2, and C/B/A at 700 W Pacific Ave, all carried forward from July, August, and September hearings. Also on the docket: 335 W Colorado, a Town-owned Historic Commercial site where HOK is proposing large-scale new construction alongside demolition of a non-rated structure and relocation of two historic sheds — continued without discussion from November 18. HARC will also review a new construction application at 448 Tomboy Road (2,500+ sq ft on a 25%+ slope site in the Hillside Developing District) and a Certificate of Appropriateness extension for 228 W Columbia. The commission wraps with its 2026 Annual Report and scheduling its 2027 strategic planning retreat.",
 
   "telluride|2026-12-16|Parks & Recreation Commission - Dec 16 2026":
-    "The December 16 Parks & Recreation Commission agenda hasn't been posted yet.",
+    "Three action items are on the agenda. The Commission considers a request from Telluride Sleighs and Wagons to use North Spruce Park over the weekend of March 12-14, 2027 for the Telluride Skijoring and Winter Celebration — a free, public event that drew its inaugural run in March 2026, with up to 1,500 attendees expected per day, horses on Colorado Avenue and merchandise tents in the park. The Commission also takes up an update to the Town Park Pavilion advertising plan, and a request from the Telluride Film Festival for expanded use of the Pavilion lobby, east bathrooms and rink area during August 16-22, 2027.",
 
   "county|2026-12-16|Board of County Commissioners Meeting":
     "The December 16 Board of County Commissioners agenda hasn't been posted yet.",
@@ -1285,7 +1262,7 @@ const MANUAL_SUMMARIES = {
     "The regional transit authority board takes up its full year-end slate: certifying the FY27 mill levy, adopting the FY27 budget and capital plan, and electing new board officers. The board also sets its 2027 meeting calendar. A discussion of projected gondola operations and maintenance costs after 2027 is on the agenda — that number will matter as the region continues to work through the financial commitments tied to the gondola tax. The meeting closes with an executive session on the Executive Director position.",
 
   "county|2026-12-14|San Miguel Basin Fair Board":
-    "The San Miguel Basin Fair Board agenda hasn't been posted yet.",
+    "The San Miguel Basin Fair Board meets in Norwood to work through end-of-year business ahead of the 2027 fair season. On the financial side, the board reviews outstanding sponsorships and takes up the 2027 budget. Proposed rule changes — with a final draft due this month — are back for a decision, along with the ongoing meat processor question. New business includes band and entertainment ideas for next year's fair and a discussion about nonprofit status.",
 
   "ouray|2026-12-15|Board of County Commissioners":
     "A public hearing opens the substantive portion of the day — the BOCC takes up Resolution 2026-029 to amend land use and road fee schedules, a change that touches anyone who builds, subdivides or hauls in Ouray County. On the housing front, commissioners consider both a Department of Local Affairs planning grant agreement and a contract with Points Consulting LLC to produce a Housing Action Plan required under SB24-174, the state law pushing counties to get serious about housing supply. The mill levy certification sets the property tax rates that fund county services for the coming year. The board also acts on a countywide EMS intergovernmental agreement with Ridgway Fire Protection District, extends the emergency disaster declaration, and certifies a Proposition 130 funding resolution for the Sheriff's Office. Sitting as the Board of Health and Board of Human Services, commissioners work through public health partnership agreements and human services financial and administrative items. The afternoon closes with performance evaluations for the County Manager and County Attorney, plus a formal order on a personnel termination hearing involving Joseph Bunn following the December 8 hearing.",
@@ -2699,6 +2676,54 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "County commissioners approve final 2027 budget",
+    source: "Telluride Times",
+    date: "December 11, 2026",
+    firstSeen: "2026-12-11",
+    newsTopic: "government",
+    copy: "San Miguel County approved a roughly $40 million budget for 2027, nearly flat from 2026, with a small $477,000 deficit built in as a cushion. Staff gets a 4% raise, $50K goes toward a proposed Chamber of Commerce, and the Youth Hangout (the Shed) receives $37,500. Wildfire mitigation funding continues through regional partnerships.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_845d743f-266f-4f89-b248-3e8c05a2ec72.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/a/f6/af62587b-ac56-43b7-b7ca-875642e41aaa/6b1aca21e04b6.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "'From holiday bling to New Year's zing,' plenty to do at the library",
+    source: "Telluride Times",
+    date: "December 11, 2026",
+    firstSeen: "2026-12-11",
+    newsTopic: "arts-culture",
+    copy: "Wilkinson Public Library has a packed holiday schedule through New Year's, with free drop-in craft sessions for kids, teens, and adults — ornaments, cards, wrapping paper, party hats, and more. A free \"Strings & Keys\" concert featuring two library staffers plays Dec. 28, noon–1 p.m. No registration needed for most events.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_d10e5a93-d07a-4aaf-8d5d-851cca274212.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/7/05/7058a5b1-8f8b-4b59-8d30-f7617743c163/6b1b4b8ed3ee9.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "O, for muses of fire",
+    source: "Telluride Times",
+    date: "December 11, 2026",
+    firstSeen: "2026-12-11",
+    newsTopic: "public-safety",
+    copy: "Craig Childs brings his annual Dark Night show to The Livery in Norwood on Dec. 20, this year focused on fire — wildfires, the Gold Mountain Fire, and what flame means in its many forms. Singer-songwriter Emily Scott Robinson joins him, blending storytelling, imagery, and live music.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/norwood_post/article_ed29f561-fe9a-4fa2-b481-84a0601f5c5c.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/e5/be5e4e4a-4bb2-479f-bbd7-2e9e010a500e/6b13240c3c8a4.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Telluride schools move to 'Ditch the Vape'",
+    source: "Telluride Times",
+    date: "December 11, 2026",
+    firstSeen: "2026-12-11",
+    newsTopic: "education",
+    copy: "The numbers tell just part of the story. According to the Colorado Healthy Kids Survey — the state’s look at the health and well-being of young people administered every two years — 17% of Telluride High School students reported vaping…",
+    claudeSummary: false,
+    href: "https://www.telluridenews.com/news/article_b11fb4e5-3467-4aa6-89d8-9869cee099ec.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/5f/b5f14c2e-13b2-43a4-80bd-25b045439b3b/6b19fa91cc6c7.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "It's beginning to look a lot like Christmas",
     source: "Telluride Times",
     date: "December 10, 2026",
@@ -2799,9 +2824,9 @@ const TELLURIDE_TIMES_ARTICLES = [
     source: "Telluride Times",
     date: "December 10, 2026",
     firstSeen: "2026-12-11",
-    newsTopic: "community",
-    copy: "At Second Chance Humane Society, the list of things to be grateful for seems never-ending. Our shelter is fortunate enough to be part of a compassionate, generous community that shows us time and time again how much they care. This…",
-    claudeSummary: false,
+    newsTopic: "public-safety",
+    copy: "Second Chance Humane Society is reflecting on a full year — one that included evacuating the shelter during the Gold Mountain Fire in July, with nearly 200 emergency fosters stepping up. The organization maintains a 98% save rate and runs on community donations, volunteers, and thrift store sales.",
+    claudeSummary: true,
     href: "https://www.telluridenews.com/news_release/article_3d95bbbe-384e-40ba-894f-6d91b602da86.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/7/8a/78a013fa-e52d-4006-a191-3d8a5ac15a07/6b1681c19dc37.image.jpg",
     imgHiRes: true
@@ -2827,7 +2852,7 @@ const TELLURIDE_TIMES_ARTICLES = [
     copy: "A Telluride High School student is working toward her Seal of Biliteracy in Hungarian; another is learning lighting design at the Palm Theater. The community also recognized Justin Chandler's 20-plus years running local soccer and ski programs, and a Telluride Lodge homeowner received a $3,500 Green Grant for an energy-efficient window replacement.",
     claudeSummary: true,
     href: "https://www.telluridenews.com/opinion/letters_to_editor/article_c139fc47-1ca2-462f-9549-fd17784b3a76.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    img: "",
     letterAuthor: "Sincerely, Brendalee Trujillo",
     isLetter: true,
     imgHiRes: true
@@ -2894,7 +2919,8 @@ const TELLURIDE_TIMES_ARTICLES = [
     claudeSummary: true,
     href: "https://www.telluridenews.com/opinion/columnists/article_40f5359f-1faa-4b5d-8176-de3a2858166c.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/7a/97a3729b-0dfa-44d5-a395-9a00983944b6/6b16d826353b1.image.jpg",
-    isLetter: true
+    isLetter: true,
+    imgHiRes: true
   },
   {
     title: "Legals and Public Notices for Dec. 10-16, 2026",
@@ -3371,6 +3397,15 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
+    title: "Town Council adopts 2027 fees and charges",
+    source: "Town of Telluride",
+    date: "November 24, 2026",
+    newsTopic: "government",
+    copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
+    href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
+    img: ""
+  },
+  {
     title: "Town Manager's Report",
     source: "Town of Ridgway",
     date: "December 7, 2026",
@@ -3382,25 +3417,14 @@ const TELLURIDE_TIMES_ARTICLES = [
     img: ""
   },
   {
-    title: "Ridgway Town Council Regular Meeting Agenda",
-    source: "Town of Ridgway",
-    date: "December 9, 2026",
-    firstSeen: "2026-12-09",
-    newsTopic: "government",
-    copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
-    claudeSummary: false,
-    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/00-Dec-9-tc-agenda-UPDATED.pdf",
-    img: ""
-  },
-  {
-    title: "Notice of Public Hearing of the Ridgway Town Council on Dec. 9, 2026 - Notice dated November 23, 2026",
+    title: "Ridgway Planning Commission Meeting Agenda for December 16, 2026 - Notice dated December 11, 2026",
     source: "Town of Ridgway",
     date: "December 11, 2026",
-    firstSeen: "2026-12-09",
-    newsTopic: "government",
+    firstSeen: "2026-12-11",
+    newsTopic: "community",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
     claudeSummary: false,
-    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/2026.12.09_TC-public-hearing-notice-acc.pdf",
+    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/00-2026.12.16-%28PC-Agenda%29-acc.pdf",
     img: ""
   },
   {
@@ -4183,17 +4207,6 @@ const KOTO_COMMUNITY_EVENTS = [
     imageUrl: "https://koto.org/wp-content/uploads/2026/11/Warren-Miller-Web.jpg"
   },
   {
-    title: "Up-Off Gymnastics, Dance, and Spanish",
-    link: "https://koto.org/event/up-off-gymnastics-dance-and-spanish/2026-12-11/",
-    description: "We are a MOBILE family business offering non-competitive Gymnastics, Preschool Spanish, & Dance classes to the San Miguel County area. Tia Uphoff was a competitive gymnast and an instructor for 20+ years, helping children develop balance, flexibility, strength and proper tumbling techniques while using positive reinforcement and encouragement for success. Infant to Age 5 — Padres & Pequenos Class – $10.00 per class This class invites adults & kids to participate in Educational songs, in English & Spanish, with intro to gymnastics. Sign up at any time and get started weekly. Fridays — 11:15-11:40 am @ Lone Cone Library Norwood K to 3rd Grade week Session 8 Week Winter Session $150 for the 8 sessions. Thursdays – 430-530 pm @ Lone Cone Library Norwood For more information and to register: Contact Tia @ liv2danz247@gmail.com or find us on Facebook!",
-    pubDate: "2026-12-11T10:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Lone Cone Library Norwood",
-    imageUrl: "https://koto.org/wp-content/uploads/2025/06/Messenger_creation_3FA37E27-C0AC-4E9D-ABF5-592710E68D81.jpeg"
-  },
-  {
     title: "Live Music in the Après Lounge at Mountain Lodge Telluride",
     link: "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-11/",
     description: "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
@@ -4670,81 +4683,37 @@ const KOTO_COMMUNITY_EVENTS = [
 
 const WILKINSON_EVENTS = [
   {
-    title: "Yin Yang Yoga with Miriah",
-    link: "https://telluridelibrary.libcal.com/event/18155137?hs=a",
-    description: "9:00 AM – 10:00 AM · Yin Yang yoga is a combination of Vinyasa Flow (yang) incorporating Hatha and Kundalini with Yin Restorative poses.  We&#39;ll be warming up with some movement and Vinyasa flow and settle into longer yin restorative poses. Best of both worlds. Bring your own mat if you can; the library has a limited supply. This class is free and open to the public of all skill levels. Donations to the instructor are welcome.  Miriah has been local to Telluride area for over ten years and have been teaching yoga for six years. She owns her own herbal business, makes herbal products and co-hosts a weekly podcast. She also is an avid snowboarder, photographer, sticker artist and comedian.",
-    pubDate: "2026-12-10T16:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Magazine Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_05_08_13_53_35.jpg"
-  },
-  {
-    title: "Online Author Talk with Robin Ha",
-    link: "https://telluridelibrary.libcal.com/event/18071745?hs=a",
-    description: "12:00 PM – 1:00 PM · Cooking authentic Korean food at home doesn&#39;t have to be intimidating or complicated—in fact, it can be as fun and engaging as reading your favorite graphic novel! Join us for a virtual conversation with artist and author Robin Ha as we explore her New York Times bestselling book, Cook Korean!: A Comic Book with Recipes . Fun to look at and easy to use, this unique combination of cookbook and graphic novel is the ideal introduction to cooking Korean cuisine at home. Robin Ha's colorful and humorous one-to three-page comics fully illustrate the steps and ingredients needed to bring more than sixty traditional (and some not-so-traditional) dishes to life. In these playful but exact recipes, you'll learn how to create everything from easy kimchi (mak kimchi) and soy garlic beef over rice (bulgogi dupbap) to seaweed rice rolls (gimbap) and beyond. …",
-    pubDate: "2026-12-10T19:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Wilkinson Public Library",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_13_25_14.jpg"
-  },
-  {
-    title: "Littles On the Move",
-    link: "https://telluridelibrary.libcal.com/event/13960373?hs=a",
-    description: "3:30 PM – 4:30 PM · Join us at this inclusive and welcoming playgroup for children ages 0-3 and their grownups. We have tunnels, a ball pit, instruments, and sensory activities. &Uacute;nase a nosotros en este grupo de juego inclusivo y acogedor para ni&ntilde;os de 0 a 3 a&ntilde;os y sus adultos. Habr&aacute; t&uacute;neles, piscina de bolas, instrumentos y actividades sensoriales.",
-    pubDate: "2026-12-10T22:30:00.000Z",
+    title: "Yoga for ALL with Jane & Jay",
+    link: "https://telluridelibrary.libcal.com/event/18155480?hs=a",
+    description: "8:30 AM – 9:45 AM · Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv Light. Donations are accepted. All bodies welcome.",
+    pubDate: "2026-12-11T15:30:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714667770.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1715278303.jpg"
   },
   {
-    title: "The Spark Lab with EcoAction Partners",
-    link: "https://telluridelibrary.libcal.com/event/17292179?hs=a",
-    description: "The Spark Lab is a weekly hands-on activity program for kids at the Wilkinson Public Library, held in the Kids Area. This session is led by EcoAction Partners, one of several rotating organizations that bring different themed activities to children each Thursday of the month.",
-    pubDate: "2026-12-10T22:30:00.000Z",
+    title: "You & Me / Tu Y Yo",
+    link: "https://telluridelibrary.libcal.com/event/17874702?hs=a",
+    description: "10:30 AM – 11:00 AM · Join us every Friday for a fun and engaging parent-child program designed for preschoolers! Each week, we explore a new theme through hands-on activities that spark creativity.    &iexcl;Acomp&aacute;&ntilde;enos todos los viernes en un programa divertido y din&aacute;mico para padres e hijos, dise&ntilde;ado para ni&ntilde;os en edad preescolar! Cada semana exploramos un tema nuevo a trav&eacute;s de actividades pr&aacute;cticas que estimulan la creatividad.",
+    pubDate: "2026-12-11T17:30:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Kids Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_07_29_17_50_13.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_30_13_07_23.png"
   },
   {
-    title: "Teen & Kid Chess Club",
-    link: "https://telluridelibrary.libcal.com/event/18058592?hs=a",
-    description: "4:00 PM – 5:00 PM · Join the WPL every Thursday after school in December for our Teen & Kid Chess Club. This is a chess club open to all levels of players. Boards will be provided.  &iexcl;&Uacute;nete a la WPL todos los jueves despu&eacute;s de la escuela en diciembre para nuestro Club de Ajedrez para ninos y adolescentes! Es un club abierto a jugadores de todos los niveles. Se proporcionar&aacute;n los tableros.",
-    pubDate: "2026-12-10T23:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Teen Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_13_23_26.jpg"
-  },
-  {
-    title: "Booze and Books",
-    link: "https://telluridelibrary.libcal.com/event/17825224?hs=a",
-    description: "5:15 PM – 6:30 PM · Sip on a libation while chatting with other bibliophiles about books you have read recently. It&#39;s totally open ended and open to everyone! 5:15 the second Thursday of every month. The library will get some apps for the table; you purchase your own beverage.   Please sign up in advance . This month we will meet at Liz. 200 West Colorado Ave (entrance is on Fir Street)",
-    pubDate: "2026-12-11T00:15:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Liz",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_04_20_15_54_25.jpg"
-  },
-  {
-    title: "Backcountry Chats: Welcome Back Winter",
-    link: "https://telluridelibrary.libcal.com/event/17112327?hs=a",
-    description: "6:00 PM – 8:00 PM · Telluride Mountain Club Presents: 2026 – 2027 Backcountry Chats Series Thursday, December 10th: Welcome Back Winter Thursday, January 21st: Shifting Snowpack: Climate Change in the San Juans Thursday, February 18th: Case Studies & Care Thursday, March 18th: Telluride Ski History All Backcountry Chats will be held at the Wilkinson Public Library from 6:00pm – 8:00pm. Pizza provided! We look forward to seeing you there. Welcome Back Winter - December 10, 2026 Join the Telluride Mountain Club and PI Avy Fund for our first Backcountry Chat of the season, Thursday, December 10th! We will cover several important topics to help backcountry users get dialed before heading into the mountains. Colorado Avalanche Information Center (CAIC) forecaster, Chris Dickson, will provide an update on current snowpack conditions and share tips for the season ahead. …",
-    pubDate: "2026-12-11T01:00:00.000Z",
+    title: "Sound Bath with Danielle",
+    link: "https://telluridelibrary.libcal.com/event/18005883?hs=a",
+    description: "4:45 PM – 6:00 PM · Please arrive at 4:45 to get settled and the sound bath will begin promptly at 5:00.  Late arrivals will not be admitted.  Thank you for your consideration of other participants.  Space is limited; please sign up below! Join us for an hour of traveling through sound and the inner self! In this once a month community event, we are healing the body and auric field with a multitude of sound frequencies.  Hosted by Danielle Christmas, sound healer/ Reiki 2/ YTT 200hr/ breathwork coach. The library has a limited number of mats, so please bring your own mat if you can.  Blankets also recommended.",
+    pubDate: "2026-12-11T23:45:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_28_11_04_42.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_12_36_26.jpg"
   }
 ];
 
@@ -4806,18 +4775,6 @@ const HUMANE_SOCIETY_ANIMALS = [
  * Seeded 2026-05-29 with 3 events so the Events tab shows content
  * on Day 1; bot overwrites on first run. */
 const ALIBI_EVENTS = [
-  {
-    title: "The Regular",
-    link: "https://www.alibitelluride.com/calendar#eca-event=the-regular",
-    description: "The Regular is a folk rock band based in Denver, Colorado, performing live at The Alibi. The band brings their folk rock sound to Telluride for a late-night show.",
-    pubDate: "2026-12-10",
-    time: "9:00 PM",
-    source: "alibi",
-    sourceLabel: "The Alibi",
-    category: "Live Music",
-    location: "The Alibi • Telluride, CO",
-    imageUrl: "https://1v09t9hszk.ucarecd.net/65646ce1-2053-4871-8053-86f98a94c026/-/crop/2000x1001/0,99/-/preview/"
-  },
   {
     title: "Easy Jim Residency Night 1",
     link: "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency",
@@ -5651,132 +5608,16 @@ const OURAY_COUNTY_EVENTS = [
 
 const OURAY_RIDGWAY_EVENTS = [
   {
-    title: "Functional Fitness - Strength & Mobility Training For Women",
-    link: "https://events.ourayridgwayevents.com/event/functional-fitness-strength-mobility-training-for-women-8391",
-    description: "Welcome to Ridgway's functional strength and mobility training for women. Functional means we focus on movements that mimic everyday activities and improve overall mobility, strength and fitness. Exercises often work multiple muscle groups simultaneously, improving coordination and stability. I love the female group setting because we get a chance to really connect and not only get stronger physically but build real community. Come for a drop in and get a taste or commit long term to transformation, vitality and longevity. All levels are welcome. Let's do hard things together! Every Tuesday & Thursday 8:15-9:15 am / Please check the website for dates and sign up! Location: 1075 Sherman St, Suite 201 / Weehawken Dance Studio (RIGS Building on the corner of Sherman and Amelia) Parking and entrance to the building are on N. Amelia St. …",
-    pubDate: "2026-12-10T15:15:00.000Z",
-    endDate: "2026-12-31",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Weehawken Ridgway (Old Schoolhouse)",
-    imageUrl: "https://localist-images.azureedge.net/photos/54236057466628/huge/10f1882bcc97fe1b7ad4209e2431edd0781a413f.jpg"
-  },
-  {
-    title: "Ouray Economic Development Committee",
-    link: "https://events.ourayridgwayevents.com/event/ouray-economic-development-committee",
-    description: "The Ouray Economic Development Committee (OEDC) works as the liaison between the City and the local business community. This includes creating and implementing an Economic Development Plan and economic development incentives to best serve the business community and to align with programs that induce private investment enterprises and commerce. The committee also explores regional economic development efforts with the Town of Ridgway and Ouray County as well as is tasked with developing a Business Expansion and Retention (BEAR) program, participating in policy discussions and revisions to community planning documents, and making recommendations to the City Council about economic incentive requests.",
-    pubDate: "2026-12-10T15:30:00.000Z",
-    endDate: "2027-01-14",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Ouray Community Center",
-    imageUrl: "https://localist-images.azureedge.net/photos/52092297170097/huge/a4669339e18604293e5cc63dffd58e4d928eee49.jpg"
-  },
-  {
-    title: "Cimarron Gathering Place: Tuesdays & Thursdays",
-    link: "https://events.ourayridgwayevents.com/event/cimarron-gathering-place-5106",
-    description: "To see the calendar for each day's detailed schedule of events go to www.gotorocc.org/cimarron-gathering-place . Scheduled activities include: tai chi, Qi Gong, games, crafts, discussion groups, talks and more. All are welcome!!",
-    pubDate: "2026-12-10T16:00:00.000Z",
-    endDate: "2026-12-31",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Ouray County Fairgrounds and 4H Events Center",
-    imageUrl: "https://localist-images.azureedge.net/photos/54648998656681/huge/89c79a2aa89293241476f235d9a5e6e52fea06af.jpg"
-  },
-  {
     title: "Guided Tour: Historic Beaumont Hotel & Spa",
     link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
     description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
-    pubDate: "2026-12-10T20:30:00.000Z",
-    endDate: "2027-02-06",
+    pubDate: "2026-12-11T20:30:00.000Z",
+    endDate: "2027-02-09",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
     location: "Beaumont Hotel & Spa",
     imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
-  },
-  {
-    title: "Brews for the Backcountry • ROCC Pint Night with Flannel Feedback",
-    link: "https://events.ourayridgwayevents.com/event/brews-for-the-backcountry-rocc-pint-night-with-flannel-feedback",
-    description: "Break out the flannel and bring your trail crew. On Thursday, December 10, from 5–9 PM, Flannel Feedback brings live ’90s rock and grunge covers to Floating Lotus Brewery & Taproom, 144 Campbell Lane, Ridgway, CO. We’re teaming up with the Ridgway Ouray Community Council for a pint night benefiting the Ouray County Alpine Ranger Program. Grab a beer and let’s help ROCC fund the program for 2027. Come early and learn from the Rangers from 5-6:15pm. There's also food to purchase from the Taqueria Alonzo food truck. Entry and giveways are free, but a $20+ suggested donation at the door will be matched by a local donor (up to a set amount). Hosted by the Ridgway Ouray Community Council (ROCC).",
-    pubDate: "2026-12-11T00:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Floating Lotus Brewery",
-    imageUrl: "https://localist-images.azureedge.net/photos/54650348419772/huge/48d03b16ae48ec43b383a71fc7a51e04714659b6.jpg"
-  },
-  {
-    title: "Ouray Public Library Film Club Event",
-    link: "https://events.ourayridgwayevents.com/event/ouray-public-library-film-club-event",
-    description: "Join the Ouray Public Library Film Club for a discussion about the Finnish Christmas Horror film, \"Rare Exports\". Please RSVP at programsouraypl@gmail.com if you would like to attend.",
-    pubDate: "2026-12-11T00:30:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Ouray Public Library",
-    imageUrl: "https://localist-images.azureedge.net/photos/54569061511439/huge/404d0ba84532e45c3398e59ae81e29a19b84309a.jpg"
-  },
-  {
-    title: "Weehawken Dance Presents The Nutcracker – Remixed",
-    link: "https://events.ourayridgwayevents.com/event/weehawken-dance-presents-the-nutcracker-remixed",
-    description: "Weehawken Dance and America’s Mattress present The Nutcracker ~ Remixed, a large-scale community dance production blending classical ballet with contemporary movement, jazz, hip hop, aerial arts and other styles. More than 400 local dancers participate across six split-cast performances at the Montrose Pavilion. Live-stream tickets are expected to become available shortly before each performance.",
-    pubDate: "2026-12-11T01:00:00.000Z",
-    endDate: "2026-12-13",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Montrose Pavilion",
-    imageUrl: "https://localist-images.azureedge.net/photos/54066523355312/huge/65de6aff77e10f2912e9ccfab16467e7d13e6025.jpg"
-  },
-  {
-    title: "Community Meditation",
-    link: "https://events.ourayridgwayevents.com/event/community-meditation-1981",
-    description: "Join us for a peer-led meditation series at the Decker Community Room. We will focus on practices for navigating Ridgway's quiet winter solitude! Free and open to the public!",
-    pubDate: "2026-12-11T01:30:00.000Z",
-    endDate: "2027-01-29",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Decker Community Room",
-    imageUrl: "https://localist-images.azureedge.net/photos/54631467293880/huge/1cc72a138254347665e87c2462345214a7784cfa.jpg"
-  },
-  {
-    title: "Movie Night @ The Wright:The Nutcracker and the Four Realms",
-    link: "https://events.ourayridgwayevents.com/event/movie-night-the-wrightthe-nutcracker-and-the-four-realms",
-    description: "The Nutcracker and the Four Realms (2018) follows Clara, a curious, clever girl who misses her mother during her first Christmas without her. On Christmas Eve, she receives a gift from her mother, a beautiful egg-shaped box that is locked tight, and the key is nowhere to be found. At her godfather Drosselmeyer’s holiday party, a golden thread leads Clara into a mysterious parallel world. There she meets a brave soldier named Phillip and discovers the Land of Snowflakes, the Land of Flowers, the Land of Sweets, and the shadowy Fourth Realm. To find her key, Clara will have to trust herself and help bring peace to a world that is falling apart. A sparkling, imaginative holiday adventure inspired by the classic story and Tchaikovsky’s beloved ballet, with a dance performance by Misty Copeland, and one the whole family can enjoy together. WHY SEE IT? …",
-    pubDate: "2026-12-11T01:30:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "The Wright Opera House",
-    imageUrl: "https://localist-images.azureedge.net/photos/54727364402494/huge/2231abd3554aa8a69a6adc5ad0670cf777beb04c.jpg"
-  },
-  {
-    title: "Floating Lotus Music Bingo – November & December 2026",
-    link: "https://events.ourayridgwayevents.com/event/floating-lotus-music-bingo-november-december-2026",
-    description: "Music Bingo at Floating Lotus Brewery! Join us December 10 from 7–9 PM for a high-energy night of music, drinks and bingo-style fun. Listen, mark your card and sing along. Learn more at floatinglotusbrewery.com.",
-    pubDate: "2026-12-11T02:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Floating Lotus Brewery",
-    imageUrl: "https://localist-images.azureedge.net/photos/51579855188578/huge/de5019ffbfacf4a9f5e85d8a14961584c70e7873.jpg"
-  },
-  {
-    title: "Steps Tavern Presents Karaoke Night",
-    link: "https://events.ourayridgwayevents.com/event/steps-tavern-presents-karaoke-night-6356",
-    description: "Steps Tavern Presents Karaoke Night. Doors Open at 8:00 PM every Thursday Night.",
-    pubDate: "2026-12-11T03:00:00.000Z",
-    endDate: "2027-02-05",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Steps Tavern",
-    imageUrl: "https://localist-images.azureedge.net/photos/54528016985213/huge/d1d3419cec17d2a2de2658f47d56c5bd204d8887.jpg"
   },
   {
     title: "Ridgway Wrecking Crew",
@@ -5800,6 +5641,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Space to Create Gallery",
     imageUrl: "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg"
+  },
+  {
+    title: "Weehawken Dance Presents The Nutcracker – Remixed",
+    link: "https://events.ourayridgwayevents.com/event/weehawken-dance-presents-the-nutcracker-remixed",
+    description: "Weehawken Dance and America’s Mattress present The Nutcracker ~ Remixed, a large-scale community dance production blending classical ballet with contemporary movement, jazz, hip hop, aerial arts and other styles. More than 400 local dancers participate across six split-cast performances at the Montrose Pavilion. Live-stream tickets are expected to become available shortly before each performance.",
+    pubDate: "2026-12-12T01:00:00.000Z",
+    endDate: "2026-12-13",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Montrose Pavilion",
+    imageUrl: "https://localist-images.azureedge.net/photos/54066523355312/huge/65de6aff77e10f2912e9ccfab16467e7d13e6025.jpg"
   },
   {
     title: "Live Music - Cory Hooker",
@@ -5852,7 +5705,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/main-street-committee",
     description: "The Colorado Main Street Program offers support for community-led downtown economic vitality, design, organization, and promotion. Ouray Main Street meets on the 2nd Monday of every month. Let's get Ouray REV'D up for revitalization, engagement, and bringing vitality into town. Join the committee and see how you can make a difference in our community.",
     pubDate: "2026-12-14T16:00:00.000Z",
-    endDate: "2027-01-11",
+    endDate: "2027-02-08",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -5864,7 +5717,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/senior-lunch-by-neighbor-to-neighbor",
     description: "Senior Lunch Every Monday Seniors meet to share a wonderful lunch, have a chance to socialize and enjoy an entertaining program. Transportation is provided. Neighbor to Neighbor, 970-325-4586.",
     pubDate: "2026-12-14T19:00:00.000Z",
-    endDate: "2027-02-01",
+    endDate: "2027-02-08",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -5881,6 +5734,30 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Voyager Youth Program - Ridgway Site",
     imageUrl: "https://localist-images.azureedge.net/photos/54543483397623/huge/4f3401f8c9cf844d59fb883a46f09a6ba3e5011a.jpg"
+  },
+  {
+    title: "Functional Fitness - Strength & Mobility Training For Women",
+    link: "https://events.ourayridgwayevents.com/event/functional-fitness-strength-mobility-training-for-women-8391",
+    description: "Welcome to Ridgway's functional strength and mobility training for women. Functional means we focus on movements that mimic everyday activities and improve overall mobility, strength and fitness. Exercises often work multiple muscle groups simultaneously, improving coordination and stability. I love the female group setting because we get a chance to really connect and not only get stronger physically but build real community. Come for a drop in and get a taste or commit long term to transformation, vitality and longevity. All levels are welcome. Let's do hard things together! Every Tuesday & Thursday 8:15-9:15 am / Please check the website for dates and sign up! Location: 1075 Sherman St, Suite 201 / Weehawken Dance Studio (RIGS Building on the corner of Sherman and Amelia) Parking and entrance to the building are on N. Amelia St. …",
+    pubDate: "2026-12-15T15:15:00.000Z",
+    endDate: "2026-12-31",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Weehawken Ridgway (Old Schoolhouse)",
+    imageUrl: "https://localist-images.azureedge.net/photos/54236057466628/huge/10f1882bcc97fe1b7ad4209e2431edd0781a413f.jpg"
+  },
+  {
+    title: "Cimarron Gathering Place: Tuesdays & Thursdays",
+    link: "https://events.ourayridgwayevents.com/event/cimarron-gathering-place-5106",
+    description: "To see the calendar for each day's detailed schedule of events go to www.gotorocc.org/cimarron-gathering-place . Scheduled activities include: tai chi, Qi Gong, games, crafts, discussion groups, talks and more. All are welcome!!",
+    pubDate: "2026-12-15T16:00:00.000Z",
+    endDate: "2026-12-31",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray County Fairgrounds and 4H Events Center",
+    imageUrl: "https://localist-images.azureedge.net/photos/54648998656681/huge/89c79a2aa89293241476f235d9a5e6e52fea06af.jpg"
   },
   {
     title: "JUST ADDED: After School Art Now Also on Tuesdays for Ages 5-8",
@@ -5943,7 +5820,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
     description: "A recurring Singer Songwriter Night at The Adobe Inn brings together local and visiting musicians for an evening of original music. The winter series showcases the work of songwriters from the region and beyond.",
     pubDate: "2026-12-16T00:00:00.000Z",
-    endDate: "2027-02-03",
+    endDate: "2027-02-09",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6109,6 +5986,18 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54736227994107/huge/bc19dd3f9a5000faee0a5421c1e509b9747207af.jpg"
   },
   {
+    title: "Steps Tavern Presents Karaoke Night",
+    link: "https://events.ourayridgwayevents.com/event/steps-tavern-presents-karaoke-night-6356",
+    description: "Steps Tavern Presents Karaoke Night. Doors Open at 8:00 PM every Thursday Night.",
+    pubDate: "2026-12-18T03:00:00.000Z",
+    endDate: "2027-02-05",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Steps Tavern",
+    imageUrl: "https://localist-images.azureedge.net/photos/54528016985213/huge/d1d3419cec17d2a2de2658f47d56c5bd204d8887.jpg"
+  },
+  {
     title: "Ridgway HS Boys Basketball vs. Caprock Academy",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-caprock-academy",
     description: "The Ridgway High School Boys Basketball team hosts Caprock Academy at the Ridgway Secondary School gym. Admission supports the athletic program, and concessions will be available.",
@@ -6153,7 +6042,7 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54497185467537/huge/e05ed6611f6588659af50658006fd678c5de06b0.jpg"
   },
   {
-    title: "Craig Childs’ Dark Night 2026: ON FIRE, A Night of Storytelling, Visual Media and Poetry",
+    title: "Sold Out: Dec 19, 2026: Craig Childs’ Dark Night 2026: ON FIRE, A Night of Storytelling, Visual Media and Poetry",
     link: "https://events.ourayridgwayevents.com/event/craig-childs-dark-night-2026-on-fire-a-night-of-storytelling-visual-media-and-poetry",
     description: "Author and storyteller Craig Childs brings his 2026 Dark Night show, ON FIRE, to The Sherbino this December. Doors at 6:30 PM || Event Starts at 7 PM || Seated Event Reserved Section — $29 advance Reserved seats may be selected from the seating chart and will be assigned to you after purchase. Your name will be placed on the chair(s) you purchase. General Admission — $22 advance GA seating is located behind the reserved section and is not assigned. CRAIG CHILDS has published more than a dozen critically acclaimed books, including Tracing Time: Seasons of Rock Art on the Colorado Plateau, The Secret Knowledge of Water, Atlas of a Lost World, and The Wild Dark: Finding the Night Sky in the Age of Light (Torrey House Press, May 2025). He was awarded the 2026 John Burroughs Medal for distinguished nature writing. …",
     pubDate: "2026-12-20T02:00:00.000Z",
@@ -6245,6 +6134,17 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54736271832915/huge/5518f1f498a372868b58471f01ff2240144c0fb8.jpg"
   },
   {
+    title: "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
+    link: "https://events.ourayridgwayevents.com/event/reel-talk-sustainable-seafood-and-healthy-oceans-with-chef-jordan-rubin",
+    description: "A community event at the Telluride Innovation Center featuring Chef Jordan Rubin — chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai in Portland, Maine, and a Food & Wine 2025 Best New Chef and James Beard Foundation semifinalist. The evening, presented by Telluride Foundation and Telluride Science, focuses on sustainable seafood and healthy oceans.",
+    pubDate: "2027-01-08T01:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Telluride Innovation Center",
+    imageUrl: "https://localist-images.azureedge.net/photos/54753728548822/huge/1d74bdce0048f5f366ffb06b756046a72bb6a05d.jpg"
+  },
+  {
     title: "San Juan Skijoring",
     link: "https://events.ourayridgwayevents.com/event/san-juan-skijoring",
     description: "San Juan Skijoring began in 2017 as a non-profit organization and hosts our Skijoring event annually on the second full weekend in January. We strive to have the best event possible and continue giving back to our local youth through scholarships.",
@@ -6273,6 +6173,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/monthly-welcome-home-alliance-veterans-coffee-the-sherbino",
     description: "A monthly veterans' gathering hosted by the Welcome Home Alliance at The Sherbino, offering coffee, donuts, and camaraderie for veterans of every branch, era, and ability. Representatives are on hand to share information on topics including VA navigation, housing, jobs, and volunteer and community opportunities.",
     pubDate: "2027-01-12T17:00:00.000Z",
+    endDate: "2027-02-09",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6323,6 +6224,29 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Telluride Innovation Center",
     imageUrl: "https://localist-images.azureedge.net/photos/54666436224123/huge/8d9846577e2d270c90f8fe492802a102ef4f928e.jpg"
+  },
+  {
+    title: "Ouray Economic Development Committee",
+    link: "https://events.ourayridgwayevents.com/event/ouray-economic-development-committee",
+    description: "The Ouray Economic Development Committee (OEDC) works as the liaison between the City and the local business community. This includes creating and implementing an Economic Development Plan and economic development incentives to best serve the business community and to align with programs that induce private investment enterprises and commerce. The committee also explores regional economic development efforts with the Town of Ridgway and Ouray County as well as is tasked with developing a Business Expansion and Retention (BEAR) program, participating in policy discussions and revisions to community planning documents, and making recommendations to the City Council about economic incentive requests.",
+    pubDate: "2027-01-14T15:30:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray Community Center",
+    imageUrl: "https://localist-images.azureedge.net/photos/52092297170097/huge/a4669339e18604293e5cc63dffd58e4d928eee49.jpg"
+  },
+  {
+    title: "Community Meditation",
+    link: "https://events.ourayridgwayevents.com/event/community-meditation-1981",
+    description: "Join us for a peer-led meditation series at the Decker Community Room. We will focus on practices for navigating Ridgway's quiet winter solitude! Free and open to the public!",
+    pubDate: "2027-01-15T01:30:00.000Z",
+    endDate: "2027-01-29",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Decker Community Room",
+    imageUrl: "https://localist-images.azureedge.net/photos/54631467293880/huge/1cc72a138254347665e87c2462345214a7784cfa.jpg"
   },
   {
     title: "An Evening with Emotional Rescue – A Rolling Stones Tribute Band",
@@ -6389,6 +6313,17 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "",
     imageUrl: "https://localist-images.azureedge.net/photos/54597700780563/huge/047d65730afb0fa2d75059a936390319bfcd6eb1.jpg"
+  },
+  {
+    title: "Visit Ridgway Community Workshop",
+    link: "https://events.ourayridgwayevents.com/event/visit-ridgway-community-workshop",
+    description: "In 2026, we worked together to develop Ridgway’s community-led marketing plan. In 2027, we’re putting it into action! Join the Town of Ridgway, the Ridgway Area Chamber of Commerce, and Destination by Design to explore what we learned about visitors in 2026, and build seasonal itineraries together. Bring ideas for how local businesses and community partners can work together to tell Ridgway’s story, encourage longer stays, and support local businesses year-round. Your ideas will help shape Visit Ridgway’s 2027 marketing campaigns. Co-hosted by the Town of Ridgway and the Ridgway Area Chamber of Commerce.",
+    pubDate: "2027-01-26T18:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Decker Community Room",
+    imageUrl: "https://localist-images.azureedge.net/photos/54755931936565/huge/c6f18c880a139e344ab2b48687a7d7d8b3d77192.jpg"
   },
   {
     title: "Ridgway HS Boys Basketball vs. Ouray",
@@ -6460,17 +6395,6 @@ const OURAY_RIDGWAY_EVENTS = [
 ];
 
 const NORWOOD_EVENTS = [
-  {
-    title: "Noel Night",
-    link: "https://www.norwoodtown.com/2026-12-04-noel-night",
-    description: "Noel Night is a community holiday event hosted by the Town of Norwood, bringing residents together to celebrate the season. Held in early December, it offers a festive evening for families and neighbors in the Norwood area.",
-    pubDate: "2026-12-04T12:00:00.000Z",
-    source: "norwood",
-    sourceLabel: "Town of Norwood",
-    category: "Community Event",
-    location: "Norwood, CO",
-    imageUrl: ""
-  },
   {
     title: "Norwood Water Commission Meeting",
     link: "https://www.norwoodtown.com/2026-12-08-nwc-meeting",
@@ -7301,6 +7225,17 @@ const TELLURIDE_COM_EVENTS = [
     imageUrl: "https://www.telluride.com/site/assets/files/64385/augment-at-show-bar-1.800x533.webp"
   },
   {
+    title: "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
+    link: "https://www.telluride.com/event/reel-talk-sustainable-seafood-and-healthy-oceans-with-chef-jordan-rubin/",
+    description: "Join Telluride Foundation & Telluride Science for an evening with Chef Jordan Rubin of Portland, Maine. He is the …",
+    pubDate: "2027-01-07",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/64771/tuna0107_2200x1237.800x533.webp"
+  },
+  {
     title: "Teton Gravity Research&#039;s \"Actually, It Is Rocket Science\"",
     link: "https://www.telluride.com/event/teton-gravity-researchs-actually-it-is-rocket-science/",
     description: "Actually, It Is Rocket Science is a tongue-in-cheek look at the seemingly reckless abandon that many of the world’s …",
@@ -7988,6 +7923,23 @@ const LEGAL_NOTICES = [
     address: "South Fork of San Miguel River; NE1/4 NE1/4 Sec. 20, T. 42 N., R. 9 W., N.M.P.M. (diversion); SW1/4 SE1/4 Sec. 17, T. 42 N., R. 9 W., N.M.P.M. (Horse Pond); San Miguel County, CO",
     noticeKey: "26CW3061",
     caseNumber: "26CW3061"
+  },
+  {
+    title: "Request for Proposal -- County Jail Medical Provider",
+    entity: "San Miguel County",
+    entityClass: "ent-county",
+    entityLogo: "county",
+    icon: "🏛️",
+    iconClass: "type-rfp",
+    type: "Request for Proposal",
+    filterTag: "public-entity",
+    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
+    deadline: "Closes 2/20/2026",
+    expires: "2026-02-20",
+    dates: "12/11",
+    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
+    address: "",
+    smcBidID: "212"
   }
 ];
 
@@ -8452,6 +8404,9 @@ const RIDGWAY_AGENDA_MAP = {
 
   "March 11, 2020":
     "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/2020.03.11%20TC%20Agenda%20Packet.pdf",
+
+  "December 16, 2026":
+    "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Ridgway-Planning-Commission-Meeting-Packet---December-16%2C-2026-acc.pdf",
 
   "November 18, 2026":
     "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Ridgway-Planning-Commission-Meeting-Packet---November-18%2C-2026-acc.pdf",
@@ -9584,10 +9539,11 @@ const TELLURIDE_BOARD_MEETINGS = [
     date: "December 16, 2026",
     title: "Parks & Recreation Commission",
     agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8085",
-    hasAgenda: false,
+    hasAgenda: true,
     location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     time: "12:00 PM",
-    civicwebId: 8085
+    civicwebId: 8085,
+    packetUrl: "https://telluride-co.civicweb.net/document/450756/"
   },
   {
     date: "December 17, 2026",

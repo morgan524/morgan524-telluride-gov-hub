@@ -1,5 +1,53 @@
 [
   {
+    "title": "County commissioners approve final 2027 budget",
+    "source": "Telluride Times",
+    "date": "December 11, 2026",
+    "firstSeen": "2026-12-11",
+    "newsTopic": "government",
+    "copy": "San Miguel County approved a roughly $40 million budget for 2027, nearly flat from 2026, with a small $477,000 deficit built in as a cushion. Staff gets a 4% raise, $50K goes toward a proposed Chamber of Commerce, and the Youth Hangout (the Shed) receives $37,500. Wildfire mitigation funding continues through regional partnerships.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news/article_845d743f-266f-4f89-b248-3e8c05a2ec72.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/a/f6/af62587b-ac56-43b7-b7ca-875642e41aaa/6b1aca21e04b6.image.jpg",
+    "imgHiRes": true
+  },
+  {
+    "title": "'From holiday bling to New Year's zing,' plenty to do at the library",
+    "source": "Telluride Times",
+    "date": "December 11, 2026",
+    "firstSeen": "2026-12-11",
+    "newsTopic": "arts-culture",
+    "copy": "Wilkinson Public Library has a packed holiday schedule through New Year's, with free drop-in craft sessions for kids, teens, and adults — ornaments, cards, wrapping paper, party hats, and more. A free \"Strings & Keys\" concert featuring two library staffers plays Dec. 28, noon–1 p.m. No registration needed for most events.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news/article_d10e5a93-d07a-4aaf-8d5d-851cca274212.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/7/05/7058a5b1-8f8b-4b59-8d30-f7617743c163/6b1b4b8ed3ee9.image.jpg",
+    "imgHiRes": true
+  },
+  {
+    "title": "O, for muses of fire",
+    "source": "Telluride Times",
+    "date": "December 11, 2026",
+    "firstSeen": "2026-12-11",
+    "newsTopic": "public-safety",
+    "copy": "Craig Childs brings his annual Dark Night show to The Livery in Norwood on Dec. 20, this year focused on fire — wildfires, the Gold Mountain Fire, and what flame means in its many forms. Singer-songwriter Emily Scott Robinson joins him, blending storytelling, imagery, and live music.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/norwood_post/article_ed29f561-fe9a-4fa2-b481-84a0601f5c5c.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/e5/be5e4e4a-4bb2-479f-bbd7-2e9e010a500e/6b13240c3c8a4.image.jpg",
+    "imgHiRes": true
+  },
+  {
+    "title": "Telluride schools move to 'Ditch the Vape'",
+    "source": "Telluride Times",
+    "date": "December 11, 2026",
+    "firstSeen": "2026-12-11",
+    "newsTopic": "education",
+    "copy": "The numbers tell just part of the story. According to the Colorado Healthy Kids Survey — the state’s look at the health and well-being of young people administered every two years — 17% of Telluride High School students reported vaping…",
+    "claudeSummary": false,
+    "href": "https://www.telluridenews.com/news/article_b11fb4e5-3467-4aa6-89d8-9869cee099ec.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/5f/b5f14c2e-13b2-43a4-80bd-25b045439b3b/6b19fa91cc6c7.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "It's beginning to look a lot like Christmas",
     "source": "Telluride Times",
     "date": "December 10, 2026",
@@ -100,9 +148,9 @@
     "source": "Telluride Times",
     "date": "December 10, 2026",
     "firstSeen": "2026-12-11",
-    "newsTopic": "community",
-    "copy": "At Second Chance Humane Society, the list of things to be grateful for seems never-ending. Our shelter is fortunate enough to be part of a compassionate, generous community that shows us time and time again how much they care. This…",
-    "claudeSummary": false,
+    "newsTopic": "public-safety",
+    "copy": "Second Chance Humane Society is reflecting on a full year — one that included evacuating the shelter during the Gold Mountain Fire in July, with nearly 200 emergency fosters stepping up. The organization maintains a 98% save rate and runs on community donations, volunteers, and thrift store sales.",
+    "claudeSummary": true,
     "href": "https://www.telluridenews.com/news_release/article_3d95bbbe-384e-40ba-894f-6d91b602da86.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/7/8a/78a013fa-e52d-4006-a191-3d8a5ac15a07/6b1681c19dc37.image.jpg",
     "imgHiRes": true
@@ -128,7 +176,7 @@
     "copy": "A Telluride High School student is working toward her Seal of Biliteracy in Hungarian; another is learning lighting design at the Palm Theater. The community also recognized Justin Chandler's 20-plus years running local soccer and ski programs, and a Telluride Lodge homeowner received a $3,500 Green Grant for an energy-efficient window replacement.",
     "claudeSummary": true,
     "href": "https://www.telluridenews.com/opinion/letters_to_editor/article_c139fc47-1ca2-462f-9549-fd17784b3a76.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    "img": "",
     "letterAuthor": "Sincerely, Brendalee Trujillo",
     "isLetter": true,
     "imgHiRes": true
@@ -195,7 +243,8 @@
     "claudeSummary": true,
     "href": "https://www.telluridenews.com/opinion/columnists/article_40f5359f-1faa-4b5d-8176-de3a2858166c.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/7a/97a3729b-0dfa-44d5-a395-9a00983944b6/6b16d826353b1.image.jpg",
-    "isLetter": true
+    "isLetter": true,
+    "imgHiRes": true
   },
   {
     "title": "Legals and Public Notices for Dec. 10-16, 2026",
@@ -672,6 +721,15 @@
     "imgHiRes": true
   },
   {
+    "title": "Town Council adopts 2027 fees and charges",
+    "source": "Town of Telluride",
+    "date": "November 24, 2026",
+    "newsTopic": "government",
+    "copy": "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
+    "href": "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
+    "img": ""
+  },
+  {
     "title": "Town Manager's Report",
     "source": "Town of Ridgway",
     "date": "December 7, 2026",
@@ -683,25 +741,14 @@
     "img": ""
   },
   {
-    "title": "Ridgway Town Council Regular Meeting Agenda",
-    "source": "Town of Ridgway",
-    "date": "December 9, 2026",
-    "firstSeen": "2026-12-09",
-    "newsTopic": "government",
-    "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
-    "claudeSummary": false,
-    "href": "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/00-Dec-9-tc-agenda-UPDATED.pdf",
-    "img": ""
-  },
-  {
-    "title": "Notice of Public Hearing of the Ridgway Town Council on Dec. 9, 2026 - Notice dated November 23, 2026",
+    "title": "Ridgway Planning Commission Meeting Agenda for December 16, 2026 - Notice dated December 11, 2026",
     "source": "Town of Ridgway",
     "date": "December 11, 2026",
-    "firstSeen": "2026-12-09",
-    "newsTopic": "government",
+    "firstSeen": "2026-12-11",
+    "newsTopic": "community",
     "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
     "claudeSummary": false,
-    "href": "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/2026.12.09_TC-public-hearing-notice-acc.pdf",
+    "href": "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/00-2026.12.16-%28PC-Agenda%29-acc.pdf",
     "img": ""
   },
   {

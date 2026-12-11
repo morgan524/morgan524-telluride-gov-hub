@@ -126,7 +126,8 @@ const COUNTY_CACHED_DATA = [
     type: "other",
     location: "1110 Summit Street, Norwood Sheriff Annex, Norwood, CO 81423",
     civicClerkId: 1187,
-    note: null
+    note: null,
+    agendaUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1060/files/agenda/2097"
   },
   {
     date: "December 16, 2026",
@@ -190,7 +191,8 @@ const COUNTY_CACHED_DATA = [
     type: "planning",
     location: "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
     civicClerkId: 1080,
-    note: null
+    note: null,
+    agendaUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1080/files/agenda/2098"
   },
   {
     date: "January 20, 2027",
@@ -290,6 +292,15 @@ const COUNTY_CACHED_DATA = [
     location: "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
     civicClerkId: 1160,
     note: null
+  },
+  {
+    date: "March 11, 2027",
+    time: "9:00 AM",
+    title: "Planning Commission Meeting",
+    type: "planning",
+    location: "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
+    civicClerkId: 1082,
+    note: null
   }
 ];
 
@@ -373,7 +384,7 @@ const TMVOA_CACHED_DATA = [
     date: "December 17, 2026",
     title: "TMVOA Members Budget Meeting",
     board: "other",
-    agendaUrl: null,
+    agendaUrl: "https://tmvoa.org/site/assets/files/4893/tmvoa_members_meeting_agenda_12_17_26.pdf",
     packetUrl: null,
     location: "Mountain Village, CO (see agenda for Zoom link)"
   },
@@ -426,16 +437,6 @@ const MV_DRB_URL = 'https://townofmountainvillage.com/business/planning/design-r
 const MV_CACHE_DATE = '2026-12-11';
 
 const MV_CACHED_DATA = [
-  {
-    date: "December 10, 2026",
-    time: "2:00 PM - 7:00 PM",
-    title: "Town Council Meeting",
-    board: "tc",
-    agendaUrl: "https://townofmountainvillage.com/site/assets/files/50387/december_10-_2026_town_council_meeting_agenda.pdf",
-    packetUrl: "https://townofmountainvillage.com/site/assets/files/50379/december_10-_2026_town_council_meeting_packet.pdf",
-    special: false,
-    location: "Town Hall, 455 Mountain Village Blvd, Suite A"
-  },
   {
     date: "January 7, 2027",
     time: "10:00 AM - 3:00 PM",
@@ -490,6 +491,17 @@ const MV_CACHED_DATA = [
     special: false,
     location: "Town Hall, 455 Mountain Village Blvd, Suite A",
     note: "Agenda typically posted the Friday before."
+  },
+  {
+    date: "March 18, 2027",
+    time: "2:00 PM - 7:00 PM",
+    title: "Town Council Meeting",
+    board: "tc",
+    agendaUrl: null,
+    packetUrl: null,
+    special: false,
+    location: "Town Hall, 455 Mountain Village Blvd, Suite A",
+    note: "Agenda typically posted the Friday before."
   }
 ];
 
@@ -500,13 +512,21 @@ const SCHOOL_CACHE_DATE = '2026-12-11';
 const SCHOOL_CACHED_DATA = [
   {
     date: "December 14, 2026",
-    time: "3:30 PM",
+    time: null,
     title: "Telluride Board of Education Work Session",
-    agendaUrl: null,
+    agendaUrl: "https://files.smartsites.parentsquare.com/3403/121426_ws_packet.pdf",
     packetUrl: null,
     special: false,
-    location: "Bridal Veil District Conference Room / Zoom",
-    note: "Scheduled meeting -- agenda posted closer to the date."
+    location: "Bridal Veil District Conference Room / Zoom"
+  },
+  {
+    date: "December 14, 2026",
+    time: null,
+    title: "Telluride Board of Education Special Meeting",
+    agendaUrl: "https://files.smartsites.parentsquare.com/3403/121426_sm_packet.pdf",
+    packetUrl: null,
+    special: false,
+    location: "Bridal Veil District Conference Room / Zoom"
   },
   {
     date: "December 15, 2026",

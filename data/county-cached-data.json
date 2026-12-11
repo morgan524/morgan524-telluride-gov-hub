@@ -66,7 +66,8 @@
     "type": "other",
     "location": "1110 Summit Street, Norwood Sheriff Annex, Norwood, CO 81423",
     "civicClerkId": 1187,
-    "note": null
+    "note": null,
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1060/files/agenda/2097"
   },
   {
     "date": "December 16, 2026",
@@ -130,7 +131,8 @@
     "type": "planning",
     "location": "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
     "civicClerkId": 1080,
-    "note": null
+    "note": null,
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1080/files/agenda/2098"
   },
   {
     "date": "January 20, 2027",
@@ -229,6 +231,15 @@
     "type": "bocc",
     "location": "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
     "civicClerkId": 1160,
+    "note": null
+  },
+  {
+    "date": "March 11, 2027",
+    "time": "9:00 AM",
+    "title": "Planning Commission Meeting",
+    "type": "planning",
+    "location": "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
+    "civicClerkId": 1082,
     "note": null
   }
 ]

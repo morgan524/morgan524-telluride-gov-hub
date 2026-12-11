@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "The employee housing rulebook — worth a second look?",
+    "body": "The Planning & Zoning Commission is expected to take up a comprehensive review of Telluride's Employee Rental Housing Policies. The Town is seeking consulting services to evaluate the program — so nothing's been rewritten yet, just examined.\n\nSome residents will say the policies need updating to actually house the workforce that keeps this place running. Others will wonder whether bringing in outside consultants opens the door to changes that chip away at what little affordable inventory exists. Both concerns are real.\n\nWhat should a review like this prioritize?",
+    "choices": [
+      "Protect existing affordable units",
+      "Modernize the whole program",
+      "Let locals lead it, not consultants",
+      "It's complicated"
+    ],
+    "sourceUrl": "/gov-hub.html",
+    "topics": [
+      "meeting"
+    ]
+  },
+  {
     "date": "2026-12-10",
     "title": "The county's got a full plate — which item actually matters most?",
     "body": "The Board of County Commissioners has a stack of procurement items on the table: a Housing Action Plan, a trail connector project, fuel island canopy construction, and a material hauling quote — all up for consideration at once. That's a lot of county spending moving at the same time. Some residents will say the Housing Action Plan is the one thing that actually shapes life up here long-term. Others will push back that trails and infrastructure keep the place functioning. None of this is a final vote yet — just proposals moving forward.\n\nWhich of these county priorities would you put at the top of the list?",
@@ -421,21 +436,6 @@
       "The checkpoints make sense",
       "Too many hoops",
       "Depends on the applicant",
-      "It's complicated"
-    ],
-    "sourceUrl": "/gov-hub.html",
-    "topics": [
-      "meeting"
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "title": "Should the town hire a consultant to review its employee housing rules?",
-    "body": "Town Council is expected to discuss bringing in consulting services for a comprehensive review of Telluride's employee rental housing policies. That sounds procedural — until you think about what it means.\n\nSome residents will say outside expertise is exactly what's needed: fresh eyes, no local politics, a real audit of whether the rules are working. Others will push back — consultants cost money, and the people who know how employee housing actually functions up here are already in town.\n\nIs outside help the right move for something this local?",
-    "choices": [
-      "Fresh eyes are worth it",
-      "We know our own problems",
-      "Depends on the cost",
       "It's complicated"
     ],
     "sourceUrl": "/gov-hub.html",
