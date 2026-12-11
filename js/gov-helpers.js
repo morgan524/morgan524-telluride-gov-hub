@@ -3375,15 +3375,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "Town Council adopts 2027 fees and charges",
-    source: "Town of Telluride",
-    date: "November 24, 2026",
-    newsTopic: "government",
-    copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
-    href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
-    img: ""
-  },
-  {
     title: "Town Manager's Report",
     source: "Town of Ridgway",
     date: "December 7, 2026",
@@ -8001,23 +7992,6 @@ const LEGAL_NOTICES = [
     address: "South Fork of San Miguel River; NE1/4 NE1/4 Sec. 20, T. 42 N., R. 9 W., N.M.P.M. (diversion); SW1/4 SE1/4 Sec. 17, T. 42 N., R. 9 W., N.M.P.M. (Horse Pond); San Miguel County, CO",
     noticeKey: "26CW3061",
     caseNumber: "26CW3061"
-  },
-  {
-    title: "Request for Proposal -- County Jail Medical Provider",
-    entity: "San Miguel County",
-    entityClass: "ent-county",
-    entityLogo: "county",
-    icon: "🏛️",
-    iconClass: "type-rfp",
-    type: "Request for Proposal",
-    filterTag: "public-entity",
-    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
-    deadline: "Closes 2/20/2026",
-    expires: "2026-02-20",
-    dates: "12/11",
-    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
-    address: "",
-    smcBidID: "212"
   }
 ];
 
