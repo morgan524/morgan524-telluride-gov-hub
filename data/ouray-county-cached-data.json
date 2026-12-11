@@ -28,7 +28,9 @@
     "location": "Ouray County 4-H Event Center, 22739 Highway 550, Ridgway, CO 81432",
     "civicClerkId": 1083,
     "note": null,
-    "board": "bocc"
+    "packetUrl": "https://ouraycoco.portal.civicclerk.com/event/1083/files/agenda/7623",
+    "board": "bocc",
+    "agendaUrl": "https://ouraycoco.portal.civicclerk.com/event/1083/files/agenda/7622"
   },
   {
     "date": "December 16, 2026",
@@ -37,7 +39,9 @@
     "location": "Ouray County 4-H Event Center, 22739 Highway 550, Ridgway, CO 81432",
     "civicClerkId": 1131,
     "note": null,
-    "board": "bocc"
+    "packetUrl": "https://ouraycoco.portal.civicclerk.com/event/1131/files/agenda/7620",
+    "board": "bocc",
+    "agendaUrl": "https://ouraycoco.portal.civicclerk.com/event/1131/files/agenda/7619"
   },
   {
     "date": "January 12, 2027",

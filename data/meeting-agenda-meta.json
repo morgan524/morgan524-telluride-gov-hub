@@ -1,8 +1,4 @@
 {
-  "norwood|2026-11-10|Norwood Water Commission Meeting": {
-    "sv": 4,
-    "ph": "b858cb282617fb09"
-  },
   "norwood|2026-11-11|Board of Trustees Meeting": {
     "sv": 4,
     "ph": "b858cb282617fb09"
@@ -217,29 +213,9 @@
     "passcode": "535925.",
     "phone": "719) 359-4580"
   },
-  "ouray|2026-11-10|Board of County Commissioners": {
-    "agendaUrl": "https://ouraycoco.portal.civicclerk.com/event/1070/files/agenda/7579",
-    "zoomUrl": "https://us06web.zoom.us/j/87606375697?pwd=F4epE8XNbLwY5HjLUYeETbwoQsL0ps.1",
-    "meetingId": "876 0637 5697",
-    "passcode": "946299",
-    "phone": "346-248-7799",
-    "sv": 4
-  },
-  "ouray|2026-11-10|Board of County Commissioners Work Session": {
-    "agendaUrl": "https://ouraycoco.portal.civicclerk.com/event/1094/files/agenda/7581",
-    "zoomUrl": "https://us06web.zoom.us/j/87606375697?pwd=F4epE8XNbLwY5HjLUYeETbwoQsL0ps.1",
-    "meetingId": "876 0637 5697",
-    "passcode": "946299",
-    "phone": "346-248-7799",
-    "sv": 4
-  },
   "county|2026-11-16|Open Space Commission Meeting 11/23": {
     "sv": 4,
     "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1091/files/agenda/2075"
-  },
-  "ouraycity|2026-11-10|Ouray Planning Commission Regular Meeting": {
-    "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=776213",
-    "sv": 4
   },
   "telluride|2026-12-07|Open Space Commission - Dec 07 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8134",
@@ -432,7 +408,10 @@
   "telluride|2026-12-17|Liquor Licensing Authority - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8123",
     "sv": 4,
-    "ph": "9009295eda2c5794"
+    "zoomUrl": "https://us06web.zoom.us/j/86169871704?pwd=oK56hZLiXIbBia4HLKYI9XqWcVl8Uz.1",
+    "meetingId": "861 6987 1704",
+    "passcode": "281002.",
+    "phone": "346-248-7799"
   },
   "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
@@ -579,6 +558,26 @@
   "telluride|2026-12-10|San Miguel Authority for Regional Transportation - Dec 10 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8435",
     "zoomUrl": "https://us02web.zoom.us/j/84711578783?pwd=LLSPKrmJEHneDNZj6Bk4TgbnewdRbj.1",
+    "sv": 4
+  },
+  "county|2026-12-14|San Miguel Basin Fair Board": {
+    "sv": 4,
+    "ph": "99e9a86d7bd58926"
+  },
+  "ouray|2026-12-15|Board of County Commissioners": {
+    "agendaUrl": "https://ouraycoco.portal.civicclerk.com/event/1083/files/agenda/7622",
+    "zoomUrl": "https://us06web.zoom.us/j/87606375697?pwd=F4epE8XNbLwY5HjLUYeETbwoQsL0ps.1",
+    "meetingId": "876 0637 5697",
+    "passcode": "946299",
+    "phone": "346-248-7799",
+    "sv": 4
+  },
+  "ouray|2026-12-16|Board of County Commissioners Work Session": {
+    "agendaUrl": "https://ouraycoco.portal.civicclerk.com/event/1131/files/agenda/7619",
+    "zoomUrl": "https://us06web.zoom.us/j/87606375697?pwd=F4epE8XNbLwY5HjLUYeETbwoQsL0ps.1",
+    "meetingId": "876 0637 5697",
+    "passcode": "946299",
+    "phone": "346-248-7799",
     "sv": 4
   }
 }

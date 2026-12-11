@@ -24,6 +24,14 @@
     "title": "HARC Meeting",
     "board": "harc",
     "location": "Rebekah Hall, 113 W Columbia Ave",
+    "civicWebId": 8436,
+    "time": "5:30 PM"
+  },
+  {
+    "date": "January 27, 2027",
+    "title": "HARC Meeting",
+    "board": "harc",
+    "location": "Rebekah Hall, 113 W Columbia Ave",
     "civicWebId": 8395,
     "time": "5:30 PM"
   },

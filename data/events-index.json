@@ -14,19 +14,6 @@
     "endDate": "2027-02-06"
   },
   {
-    "title": "Alpine Ranger Fund Benefit",
-    "href": "https://ouraycountyco.gov/Calendar.aspx?EID=3868",
-    "date": "2026-12-10",
-    "time": "10:00 AM",
-    "location": "Floating Lotus Brewery - 144 Campbell Ln Ridgway CO 81432",
-    "town": "Ridgway",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-4.jpg",
-    "category": "Community Event",
-    "source": "Ouray County",
-    "desc": "A fundraising benefit for the Alpine Ranger Fund, held at Floating Lotus Brewery in Ridgway. The event supports ranger programs in the region, with Ouray County Commissioners expected to be in attendance.",
-    "type": "Food & Drink"
-  },
-  {
     "title": "Online Author Talk with Robin Ha",
     "href": "https://telluridelibrary.libcal.com/event/18071745?hs=a",
     "date": "2026-12-10",
@@ -92,6 +79,33 @@
     "type": "Outdoors & Sports"
   },
   {
+    "title": "Secret Sips at The National",
+    "href": "https://www.telluride.com/event/secret-sips-at-the-national/",
+    "date": "2026-12-10",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/64691/national_content_calendar_december.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "It is the final week of Secret Sips. After December 19th, it’s off the books. Follow @nationaltelluride on Instagram, …",
+    "type": "Community",
+    "endDate": "2026-12-20"
+  },
+  {
+    "title": "PI Avy Fund Backcountry Chat",
+    "href": "https://www.telluride.com/event/pi-avy-fund-backcountry-chat/",
+    "date": "2026-12-10",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/64280/dsc02424.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Join the Telluride Mountain Club and PI Avy Fund for their first Backcountry Chat of the season! We will cover several …",
+    "type": "Community"
+  },
+  {
     "title": "Telluride Gold Kings",
     "href": "https://www.telluride.com/event/telluride-gold-kings/",
     "date": "2026-12-10",
@@ -107,28 +121,15 @@
   },
   {
     "title": "Booze and Books",
-    "href": "https://koto.org/event/booze-and-books/",
+    "href": "https://telluridelibrary.libcal.com/event/17825224?hs=a",
     "date": "2026-12-10",
     "time": "5:15 PM",
-    "location": "Liz, Telluride",
+    "location": "Liz",
     "town": "Telluride",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-8.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Sip on a libation while chatting with other bibliophiles about books you have read recently. It's totally open ended and open to everyone! 5:15 the second Thursday of every month. The library will get some apps for the table; you purchase…",
-    "type": "Community"
-  },
-  {
-    "title": "The Creative Exchange at Telluride Arts HQ",
-    "href": "https://koto.org/event/the-creative-exchange-at-telluride-arts-hq-2/2026-12-10/",
-    "date": "2026-12-10",
-    "time": "5:30 PM",
-    "location": "Telluride Arts HQ, TELLURIDE",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2025/12/Screenshot-2025-12-17-at-4.42.32-PM.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "The Creative Exchange is a brand-new monthly series by Telluride Arts designed for the artists and creatives who call Telluride home. It’s a space where emerging and established artists gather to share the knowledge, skills, and stories…",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_04_20_15_54_25.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "5:15 PM – 6:30 PM · Sip on a libation while chatting with other bibliophiles about books you have read recently. It s totally open ended and open to everyone! 5:15 the second Thursday of every month. The library will get some apps for the…",
     "type": "Community"
   },
   {
@@ -142,32 +143,6 @@
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
     "desc": "Join the Ouray Public Library Film Club for a discussion about the Finnish Christmas Horror film, \"Rare Exports\". Please RSVP at programsouraypl@gmail.com if you would like to attend.",
-    "type": "Arts & Film"
-  },
-  {
-    "title": "PI Avy Fund Backcountry Chat",
-    "href": "https://koto.org/event/pi-avy-fund-backcountry-chat/",
-    "date": "2026-12-10",
-    "time": "6:00 PM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/11/DSC02424-scaled.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Join the Telluride Mountain Club and PI Avy Fund for our first Backcountry Chat of the season! We will cover several important topics to help backcountry users get dialed before heading into the mountains this season. Colorado Avalanche…",
-    "type": "Community"
-  },
-  {
-    "title": "Telluride Gold Kings Play the Sheridan Historic Bar",
-    "href": "https://koto.org/event/telluride-gold-kings-play-the-sheridan-historic-bar-2/2026-12-10/",
-    "date": "2026-12-10",
-    "time": "6:00 PM",
-    "location": "Sheridan Historic Bar, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/GoldKings_July4-1.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "The Telluride Gold Kings play their weekly show at the Sheridan Historic Bar (note: No show on December 24 or 31)",
     "type": "Arts & Film"
   },
   {
@@ -293,19 +268,6 @@
     "endDate": "2027-01-14"
   },
   {
-    "title": "Telluride Mountain School Open House",
-    "href": "https://koto.org/event/telluride-mountain-school-open-house-4/",
-    "date": "2026-12-10",
-    "time": "9:00 AM",
-    "location": "Telluride Mountain School",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/09/Screenshot-2026-09-18-at-2.05.52-PM.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Telluride Mountain School is hosting an open house where prospective families and community members can step directly into the learning environment rather than sit through a formal presentation. Visitors are welcome to explore classrooms,…",
-    "type": "Talks & Classes"
-  },
-  {
     "title": "Yin Yang Yoga with Miriah",
     "href": "https://telluridelibrary.libcal.com/event/18155137?hs=a",
     "date": "2026-12-10",
@@ -344,6 +306,19 @@
     "source": "The Alibi",
     "desc": "The Regular is a folk rock band based in Denver, Colorado, performing live at The Alibi. The band brings their folk rock sound to Telluride for a late-night show.",
     "type": "Music"
+  },
+  {
+    "title": "Norwood Sanitation District Meeting Canceled Rescheduled",
+    "href": "https://www.norwoodtown.com/2026-12-10-norwood-sanitation-district-meeting-canceled-rescheduled",
+    "date": "2026-12-10",
+    "time": "",
+    "location": "Norwood, CO",
+    "town": "Norwood",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-5.jpg",
+    "category": "Government Meeting",
+    "source": "Town of Norwood",
+    "desc": "A previously scheduled Norwood Sanitation District meeting has been canceled and will be rescheduled. Check with the Town of Norwood for updates on the new meeting date and time.",
+    "type": "Community"
   },
   {
     "title": "Live Music at Mountain Lodge",
@@ -861,6 +836,19 @@
     "desc": "The Colorado Main Street Program offers support for community-led downtown economic vitality, design, organization, and promotion. Ouray Main Street meets on the 2nd Monday of every month. Let's get Ouray REV'D up for revitalization,…",
     "type": "Community",
     "endDate": "2027-01-11"
+  },
+  {
+    "title": "Norwood Sanitation District Meeting",
+    "href": "https://www.norwoodtown.com/2026-12-14-norwood-sanitation-district-meeting-meeting",
+    "date": "2026-12-14",
+    "time": "",
+    "location": "Norwood, CO",
+    "town": "Norwood",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-5.jpg",
+    "category": "Government Meeting",
+    "source": "Town of Norwood",
+    "desc": "A scheduled meeting of the Norwood Sanitation District, hosted by the Town of Norwood. Community members with interest in local sanitation and waste management services are welcome to attend this public government meeting.",
+    "type": "Community"
   },
   {
     "title": "Brain Health Fitness and Connection",
@@ -1467,6 +1455,19 @@
     "type": "Community"
   },
   {
+    "title": "People's March",
+    "href": "https://koto.org/event/peoples-march/",
+    "date": "2026-12-19",
+    "time": "12:00 PM",
+    "location": "San Miguel County Courthouse, TELLURIDE",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/image0-8.jpeg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "The next People's March is Saturday, December 19th. Meet at the San Miguel County Courthouse at noon. Speakers will be Sarah Holbrooke and Robert Biener.",
+    "type": "Community"
+  },
+  {
     "title": "Live Music in the Après Lounge at Mountain Lodge Telluride",
     "href": "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-19/",
     "date": "2026-12-19",
@@ -1663,6 +1664,32 @@
     "endDate": "2027-01-01"
   },
   {
+    "title": "Drop in Ping Pong at WPL",
+    "href": "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-22/",
+    "date": "2026-12-22",
+    "time": "10:00 AM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/dec-7.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and…",
+    "type": "Outdoors & Sports"
+  },
+  {
+    "title": "Brain Health Fitness and Connection",
+    "href": "https://koto.org/event/brain-health-fitness-and-connection/2026-12-22/",
+    "date": "2026-12-22",
+    "time": "10:30 AM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/brain.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "A brain and body fitness program at Wilkinson Public Library, featuring Ageless Grace®, a chair-based exercise program rooted in the science of neuroplasticity. The 21 simple movements are designed to be accessible and playful, promoting…",
+    "type": "Talks & Classes"
+  },
+  {
     "title": "Brooke White",
     "href": "https://events.ourayridgwayevents.com/event/brooke-white-6996",
     "date": "2026-12-22",
@@ -1676,6 +1703,19 @@
     "type": "Music"
   },
   {
+    "title": "Dance Fit Fusion w/Marlen",
+    "href": "https://koto.org/event/dance-fit-fusion-w-marlen/",
+    "date": "2026-12-22",
+    "time": "5:00 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/DANCE-FIT-2.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Join Marlen for a high-energy dance fitness class fused with barre, pilates and stretching that mixes low-intensity and high-intensity moves for an interval-style, calorie-burning workout that will tone your body and boost your endurance…",
+    "type": "Music"
+  },
+  {
     "title": "Weekly Young Adult Gathering",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2026-12-22",
@@ -1686,6 +1726,32 @@
     "category": "Community Event",
     "source": "Beacon",
     "desc": "Gather for food, conversation and bible study downstairs at The Well.",
+    "type": "Food & Drink"
+  },
+  {
+    "title": "Elf – The Musical",
+    "href": "https://koto.org/event/elf-the-musical/2026-12-22/",
+    "date": "2026-12-22",
+    "time": "6:00 PM",
+    "location": "Sheridan Opera House, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts…",
+    "type": "Arts & Film"
+  },
+  {
+    "title": "Adult Craft Night At Communion Wine Bar: Wooden Ornaments",
+    "href": "https://koto.org/event/adult-craft-night-at-communion-wine-bar-wooden-ornaments/",
+    "date": "2026-12-22",
+    "time": "6:00 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/wooden.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Join the library and our very own crafter queen, Melissa Sumpter, for a festive Adult Craft Night at Communion Wine Bar in Mountain Village. We'll be making beautiful wooden decoupage ornaments as part of Mountain Village's Very Merry…",
     "type": "Food & Drink"
   },
   {
@@ -1713,6 +1779,32 @@
     "source": "Mountain Village",
     "desc": "This community workshop in Mountain Village brings together facilitators from Through the Woods Doula, EcoAction Partners, and the Wilkinson Public Library to explore the emotional landscape of living through environmental change. The…",
     "type": "Talks & Classes"
+  },
+  {
+    "title": "Drop in Ping Pong at WPL",
+    "href": "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-23/",
+    "date": "2026-12-23",
+    "time": "10:00 AM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/dec-7.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and…",
+    "type": "Outdoors & Sports"
+  },
+  {
+    "title": "Christmas Eve Worship Service",
+    "href": "https://www.telluride.com/event/christmas-eve-worship-service/",
+    "date": "2026-12-24",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/64741/img_2367.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "A Christmas Eve worship service hosted by Alpine Chapel, open to all members of the community. The service takes place in Telluride on December 24, 2026.",
+    "type": "Community"
   },
   {
     "title": "Christmas Eve Torchlight Parade",
@@ -2002,6 +2094,19 @@
     "source": "Telluride.com",
     "desc": "Watch as Telluride Ski and Snowboard School instructors meander down the mountain with torches to light up the …",
     "type": "Festivals"
+  },
+  {
+    "title": "Countdown to 2027",
+    "href": "https://www.telluride.com/event/countdown-to-2027/",
+    "date": "2026-12-31",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/51024/elisha-terada-_b4ppn1ssgw-unsplash.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "The Town of Telluride invites residents and visitors to celebrate New Year's Eve with a community-wide celebration on …",
+    "type": "Community"
   },
   {
     "title": "Mascolo",
@@ -2399,6 +2504,32 @@
     "endDate": "2027-02-07"
   },
   {
+    "title": "Movies Under the Stars",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/movies-under-the-stars/",
+    "date": "2027-01-09",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/35410/mus_social_1200x628_2026.png",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "Movies Under the Stars returns to the Conference Center Plaza in Mountain Village this summer, with outdoor film screenings held every Saturday at dusk from June 13 through August 15. The series is a free community event hosted by Mountain…",
+    "type": "Arts & Film"
+  },
+  {
+    "title": "Mind Blown Telluride",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-7/",
+    "date": "2027-01-09",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/49016/mountain_village_website.jpg",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "Magician Ty Gallenbeck presents Mind Blown Telluride. Since 2016 this highly acclaimed show has become a favorite of locals, tourist and celebrities.",
+    "type": "Community"
+  },
+  {
     "title": "Monthly Welcome Home Alliance Veteran's Coffee @ The Sherbino",
     "href": "https://events.ourayridgwayevents.com/event/monthly-welcome-home-alliance-veterans-coffee-the-sherbino",
     "date": "2027-01-12",
@@ -2476,6 +2607,19 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "AI has entered the agentic era. Tools that once answered questions can now plan, act, and complete multi-step work. The Telluride Foundation and Telluride Science invite local leaders, business owners, nonprofits, and residents to explore…",
     "type": "Outdoors & Sports"
+  },
+  {
+    "title": "Pink Fuzz w/ Megaface",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=pink-fuzz-w-megaface",
+    "date": "2027-01-14",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/1d104e47-b207-464f-9410-f7c1ef52bc1a/-/crop/1544x618/0,1381/-/preview/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "Pink Fuzz, a Denver-based three-piece band led by a brother-sister duo, brings their sound to The Alibi for a night of live music with support from Megaface. The show begins at 9:00 PM.",
+    "type": "Music"
   },
   {
     "title": "Ski and Board Days",
@@ -3078,5 +3222,18 @@
     "source": "The Alibi",
     "desc": "Hunter Archer & the Quiver take the stage at The Alibi for a late-night live music set. The band has been described as \"acoustically electric and eclectic,\" suggesting a dynamic sound that blends multiple influences.",
     "type": "Music"
+  },
+  {
+    "title": "Augment Music at the SHOW Bar: Apres Nova",
+    "href": "https://www.telluride.com/event/augment-music-at-the-show-bar/",
+    "date": "2027-02-09",
+    "time": "7:00 PM",
+    "location": "SHOW Bar",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-3.jpg",
+    "category": "",
+    "source": "Telluride.com",
+    "desc": "The series celebrates our Telluride-area musicians in an intimate setting and offers shows that are free to the community.",
+    "type": "Community"
   }
 ]

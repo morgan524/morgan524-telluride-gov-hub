@@ -1,60 +1,5 @@
 [
   {
-    "title": "Telluride Mountain School Open House",
-    "link": "https://koto.org/event/telluride-mountain-school-open-house-4/",
-    "description": "Telluride Mountain School is hosting an open house where prospective families and community members can step directly into the learning environment rather than sit through a formal presentation. Visitors are welcome to explore classrooms, meet teachers and students, and experience firsthand the school's approach to curiosity, connection, and real-world learning.",
-    "pubDate": "2026-12-10T09:00:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Telluride Mountain School",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/09/Screenshot-2026-09-18-at-2.05.52-PM.png"
-  },
-  {
-    "title": "Booze and Books",
-    "link": "https://koto.org/event/booze-and-books/",
-    "description": "Sip on a libation while chatting with other bibliophiles about books you have read recently. It's totally open ended and open to everyone! 5:15 the second Thursday of every month. The library will get some apps for the table; you purchase your own beverage. Please sign up in advance. This month we will meet at Liz. 200 West Colorado Ave (entrance is on Fir Street)",
-    "pubDate": "2026-12-10T17:15:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Liz, Telluride",
-    "imageUrl": ""
-  },
-  {
-    "title": "The Creative Exchange at Telluride Arts HQ",
-    "link": "https://koto.org/event/the-creative-exchange-at-telluride-arts-hq-2/2026-12-10/",
-    "description": "The Creative Exchange is a brand-new monthly series by Telluride Arts designed for the artists and creatives who call Telluride home. It’s a space where emerging and established artists gather to share the knowledge, skills, and stories that fuel their work. Think of it as an open source model for creativity—where we learn from each other, swap ideas, and help strengthen one another’s practice. Each session is hosted by local artists and creative leaders who bring their own perspectives, techniques, and creative journeys into the room. Topics may span everything from the business of art and professional development, to creative process, storytelling, collaboration, and the philosophical underpinnings of making art. Whether you’re a full-time working artist, an educator, a student, a maker, or simply someone curious about creative expression, the Creative Exchange is open to you. …",
-    "pubDate": "2026-12-10T17:30:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Telluride Arts HQ, TELLURIDE",
-    "imageUrl": "https://koto.org/wp-content/uploads/2025/12/Screenshot-2025-12-17-at-4.42.32-PM.png"
-  },
-  {
-    "title": "PI Avy Fund Backcountry Chat",
-    "link": "https://koto.org/event/pi-avy-fund-backcountry-chat/",
-    "description": "Join the Telluride Mountain Club and PI Avy Fund for our first Backcountry Chat of the season! We will cover several important topics to help backcountry users get dialed before heading into the mountains this season. Colorado Avalanche Information Center (CAIC) forecaster, Chris Dickson, will provide an update on current snowpack conditions and share tips for the season ahead. Telluride Helitrax Program Director, Matt Steen, will walk attendees through the local backcountry radio system, while Search and Rescue Specialist, Fischer Hazen, will share best practices for communicating with Search and Rescue via satellite inReach. The event is free, and pizza will be provided!",
-    "pubDate": "2026-12-10T18:00:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Wilkinson Public Library, Telluride",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/DSC02424-scaled.jpg"
-  },
-  {
-    "title": "Telluride Gold Kings Play the Sheridan Historic Bar",
-    "link": "https://koto.org/event/telluride-gold-kings-play-the-sheridan-historic-bar-2/2026-12-10/",
-    "description": "The Telluride Gold Kings play their weekly show at the Sheridan Historic Bar (note: No show on December 24 or 31)",
-    "pubDate": "2026-12-10T18:00:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Sheridan Historic Bar, Telluride",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/GoldKings_July4-1.jpg"
-  },
-  {
     "title": "Ski Film: Warren Miller's Day Off",
     "link": "https://koto.org/event/ski-film-warren-millers-day-off/",
     "description": "Warren Miller's *Days Off*, the legendary ski film franchise's 77th installment, comes to the Sheridan Opera House in Telluride. The film follows host Katie Burrell and the world's top snow sports athletes across global destinations, capturing unscripted, competition-free riding from Alaska heli-drops to high-alpine terrain.",
@@ -385,6 +330,17 @@
     "imageUrl": "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
   },
   {
+    "title": "People's March",
+    "link": "https://koto.org/event/peoples-march/",
+    "description": "The next People's March is Saturday, December 19th. Meet at the San Miguel County Courthouse at noon. Speakers will be Sarah Holbrooke and Robert Biener.",
+    "pubDate": "2026-12-19T12:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "San Miguel County Courthouse, TELLURIDE",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/image0-8.jpeg"
+  },
+  {
     "title": "Live Music in the Après Lounge at Mountain Lodge Telluride",
     "link": "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-19/",
     "description": "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
@@ -471,5 +427,71 @@
     "category": "Community Event",
     "location": "Sheridan Opera House, Telluride",
     "imageUrl": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
+  },
+  {
+    "title": "Drop in Ping Pong at WPL",
+    "link": "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-22/",
+    "description": "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed – just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estará instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego clásico con familia y amigos. No necesita registrarse – ¡simplemente venga!",
+    "pubDate": "2026-12-22T10:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/dec-7.png"
+  },
+  {
+    "title": "Brain Health Fitness and Connection",
+    "link": "https://koto.org/event/brain-health-fitness-and-connection/2026-12-22/",
+    "description": "A brain and body fitness program at Wilkinson Public Library, featuring Ageless Grace®, a chair-based exercise program rooted in the science of neuroplasticity. The 21 simple movements are designed to be accessible and playful, promoting cognitive and physical wellbeing for participants of all ages.",
+    "pubDate": "2026-12-22T10:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/brain.png"
+  },
+  {
+    "title": "Dance Fit Fusion w/Marlen",
+    "link": "https://koto.org/event/dance-fit-fusion-w-marlen/",
+    "description": "Join Marlen for a high-energy dance fitness class fused with barre, pilates and stretching that mixes low-intensity and high-intensity moves for an interval-style, calorie-burning workout that will tone your body and boost your endurance without even realizing how hard you are working. It is exercise in disguise! No dance experience is required—just bring your energy, a water bottle, and a smile. This class is free and open to the public, but donations for the instructor are always welcome. Únete a Marlen para una clase de fitness de baile llena de energía combinada con barre, pilates y estiramientos que combina movimientos de baja y alta intensidad para un entrenamiento de intervalos que quema calorías, tonificando tu cuerpo y aumentando tu resistencia sin darte cuenta de lo duro que estás trabajando. ¡Es ejercicio disfrazado! No se requiere experiencia en baile—solo lleva tu energía, una botella de agua y una sonrisa. …",
+    "pubDate": "2026-12-22T17:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/DANCE-FIT-2.png"
+  },
+  {
+    "title": "Elf – The Musical",
+    "link": "https://koto.org/event/elf-the-musical/2026-12-22/",
+    "description": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
+    "pubDate": "2026-12-22T18:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Sheridan Opera House, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
+  },
+  {
+    "title": "Adult Craft Night At Communion Wine Bar: Wooden Ornaments",
+    "link": "https://koto.org/event/adult-craft-night-at-communion-wine-bar-wooden-ornaments/",
+    "description": "Join the library and our very own crafter queen, Melissa Sumpter, for a festive Adult Craft Night at Communion Wine Bar in Mountain Village. We'll be making beautiful wooden decoupage ornaments as part of Mountain Village's Very Merry Market. All supplies will be provided, and no experience is necessary. Come get creative and enjoy a little holiday cheer! This event is free and for adults only.",
+    "pubDate": "2026-12-22T18:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/wooden.png"
+  },
+  {
+    "title": "Drop in Ping Pong at WPL",
+    "link": "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-23/",
+    "description": "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed – just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estará instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego clásico con familia y amigos. No necesita registrarse – ¡simplemente venga!",
+    "pubDate": "2026-12-23T10:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/dec-7.png"
   }
 ]

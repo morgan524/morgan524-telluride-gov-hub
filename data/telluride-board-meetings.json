@@ -140,5 +140,14 @@
     "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     "time": "5:30 PM",
     "civicwebId": 8373
+  },
+  {
+    "date": "March 11, 2027",
+    "title": "Town Council Retreat",
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8339",
+    "hasAgenda": false,
+    "location": "TBD",
+    "time": "9:00 AM",
+    "civicwebId": 8339
   }
 ]

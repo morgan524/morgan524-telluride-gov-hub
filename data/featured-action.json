@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-10T09:20:31.280Z",
+ "generated": "2026-12-11T05:40:41.460Z",
  "pinned": false,
  "topic": "code",
  "topicLabel": "Code Changes & Accelerated Review",
- "headline": "Code Changes & Accelerated Review goes before Planning Commission Meeting on Thursday, December 10",
- "blurb": "One substantive item on the December 10 agenda: the Planning Commission takes up proposed amendments to Land Use Code Section 5-1303 G, the county's Affordable Housing Impact Mitigation Fee. The commission will consider and make a recommendation — meaning this goes to the BOCC before anything is final.",
+ "headline": "Code Changes & Accelerated Review goes before Town Council on Tuesday, December 15",
+ "blurb": "The big structural item is a resolution to establish a Sewer Authority — a governance move that could reshape how wastewater infrastructure gets managed and funded in town. Council also takes up an intergovernmental agreement with Norwood on affordable housing unit allocation for Proposition 123 compliance, which speaks to the ongoing regional scramble to meet state housing mandates. A third IGA covers the Southwestern Colorado Opioid Regional Council.",
  "images": [],
  "deepDive": {
   "label": "Code Changes & Accelerated Review",
   "href": "/deep-dive-code.html"
  },
  "meeting": {
-  "title": "Planning Commission Meeting",
-  "sourceLabel": "San Miguel County",
-  "date": "2026-12-10",
-  "humanDate": "Thursday, December 10",
-  "time": "9:00 AM",
-  "location": "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
-  "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1079/files/agenda/2081",
+  "title": "Town Council",
+  "sourceLabel": "Town of Telluride",
+  "date": "2026-12-15",
+  "humanDate": "Tuesday, December 15",
+  "time": "9:30 AM",
+  "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+  "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047",
   "hasAgenda": true,
-  "packetUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1079/files/agenda/2086",
-  "link": "https://sanmiguelcoco.portal.civicclerk.com/event/1079/files/agenda/2081",
-  "zoomLink": "https://us06web.zoom.us/j/85095578704?pwd=OOSbmnUKj5tHkjTXYS15TV55G1PNiv.1",
-  "livestream": "https://www.youtube.com/@sanmiguelcountyco/streams"
+  "packetUrl": "https://telluride-co.civicweb.net/document/450218/",
+  "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047",
+  "zoomLink": "https://us06web.zoom.us/meeting/register/55nIyGdSRnGwsxXHqtuOyQ",
+  "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams"
  }
 }

@@ -61,11 +61,11 @@
   },
   {
     "date": "December 14, 2026",
-    "time": "4:00 PM",
-    "title": "Open Space Commission Meeting",
+    "time": "7:00 PM",
+    "title": "San Miguel Basin Fair Board",
     "type": "other",
-    "location": "333 West Colorado Ave, 2nd floor, Telluride, CO 81435",
-    "civicClerkId": 1060,
+    "location": "1110 Summit Street, Norwood Sheriff Annex, Norwood, CO 81423",
+    "civicClerkId": 1187,
     "note": null
   },
   {
@@ -220,6 +220,15 @@
     "type": "bocc",
     "location": "333 West Colorado Ave, 2nd Floor, Telluride, CO 81435",
     "civicClerkId": 1136,
+    "note": null
+  },
+  {
+    "date": "March 10, 2027",
+    "time": "9:30 AM",
+    "title": "Board of County Commissioners Meeting",
+    "type": "bocc",
+    "location": "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
+    "civicClerkId": 1160,
     "note": null
   }
 ]

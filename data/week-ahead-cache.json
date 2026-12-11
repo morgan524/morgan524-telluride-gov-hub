@@ -1,26 +1,22 @@
 {
-  "hash": "7f1ff8029bb5e5e1279c42a96d09a1c1804ad416",
-  "lede": "The biggest thing on the government calendar this week is a cluster of consequential votes on Wednesday the 10th: Mountain Village Council takes up the Alexander Parcel feasibility report and a vote on whether to move the Ilium Valley community housing project into entitlements, while also holding public hearings on the 2027 budget and property assessments; the San Miguel County Planning Commission weighs proposed changes to the Affordable Housing Impact Mitigation Fee; and the regional transit board certifies its FY27 mill levy and budget and opens a discussion on gondola O&M costs after 2027. Come Friday, the ski resort opens and the Housing Authority lottery draws the single buyer for Spruce House Unit H from a pool of seven qualified households.",
+  "hash": "420ca7d5032df0e9b465f8258f2abfce2928448f",
+  "lede": "The mountain opens Friday — ski resort Opening Day is here — but the week's most consequential business happens Monday through Tuesday in the meeting rooms. On Monday, a lottery drawing decides which of seven qualifying households gets to purchase Spruce House Unit H, one of the few affordable ownership units to come available in town. Tuesday, Town Council takes up a resolution to create a Sewer Authority and an intergovernmental agreement with Norwood tied to Proposition 123 affordable housing compliance — two items with long tails for how this town grows and governs itself.",
   "notable": [
     {
       "id": 0,
-      "stake": "Vote on Ilium Valley housing entitlements and public hearing on 2027 budget."
+      "stake": "Lottery determines who gets to buy one of Telluride's scarce affordable ownership units."
     },
     {
-      "id": 1,
-      "stake": "County may recommend changes to affordable housing impact fee structure."
+      "id": 8,
+      "stake": "Council votes on new Sewer Authority and a regional Prop 123 affordable housing compliance agreement."
     },
     {
-      "id": 4,
-      "stake": "Mill levy certified, FY27 budget adopted, and gondola cost future discussed."
-    },
-    {
-      "id": 5,
-      "stake": "Lottery determines who gets to buy the one available affordable ownership unit."
+      "id": 14,
+      "stake": "HARC rules on a floor-area addition at 432 W Colorado Ave, West Telluride."
     },
     {
       "id": 12,
-      "stake": "Resolution to create a Sewer Authority could reshape wastewater governance and funding."
+      "stake": "Public hearing on Ouray County resolution to amend land use and road fee schedules."
     }
   ]
 }

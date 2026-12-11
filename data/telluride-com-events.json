@@ -72,17 +72,6 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/62697/screenshot_2026-06-03_at_1_50_16_pm.800x533.webp"
   },
   {
-    "title": "Noel Night",
-    "link": "https://www.telluride.com/event/noel-night/",
-    "description": "Noel Night marks the beginning of the holiday season with the lighting of the ceremonial Ski Tree, and shopping at …",
-    "pubDate": "2026-12-09",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/28866/noelnight-9-2100x1400-68fad2f3-c123-4d8b-bca6-f74e15695306.800x533.webp"
-  },
-  {
     "title": "Telluride Art Walk",
     "link": "https://www.telluride.com/event/telluride-art-walk/",
     "description": "The Telluride Art Walk is a lively monthly celebration of art, community, and creativity in downtown Telluride and …",
@@ -95,15 +84,16 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/36708/download_2.800x533.webp"
   },
   {
-    "title": "Noel Night Party at The Alibi!",
-    "link": "https://www.telluride.com/event/noel-night-party-at-the-alibi/",
-    "description": "Moon Bear Jewels, Tim's Naturals, Roaming a Rock Creative, July 5, Telluride Theater, and Telluride Wheelhouse are …",
-    "pubDate": "2026-12-09",
+    "title": "Secret Sips at The National",
+    "link": "https://www.telluride.com/event/secret-sips-at-the-national/",
+    "description": "It is the final week of Secret Sips. After December 19th, it’s off the books. Follow @nationaltelluride on Instagram, …",
+    "pubDate": "2026-12-10",
+    "endDate": "2026-12-20",
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
     "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64515/dsc_0781.800x533.webp"
+    "imageUrl": "https://www.telluride.com/site/assets/files/64691/national_content_calendar_december.800x533.webp"
   },
   {
     "title": "The Regular",
@@ -267,6 +257,17 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/63709/12.800x533.webp"
   },
   {
+    "title": "The Land Can&#039;t Wait: An Evening with Bears Ears Partnership",
+    "link": "https://www.telluride.com/event/the-land-cant-wait-an-evening-with-bears-ears-partnership/",
+    "description": "Join Patagonia Telluride, Bears Ears Partnership, and Visit With Respect for an evening of appreciation for Bears Ears …",
+    "pubDate": "2026-12-18",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64645/bears_ears_flyer.800x533.webp"
+  },
+  {
     "title": "From Mozart to Piazzolla",
     "link": "https://www.telluride.com/event/from-mozart-to-piazzolla-an-evening-of-piano-and-violin/",
     "description": "A piano and violin recital featuring works by Mozart, Piazzolla, Villa-Lobos, Elgar, and other composers, spanning classical and tango traditions. The program traces a musical journey from the elegance of the classical era to the passionate rhythms of 20th-century Latin American composition.",
@@ -287,6 +288,17 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/60167/website_event_header_image_2000x1000.800x533.webp"
+  },
+  {
+    "title": "Christmas Eve Worship Service",
+    "link": "https://www.telluride.com/event/christmas-eve-worship-service/",
+    "description": "A Christmas Eve worship service hosted by Alpine Chapel, open to all members of the community. The service takes place in Telluride on December 24, 2026.",
+    "pubDate": "2026-12-24",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64741/img_2367.800x533.webp"
   },
   {
     "title": "Christmas Eve Torchlight Parade",
@@ -389,6 +401,17 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/43841/torch2-2100x1400-0321debd-b521-4a85-89e7-ae7e6aba206f.800x533.webp"
+  },
+  {
+    "title": "Countdown to 2027",
+    "link": "https://www.telluride.com/event/countdown-to-2027/",
+    "description": "The Town of Telluride invites residents and visitors to celebrate New Year's Eve with a community-wide celebration on …",
+    "pubDate": "2026-12-31",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/51024/elisha-terada-_b4ppn1ssgw-unsplash.800x533.webp"
   },
   {
     "title": "Mascolo",

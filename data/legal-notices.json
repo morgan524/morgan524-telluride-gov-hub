@@ -361,46 +361,6 @@
     "noticeKey": "COL-000299-wilson-mesa-budget-2027"
   },
   {
-    "title": "Public Hearing -- Proposed 2027 Budget Ordinance & 2026 Budget Revision (Town of Mountain Village)",
-    "entity": "Town of Mountain Village",
-    "entityClass": "ent-county",
-    "entityLogo": "telluride",
-    "icon": "📋",
-    "iconClass": "type-hearing",
-    "type": "Ordinance",
-    "filterTag": "ordinance",
-    "summary": "The Town of Mountain Village will hold a public hearing on a proposed ordinance to adopt the 2027 budget and revise the 2026 budget, as well as an ordinance levying property taxes for 2026 to be collected in 2027. The hearing begins at 2:00 p.m. on December 10, 2026, at Mountain Village Town Hall and via Zoom. Public comment is invited and the proposed ordinances and budgets are available for inspection on the Town's website.",
-    "deadline": "December 10, 2026",
-    "expires": "2026-12-10",
-    "dates": "12/3",
-    "papers": [
-      "ttimes_1203"
-    ],
-    "url": "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
-    "address": "Mountain Village Town Hall, 455 Mountain Village Blvd, Suite A, Mountain Village, CO",
-    "noticeKey": "COL-000306-mv-budget-ordinance-2027"
-  },
-  {
-    "title": "Public Hearing -- San Miguel County Planning Commission Regular Meeting (December 10, 2026)",
-    "entity": "San Miguel County Planning Commission",
-    "entityClass": "ent-county",
-    "entityLogo": "county",
-    "icon": "🏛️",
-    "iconClass": "type-rfp",
-    "type": "Public Notice",
-    "filterTag": "public-entity",
-    "summary": "San Miguel County Planning Commission will hold its regular meeting on December 10, 2026, at 9:00 a.m. at 333 West Colorado Ave., Second Floor, Telluride, also available via Zoom. The agenda includes consideration of amendments to Land Use Code Section 5-1303 G regarding the Affordable Housing Impact Mitigation Fee. Members of the public may participate in person or remotely.",
-    "deadline": "December 10, 2026",
-    "expires": "2026-12-10",
-    "dates": "12/3",
-    "papers": [
-      "ttimes_1203"
-    ],
-    "url": "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
-    "address": "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
-    "noticeKey": "COL-000308-smc-planning-commission-2026-12-10"
-  },
-  {
     "title": "RFP -- Slash Pile Burning, Community Scale Shaded Fuel Break Project (Town of Mountain Village)",
     "entity": "Town of Mountain Village",
     "entityClass": "ent-county",
@@ -553,7 +513,7 @@
     "summary": "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
     "deadline": "Closes 2/20/2026",
     "expires": "2026-02-20",
-    "dates": "12/10",
+    "dates": "12/11",
     "url": "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
     "address": "",
     "smcBidID": "212"
