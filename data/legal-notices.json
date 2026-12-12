@@ -480,5 +480,22 @@
     "address": "South Fork of San Miguel River; NE1/4 NE1/4 Sec. 20, T. 42 N., R. 9 W., N.M.P.M. (diversion); SW1/4 SE1/4 Sec. 17, T. 42 N., R. 9 W., N.M.P.M. (Horse Pond); San Miguel County, CO",
     "noticeKey": "26CW3061",
     "caseNumber": "26CW3061"
+  },
+  {
+    "title": "Request for Proposal -- County Jail Medical Provider",
+    "entity": "San Miguel County",
+    "entityClass": "ent-county",
+    "entityLogo": "county",
+    "icon": "🏛️",
+    "iconClass": "type-rfp",
+    "type": "Request for Proposal",
+    "filterTag": "public-entity",
+    "summary": "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
+    "deadline": "Closes 2/20/2026",
+    "expires": "2026-02-20",
+    "dates": "12/12",
+    "url": "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
+    "address": "",
+    "smcBidID": "212"
   }
 ]

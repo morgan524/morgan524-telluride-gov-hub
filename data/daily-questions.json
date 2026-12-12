@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "One board, four procurements — what's the priority?",
+    "body": "The Board of County Commissioners is set to consider several procurement requests at once — a Housing Action Plan, a trail connector project, fuel island canopy construction, and a material hauling quote. That's a lot of county dollars moving in different directions at the same meeting. Some residents will say housing deserves top attention; others will point to infrastructure or open space. None of these are final votes yet — just procurement steps. But where the county starts spending attention usually signals where things are headed.\n\nWhich of these procurement priorities feels most urgent to you right now?",
+    "choices": [
+      "Housing Action Plan first",
+      "Trail and open space first",
+      "Infrastructure comes first",
+      "It's complicated"
+    ],
+    "sourceUrl": "/gov-hub.html",
+    "topics": [
+      "meeting"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "title": "The employee housing rulebook — worth a second look?",
     "body": "The Planning & Zoning Commission is expected to take up a comprehensive review of Telluride's Employee Rental Housing Policies. The Town is seeking consulting services to evaluate the program — so nothing's been rewritten yet, just examined.\n\nSome residents will say the policies need updating to actually house the workforce that keeps this place running. Others will wonder whether bringing in outside consultants opens the door to changes that chip away at what little affordable inventory exists. Both concerns are real.\n\nWhat should a review like this prioritize?",
@@ -419,21 +434,6 @@
     "body": "The Liquor Licensing Authority meets November 19 to review license applications or modifications. The setup is worth noting: the hearing officer handles most matters, but new licenses require Town Council approval — and both local and state sign-off are needed before anything is issued. Some residents will say that two-step process is exactly the right amount of scrutiny for a small mountain town. Others will say it's a gauntlet that slows legitimate businesses down. Neither side is wrong.\n\nSo where do you land — is the dual-approval requirement the right call, or is it more hurdle than help?",
     "choices": [
       "Right amount of oversight",
-      "Too many hoops",
-      "Depends on the applicant",
-      "It's complicated"
-    ],
-    "sourceUrl": "/gov-hub.html",
-    "topics": [
-      "meeting"
-    ]
-  },
-  {
-    "date": "2026-11-12",
-    "title": "New pour, new rules",
-    "body": "The Liquor Licensing Authority meets to act on license applications or modifications. The hearing officer handles most matters, but new licenses require Town Council approval — and both local and state sign-off are needed before anything is issued. That split process is where the tension lives. Some residents see multiple checkpoints as the right way to protect the character of a small town. Others think the layered approval structure slows legitimate business down or gives too many hands a veto. So: does the current approval process strike the right balance — or is it too much gatekeeping for a place this size?",
-    "choices": [
-      "The checkpoints make sense",
       "Too many hoops",
       "Depends on the applicant",
       "It's complicated"

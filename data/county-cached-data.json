@@ -76,7 +76,9 @@
     "type": "bocc",
     "location": "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
     "civicClerkId": 1037,
-    "note": null
+    "note": null,
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1037/files/agenda/2107",
+    "packetUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1037/files/agenda/2108"
   },
   {
     "date": "December 18, 2026",

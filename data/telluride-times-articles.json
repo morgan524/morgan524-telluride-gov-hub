@@ -1,5 +1,17 @@
 [
   {
+    "title": "Telluride High School student soars to success … literally",
+    "source": "Telluride Times",
+    "date": "December 12, 2026",
+    "firstSeen": "2026-12-12",
+    "newsTopic": "education",
+    "copy": "THS senior Evan Stogner earned his pilot's license at 18 after logging 109.3 flight hours in Montrose and Denver over the past year, working multiple jobs and rising at 3:30 a.m. to fit in lessons during a Denver internship. The Miner School's flexible schedule made it manageable. He's already flying solo to Cortez, Moab, and Grand Junction and has his sights set on an Airline Transport Pilot certificate.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news/article_7d2759df-de10-4552-be81-da092fec60b5.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/8/03/80334232-f197-4027-9c7a-630989cceb2a/6b1c3e0aacb5b.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "County commissioners approve final 2027 budget",
     "source": "Telluride Times",
     "date": "December 11, 2026",
@@ -41,8 +53,8 @@
     "date": "December 11, 2026",
     "firstSeen": "2026-12-11",
     "newsTopic": "education",
-    "copy": "The numbers tell just part of the story. According to the Colorado Healthy Kids Survey — the state’s look at the health and well-being of young people administered every two years — 17% of Telluride High School students reported vaping…",
-    "claudeSummary": false,
+    "copy": "Telluride High School reports 17% of students vaped in the past 30 days — down from 42% in 2017 but still above the state average of 10%. The school is launching a student-led \"Ditch the Vape\" campaign with peer-made posters, lockboxes in bathrooms for discreet vape disposal, and free quit resources. The goal is to cut those numbers by half by fall 2027.",
+    "claudeSummary": true,
     "href": "https://www.telluridenews.com/news/article_b11fb4e5-3467-4aa6-89d8-9869cee099ec.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/5f/b5f14c2e-13b2-43a4-80bd-25b045439b3b/6b19fa91cc6c7.image.jpg",
     "imgHiRes": true
@@ -697,6 +709,15 @@
     "imgHiRes": true
   },
   {
+    "title": "Town Council adopts 2027 fees and charges",
+    "source": "Town of Telluride",
+    "date": "November 24, 2026",
+    "newsTopic": "government",
+    "copy": "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
+    "href": "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
+    "img": ""
+  },
+  {
     "title": "Town Manager's Report",
     "source": "Town of Ridgway",
     "date": "December 7, 2026",
@@ -710,7 +731,7 @@
   {
     "title": "Ridgway Planning Commission Meeting Agenda for December 16, 2026 - Notice dated December 11, 2026",
     "source": "Town of Ridgway",
-    "date": "December 11, 2026",
+    "date": "December 12, 2026",
     "firstSeen": "2026-12-11",
     "newsTopic": "community",
     "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -732,7 +753,7 @@
   {
     "title": "Notice and Call of 2027 Fiscal Year Budget Meetings of the Ridgway Town Council - Notice dated September 10, 2026",
     "source": "Town of Ridgway",
-    "date": "December 11, 2026",
+    "date": "December 12, 2026",
     "firstSeen": "2026-12-09",
     "newsTopic": "government",
     "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -743,7 +764,7 @@
   {
     "title": "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     "source": "Town of Ridgway",
-    "date": "December 11, 2026",
+    "date": "December 12, 2026",
     "firstSeen": "2026-12-09",
     "newsTopic": "housing",
     "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",

@@ -6,47 +6,8 @@
     <atom:link href="https://livabletelluride.org/feed-family.xml" rel="self" type="application/rss+xml" />
     <description>Storytime, youth programs, and all-ages activities — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:08:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:17:59 GMT</lastBuildDate>
     <ttl>360</ttl>
-    <item>
-      <title>[Fri, Dec 11] WinterSing!</title>
-      <link>https://www.telluride.com/event/telluride-choral-society-wintersing/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/wintersing%7C2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/45744/download_7.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
-📍 Telluride, CO
-
-Telluride Choral Society's annual celebration of Holiday music featuring the Telluride adult Chorale and Youth Choir. A …]]></description>
-      <media:content url="https://www.telluride.com/site/assets/files/45744/download_7.800x533.webp" medium="image" />
-      <category>Community Event</category>
-      <category>Telluride.com</category>
-    </item>
-    <item>
-      <title>⚡ [Meeting] Telluride Housing Authority Subcommittee Special Meeting - Dec 11 2026 — 2026-12-11</title>
-      <link>https://livabletelluride.org/gov-hub.html</link>
-      <guid isPermaLink="false">https://livabletelluride.org/meeting/telluride%7C2026-12-11%7CTelluride%20Housing%20Authority%20Subcommittee%20Special%20Meeting%20-%20Dec%2011%202026</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Town of Telluride • 2026-12-11
-
-A single affordable ownership unit is on the line — Spruce House Unit H at 226 East Pacific Avenue goes through a formal lottery drawing under the Affordable Housing Guidelines. Seven households qualified, with entries ranging from one to three based on eligibility criteria. The drawing determines who gets the opportunity to purchase the unit.
-
-⚡ Why it matters: One affordable ownership unit awarded by lottery among seven qualified households.]]></description>
-      <category>Meeting</category>
-      <category>Town of Telluride</category>
-    </item>
-    <item>
-      <title>[Fri, Dec 11] You &amp; Me / Tu Y Yo</title>
-      <link>https://telluridelibrary.libcal.com/event/17874702?hs=a</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/you%20and%20me%20tu%7C2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 17:30:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_30_13_07_23.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
-📍 Kids Area
-
-10:30 AM – 11:00 AM · Join us every Friday for a fun and engaging parent-child program designed for preschoolers! Each week, we explore a new theme through hands-on activities that spark creativity. &iexcl;Acomp&aacute;&ntilde;enos todos los viernes en un programa divertido y din&aacute;mico para padres e hijos, dise&ntilde;ado para ni&ntilde;os en edad preescolar! Cada semana exploramos un tema nuevo a trav&eacute;s de actividades pr&aacute;cticas que estimulan la creatividad.]]></description>
-      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_30_13_07_23.png" medium="image" />
-      <category>Community Event</category>
-      <category>Wilkinson Public Library</category>
-    </item>
     <item>
       <title>[Sat, Dec 12] Holiday Prelude</title>
       <link>https://koto.org/event/holiday-prelude/</link>
@@ -61,13 +22,28 @@ Celebrate the magic of the season at Holiday Prelude in Mountain Village, Decemb
       <category>KOTO</category>
     </item>
     <item>
-      <title>[Meeting] Telluride Board of Education Work Session — 2026-12-14</title>
+      <title>[Sat, Dec 12] Papá Noel</title>
+      <link>https://telluridelibrary.libcal.com/event/18042780?hs=a</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/pap%20noel%7C2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 20:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_18_17_37_10.jpeg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
+📍 Telluride Elementary School
+
+1:00 PM – 4:00 PM · Cada a&ntilde;o celebramos las fiestas juntos. &Uacute;nete a nosotros para nuestro divertido evento familiar, Pap&aacute; Noel. Todos son bienvenidos a unirse. tendremos comida, una pi&ntilde;ata, santa har&aacute; un appearance y regalos para dar. Every year we celebrate the holidays together. Join us for our fun family event, Papa Noel. Everyone is welcome to join. we will have food, a pi&ntilde;ata, santa will make an appearance and gifts to give.]]></description>
+      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_18_17_37_10.jpeg" medium="image" />
+      <category>Community Event</category>
+      <category>Wilkinson Public Library</category>
+    </item>
+    <item>
+      <title>⚡ [Meeting] Telluride Board of Education Work Session — 2026-12-14</title>
       <link>https://livabletelluride.org/gov-hub.html</link>
       <guid isPermaLink="false">https://livabletelluride.org/meeting/school%7C2026-12-14%7CTelluride%20Board%20of%20Education%20Work%20Session</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Telluride School District • 2026-12-14
 
-The December 14 Telluride Board of Education Work Session agenda hasn't been posted yet.]]></description>
+The Board meets in work session at 3:45 PM in the Bridal Veil District Conference Room. The substantive item is a draft resolution authorizing a Reduction in Force for the 2027-28 school year — the kind of document that follows enrollment in one direction and staffing in another. District enrollment has dropped from 752 students in 2025-26 to 691 this year, with projections pointing to roughly 670 next fall. The resolution, to be formally adopted at a January 19 meeting, would reduce teaching positions by a number of FTE still to be determined, with cost savings also left blank pending final decisions. The board will also debrief on the Colorado Association of School Boards conference, discuss 2027-28 staffing more broadly, hear a housing update and talk through KOTO radio access on December 17.
+
+⚡ Why it matters: Board considers RIF resolution that could cut teaching positions for 2027-28.]]></description>
       <category>Meeting</category>
       <category>Telluride School District</category>
     </item>
@@ -94,17 +70,28 @@ The Ecology Commission meets in work session to develop its recommendations for 
       <category>Town of Telluride</category>
     </item>
     <item>
-      <title>⚡ [Meeting] San Miguel Basin Fair Board — 2026-12-14</title>
+      <title>[Meeting] San Miguel Basin Fair Board — 2026-12-14</title>
       <link>https://livabletelluride.org/gov-hub.html</link>
       <guid isPermaLink="false">https://livabletelluride.org/meeting/county%7C2026-12-14%7CSan%20Miguel%20Basin%20Fair%20Board</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[San Miguel County • 2026-12-14
 
-The San Miguel Basin Fair Board meets in Norwood to work through end-of-year business ahead of the 2027 fair season. On the financial side, the board reviews outstanding sponsorships and takes up the 2027 budget. Proposed rule changes — with a final draft due this month — are back for a decision, along with the ongoing meat processor question. New business includes band and entertainment ideas for next year's fair and a discussion about nonprofit status.
-
-⚡ Why it matters: Fair board votes on 2027 budget and proposed rule changes with final draft due.]]></description>
+The San Miguel Basin Fair Board meets in Norwood to work through end-of-year business ahead of the 2027 fair season. On the financial side, the board reviews outstanding sponsorships and takes up the 2027 budget. Proposed rule changes — with a final draft due this month — are back for a decision, along with the ongoing meat processor question. New business includes band and entertainment ideas for next year's fair and a discussion about nonprofit status.]]></description>
       <category>Meeting</category>
       <category>San Miguel County</category>
+    </item>
+    <item>
+      <title>⚡ [Meeting] Telluride Board of Education Special Meeting — 2026-12-14</title>
+      <link>https://livabletelluride.org/gov-hub.html</link>
+      <guid isPermaLink="false">https://livabletelluride.org/meeting/school%7C2026-12-14%7CTelluride%20Board%20of%20Education%20Special%20Meeting</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Telluride School District • 2026-12-14
+
+The board meets in a brief special session to certify the district's mill levy for tax year 2026 — a state-required deadline action under C.R.S. 39-5-128(1) that must reach the county commissioners by December 15. The total levy comes in at 14.209 mills against a net assessed valuation of roughly $1.61 billion, generating an estimated $22.9 million for the district across San Miguel and Dolores counties. That's up from 12.456 mills the prior year, driven largely by a jump in voter-approved general fund mills from 2.450 to 4.148. The board will discuss the resolution, hear public comment and vote to approve it — all expected to wrap in about 15 minutes before a work session picks up at 3:45 PM.
+
+⚡ Why it matters: Board certifies 14.209-mill levy generating ~$22.9M — a statutory, deadline-driven tax action.]]></description>
+      <category>Meeting</category>
+      <category>Telluride School District</category>
     </item>
     <item>
       <title>[Meeting] Telluride Board of Education Work Session &amp; Special Meeting — 2026-12-14</title>
@@ -113,7 +100,7 @@ The San Miguel Basin Fair Board meets in Norwood to work through end-of-year bus
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[School District R-1 • 2026-12-14
 
-The December 14 Telluride Board of Education Work Session agenda hasn't been posted yet.]]></description>
+Agenda/packet available (PDF).]]></description>
       <category>Meeting</category>
       <category>School District R-1</category>
     </item>
@@ -159,7 +146,7 @@ The December 15 Ophir General Assembly Meeting agenda hasn't been posted yet.]]>
 
 The big structural item is a resolution to establish a Sewer Authority — a governance move that could reshape how wastewater infrastructure gets managed and funded in town. Council also takes up an intergovernmental agreement with Norwood on affordable housing unit allocation for Proposition 123 compliance, which speaks to the ongoing regional scramble to meet state housing mandates. A third IGA covers the Southwestern Colorado Opioid Regional Council. The public hearing involves a temporary-structures permit for patio tents at 138 E Colorado (The Patio, Historic Commercial zone). A work session examines seed funding for creating a Chamber of Commerce. Executive session covers a town manager quarterly personnel check-in and a real property matter.
 
-⚡ Why it matters: Council votes on Sewer Authority creation and a regional Prop 123 housing agreement.]]></description>
+⚡ Why it matters: Council votes on new Sewer Authority and a regional affordable-housing IGA with Norwood.]]></description>
       <category>Meeting</category>
       <category>Town of Telluride</category>
     </item>
@@ -197,17 +184,28 @@ Town Council, Planning & Zoning and HARC are convening together at the Ah Haa Sc
       <category>Town of Telluride</category>
     </item>
     <item>
-      <title>⚡ [Meeting] Board of County Commissioners — 2026-12-15</title>
+      <title>[Meeting] Board of County Commissioners — 2026-12-15</title>
       <link>https://livabletelluride.org/gov-hub.html</link>
       <guid isPermaLink="false">https://livabletelluride.org/meeting/ouray%7C2026-12-15%7CBoard%20of%20County%20Commissioners</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[ouray • 2026-12-15
 
-A public hearing opens the substantive portion of the day — the BOCC takes up Resolution 2026-029 to amend land use and road fee schedules, a change that touches anyone who builds, subdivides or hauls in Ouray County. On the housing front, commissioners consider both a Department of Local Affairs planning grant agreement and a contract with Points Consulting LLC to produce a Housing Action Plan required under SB24-174, the state law pushing counties to get serious about housing supply. The mill levy certification sets the property tax rates that fund county services for the coming year. The board also acts on a countywide EMS intergovernmental agreement with Ridgway Fire Protection District, extends the emergency disaster declaration, and certifies a Proposition 130 funding resolution for the Sheriff's Office. Sitting as the Board of Health and Board of Human Services, commissioners work through public health partnership agreements and human services financial and administrative items. The afternoon closes with performance evaluations for the County Manager and County Attorney, plus a formal order on a personnel termination hearing involving Joseph Bunn following the December 8 hearing.
-
-⚡ Why it matters: Public hearing on Resolution 2026-029 to amend land use and road fee schedules.]]></description>
+A public hearing opens the substantive portion of the day — the BOCC takes up Resolution 2026-029 to amend land use and road fee schedules, a change that touches anyone who builds, subdivides or hauls in Ouray County. On the housing front, commissioners consider both a Department of Local Affairs planning grant agreement and a contract with Points Consulting LLC to produce a Housing Action Plan required under SB24-174, the state law pushing counties to get serious about housing supply. The mill levy certification sets the property tax rates that fund county services for the coming year. The board also acts on a countywide EMS intergovernmental agreement with Ridgway Fire Protection District, extends the emergency disaster declaration, and certifies a Proposition 130 funding resolution for the Sheriff's Office. Sitting as the Board of Health and Board of Human Services, commissioners work through public health partnership agreements and human services financial and administrative items. The afternoon closes with performance evaluations for the County Manager and County Attorney, plus a formal order on a personnel termination hearing involving Joseph Bunn following the December 8 hearing.]]></description>
       <category>Meeting</category>
       <category>ouray</category>
+    </item>
+    <item>
+      <title>[Tue, Dec 15] Brain Health Fitness and Connection</title>
+      <link>https://koto.org/event/brain-health-fitness-and-connection/2026-12-15/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/brain%20health%20fitness%20and%7C2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 17:30:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/brain.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
+📍 Wilkinson Public Library, Telluride
+
+Move your body. Ignite your brain. Connect. Have fun! Ageless Grace® is a playful brain and body fitness program based on the science of neuroplasticity: the brain’s ability to change and grow at any age. Using 21 simple and fun exercises, performed seated in a chair, participants activate all five brain functions through lively, everyday movements. Perfect for all ages and abilities, Ageless Grace helps improve: Joint mobility & flexibility Balance & coordination Memory, focus & cognitive agility You’ll learn to respond, react, and recover with ease, while having a great time! We will also enjoy some refreshments and connecting after the class. Registration is recommended, walk-ins are accepted if there is space]]></description>
+      <media:content url="https://koto.org/wp-content/uploads/2026/12/brain.png" medium="image" />
+      <category>Community Event</category>
+      <category>KOTO</category>
     </item>
     <item>
       <title>[Meeting] Rico Board of Trustees Regular Meeting — 2026-12-16</title>

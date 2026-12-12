@@ -1,12 +1,4 @@
 {
-  "norwood|2026-11-11|Board of Trustees Meeting": {
-    "sv": 4,
-    "ph": "b858cb282617fb09"
-  },
-  "ridgway|2026-11-11|Ridgway Town Council Regular Meeting": {
-    "sv": 4,
-    "ph": "b858cb282617fb09"
-  },
   "smart|2026-11-12|SMART Board of Directors": {
     "sv": 4,
     "ph": "b858cb282617fb09"
@@ -313,7 +305,10 @@
   },
   "school|2026-12-14|Telluride Board of Education Work Session": {
     "sv": 4,
-    "ph": "b858cb282617fb09"
+    "agendaUrl": "https://files.smartsites.parentsquare.com/3403/121426_ws_packet.pdf",
+    "zoomUrl": "https://telluridek12.zoom.us/j/86585124120?pwd=TGd6c3A3WFMvRTI2blBnUStwdVI5Zz09",
+    "meetingId": "865 8512 4120",
+    "passcode": "468668"
   },
   "county|2026-12-14|Open Space Commission Meeting": {
     "sv": 4,
@@ -370,7 +365,11 @@
   },
   "county|2026-12-16|Board of County Commissioners Meeting": {
     "sv": 4,
-    "ph": "a12dfd2ce826475e"
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1037/files/agenda/2107",
+    "zoomUrl": "https://us02web.zoom.us/meeting/register/u_57VYwnSAKEnaqSmrPoAg",
+    "meetingId": "872 7728 8296",
+    "passcode": "249462",
+    "phone": "719-359-4580"
   },
   "telluride|2026-12-11|Telluride Housing Authority Subcommittee Special Meeting - Dec 11 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8365",
@@ -407,7 +406,8 @@
   },
   "tmvoa|2026-12-17|TMVOA Members Budget Meeting": {
     "sv": 4,
-    "ph": "b858cb282617fb09"
+    "ph": "b858cb282617fb09",
+    "agendaUrl": "https://tmvoa.org/site/assets/files/4893/tmvoa_members_meeting_agenda_12_17_26.pdf"
   },
   "telluride|2026-12-17|Liquor Licensing Authority - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8123",
@@ -582,6 +582,14 @@
     "meetingId": "876 0637 5697",
     "passcode": "946299",
     "phone": "346-248-7799",
+    "sv": 4
+  },
+  "school|2026-12-14|Telluride Board of Education Special Meeting": {
+    "agendaUrl": "https://files.smartsites.parentsquare.com/3403/121426_sm_packet.pdf",
+    "zoomUrl": "https://telluridek12.zoom.us/j/86585124120?pwd=TGd6c3A3WFMvRTI2blBnUStwdVI5Zz09",
+    "meetingId": "865 8512 4120",
+    "passcode": "468668",
+    "phone": "970.369.1218",
     "sv": 4
   }
 }

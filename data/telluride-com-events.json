@@ -96,28 +96,6 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/64691/national_content_calendar_december.800x533.webp"
   },
   {
-    "title": "The Regular",
-    "link": "https://www.telluride.com/event/the-regular/",
-    "description": "The Regular is a folk rock band based in Denver, CO. Originally formed in Chicago, IL, in 2014, the band's frontman, …",
-    "pubDate": "2026-12-10",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64412/screenshot_2026-11-19_at_2_38_27_pm.800x533.webp"
-  },
-  {
-    "title": "PI Avy Fund Backcountry Chat",
-    "link": "https://www.telluride.com/event/pi-avy-fund-backcountry-chat/",
-    "description": "Join the Telluride Mountain Club and PI Avy Fund for their first Backcountry Chat of the season! We will cover several …",
-    "pubDate": "2026-12-10",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64280/dsc02424.800x533.webp"
-  },
-  {
     "title": "Telluride Gold Kings",
     "link": "https://www.telluride.com/event/telluride-gold-kings/",
     "description": "The Telluride Gold Kings play at the Sheridan Historic Bar from 6pm to 8pm. Free admission.",
@@ -270,7 +248,7 @@
   {
     "title": "From Mozart to Piazzolla",
     "link": "https://www.telluride.com/event/from-mozart-to-piazzolla-an-evening-of-piano-and-violin/",
-    "description": "A piano and violin recital featuring works by Mozart, Piazzolla, Villa-Lobos, Elgar, and other composers, spanning classical and tango traditions. The program traces a musical journey from the elegance of the classical era to the passionate rhythms of 20th-century Latin American composition.",
+    "description": "Piano and violin recital with works by Mozart, Villa-Lobos, Elgar and more.",
     "pubDate": "2026-12-20",
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
@@ -292,7 +270,7 @@
   {
     "title": "Christmas Eve Worship Service",
     "link": "https://www.telluride.com/event/christmas-eve-worship-service/",
-    "description": "A Christmas Eve worship service hosted by Alpine Chapel, open to all members of the community. The service takes place in Telluride on December 24, 2026.",
+    "description": "All are welcome for a Christmas Eve Worship Service with the Alpine Chapel.",
     "pubDate": "2026-12-24",
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",

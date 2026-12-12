@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "title": "West End Hammers Hit the Mats",
+    "source": "KOTO Community Radio",
+    "date": "December 11, 2026",
+    "newsTopic": "community",
+    "copy": "Twice a week, the West End Hammers gather at the old Huntem Tires building in Nucla for wrestling practice. They take winning seriously — while also building confidence and community within the team.",
+    "href": "https://koto.org/news/west-end-hammers-hit-the-mats/"
+  },
+  {
+    "title": "Nucla’s Cosmic Cowboys Wrangle Robots",
+    "source": "KOTO Community Radio",
+    "date": "December 4, 2026",
+    "newsTopic": "education",
+    "copy": "Nucla's Cosmic Cowboys take their LEGO robotics skills to competitions across the state. The team is part of an afterschool STEM program that aims to improve students' math scores — despite recent funding cuts.",
+    "href": "https://koto.org/news/nuclas-cosmic-cowboys-wrangle-robots/"
+  }
+]

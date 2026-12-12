@@ -1,22 +1,18 @@
 {
-  "hash": "5baeaf4e2a697c24071136787f65d6e575261a3f",
-  "lede": "The ski mountain opens Friday, which means the valley shifts gears overnight — but the meeting that deserves your attention this week is Monday's affordable housing lottery for Spruce House Unit H, where seven households are competing for one ownership unit on East Pacific Avenue. Tuesday, Town Council takes up two consequential items: a resolution to create a Sewer Authority that could change how wastewater infrastructure is governed and funded, plus an intergovernmental agreement with Norwood tied to Proposition 123 affordable housing compliance.",
+  "hash": "83a088a7befabd6fde8e7f9923b7209087b8a51f",
+  "lede": "The school district is moving toward a Reduction in Force for the 2027-28 school year — a draft resolution goes before the Board of Education Monday in work session, a direct consequence of enrollment falling from 752 students to 691 in a single year. The same day the board certifies the district's mill levy, a state deadline action locking in roughly $22.9 million for district operations. Monday through Tuesday, Town Council takes up a resolution to establish a Sewer Authority and an intergovernmental agreement with Norwood on affordable housing tied to Proposition 123 compliance.",
   "notable": [
     {
       "id": 0,
-      "stake": "One affordable ownership unit awarded by lottery among seven qualified households."
+      "stake": "Board considers RIF resolution that could cut teaching positions for 2027-28."
     },
     {
       "id": 4,
-      "stake": "Fair board votes on 2027 budget and proposed rule changes with final draft due."
+      "stake": "Board certifies 14.209-mill levy generating ~$22.9M — a statutory, deadline-driven tax action."
     },
     {
       "id": 9,
-      "stake": "Council votes on Sewer Authority creation and a regional Prop 123 housing agreement."
-    },
-    {
-      "id": 13,
-      "stake": "Public hearing on Resolution 2026-029 to amend land use and road fee schedules."
+      "stake": "Council votes on new Sewer Authority and a regional affordable-housing IGA with Norwood."
     }
   ]
 }
