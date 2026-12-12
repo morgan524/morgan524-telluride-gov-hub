@@ -5,42 +5,42 @@
    "first": "ashley",
    "jurisdiction": "Town of Telluride",
    "alternate": false,
-   "seen": 25
+   "seen": 26
   },
   "stark": {
    "name": "Marya Stark",
    "first": "marya",
    "jurisdiction": "Town of Telluride",
    "alternate": false,
-   "seen": 6
+   "seen": 7
   },
   "permakoff": {
    "name": "Kristen Permakoff",
    "first": "kristen",
    "jurisdiction": "Town of Telluride",
    "alternate": true,
-   "seen": 4
+   "seen": 5
   },
   "mogenson": {
    "name": "Harvey Mogenson",
    "first": "harvey",
    "jurisdiction": "Town of Mountain Village",
    "alternate": false,
-   "seen": 46
+   "seen": 47
   },
   "waring": {
    "name": "Lance Waring",
    "first": "lance",
    "jurisdiction": "San Miguel County",
    "alternate": false,
-   "seen": 39
+   "seen": 40
   },
   "magid": {
    "name": "Tucker Magid",
    "first": "tucker",
    "jurisdiction": "Town of Mountain Village",
    "alternate": false,
-   "seen": 32
+   "seen": 33
   },
   "brown": {
    "name": "Anne Brown",
@@ -54,14 +54,14 @@
    "first": "galena",
    "jurisdiction": "San Miguel County",
    "alternate": false,
-   "seen": 5
+   "seen": 6
   },
   "anderson": {
    "name": "Gregg Anderson",
    "first": "gregg",
    "jurisdiction": "Town of Rico",
    "alternate": false,
-   "seen": 6
+   "seen": 7
   },
   "fee": {
    "name": "Meehan Fee",
@@ -131,7 +131,7 @@
    "first": "dan",
    "jurisdiction": "Town of Mountain Village",
    "alternate": true,
-   "seen": 1
+   "seen": 2
   }
  },
  "packets": {
@@ -2772,6 +2772,65 @@
        "outcome": "Passed",
        "tally": "",
        "detail": "The board approved the FY 2027 amendment to the gondola project development IGA, covering a project development budget of slightly more than $6.5 million with SMART responsible for 50%, supporting engineering, environmental clearance, and outside technical expertise.",
+       "noIds": [],
+       "abstainIds": [],
+       "recusedIds": []
+      }
+     ]
+    }
+   ]
+  },
+  "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART-Board-Packet_December-10-2026.pdf": {
+   "url": "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART-Board-Packet_December-10-2026.pdf",
+   "label": "December 10, 2026 Board Packet",
+   "parsedAt": "2026-12-12",
+   "meetings": [
+    {
+     "date": "2026-11-12",
+     "type": "Regular",
+     "presentIds": [
+      "storyvonspreecken",
+      "stark",
+      "permakoff",
+      "mogenson",
+      "magid",
+      "jensen",
+      "gleason",
+      "waring",
+      "anderson"
+     ],
+     "altIds": [
+      "permakoff",
+      "jensen"
+     ],
+     "recap": "The SMART Board of Directors held its November 2026 regular meeting and took action on three resolutions. The board approved its agenda and prior meeting minutes, then adopted a resolution authorizing submission of SMART's formal comment letter to the Federal Transit Administration regarding proposed changes to the **Capital Investment Grants Program**. Staff noted that the proposed changes appear generally favorable to the **gondola replacement project** and that the Telluride gondola would be the first gondola project to pursue the program; the comment deadline was November 16. The board also approved converting the Executive Director's employment to a month-to-month arrangement at **$170,000** annually while the organization completes its executive search, with in-person candidate interviews in Telluride anticipated for early December.\n\nOn the gondola project, staff reported that all parties except TMVOA had signed the supplemental IGA for 2027 project development work, that cabin and tower condition assessments were progressing, and that an RFQ for federal lobbying services had been released with proposals due November 24. The board received Q3 ridership and operations updates showing growth tied to service expansions, discussed bus stop improvement priorities along Highway 145 — including the Bivy stop — and noted that roughly **$200,000** per year is set aside for bus stop improvements. The FY 2027 budget and mill levy certification are expected at the December 10 meeting.",
+     "motions": [
+      {
+       "title": "Resolution 2026-23 — Approval of November 12, 2026 agenda and October 8, 2026 meeting minutes",
+       "category": "Governance",
+       "outcome": "Passed",
+       "tally": "",
+       "detail": "The board adopted the November 12, 2026 agenda and approved the minutes of the October 8, 2026 meeting.",
+       "noIds": [],
+       "abstainIds": [],
+       "recusedIds": []
+      },
+      {
+       "title": "Resolution 2026-24 — Resolution of Support for Comments on the Capital Investment Grant Program proposed changes",
+       "category": "Intergovernmental",
+       "outcome": "Passed",
+       "tally": "",
+       "detail": "The board authorized the Board Chair to sign and submit SMART's comment letter to the Federal Transit Administration regarding proposed changes to the Capital Investment Grants Program, emphasizing the Telluride gondola as the first gondola project to pursue the program.",
+       "noIds": [],
+       "abstainIds": [],
+       "recusedIds": []
+      },
+      {
+       "title": "Resolution 2026-25 — Amendment to the SMART Executive Director Employment Agreement",
+       "category": "Governance",
+       "outcome": "Passed",
+       "tally": "",
+       "detail": "The board approved converting the Executive Director's employment agreement from a fixed 12-month term to a month-to-month arrangement at an annualized salary of **$170,000**, to continue through the executive director search transition.",
        "noIds": [],
        "abstainIds": [],
        "recusedIds": []
