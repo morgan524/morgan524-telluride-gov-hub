@@ -958,7 +958,7 @@ const ENGAGE_MEETINGS = [
   }
 ];         // Engage Telluride project key dates
 const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-11';
-const LEGAL_NOTICES_CACHE_DATE = '2026-12-11';
+const LEGAL_NOTICES_CACHE_DATE = '2026-12-12';
 
 const MANUAL_SUMMARIES = {
   "norwood|2026-11-11|Board of Trustees Meeting":
@@ -3371,39 +3371,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     href: "https://www.telluridenews.com/news/article_8dca8b7a-d1e9-469f-8477-7cfe3edacbb9.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/32/d326d20d-0ae2-4603-b2b1-60c1d9b1f8b1/6b09b4eda7e5d.image.jpg",
     imgHiRes: true
-  },
-  {
-    title: "The SpongeBob Musical: ‘If nautical nonsense is something you wish’",
-    source: "Telluride Times",
-    date: "November 28, 2026",
-    firstSeen: "2026-11-28",
-    newsTopic: "arts-culture",
-    copy: "Telluride's Young People's Theater brings \"The SpongeBob Musical\" to the Sheridan Opera House Dec. 4–6, with a 6th-through-8th-grade cast of about 30 kids. The show features music originally written for Broadway by David Bowie, Cyndi Lauper, Aerosmith, and others.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/arts_and_entertainment/article_0927284d-7412-412d-95fb-95a4772e2e0a.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/e/7f/e7f638c6-b679-44a6-98e0-efc648da90b6/6b08137de24c0.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Telluride Rewind",
-    source: "Telluride Times",
-    date: "November 28, 2026",
-    firstSeen: "2026-11-28",
-    newsTopic: "community",
-    copy: "Back in 1966, Telluride's 14 snowmobile owners were organizing the town's second Snow Carnival, planning races for January 1967. By 1981, a local was writing about the gap between luxury and real prosperity after a decade here. And in 1986, a new computer-controlled Doppelmayr lift opened without a hitch on the mountain.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_9065bcb3-45df-4911-bcf5-de27248740e6.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/8/d0/8d042745-c9de-4184-b1f2-5ea72101c7fa/6b098312533be.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Town Council adopts 2027 fees and charges",
-    source: "Town of Telluride",
-    date: "November 24, 2026",
-    newsTopic: "government",
-    copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
-    href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
-    img: ""
   },
   {
     title: "Town Manager's Report",
@@ -7780,24 +7747,6 @@ const LEGAL_NOTICES = [
     noticeKey: "pz-hearing-335-w-colorado-subdivision"
   },
   {
-    title: "Public Hearing -- Proposed 2027 Budget (Wilson Mesa At Telluride Metropolitan District)",
-    entity: "Wilson Mesa At Telluride Metropolitan District",
-    entityClass: "ent-county",
-    entityLogo: "assessor",
-    icon: "💰",
-    iconClass: "type-tax",
-    type: "Tax & Finance",
-    filterTag: "tax-finance",
-    summary: "Wilson Mesa At Telluride Metropolitan District has submitted a proposed 2027 budget to its Board of Directors. The budget is available for public inspection at ASAP Accounting, 220 E. Colorado Avenue #219, Telluride. A public hearing will be held via Zoom on December 11, 2026, at 9:00 a.m., at which time any elector within the District may file objections prior to final adoption.",
-    deadline: "December 11, 2026",
-    expires: "2026-12-11",
-    dates: "12/3",
-    papers: ["ttimes_1203"],
-    url: "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
-    address: "ASAP Accounting, 220 E. Colorado Avenue #219, Telluride, CO 81435",
-    noticeKey: "COL-000299-wilson-mesa-budget-2027"
-  },
-  {
     title: "RFP -- Slash Pile Burning, Community Scale Shaded Fuel Break Project (Town of Mountain Village)",
     entity: "Town of Mountain Village",
     entityClass: "ent-county",
@@ -7923,23 +7872,6 @@ const LEGAL_NOTICES = [
     address: "South Fork of San Miguel River; NE1/4 NE1/4 Sec. 20, T. 42 N., R. 9 W., N.M.P.M. (diversion); SW1/4 SE1/4 Sec. 17, T. 42 N., R. 9 W., N.M.P.M. (Horse Pond); San Miguel County, CO",
     noticeKey: "26CW3061",
     caseNumber: "26CW3061"
-  },
-  {
-    title: "Request for Proposal -- County Jail Medical Provider",
-    entity: "San Miguel County",
-    entityClass: "ent-county",
-    entityLogo: "county",
-    icon: "🏛️",
-    iconClass: "type-rfp",
-    type: "Request for Proposal",
-    filterTag: "public-entity",
-    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
-    deadline: "Closes 2/20/2026",
-    expires: "2026-02-20",
-    dates: "12/11",
-    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
-    address: "",
-    smcBidID: "212"
   }
 ];
 
