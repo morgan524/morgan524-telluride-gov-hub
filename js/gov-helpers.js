@@ -948,7 +948,7 @@ const ENGAGE_MEETINGS = [
   }
 ];         // Engage Telluride project key dates
 const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-12';
-const LEGAL_NOTICES_CACHE_DATE = '2026-12-12';
+const LEGAL_NOTICES_CACHE_DATE = '2026-12-13';
 
 const MANUAL_SUMMARIES = {
   "smart|2026-11-12|SMART Board of Directors":
@@ -3346,39 +3346,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     href: "https://www.telluridenews.com/arts_and_entertainment/article_1005a694-83df-4373-9399-93aefa8368cf.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/1/bd/1bd1d934-6658-43b5-95bc-08e63d229f6e/6b0a079738f45.image.jpg",
     imgHiRes: true
-  },
-  {
-    title: "Where the west rises: At Fringe Gallery, photographer Brett Schreckengost’s new show celebrates western culture",
-    source: "Telluride Times",
-    date: "November 29, 2026",
-    firstSeen: "2026-11-29",
-    newsTopic: "arts-culture",
-    copy: "Brett Schreckengost opens \"Where the West Rises\" at Fringe Gallery on Dec. 9 (Noel Night), showing cinematic stills of local Western life — cowboys, horses, mountain landscapes, and a Norwood ranch shot pairing a rodeo queen on horseback with her grandfather's low-flying Piper Super Cub.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_5c87e110-9412-479f-9e96-7c4d2683e628.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/33/b33c547b-34db-4a68-8a4c-2b3c6abeb42c/6b09bb6f98c52.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "There's nothing like Noel Night",
-    source: "Telluride Times",
-    date: "November 29, 2026",
-    firstSeen: "2026-11-29",
-    newsTopic: "recreation",
-    copy: "Noel Night in Telluride has expanded beyond evening hours, with many downtown shops running all-day discounts on the first Saturday of December. Deals range from 20% off at Dirt Dawg and Cashmere Red to 50% off everything at Second Chance Humane Society's Sit, Stay, Shop. The evening wraps up with Santa at Alpine Bank and the lighting of the ski-pole tree at Elks Park around 5:30.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_8dca8b7a-d1e9-469f-8477-7cfe3edacbb9.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/32/d326d20d-0ae2-4603-b2b1-60c1d9b1f8b1/6b09b4eda7e5d.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Town Council adopts 2027 fees and charges",
-    source: "Town of Telluride",
-    date: "November 24, 2026",
-    newsTopic: "government",
-    copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
-    href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
-    img: ""
   },
   {
     title: "Town Manager's Report",
@@ -7847,23 +7814,6 @@ const LEGAL_NOTICES = [
     address: "South Fork of San Miguel River; NE1/4 NE1/4 Sec. 20, T. 42 N., R. 9 W., N.M.P.M. (diversion); SW1/4 SE1/4 Sec. 17, T. 42 N., R. 9 W., N.M.P.M. (Horse Pond); San Miguel County, CO",
     noticeKey: "26CW3061",
     caseNumber: "26CW3061"
-  },
-  {
-    title: "Request for Proposal -- County Jail Medical Provider",
-    entity: "San Miguel County",
-    entityClass: "ent-county",
-    entityLogo: "county",
-    icon: "🏛️",
-    iconClass: "type-rfp",
-    type: "Request for Proposal",
-    filterTag: "public-entity",
-    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
-    deadline: "Closes 2/20/2026",
-    expires: "2026-02-20",
-    dates: "12/12",
-    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
-    address: "",
-    smcBidID: "212"
   }
 ];
 
