@@ -579,5 +579,10 @@
   "tmvoa|2027-01-12|Mountain Village Merchant Meeting": {
     "sv": 4,
     "ph": "b858cb282617fb09"
+  },
+  "telluride|2027-01-12|Town Council - Jan 12 2027": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330",
+    "sv": 4,
+    "ph": "0e228495dc74b352"
   }
 }

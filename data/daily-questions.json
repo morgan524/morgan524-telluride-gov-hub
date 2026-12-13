@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "A new trail through Lawson Hill — who's it really for?",
+    "body": "The Open Space Commission is expected to discuss the proposed Lawson Hill Connector Trail Project, with the county seeking qualified respondents to get it built. Trails up here tend to split people. Some see a connector as exactly what a livable community needs — easier movement, less car traffic, more access for residents and visitors alike. Others worry about what more foot traffic does to open space, wildlife corridors, and the character of the neighborhoods a trail cuts through. Neither concern is wrong.\n\nSo — does a new connector trail strike you as a community asset, or a tradeoff you're not sure is worth it?",
+    "choices": [
+      "Clear community asset",
+      "Tradeoff I'm not sure about",
+      "Depends on the route",
+      "It's complicated"
+    ],
+    "sourceUrl": "/gov-hub.html",
+    "topics": [
+      "meeting"
+    ]
+  },
+  {
     "date": "2026-12-12",
     "title": "One board, four procurements — what's the priority?",
     "body": "The Board of County Commissioners is set to consider several procurement requests at once — a Housing Action Plan, a trail connector project, fuel island canopy construction, and a material hauling quote. That's a lot of county dollars moving in different directions at the same meeting. Some residents will say housing deserves top attention; others will point to infrastructure or open space. None of these are final votes yet — just procurement steps. But where the county starts spending attention usually signals where things are headed.\n\nWhich of these procurement priorities feels most urgent to you right now?",
@@ -421,21 +436,6 @@
       "Yes, long overdue",
       "Wrong priority right now",
       "Depends on the cost",
-      "It's complicated"
-    ],
-    "sourceUrl": "/gov-hub.html",
-    "topics": [
-      "meeting"
-    ]
-  },
-  {
-    "date": "2026-11-13",
-    "title": "New license, new fight — or no fight at all?",
-    "body": "The Liquor Licensing Authority meets November 19 to review license applications or modifications. The setup is worth noting: the hearing officer handles most matters, but new licenses require Town Council approval — and both local and state sign-off are needed before anything is issued. Some residents will say that two-step process is exactly the right amount of scrutiny for a small mountain town. Others will say it's a gauntlet that slows legitimate businesses down. Neither side is wrong.\n\nSo where do you land — is the dual-approval requirement the right call, or is it more hurdle than help?",
-    "choices": [
-      "Right amount of oversight",
-      "Too many hoops",
-      "Depends on the applicant",
       "It's complicated"
     ],
     "sourceUrl": "/gov-hub.html",
