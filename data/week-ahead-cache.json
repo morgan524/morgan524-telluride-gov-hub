@@ -1,18 +1,26 @@
 {
-  "hash": "83a088a7befabd6fde8e7f9923b7209087b8a51f",
-  "lede": "The school district is moving toward a Reduction in Force for the 2027-28 school year — a draft resolution goes before the Board of Education Monday in work session, a direct consequence of enrollment falling from 752 students to 691 in a single year. The same day the board certifies the district's mill levy, a state deadline action locking in roughly $22.9 million for district operations. Monday through Tuesday, Town Council takes up a resolution to establish a Sewer Authority and an intergovernmental agreement with Norwood on affordable housing tied to Proposition 123 compliance.",
+  "hash": "900f85a17debe76c99bc2a8763ca5de845b30430",
+  "lede": "The biggest thing on the government calendar this week is Monday's school board session, where a draft resolution authorizing a Reduction in Force for the 2027-28 school year is on the table — a direct consequence of enrollment falling from 752 students to 691 in a single year. Monday also brings the mill levy certification vote, locking in the district's tax rate before a state deadline. Meanwhile, Town Council meets Monday night to take up a resolution establishing a Sewer Authority and an intergovernmental agreement with Norwood on affordable housing, and the Backcountry Film Festival runs Tuesday and Wednesday.",
   "notable": [
     {
       "id": 0,
-      "stake": "Board considers RIF resolution that could cut teaching positions for 2027-28."
+      "stake": "Board could authorize staff layoffs as enrollment drops 61 students in one year."
     },
     {
       "id": 4,
-      "stake": "Board certifies 14.209-mill levy generating ~$22.9M — a statutory, deadline-driven tax action."
+      "stake": "Board votes to certify 14.209-mill tax levy generating ~$22.9M before state deadline."
+    },
+    {
+      "id": 7,
+      "stake": "Board votes on four policies at second reading and approves annual district items."
     },
     {
       "id": 9,
-      "stake": "Council votes on new Sewer Authority and a regional affordable-housing IGA with Norwood."
+      "stake": "Council votes on new Sewer Authority structure and Norwood affordable-housing IGA."
+    },
+    {
+      "id": 13,
+      "stake": "Public hearing on Resolution 2026-029 to amend Ouray County land-use and road fee schedules."
     }
   ]
 }

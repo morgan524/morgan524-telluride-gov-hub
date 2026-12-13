@@ -136,32 +136,6 @@
     "endDate": "2026-12-14"
   },
   {
-    "title": "The Sherbino Presents: Before Words There Were Birds: An Old Caw Medicine Show with Poetry, Storytelling, Music & More",
-    "href": "https://koto.org/event/the-sherbino-presents-before-words-there-were-birds-an-old-caw-medicine-show-with-poetry-storytelling-music-more/",
-    "date": "2026-12-12",
-    "time": "5:30 PM",
-    "location": "The Sherbino, Ridgway",
-    "town": "Ridgway",
-    "img": "https://koto.org/wp-content/uploads/2026/11/Poetry-caw-dec-12.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "December 12 @ 6:00 pm – 7:30 pm Seated Show. Doors at 5:30, show at 6:00 || $20 general admission, $18 seniors/students (under 18 or over 65) in advance. Prices go up the day of the show. Before Words There Were Birds: an Old Caw Medicine…",
-    "type": "Community"
-  },
-  {
-    "title": "Palm Arts Dance Presents: Neverland",
-    "href": "https://koto.org/event/palm-arts-dance-presents-neverland/2026-12-12/",
-    "date": "2026-12-12",
-    "time": "6:00 PM",
-    "location": "Michael D. Palm Theater, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/11/Neverland-2026-PR-Image-4.93-x-3.87-in.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Palm Arts Dance Presents: Neverland Saturday, December 12th at 6pm Sunday, December 13th at 2pm Michael D. Palm Theatre 721 West Colorado Avenue Telluride, CO 81435 Reserved Seating Advance Tickets: $15 student, $20 adult Door Tickets: $20…",
-    "type": "Music"
-  },
-  {
     "title": "Coffeehouse Nights",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2026-12-12",
@@ -199,6 +173,19 @@
     "source": "KOTO Community Calendar",
     "desc": "Celebrate the magic of the season at Holiday Prelude in Mountain Village, December 12–13! Enjoy a weekend of free family fun featuring the Polar Express gondola, photos with Santa, holiday train rides, ice skating, dazzling light displays,…",
     "type": "Outdoors & Sports"
+  },
+  {
+    "title": "The Sherbino Presents: Before Words There Were Birds: An Old Caw Medicine Show with Poetry, Storytelling, Music & More",
+    "href": "https://sherbino.org/event/before-words-there-were-birds-december-12/",
+    "date": "2026-12-12",
+    "time": "",
+    "location": "The Sherbino, Ridgway",
+    "town": "Ridgway",
+    "img": "https://sherbino.org/wp-content/uploads/2026/10/words-birds.png",
+    "category": "",
+    "source": "Sherbino Theater",
+    "desc": "A multi-disciplinary live performance at The Sherbino in Ridgway, \"Before Words There Were Birds: An Old Caw Medicine Show\" brings together poetry, storytelling, music, and more in a seated evening show. The event features an ensemble of…",
+    "type": "Community"
   },
   {
     "title": "Movies Under the Stars",
@@ -1515,6 +1502,19 @@
     "type": "Community"
   },
   {
+    "title": "Live Music in the Après Lounge at Mountain Lodge Telluride",
+    "href": "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-25/",
+    "date": "2026-12-25",
+    "time": "4:00 PM",
+    "location": "Mountain Lodge Telluride, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
+    "type": "Music"
+  },
+  {
     "title": "Christmas Day Buffet",
     "href": "https://www.telluride.com/event/christmas-day-buffet-at-alloy-kitchen/",
     "date": "2026-12-25",
@@ -1525,6 +1525,19 @@
     "category": "Community Event",
     "source": "Telluride.com",
     "desc": "Christmas Day buffet at Alloy Kitchen in Mountain Lodge Telluride, Mountain Village, on Friday, December 25, from 3 to …",
+    "type": "Community"
+  },
+  {
+    "title": "Mind Blown Telluride",
+    "href": "https://koto.org/event/mind-blown-telluride/2026-12-25/",
+    "date": "2026-12-25",
+    "time": "7:30 PM",
+    "location": "Mountain Lodge Telluride, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing…",
     "type": "Community"
   },
   {
@@ -1539,6 +1552,19 @@
     "source": "Beacon",
     "desc": "Uphill skin to the top of lift 10; no experience necessary. $10 equipment rentals available.",
     "type": "Community"
+  },
+  {
+    "title": "Live Music in the Après Lounge at Mountain Lodge Telluride",
+    "href": "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-26/",
+    "date": "2026-12-26",
+    "time": "4:00 PM",
+    "location": "Mountain Lodge Telluride, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
+    "type": "Music"
   },
   {
     "title": "Holiday Programming",
@@ -1569,6 +1595,19 @@
     "endDate": "2026-12-28"
   },
   {
+    "title": "Mind Blown Telluride",
+    "href": "https://koto.org/event/mind-blown-telluride/2026-12-26/",
+    "date": "2026-12-26",
+    "time": "7:30 PM",
+    "location": "Mountain Lodge Telluride, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing…",
+    "type": "Community"
+  },
+  {
     "title": "Sheridan Arts Foundation Holiday Rewind: A Tribute Concert Series: Tease the Season: Holiday Burlesque, Ft. The House of Shimmy Shake",
     "href": "https://www.telluride.com/event/sheridan-arts-foundation-holiday-concert-series/",
     "date": "2026-12-26",
@@ -1595,16 +1634,16 @@
     "type": "Community"
   },
   {
-    "title": "Mind Blown Telluride",
-    "href": "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-7/",
-    "date": "2026-12-26",
-    "time": "",
-    "location": "Mountain Village, CO",
-    "town": "Mountain Village",
-    "img": "https://townofmountainvillage.com/site/assets/files/49016/mountain_village_website.jpg",
+    "title": "Tea and Tarot",
+    "href": "https://koto.org/event/tea-and-tarot/2026-12-27/",
+    "date": "2026-12-27",
+    "time": "2:30 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2025/04/tea-1.jpg",
     "category": "Community Event",
-    "source": "Mountain Village",
-    "desc": "Magician Ty Gallenbeck presents Mind Blown Telluride. Since 2016 this highly acclaimed show has become a favorite of locals, tourist and celebrities.",
+    "source": "KOTO Community Calendar",
+    "desc": "Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective in the Telluride Room. Seating is limited; please sign up at telluridelibrary.org in advance.",
     "type": "Community"
   },
   {
@@ -2932,5 +2971,19 @@
     "source": "Telluride.com",
     "desc": "The series celebrates our Telluride-area musicians in an intimate setting and offers shows that are free to the community.",
     "type": "Community"
+  },
+  {
+    "title": "Telluride Comedy Festival",
+    "href": "https://www.telluride.com/event/telluride-comedy-festival/",
+    "date": "2027-02-11",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/45399/23rd_comedy_fest_tb.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "The Sheridan Arts Foundation and Jeb Berrier present the 26th annual Telluride Comedy Festival at the historic Sheridan …",
+    "type": "Festivals",
+    "endDate": "2027-02-15"
   }
 ]

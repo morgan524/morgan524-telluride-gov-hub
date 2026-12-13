@@ -146,9 +146,6 @@ function resolveEventImage(e, opts) {
 // stays current automatically; the static config is the fallback for
 // sources without a PDF agenda.
 const MEETING_AGENDA_META = {
-  "smart|2026-11-12|SMART Board of Directors":
-    {"sv":4,"ph":"b858cb282617fb09"},
-
   "school|2026-11-16|Telluride Board of Education Work Session":
     {"sv":4,"agendaUrl":"https://files.smartsites.parentsquare.com/3403/111626_ws_packet.pdf","zoomUrl":"https://telluridek12.zoom.us/j/86585124120?pwd=TGd6c3A3WFMvRTI2blBnUStwdVI5Zz09","meetingId":"865 8512 4120","passcode":"468668"},
 
@@ -194,9 +191,6 @@ const MEETING_AGENDA_META = {
   "tmvoa|2026-11-19|TMVOA Board of Directors Budget Meeting #2":
     {"sv":4,"agendaUrl":"https://tmvoa.org/site/assets/files/4891/tmvoa_board_meeting_agenda_11_19_26-1.pdf","zoomUrl":"https://us02web.zoom.us/meeting/register/_hAMuenpTESyoldHUHB1WA","meetingId":"8 94 1215 6221","passcode":"812579"},
 
-  "county|2026-11-12|Planning Commission Meeting":
-    {"sv":4,"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/1078/files/agenda/2071","zoomUrl":"https://us06web.zoom.us/j/81323528392?pwd=6mxcRmpL4YivaaHMcNBnsN3TwRLIoU.1","meetingId":"813 2352 8392","passcode":"279143","phone":"970-728-3844"},
-
   "telluride|2026-11-19|Resident Advisory Committee - Nov 19 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8320","sv":4,"ph":"a1a1d79c5ae0155d"},
 
@@ -220,9 +214,6 @@ const MEETING_AGENDA_META = {
 
   "telluride|2026-11-17|(Lottery) Telluride Housing Authority - Nov 17 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8329","sv":4,"ph":"044820362edecae3"},
-
-  "telluride|2026-11-12|Vending Subcommittee - Nov 12 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8358","sv":4,"zoomUrl":"https://us06web.zoom.us/meeting/register/Rpy5H2UfTx6pLRSkJpuMKA","meetingId":"865 1629 3864","passcode":"480624"},
 
   "telluride|2026-12-02|Commission for Community Assistance, Arts & Special Events - Dec 02 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8069","sv":4,"zoomUrl":"https://us06web.zoom.us/meeting/register/tZ0pc-ChqDwsGNFpPigfqqLQptmoMmpJdiOx"},
@@ -278,9 +269,6 @@ const MEETING_AGENDA_META = {
   "county|2026-12-10|Planning Commission Meeting":
     {"sv":4,"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/1079/files/agenda/2081","zoomUrl":"https://us06web.zoom.us/j/85095578704?pwd=OOSbmnUKj5tHkjTXYS15TV55G1PNiv.1","meetingId":"850 9557 8704","passcode":"959543","phone":"970-728-3844"},
 
-  "telluride|2026-11-12|San Miguel Authority for Regional Transportation - Nov 12 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8361","zoomUrl":"https://us02web.zoom.us/j/89092438576?pwd=wbYXpfraF25klegZlpgVZz5PwtIUNv.1","sv":4},
-
   "county|2026-12-03|One Time Event":
     {"sv":4},
 
@@ -312,7 +300,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "school|2026-12-15|Telluride Board of Education Monthly Meeting":
-    {"sv":4,"ph":"b858cb282617fb09"},
+    {"sv":4,"agendaUrl":"https://files.smartsites.parentsquare.com/3403/121526_mm_packet.pdf","zoomUrl":"https://telluridek12.zoom.us/j/86585124120?pwd=TGd6c3A3WFMvRTI2blBnUStwdVI5Zz09","meetingId":"865 8512 4120","passcode":"468668"},
 
   "ophir|2026-12-15|General Assembly Meeting":
     {"sv":4,"ph":"b858cb282617fb09"},
@@ -351,7 +339,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "tmvoa|2026-12-17|TMVOA Members Budget Meeting":
-    {"sv":4,"ph":"b858cb282617fb09","agendaUrl":"https://tmvoa.org/site/assets/files/4893/tmvoa_members_meeting_agenda_12_17_26.pdf"},
+    {"sv":4,"agendaUrl":"https://tmvoa.org/site/assets/files/4893/tmvoa_members_meeting_agenda_12_17_26-1.pdf","zoomUrl":"https://us02web.zoom.us/meeting/register/-8Z8nYujQ92jKpX-HMFSaA","meetingId":"8 37 9949 2433"},
 
   "telluride|2026-12-17|Liquor Licensing Authority - Dec 17 2026":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8123","sv":4,"zoomUrl":"https://us06web.zoom.us/j/86169871704?pwd=oK56hZLiXIbBia4HLKYI9XqWcVl8Uz.1","meetingId":"861 6987 1704","passcode":"281002.","phone":"346-248-7799"},
@@ -450,7 +438,13 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://ouraycoco.portal.civicclerk.com/event/1131/files/agenda/7619","zoomUrl":"https://us06web.zoom.us/j/87606375697?pwd=F4epE8XNbLwY5HjLUYeETbwoQsL0ps.1","meetingId":"876 0637 5697","passcode":"946299","phone":"346-248-7799","sv":4},
 
   "school|2026-12-14|Telluride Board of Education Special Meeting":
-    {"agendaUrl":"https://files.smartsites.parentsquare.com/3403/121426_sm_packet.pdf","zoomUrl":"https://telluridek12.zoom.us/j/86585124120?pwd=TGd6c3A3WFMvRTI2blBnUStwdVI5Zz09","meetingId":"865 8512 4120","passcode":"468668","phone":"970.369.1218","sv":4}
+    {"agendaUrl":"https://files.smartsites.parentsquare.com/3403/121426_sm_packet.pdf","zoomUrl":"https://telluridek12.zoom.us/j/86585124120?pwd=TGd6c3A3WFMvRTI2blBnUStwdVI5Zz09","meetingId":"865 8512 4120","passcode":"468668","phone":"970.369.1218","sv":4},
+
+  "norwood|2027-01-12|Norwood Water Commission Meeting":
+    {"sv":4,"ph":"b858cb282617fb09"},
+
+  "tmvoa|2027-01-12|Mountain Village Merchant Meeting":
+    {"sv":4,"ph":"b858cb282617fb09"}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -780,9 +774,35 @@ const MEETING_PREVIEWS = {
     "Board will consider staffing reductions for the 2027-28 school year, including a potential resolution authorizing a reduction in force. Additional discussion topics include a follow-up debrief from a Colorado Association of School Boards event, a housing update, and arrangements for KOTO radio access on December 17, 2026.",
 
   "school|2026-12-14|Telluride Board of Education Special Meeting":
-    "Board will consider certifying the mill levy for fiscal year 2026-27, with a resolution attached for discussion and approval. The special meeting, scheduled for approximately 15 minutes, will also include a public comment period before adjourning."
+    "Board will consider certifying the mill levy for fiscal year 2026-27, with a resolution attached for discussion and approval. The special meeting, scheduled for approximately 15 minutes, will also include a public comment period before adjourning.",
+
+  "school|2026-12-15|Telluride Board of Education Monthly Meeting":
+    "Board will consider personnel matters, November financial reports, and contract awards. Reports are expected on facilities, IT, and administration. The board will also review Policy Governance Monitoring Reports and hear from members of the public during two visitor comment periods.",
+
+  "tmvoa|2026-12-17|TMVOA Members Budget Meeting":
+    "Members are expected to vote on whether to veto the 2027 budget adopted by the Board, consider a funding request for Plaza Guest Services, and receive updates on capital and miscellaneous projects. Members will also approve July meeting minutes and discuss 2027 meeting scheduling."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
+  {
+    title: "Parish bulletin for December 13",
+    source: "St. Patrick's Catholic Church",
+    sourceKey: "stpatricks",
+    date: "December 12, 2026",
+    newsTopic: "community",
+    copy: "Here is this week's bulletin. Please read carefully and check out the Parish Calendar with all of the many Advent and Christmas events; including Christmas Holy Masses. Please note:-Tonight's Vigil Holy Mass at 5:30 pm will be bilingual with...",
+    href: "https://stpatrickstelluride.com/2026/parish-news/parish-bulletin-for-december-13/",
+    img: ""
+  },
+  {
+    title: "Come to a Violin/Piano Concert on Dec. 20 at 6 pm",
+    source: "St. Patrick's Catholic Church",
+    sourceKey: "stpatricks",
+    date: "December 12, 2026",
+    newsTopic: "arts-culture",
+    copy: "Reminder to mark your calendars for a special music concert at St. Patrick on Sunday, Dec. 20 at 6 pm. This free concert is open to ALL, so please invite your family and friends to join you. Please offer an invitation to those you know will be in...",
+    href: "https://stpatrickstelluride.com/2026/parish-news/come-to-a-violin-piano-concert-on-dec-20-at-6-pm/",
+    img: ""
+  },
   {
     title: "Crystal Reservoir transfer clears Congress, awaits Trump’s signature",
     source: "Ouray County Plaindealer",
@@ -884,6 +904,16 @@ const REGIONAL_NEWS_ARTICLES = [
     img: ""
   },
   {
+    title: "TMtC Events Schedule",
+    source: "Telluride Mountain Club",
+    sourceKey: "tmc",
+    date: "December 7, 2026",
+    newsTopic: "community",
+    copy: "Telluride Mountain Club Events Backcountry Mingle Tuesday, December 15th 6 PM 8 PM Christy Sports Telluride Main Street Looking for someone to skin up with this winter?... The post TMtC Events Schedule appeared first on Telluride Mountain Club .",
+    href: "https://www.telluridemountainclub.org/events-schedule/",
+    img: ""
+  },
+  {
     title: "Solemnity Immaculate Conception-Mass/Hour of Grace",
     source: "St. Patrick's Catholic Church",
     sourceKey: "stpatricks",
@@ -922,16 +952,6 @@ const REGIONAL_NEWS_ARTICLES = [
     copy: "As we continue to individually or as families pray the Novena to the Most Sacred Heart of Jesus, just a friendly reminder....1. No Vigil Holy Mass on Saturday, Dec. 5.2. During the Holy Mass on Sunday, Dec. 6 at 9 am, we will say prayers to...",
     href: "https://stpatrickstelluride.com/2026/parish-news/consecration-to-the-most-sacred-heart-potluck/",
     img: ""
-  },
-  {
-    title: "Parish Bulletin and Novena Prayers",
-    source: "St. Patrick's Catholic Church",
-    sourceKey: "stpatricks",
-    date: "November 28, 2026",
-    newsTopic: "community",
-    copy: "This week's bulletin is attached. As always, please check the parish calendar for updated schedule of events. Advent and Christmas Schedule of events can be found here. Reminders:--Continue to pray daily the Novena Prayers to the...",
-    href: "https://stpatrickstelluride.com/2026/parish-news/parish-bulletin-and-novena-prayers/",
-    img: ""
   }
 ];  // 7 regional feeds (West End, Ouray, …)
 const SMC_ALERTS = [
@@ -947,13 +967,10 @@ const ENGAGE_MEETINGS = [
     dateUrl: "https://engagetelluride.org/facilities-master-plan/widgets/99345/key_dates#43153"
   }
 ];         // Engage Telluride project key dates
-const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-12';
+const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-13';
 const LEGAL_NOTICES_CACHE_DATE = '2026-12-13';
 
 const MANUAL_SUMMARIES = {
-  "smart|2026-11-12|SMART Board of Directors":
-    "The November 12, 2026 SMART Board of Directors agenda hasn't been posted yet.",
-
   "school|2026-11-16|Telluride Board of Education Work Session":
     "A work session, so no votes — but four discussion items are on the table. The board revisits takeaways from its August governance retreat, where members worked through strategic priorities, community engagement, and financial stewardship with an outside facilitator. Strategic financial planning gets its own dedicated slot, relevant context given that a Special Board Meeting to approve the mill levy is already scheduled for December 14. The board also takes up homeschool student enrollment in specials and electives, and short-term enrollment — a perennial question in a small district where community boundaries blur. Finally, there's a brief discussion of KOTO access on November 19.",
 
@@ -999,9 +1016,6 @@ const MANUAL_SUMMARIES = {
   "tmvoa|2026-11-19|TMVOA Board of Directors Budget Meeting #2":
     "The TMVOA Board holds its second budget meeting of the cycle, working through the 2027 budget ahead of a members meeting on December 17. The board will also review the 2025 Form 990 — the organization's annual federal financial disclosure — and hear a briefing on the overall budget process. The meeting closes with a 30-minute executive session with legal counsel on ongoing negotiations, under C.R.S. § 38-33.3-308(4)(b) and (f); no action will be taken in that session. A third budget session is scheduled for December 3.",
 
-  "county|2026-11-12|Planning Commission Meeting":
-    "Two substantive items on the November 12 agenda. The morning work session takes up proposed amendments to LUC Section 5-1303 — the Affordable Housing Impact Mitigation Fee — along with a broader discussion of housing incentive ideas. That fee structure has real implications for how (and whether) workforce housing gets built across the county, so the conversation is worth watching. After lunch, the commission moves to a formal land use application: a county-initiated rezoning of a portion of Placerville Park around the fire station, from Forestry, Agriculture, and Open (F) to Public (P) — a housekeeping move to bring the zoning in line with the site's actual public use.",
-
   "telluride|2026-11-19|Resident Advisory Committee - Nov 19 2026":
     "The November 19, 2026 Resident Advisory Committee agenda hasn't been posted yet.",
 
@@ -1025,9 +1039,6 @@ const MANUAL_SUMMARIES = {
 
   "telluride|2026-11-17|(Lottery) Telluride Housing Authority - Nov 17 2026":
     "The November 17, 2026 Telluride Housing Authority agenda hasn't been posted yet.",
-
-  "telluride|2026-11-12|Vending Subcommittee - Nov 12 2026":
-    "The Vending Subcommittee meets to approve minutes from September 23 and to act on the remaining open permit for the 2026-2027 winter vending season at Gondola Plaza. The Gondola Plaza East spot was already awarded to Mini Deli (PhilAm, LLC) in September. Up now is Gondola Plaza West, where The Gyro Cart — a returning vendor with eight consecutive summer seasons on Oak Street East — has submitted a late application to operate through the winter season serving lamb gyros, chicken shawarma, Greek salads, and related items, 11am to 4pm. Staff recommends granting the permit. Winter vending permits run $250 for the season.",
 
   "telluride|2026-12-02|Commission for Community Assistance, Arts & Special Events - Dec 02 2026":
     "The December 2 CCAASE meeting is largely a calendar and banner housekeeping session for 2026-2027 events, with one item that carries a bit more weight. The commission holds a public hearing on a street closure request from AB Legacy (Telluride Sleighs and Wagons) for the 2027 Telluride Skijoring and Winter Celebration — an expanded footprint compared to the one-year-only approval granted for 2026. The 2027 request adds closure of South Pine St., both sides of Fir St., and extends the closure window from Thursday, March 11 through Monday, March 15. That dates overlap with the Spring Break Festival (March 11–13) is flagged in the staff memo. Beyond skijoring, the board takes up calendar and banner requests from Telluride Arts (Noel Night), Telluride AIDS Benefit (Fashion Week date shift to Feb 18–March 1), and Telluride Youth Lacrosse (May 22–23 tournament), plus a full slate of 2027 single, double, and triple banner hang approvals. The commission also considers adopting its 2027 Special Event Policies — a document that was workshopped in November and returns here for formal action.",
@@ -1083,9 +1094,6 @@ const MANUAL_SUMMARIES = {
   "county|2026-12-10|Planning Commission Meeting":
     "One substantive item on the December 10 agenda: the Planning Commission takes up proposed amendments to Land Use Code Section 5-1303 G, the county's Affordable Housing Impact Mitigation Fee. The commission will consider and make a recommendation — meaning this goes to the BOCC before anything is final. Fee structure changes like this sit at the intersection of development economics and the county's long-running struggle to produce housing that working people can actually afford.",
 
-  "telluride|2026-11-12|San Miguel Authority for Regional Transportation - Nov 12 2026":
-    "SMART's board convenes virtually to act on three resolutions: routine agenda/minutes approval, a resolution of support for comments on proposed changes to a federal Capital Investments Grant Program, and an amendment to the Executive Director's employment agreement. The gondola project gets a verbal update — always worth watching given the ongoing SMART Ballot Issue 3A context. The board also receives the November operations report and Q3 2026 performance data before closing with an executive session on personnel matters concerning the Executive Director position.",
-
   "county|2026-12-03|One Time Event":
     "San Miguel County commissioners are holding a special meeting on December 3rd. No agenda has been posted yet.",
 
@@ -1117,7 +1125,7 @@ const MANUAL_SUMMARIES = {
     "The December 15 fire Board of Directors Meeting agenda hasn't been posted yet.",
 
   "school|2026-12-15|Telluride Board of Education Monthly Meeting":
-    "The December 15 Telluride Board of Education Monthly Meeting agenda hasn't been posted yet.",
+    "The board takes up a full slate at this December meeting. On the policy front, four policies come up for second-reading approval (IHCDA, KDB, IKF-E and AC) and two more for first reading (GP-14 and GCQA) — the kind of steady policy maintenance that rarely makes headlines but shapes how the district operates day to day. The board will also vote on the annual Telluride Film Festival agreement and on accepting the independent auditor's report covering the fiscal year ended June 30, 2026. Perhaps the most consequential action item is appointing three board designees to a seven-member joint committee related to a potential Reduction in Force — which signals that the budget pressures previewed at the November work session are moving from discussion toward decisions. A superintendent search update is also on the agenda.",
 
   "ophir|2026-12-15|General Assembly Meeting":
     "The December 15 Ophir General Assembly Meeting agenda hasn't been posted yet.",
@@ -1156,7 +1164,7 @@ const MANUAL_SUMMARIES = {
     "The December 17 TRAA Board of Commissioners Meeting agenda hasn't been posted yet.",
 
   "tmvoa|2026-12-17|TMVOA Members Budget Meeting":
-    "The December 17 TMVOA Members Budget Meeting agenda hasn't been posted yet.",
+    "The main event is the 2027 budget vote — under Colorado HOA law, the board's adopted budget stands unless a majority of TMVOA members vote to veto it. Members will also take up a funding request for Plaza Guest Services, hear a capital and miscellaneous project update, and close with an executive session on ongoing negotiations. Minutes from July 23 are up for approval as well.",
 
   "telluride|2026-12-17|Liquor Licensing Authority - Dec 17 2026":
     "The one substantive item is a permanent modification of premises application from FA Whining Pig Bars, which holds a Hotel and Restaurant liquor license at 138 East Colorado Ave., Unit 105. The operator is seeking approval to expand its licensed premises in two phases: first, adding street-level space for overflow seating with longer-term plans for a deli; then, adding a lower level to operate as a bar. Staff finds the application complete, the premises was posted on December 7, and no local fee applies. The authority will also approve minutes from the November 19 meeting.",
@@ -1255,7 +1263,13 @@ const MANUAL_SUMMARIES = {
     "A light work session at the 4-H Event Center in Ridgway. Brad Wallis from Top of the Pines delivers an annual report at 9:00 AM, followed by commissioner and administrative reports at 10:00 AM. No formal action is taken at work sessions — commissioners can give direction to staff and workshop items for future action, but votes wait for another day.",
 
   "school|2026-12-14|Telluride Board of Education Special Meeting":
-    "The board meets in a brief special session to certify the district's mill levy for tax year 2026 — a state-required deadline action under C.R.S. 39-5-128(1) that must reach the county commissioners by December 15. The total levy comes in at 14.209 mills against a net assessed valuation of roughly $1.61 billion, generating an estimated $22.9 million for the district across San Miguel and Dolores counties. That's up from 12.456 mills the prior year, driven largely by a jump in voter-approved general fund mills from 2.450 to 4.148. The board will discuss the resolution, hear public comment and vote to approve it — all expected to wrap in about 15 minutes before a work session picks up at 3:45 PM."
+    "The board meets in a brief special session to certify the district's mill levy for tax year 2026 — a state-required deadline action under C.R.S. 39-5-128(1) that must reach the county commissioners by December 15. The total levy comes in at 14.209 mills against a net assessed valuation of roughly $1.61 billion, generating an estimated $22.9 million for the district across San Miguel and Dolores counties. That's up from 12.456 mills the prior year, driven largely by a jump in voter-approved general fund mills from 2.450 to 4.148. The board will discuss the resolution, hear public comment and vote to approve it — all expected to wrap in about 15 minutes before a work session picks up at 3:45 PM.",
+
+  "norwood|2027-01-12|Norwood Water Commission Meeting":
+    "The January 12 Norwood Water Commission agenda hasn't been posted yet.",
+
+  "tmvoa|2027-01-12|Mountain Village Merchant Meeting":
+    "The January 12 Mountain Village Merchant Meeting agenda hasn't been posted yet."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -2663,6 +2677,18 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "It starts with a circle: Audubon's Christmas Bird Count returns",
+    source: "Telluride Times",
+    date: "December 12, 2026",
+    firstSeen: "2026-12-13",
+    newsTopic: "community",
+    copy: "Audubon's Christmas Bird Count runs Dec. 14–Jan. 5, with counts in Durango (Dec. 19), Cortez (Jan. 2), and several other Southwest Colorado communities. No experience needed — beginners get paired with seasoned birders. The data, collected in the same areas each year since 1900, helps scientists track long-term changes in bird populations.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_9b9da34e-e4e9-4e29-b510-1fc82288e2b9.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/e6/fe62678b-092e-4003-91f1-f285869ec79c/6b1c7b4eb0331.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "Telluride High School student soars to success … literally",
     source: "Telluride Times",
     date: "December 12, 2026",
@@ -3348,6 +3374,15 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
+    title: "Town Council adopts 2027 fees and charges",
+    source: "Town of Telluride",
+    date: "November 24, 2026",
+    newsTopic: "government",
+    copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
+    href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
+    img: ""
+  },
+  {
     title: "Town Manager's Report",
     source: "Town of Ridgway",
     date: "December 7, 2026",
@@ -3361,7 +3396,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Ridgway Planning Commission Meeting Agenda for December 16, 2026 - Notice dated December 11, 2026",
     source: "Town of Ridgway",
-    date: "December 12, 2026",
+    date: "December 13, 2026",
     firstSeen: "2026-12-11",
     newsTopic: "community",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3383,7 +3418,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Notice and Call of 2027 Fiscal Year Budget Meetings of the Ridgway Town Council - Notice dated September 10, 2026",
     source: "Town of Ridgway",
-    date: "December 12, 2026",
+    date: "December 13, 2026",
     firstSeen: "2026-12-09",
     newsTopic: "government",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3394,7 +3429,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     source: "Town of Ridgway",
-    date: "December 12, 2026",
+    date: "December 13, 2026",
     firstSeen: "2026-12-09",
     newsTopic: "housing",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -4172,28 +4207,6 @@ const KOTO_COMMUNITY_EVENTS = [
     imageUrl: "https://koto.org/wp-content/uploads/2026/12/HP-banner-scaled.png"
   },
   {
-    title: "The Sherbino Presents: Before Words There Were Birds: An Old Caw Medicine Show with Poetry, Storytelling, Music & More",
-    link: "https://koto.org/event/the-sherbino-presents-before-words-there-were-birds-an-old-caw-medicine-show-with-poetry-storytelling-music-more/",
-    description: "December 12 @ 6:00 pm – 7:30 pm Seated Show. Doors at 5:30, show at 6:00 || $20 general admission, $18 seniors/students (under 18 or over 65) in advance. Prices go up the day of the show. Before Words There Were Birds: an Old Caw Medicine Show with Poetry, Storytelling, Music and more, featuring consummate performers and poets Rosemerry Wahtola Trommer, Wendy Videlock, Ellen Metrick and Daiva Chesonis. Before we named the rivers or drew boundaries across the land, there were birds. They were among our first musicians, our first messengers, and perhaps our first poets. The evening takes its inspiration from ravens and crows, owls and hawks, songbirds and migrating flocks—and from the ancient human impulse to listen closely to the more-than-human world. Poems and stories will mingle with breath, rhythm, flute song, humor, silence, and the ancient rhythm of the frame drum. …",
-    pubDate: "2026-12-12T17:30:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "The Sherbino, Ridgway",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/11/Poetry-caw-dec-12.png"
-  },
-  {
-    title: "Palm Arts Dance Presents: Neverland",
-    link: "https://koto.org/event/palm-arts-dance-presents-neverland/2026-12-12/",
-    description: "Palm Arts Dance Presents: Neverland Saturday, December 12th at 6pm Sunday, December 13th at 2pm Michael D. Palm Theatre 721 West Colorado Avenue Telluride, CO 81435 Reserved Seating Advance Tickets: $15 student, $20 adult Door Tickets: $20 student, $25 adult Tickets at www.telluridepalm.com Palm Arts Dance presents Neverland at the Michael D. Palm Theatre on Saturday, December 12th at 6pm and Sunday, December 13th at 2pm! From age three to eighteen, this performance will feature over 100 local dancers from Telluride, Norwood, Ridgway, and Rico. This year's winter production promises an enchanting journey filled with beautiful dancing, familiar characters, and a little magic. Palm Arts Dance is thrilled to be back on their newly rebuilt sprung stage floor after the devastating flood this past July. …",
-    pubDate: "2026-12-12T18:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Michael D. Palm Theater, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/11/Neverland-2026-PR-Image-4.93-x-3.87-in.png"
-  },
-  {
     title: "Palm Arts Dance Presents: Neverland",
     link: "https://koto.org/event/palm-arts-dance-presents-neverland/2026-12-13/",
     description: "Palm Arts Dance Presents: Neverland Saturday, December 12th at 6pm Sunday, December 13th at 2pm Michael D. Palm Theatre 721 West Colorado Avenue Telluride, CO 81435 Reserved Seating Advance Tickets: $15 student, $20 adult Door Tickets: $20 student, $25 adult Tickets at www.telluridepalm.com Palm Arts Dance presents Neverland at the Michael D. Palm Theatre on Saturday, December 12th at 6pm and Sunday, December 13th at 2pm! From age three to eighteen, this performance will feature over 100 local dancers from Telluride, Norwood, Ridgway, and Rico. This year's winter production promises an enchanting journey filled with beautiful dancing, familiar characters, and a little magic. Palm Arts Dance is thrilled to be back on their newly rebuilt sprung stage floor after the devastating flood this past July. …",
@@ -4654,6 +4667,61 @@ const KOTO_COMMUNITY_EVENTS = [
     category: "Community Event",
     location: "Mountain Lodge Telluride, Mountain Village",
     imageUrl: ""
+  },
+  {
+    title: "Live Music in the Après Lounge at Mountain Lodge Telluride",
+    link: "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-25/",
+    description: "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
+    pubDate: "2026-12-25T16:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Mountain Lodge Telluride, Mountain Village",
+    imageUrl: ""
+  },
+  {
+    title: "Mind Blown Telluride",
+    link: "https://koto.org/event/mind-blown-telluride/2026-12-25/",
+    description: "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
+    pubDate: "2026-12-25T19:30:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Mountain Lodge Telluride, Mountain Village",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
+  },
+  {
+    title: "Live Music in the Après Lounge at Mountain Lodge Telluride",
+    link: "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-26/",
+    description: "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
+    pubDate: "2026-12-26T16:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Mountain Lodge Telluride, Mountain Village",
+    imageUrl: ""
+  },
+  {
+    title: "Mind Blown Telluride",
+    link: "https://koto.org/event/mind-blown-telluride/2026-12-26/",
+    description: "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
+    pubDate: "2026-12-26T19:30:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Mountain Lodge Telluride, Mountain Village",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
+  },
+  {
+    title: "Tea and Tarot",
+    link: "https://koto.org/event/tea-and-tarot/2026-12-27/",
+    description: "Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective in the Telluride Room. Seating is limited; please sign up at telluridelibrary.org in advance.",
+    pubDate: "2026-12-27T14:30:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Wilkinson Public Library, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2025/04/tea-1.jpg"
   }
 ];
 
@@ -4711,21 +4779,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Pyrenees, Great • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-05",
-    lastSeen: "2026-12-12"
-  },
-  {
-    id: "TEL-A-216",
-    name: "Sparkles",
-    species: "Dog",
-    breed: "Bernese Mountain Dog / Poodle, Standard",
-    ageGroup: "Puppy",
-    sex: "Female",
-    photo: "https://new-s3.shelterluv.com/profile-pictures/16c95419c123ddd49868c193943844d9/0263eeb95f8192222e44d694cf5dc9cb.JPG",
-    profileUrl: "https://www.shelterluv.com/embed/animal/215165875",
-    summary: "Puppy • Bernese Mountain Dog / Poodle, Standard • Female",
-    firstSeen: "2026-12-05",
-    revealDate: "2026-12-07",
-    lastSeen: "2026-12-12"
+    lastSeen: "2026-12-13"
   },
   {
     id: "TEL-A-217",
@@ -4739,7 +4793,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Senior • Bengal • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-05",
-    lastSeen: "2026-12-12"
+    lastSeen: "2026-12-13"
   }
 ];
 
@@ -6793,17 +6847,6 @@ const TELLURIDE_COM_EVENTS = [
     imageUrl: "https://www.telluride.com/site/assets/files/58285/download_9.800x533.webp"
   },
   {
-    title: "Telluride Ski Resort Opening Day 2026",
-    link: "https://www.telluride.com/event/telluride-ski-resort-opening-day/",
-    description: "Telluride Ski Resort has pushed its opening to Friday, December 11. Join us for opening weekend with plenty to do on …",
-    pubDate: "2026-12-11",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/42692/telluride_skier.800x533.webp"
-  },
-  {
     title: "WinterSing!",
     link: "https://www.telluride.com/event/telluride-choral-society-wintersing/",
     description: "Telluride Choral Society's annual celebration of Holiday music featuring the Telluride adult Chorale and Youth Choir. A …",
@@ -6826,17 +6869,6 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/52961/easy_jim_gotoheaven_eventbrite-ezgif_com-webp-to-jpg-converter.800x533.webp"
-  },
-  {
-    title: "Warren Miller&#039;s \"Days Off\"",
-    link: "https://www.telluride.com/event/warren-millers-days-off/",
-    description: "Celebrate the season with Warren Miller’s 77th annual ski and snowboard film, Days Off, coming to the Sheridan Opera …",
-    pubDate: "2026-12-11",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/63712/1789488966-daysoff.800x533.webp"
   },
   {
     title: "Mountain Village Holiday Prelude",
@@ -7312,6 +7344,18 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/63799/hadestown-telluride.800x533.webp"
+  },
+  {
+    title: "Telluride Comedy Festival",
+    link: "https://www.telluride.com/event/telluride-comedy-festival/",
+    description: "The Sheridan Arts Foundation and Jeb Berrier present the 26th annual Telluride Comedy Festival at the historic Sheridan …",
+    pubDate: "2027-02-11",
+    endDate: "2027-02-15",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/45399/23rd_comedy_fest_tb.800x533.webp"
   }
 ];
 
@@ -7814,6 +7858,23 @@ const LEGAL_NOTICES = [
     address: "South Fork of San Miguel River; NE1/4 NE1/4 Sec. 20, T. 42 N., R. 9 W., N.M.P.M. (diversion); SW1/4 SE1/4 Sec. 17, T. 42 N., R. 9 W., N.M.P.M. (Horse Pond); San Miguel County, CO",
     noticeKey: "26CW3061",
     caseNumber: "26CW3061"
+  },
+  {
+    title: "Request for Proposal -- County Jail Medical Provider",
+    entity: "San Miguel County",
+    entityClass: "ent-county",
+    entityLogo: "county",
+    icon: "🏛️",
+    iconClass: "type-rfp",
+    type: "Request for Proposal",
+    filterTag: "public-entity",
+    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
+    deadline: "Closes 2/20/2026",
+    expires: "2026-02-20",
+    dates: "12/13",
+    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
+    address: "",
+    smcBidID: "212"
   }
 ];
 

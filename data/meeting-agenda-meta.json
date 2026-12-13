@@ -1,8 +1,4 @@
 {
-  "smart|2026-11-12|SMART Board of Directors": {
-    "sv": 4,
-    "ph": "b858cb282617fb09"
-  },
   "school|2026-11-16|Telluride Board of Education Work Session": {
     "sv": 4,
     "agendaUrl": "https://files.smartsites.parentsquare.com/3403/111626_ws_packet.pdf",
@@ -96,14 +92,6 @@
     "meetingId": "8 94 1215 6221",
     "passcode": "812579"
   },
-  "county|2026-11-12|Planning Commission Meeting": {
-    "sv": 4,
-    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1078/files/agenda/2071",
-    "zoomUrl": "https://us06web.zoom.us/j/81323528392?pwd=6mxcRmpL4YivaaHMcNBnsN3TwRLIoU.1",
-    "meetingId": "813 2352 8392",
-    "passcode": "279143",
-    "phone": "970-728-3844"
-  },
   "telluride|2026-11-19|Resident Advisory Committee - Nov 19 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8320",
     "sv": 4,
@@ -146,13 +134,6 @@
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8329",
     "sv": 4,
     "ph": "044820362edecae3"
-  },
-  "telluride|2026-11-12|Vending Subcommittee - Nov 12 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8358",
-    "sv": 4,
-    "zoomUrl": "https://us06web.zoom.us/meeting/register/Rpy5H2UfTx6pLRSkJpuMKA",
-    "meetingId": "865 1629 3864",
-    "passcode": "480624"
   },
   "telluride|2026-12-02|Commission for Community Assistance, Arts & Special Events - Dec 02 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8069",
@@ -263,11 +244,6 @@
     "passcode": "959543",
     "phone": "970-728-3844"
   },
-  "telluride|2026-11-12|San Miguel Authority for Regional Transportation - Nov 12 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8361",
-    "zoomUrl": "https://us02web.zoom.us/j/89092438576?pwd=wbYXpfraF25klegZlpgVZz5PwtIUNv.1",
-    "sv": 4
-  },
   "county|2026-12-03|One Time Event": {
     "sv": 4
   },
@@ -324,7 +300,10 @@
   },
   "school|2026-12-15|Telluride Board of Education Monthly Meeting": {
     "sv": 4,
-    "ph": "b858cb282617fb09"
+    "agendaUrl": "https://files.smartsites.parentsquare.com/3403/121526_mm_packet.pdf",
+    "zoomUrl": "https://telluridek12.zoom.us/j/86585124120?pwd=TGd6c3A3WFMvRTI2blBnUStwdVI5Zz09",
+    "meetingId": "865 8512 4120",
+    "passcode": "468668"
   },
   "ophir|2026-12-15|General Assembly Meeting": {
     "sv": 4,
@@ -406,8 +385,9 @@
   },
   "tmvoa|2026-12-17|TMVOA Members Budget Meeting": {
     "sv": 4,
-    "ph": "b858cb282617fb09",
-    "agendaUrl": "https://tmvoa.org/site/assets/files/4893/tmvoa_members_meeting_agenda_12_17_26.pdf"
+    "agendaUrl": "https://tmvoa.org/site/assets/files/4893/tmvoa_members_meeting_agenda_12_17_26-1.pdf",
+    "zoomUrl": "https://us02web.zoom.us/meeting/register/-8Z8nYujQ92jKpX-HMFSaA",
+    "meetingId": "8 37 9949 2433"
   },
   "telluride|2026-12-17|Liquor Licensing Authority - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8123",
@@ -591,5 +571,13 @@
     "passcode": "468668",
     "phone": "970.369.1218",
     "sv": 4
+  },
+  "norwood|2027-01-12|Norwood Water Commission Meeting": {
+    "sv": 4,
+    "ph": "b858cb282617fb09"
+  },
+  "tmvoa|2027-01-12|Mountain Village Merchant Meeting": {
+    "sv": 4,
+    "ph": "b858cb282617fb09"
   }
 }

@@ -108,17 +108,6 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/58285/download_9.800x533.webp"
   },
   {
-    "title": "Telluride Ski Resort Opening Day 2026",
-    "link": "https://www.telluride.com/event/telluride-ski-resort-opening-day/",
-    "description": "Telluride Ski Resort has pushed its opening to Friday, December 11. Join us for opening weekend with plenty to do on …",
-    "pubDate": "2026-12-11",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/42692/telluride_skier.800x533.webp"
-  },
-  {
     "title": "WinterSing!",
     "link": "https://www.telluride.com/event/telluride-choral-society-wintersing/",
     "description": "Telluride Choral Society's annual celebration of Holiday music featuring the Telluride adult Chorale and Youth Choir. A …",
@@ -141,17 +130,6 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/52961/easy_jim_gotoheaven_eventbrite-ezgif_com-webp-to-jpg-converter.800x533.webp"
-  },
-  {
-    "title": "Warren Miller&#039;s \"Days Off\"",
-    "link": "https://www.telluride.com/event/warren-millers-days-off/",
-    "description": "Celebrate the season with Warren Miller’s 77th annual ski and snowboard film, Days Off, coming to the Sheridan Opera …",
-    "pubDate": "2026-12-11",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/63712/1789488966-daysoff.800x533.webp"
   },
   {
     "title": "Mountain Village Holiday Prelude",
@@ -627,5 +605,17 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/63799/hadestown-telluride.800x533.webp"
+  },
+  {
+    "title": "Telluride Comedy Festival",
+    "link": "https://www.telluride.com/event/telluride-comedy-festival/",
+    "description": "The Sheridan Arts Foundation and Jeb Berrier present the 26th annual Telluride Comedy Festival at the historic Sheridan …",
+    "pubDate": "2027-02-11",
+    "endDate": "2027-02-15",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/45399/23rd_comedy_fest_tb.800x533.webp"
   }
 ]
