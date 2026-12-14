@@ -584,5 +584,17 @@
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330",
     "sv": 4,
     "ph": "0e228495dc74b352"
+  },
+  "norwood|2027-01-13|Board of Trustees Meeting": {
+    "sv": 4,
+    "ph": "b858cb282617fb09"
+  },
+  "ridgway|2027-01-13|Ridgway Town Council Regular Meeting": {
+    "sv": 4,
+    "ph": "b858cb282617fb09"
+  },
+  "county|2027-01-13|Board of County Commissioners Meeting": {
+    "sv": 4,
+    "ph": "a12dfd2ce826475e"
   }
 }

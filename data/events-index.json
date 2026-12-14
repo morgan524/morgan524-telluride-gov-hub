@@ -1,121 +1,29 @@
 [
   {
-    "title": "Drop-In Tech Time with Oliver",
-    "href": "https://telluridelibrary.libcal.com/event/15970404?hs=a",
-    "date": "2026-12-13",
-    "time": "1:00 PM",
-    "location": "2nd Floor Desk",
+    "title": "Savvy Seniors-Open Tech",
+    "href": "https://telluridelibrary.libcal.com/event/17857302?hs=a",
+    "date": "2026-12-14",
+    "time": "1:30 PM",
+    "location": "Meeting Room #6 - large",
     "town": "Telluride",
-    "img": "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714410099.jpg",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_17_16_03_43.png",
     "category": "Library Event",
     "source": "Wilkinson Public Library",
-    "desc": "1:00 PM – 3:00 PM · Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as…",
-    "type": "Community"
+    "desc": "A weekly library program at Wilkinson Public Library offering senior citizens an interactive, wide-ranging exploration of technology, science, and other engaging topics. The Monday sessions run for one hour in Meeting Room #6.",
+    "type": "Talks & Classes"
   },
   {
-    "title": "Gentle Yoga with Kristen Milord",
-    "href": "https://telluridelibrary.libcal.com/event/16536475?hs=a",
-    "date": "2026-12-13",
-    "time": "11:00 AM",
-    "location": "Wilkinson Public Library",
+    "title": "Musik 4 Kinders",
+    "href": "https://telluridelibrary.libcal.com/event/17874568?hs=a",
+    "date": "2026-12-14",
+    "time": "10:30 AM",
+    "location": "Kids Area",
     "town": "Telluride",
-    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_03_03_14_50_39.jpg",
+    "img": "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755632545.png",
     "category": "Library Event",
     "source": "Wilkinson Public Library",
-    "desc": "11:00 AM – 12:00 PM · Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat,…",
-    "type": "Wellness"
-  },
-  {
-    "title": "Palm Arts Dance Presents: Neverland",
-    "href": "https://koto.org/event/palm-arts-dance-presents-neverland/2026-12-13/",
-    "date": "2026-12-13",
-    "time": "2:00 PM",
-    "location": "Michael D. Palm Theater, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/11/Neverland-2026-PR-Image-4.93-x-3.87-in.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Palm Arts Dance Presents: Neverland Saturday, December 12th at 6pm Sunday, December 13th at 2pm Michael D. Palm Theatre 721 West Colorado Avenue Telluride, CO 81435 Reserved Seating Advance Tickets: $15 student, $20 adult Door Tickets: $20…",
-    "type": "Music"
-  },
-  {
-    "title": "Sound Immersion Session with Dustin Wells",
-    "href": "https://koto.org/event/sound-immersion-session-with-dustin-wells/",
-    "date": "2026-12-13",
-    "time": "2:00 PM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/immersive-sound-3.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "An immersive sound journey is a live musical experience you take lying down. Musician and sound ceremony artist Dustin Wells surrounds the room with sacred instruments — gongs, shamanic drums, singing bowls, crystal bowls, wind chimes —…",
-    "type": "Arts & Film"
-  },
-  {
-    "title": "Sound Immersion with Dustin",
-    "href": "https://telluridelibrary.libcal.com/event/17522897?hs=a",
-    "date": "2026-12-13",
-    "time": "2:00 PM",
-    "location": "Program Room",
-    "town": "Telluride",
-    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_11_16_18.png",
-    "category": "Library Event",
-    "source": "Wilkinson Public Library",
-    "desc": "2:00 PM – 4:00 PM · An immersive sound journey is a live musical experience you take lying down. Musician and sound ceremony artist Dustin Wells surrounds the room with sacred instruments — gongs, shamanic drums, singing bowls, crystal…",
-    "type": "Arts & Film"
-  },
-  {
-    "title": "Tea and Tarot",
-    "href": "https://koto.org/event/tea-and-tarot/2026-12-13/",
-    "date": "2026-12-13",
-    "time": "2:30 PM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2025/04/tea-1.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective in the Telluride Room. Seating is limited; please sign up at telluridelibrary.org in advance.",
-    "type": "Community"
-  },
-  {
-    "title": "Telluride Choral Society's WinterSing 2026 Concert",
-    "href": "https://koto.org/event/telluride-choral-societys-wintersing-2026-concert/2026-12-13/",
-    "date": "2026-12-13",
-    "time": "4:00 PM",
-    "location": "Christ Church Telluride, TELLURIDE",
-    "town": "Telluride",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "The Telluride Choral Society presents WinterSing 2026 concerts! Friday, December 11th at 7:00 pm and Sunday, December 13th at 4:00 pm. Both at Christ Church, 434 W. Columbia. Tickets at the door.",
-    "type": "Music"
-  },
-  {
-    "title": "Live Jazz at Chloe's: Standard Alchemy Jazz",
-    "href": "https://events.ourayridgwayevents.com/event/live-music-in-the-garden-zan-waller-stefan-davenport-1540",
-    "date": "2026-12-13",
-    "time": "4:00 PM",
-    "location": "Chloe's Charcuterie & Wine",
-    "town": "Ridgway",
-    "img": "https://localist-images.azureedge.net/photos/53950055817938/huge/4924d3606a12c233af2b47a380c304869dfaf267.jpg",
-    "category": "Community Event",
-    "source": "Ouray Ridgway Calendar",
-    "desc": "Standard Alchemy brings live jazz to Chloe's Charcuterie & Wine on Sunday afternoons from 4:00–7:00 p.m., with Zan Waller on trumpet and Stefan Davenport on guitar performing swing, cocktail jazz, and Great American Songbook standards.…",
-    "type": "Music",
-    "endDate": "2027-02-07"
-  },
-  {
-    "title": "Sunday Live Music in the Lounge at Mountain Lodge Telluride",
-    "href": "https://koto.org/event/sunday-live-music-in-the-lounge-at-mountain-lodge-telluride/2026-12-13/",
-    "date": "2026-12-13",
-    "time": "6:00 PM",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "town": "Mountain Village",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Live music in the lounge at Mountain Lodge Telluride in Mountain Village, Sundays from 6 to 9 PM all winter.",
-    "type": "Music"
+    "desc": "10:30 AM – 11:30 AM · Music, Movement, and Joyful Learning for Kids! This program will be in the program room. M sica, Movimiento, y Aprendizaje Alegre para ni os! Este programa ser en la sala de programas.",
+    "type": "Family & Kids"
   },
   {
     "title": "Senior Lunch by Neighbor to Neighbor",
@@ -145,6 +53,19 @@
     "type": "Family & Kids"
   },
   {
+    "title": "Crafts & Cocoa / Manualidades Y Chocolate Caliente",
+    "href": "https://telluridelibrary.libcal.com/event/18068247?hs=a",
+    "date": "2026-12-14",
+    "time": "4:00 PM",
+    "location": "Wilkinson Public Library",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_12_37_54.png",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "A weekly drop-in program at Wilkinson Public Library inviting teens to spend an afternoon making crafts and enjoying hot cocoa, with all supplies and cocoa provided. The program is offered in both English and Spanish.",
+    "type": "Community"
+  },
+  {
     "title": "Undercurrents - Carmella Wilson and Ron Hoeksama",
     "href": "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
     "date": "2026-12-14",
@@ -169,6 +90,19 @@
     "category": "Community Event",
     "source": "KOTO Community Calendar",
     "desc": "Join us on Monday, December 14th at 5:30 for an evening with Amy Irvine, in conversation with Rosemerry Wahtola Trommer, about Amy's new memoir, Almost Animal: A Memoir of Motherhood, Wildness, and the American West and Rosemerry's new…",
+    "type": "Community"
+  },
+  {
+    "title": "Community Cookie Swap Drop Off",
+    "href": "https://telluridelibrary.libcal.com/event/18174821?hs=a",
+    "date": "2026-12-14",
+    "time": "9:00 AM",
+    "location": "1st Floor Desk",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_07_11_37_28.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "9:00 AM – 7:00 PM · Bake a dozen cookies and receive a variety of cookies in a festive holiday box, along with a recipe book from your fellow community members! All ages are welcome. Drop off your cookies with their recipe at the front…",
     "type": "Community"
   },
   {
@@ -1459,6 +1393,19 @@
     "type": "Community"
   },
   {
+    "title": "Sunday Live Music in the Lounge at Mountain Lodge Telluride",
+    "href": "https://koto.org/event/sunday-live-music-in-the-lounge-at-mountain-lodge-telluride/2026-12-27/",
+    "date": "2026-12-27",
+    "time": "6:00 PM",
+    "location": "Mountain Lodge Telluride, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Live music in the lounge at Mountain Lodge Telluride in Mountain Village, Sundays from 6 to 9 PM all winter.",
+    "type": "Music"
+  },
+  {
     "title": "Sheridan Arts Foundation Holiday Rewind: A Tribute Concert Series: Tease the Season: Holiday Burlesque, Ft. The House of Shimmy Shake",
     "href": "https://www.telluride.com/event/sheridan-arts-foundation-holiday-concert-series/",
     "date": "2026-12-27",
@@ -1470,6 +1417,19 @@
     "source": "Telluride.com",
     "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
     "type": "Music"
+  },
+  {
+    "title": "Monday Movie Matinee: Dial M For Murder",
+    "href": "https://koto.org/event/monday-movie-matinee-dial-m-for-murder/",
+    "date": "2026-12-28",
+    "time": "1:30 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/monday-movie.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Join us on the last Monday of each month for a Classic Movie Afternoon! Bring a dessert to share if you’d like, then sit back, relax, and enjoy a classic film from Kanopy. This December, we’ll be showing Dial M for Murder! This program is…",
+    "type": "Arts & Film"
   },
   {
     "title": "Roy Rivers: A John Denver Tribute",
@@ -1496,6 +1456,19 @@
     "source": "Telluride.com",
     "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
     "type": "Music"
+  },
+  {
+    "title": "Drop in Ping Pong at WPL",
+    "href": "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-29/",
+    "date": "2026-12-29",
+    "time": "10:00 AM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/dec-7.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and…",
+    "type": "Outdoors & Sports"
   },
   {
     "title": "Karl Denson&#039;s Afro Sonic",
@@ -2104,16 +2077,29 @@
     "type": "Food & Drink"
   },
   {
-    "title": "2026 Sundance Short Film Tour",
-    "href": "https://events.ourayridgwayevents.com/event/2026-sundance-short-film-tour",
+    "title": "Monthly Welcome Home Alliance Veteran's Coffee at the Sherbino",
+    "href": "https://sherbino.org/event/monthly-welcome-home-alliance-veterans-coffee-at-the-sherbino/2027-01-12/",
     "date": "2027-01-12",
-    "time": "6:00 PM",
-    "location": "The Sherbino",
+    "time": "",
+    "location": "Ridgway, CO",
     "town": "Ridgway",
-    "img": "https://localist-images.azureedge.net/photos/54729457505590/huge/03c0fc835349fc5adcacb6fe4e6d207f85be6df4.jpg",
-    "category": "Community Event",
-    "source": "Ouray Ridgway Calendar",
-    "desc": "January 12, 2027 @ 6:00 pm – 7:30 pm Doors: 5:30 PM || Films: 6:00 PM || $15 General Admission / $9 Senior ***AUDIENCE ADVISORY: This production contains adult language and mature subject matter that may not be suitable for all audiences.…",
+    "img": "https://sherbino.org/wp-content/uploads/2023/01/Vet-Coffee.png",
+    "category": "",
+    "source": "Sherbino Theater",
+    "desc": "A recurring monthly gathering hosted by the Welcome Home Alliance brings veterans together for coffee at the Sherbino in Ridgway. The event offers a casual space for veterans to connect with one another and with community support resources.",
+    "type": "Community"
+  },
+  {
+    "title": "2026 Sundance Short Film Tour",
+    "href": "https://sherbino.org/event/2026-sundance-short-film-tour/",
+    "date": "2027-01-12",
+    "time": "",
+    "location": "The Sherbino, Ridgway",
+    "town": "Ridgway",
+    "img": "https://sherbino.org/wp-content/uploads/2026/12/Sundance-Shorts-Films-banner-1.png",
+    "category": "",
+    "source": "Sherbino Theater",
+    "desc": "The 2026 Sundance Film Festival Short Film Tour brings a curated selection of short films from the renowned Sundance Film Festival to The Sherbino in Ridgway. The program contains adult language and mature subject matter that may not be…",
     "type": "Arts & Film"
   },
   {
@@ -2823,5 +2809,18 @@
     "desc": "The Sheridan Arts Foundation and Jeb Berrier present the 26th annual Telluride Comedy Festival at the historic Sheridan …",
     "type": "Festivals",
     "endDate": "2027-02-15"
+  },
+  {
+    "title": "The Bright Light Social Hour",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=the-bright-light-social-hour",
+    "date": "2027-02-11",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/795ce096-ef61-49ee-8989-1fad50608d24/-/crop/3677x1839/0,323/-/preview/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "The Bright Light Social Hour performs a live music show at The Alibi in Telluride. Known for an expansive sound and a penchant for experimentation, the band brings an energetic and ambitious live performance to the stage.",
+    "type": "Music"
   }
 ]

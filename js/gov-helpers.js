@@ -447,7 +447,16 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "telluride|2027-01-12|Town Council - Jan 12 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330","sv":4,"ph":"0e228495dc74b352"}
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330","sv":4,"ph":"0e228495dc74b352"},
+
+  "norwood|2027-01-13|Board of Trustees Meeting":
+    {"sv":4,"ph":"b858cb282617fb09"},
+
+  "ridgway|2027-01-13|Ridgway Town Council Regular Meeting":
+    {"sv":4,"ph":"b858cb282617fb09"},
+
+  "county|2027-01-13|Board of County Commissioners Meeting":
+    {"sv":4,"ph":"a12dfd2ce826475e"}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -461,6 +470,14 @@ const DEEP_DIVE_UPDATES = [];
 //   sourceUrl, topics: [] }. Rendered by hub-bub.html from the JSON mirror
 // (data/daily-questions.json); votes live in Firestore daily_questions/{date}.
 const DAILY_QUESTIONS = [
+  {
+    date: "2026-12-14",
+    title: "The county wants a Housing Action Plan — and a few other things",
+    body: "The Board of County Commissioners is set to consider requests for proposals on several fronts at once: a Housing Action Plan, a trail connector project, and fuel island canopy construction, among other items. That's a lot on one agenda.\n\nSome residents will say housing deserves singular focus right now — spreading attention across procurement items risks diluting what matters most. Others will argue these are routine administrative steps and there's no reason a housing plan can't move alongside infrastructure work.\n\nSo: when resources are finite, does bundling a Housing Action Plan with other procurements help it move faster — or slow it down?",
+    choices: ["Bundling slows the housing work", "Routine — no real conflict", "Housing needs its own process", "It's complicated"],
+    sourceUrl: "/gov-hub.html",
+    topics: ["meeting"]
+  },
   {
     date: "2026-12-13",
     title: "A new trail through Lawson Hill — who's it really for?",
@@ -692,14 +709,6 @@ const DAILY_QUESTIONS = [
     choices: ["Layered approval makes sense", "One body should decide", "Depends on the license", "It's complicated"],
     sourceUrl: "/gov-hub.html",
     topics: ["meeting"]
-  },
-  {
-    date: "2026-11-14",
-    title: "Hazard plan — worth the county's time right now?",
-    body: "The Board of County Commissioners is expected to consider developing a multi-jurisdictional hazard mitigation plan. That means pulling multiple local governments together to map out risks and responses before something goes wrong. Some residents will say that kind of coordinated planning is exactly what a mountain community needs — better late than never. Others may wonder whether it's another layer of process that moves slowly and costs money the county could spend on more immediate needs. Nothing's decided yet. So: is a multi-jurisdictional hazard plan a smart use of county attention right now?",
-    choices: ["Yes, long overdue", "Wrong priority right now", "Depends on the cost", "It's complicated"],
-    sourceUrl: "/gov-hub.html",
-    topics: ["meeting"]
   }
 ];
 
@@ -710,9 +719,6 @@ const DAILY_QUESTIONS = [
 // target, and these seeds let the data start landing again. No page renders
 // them yet — restoring (or retiring) the reader UIs is tracked separately.
 const MEETING_PREVIEWS = {
-  "county|2026-12-14|Open Space Commission Meeting":
-    "The Open Space Commission is expected to discuss the proposed Lawson Hill Connector Trail Project, for which the county is seeking qualified respondents. Additional county matters, including material hauling services and housing action planning, may provide context for open space and land use considerations.",
-
   "telluride|2026-12-15|Town Council - Dec 15 2026":
     "Council is expected to discuss a request for proposals for consulting services related to a comprehensive review of the Town of Telluride's employee rental housing policies.",
 
@@ -752,9 +758,6 @@ const MEETING_PREVIEWS = {
   "county|2027-01-06|Board of County Commissioners Meeting":
     "Board will consider proposals related to a county Housing Action Plan, material hauling, a Lawson Hill Connector Trail project, fuel island canopy construction, and jail painting. Commissioners may also note the Certificate of Substantial Completion for Telluride's 2026 Mill & Overlay paving project.",
 
-  "telluride|2026-12-14|Ecology Commission Work Session - Dec 14 2026":
-    "The Ecology Commission is expected to review and discuss proposed updates to Telluride's Climate Action Plan, focusing on recommendations for the 2027 update. Members will work from draft revisions to the original 2022 plan during this hybrid work session at the Wilkinson Public Library.",
-
   "county|2027-01-07|Lodging Tax Panel Meeting":
     "The Lodging Tax Panel is expected to discuss matters related to lodging tax revenues and allocations in San Miguel County. Related procurement activity includes proposals for a Housing Action Plan, a Connector Trail project, material hauling, fuel island canopy construction, and jail painting.",
 
@@ -764,20 +767,11 @@ const MEETING_PREVIEWS = {
   "telluride|2027-01-06|Telluride Housing Authority Subcommittee - Jan 06 2027":
     "The Telluride Housing Authority Subcommittee is expected to convene on January 6, 2027, though no specific agenda items have been disclosed. Related recent ordinances include updates to the Telluride Energy Mitigation Program and a suspension of the Open Space Fund dedication from real estate transfer tax revenues for 2027.",
 
-  "county|2026-12-14|San Miguel Basin Fair Board":
-    "The San Miguel Basin Fair Board is expected to meet on December 14, 2026. No specific agenda items for this board are detailed in the available notices, which primarily cover county foreclosures, budget hearings, and municipal RFPs unrelated to fair board business.",
-
   "ouray|2026-12-15|Board of County Commissioners":
     "Board will consider certification of mill levies, approval of a pine beetle mitigation project involving pheromone packets and removal of beetle-kill trees in the Top of the Pines area, and routine financial matters including expenditure approval and a November Public Trustee Report.",
 
   "ouray|2026-12-16|Board of County Commissioners Work Session":
     "Commissioners are expected to hear an annual report from Brad Wallis of Top of the Pines, followed by commissioner and administrative reports. No formal actions will be taken, as work sessions are deliberative in nature, though commissioners may provide staff direction on future agenda items.",
-
-  "school|2026-12-14|Telluride Board of Education Work Session":
-    "Board will consider staffing reductions for the 2027-28 school year, including a potential resolution authorizing a reduction in force. Additional discussion topics include a follow-up debrief from a Colorado Association of School Boards event, a housing update, and arrangements for KOTO radio access on December 17, 2026.",
-
-  "school|2026-12-14|Telluride Board of Education Special Meeting":
-    "Board will consider certifying the mill levy for fiscal year 2026-27, with a resolution attached for discussion and approval. The special meeting, scheduled for approximately 15 minutes, will also include a public comment period before adjourning.",
 
   "school|2026-12-15|Telluride Board of Education Monthly Meeting":
     "Board will consider personnel matters, November financial reports, and contract awards. Reports are expected on facilities, IT, and administration. The board will also review Policy Governance Monitoring Reports and hear from members of the public during two visitor comment periods.",
@@ -786,7 +780,19 @@ const MEETING_PREVIEWS = {
     "Members are expected to vote on whether to veto the 2027 budget adopted by the Board, consider a funding request for Plaza Guest Services, and receive updates on capital and miscellaneous projects. Members will also approve July meeting minutes and discuss 2027 meeting scheduling.",
 
   "telluride|2027-01-12|Town Council - Jan 12 2027":
-    "Council is expected to review matters related to two recently passed ordinances: the Telluride Energy Mitigation Program update and outdoor energy use cap (Ord. 1646), and the suspension of the Open Space Fund dedication from real estate transfer tax revenues for the 2027 budget year (Ord. 1647)."
+    "Council is expected to review matters related to two recently passed ordinances: the Telluride Energy Mitigation Program update and outdoor energy use cap (Ord. 1646), and the suspension of the Open Space Fund dedication from real estate transfer tax revenues for the 2027 budget year (Ord. 1647).",
+
+  "telluride|2026-12-14|Ecology Commission Work Session - Dec 14 2026":
+    "The Ecology Commission will hold a work session to review and develop recommendations for updating Telluride's Climate Action Plan ahead of 2027, referencing the original 2022 plan alongside proposed draft revisions.",
+
+  "county|2026-12-14|Open Space Commission Meeting":
+    "The Open Space Commission is expected to approve minutes from three previous meetings and discuss planning for the upcoming year, including developing the 2027 Work Plan and establishing meeting dates and topics for the coming year.",
+
+  "county|2026-12-14|San Miguel Basin Fair Board":
+    "The San Miguel Basin Fair Board will review the 2027 budget, hear treasurer, 4-H, fairgrounds, and parks coordinator reports, and address outstanding sponsorships. The board will also finalize proposed rule changes, discuss a meat processor, explore band and entertainment ideas, and consider nonprofit status at its December meeting.",
+
+  "county|2027-01-13|Board of County Commissioners Meeting":
+    "Board will consider procurement matters including proposals for a Housing Action Plan, a Lawson Hill Connector Trail project, fuel island canopy construction, and jail painting, alongside quotes for material hauling. Commissioners may also review a Certificate of Substantial Completion for Telluride's 2026 Mill & Overlay paving project."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -973,7 +979,7 @@ const ENGAGE_MEETINGS = [
     dateUrl: "https://engagetelluride.org/facilities-master-plan/widgets/99345/key_dates#43153"
   }
 ];         // Engage Telluride project key dates
-const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-13';
+const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-14';
 const LEGAL_NOTICES_CACHE_DATE = '2026-12-14';
 
 const MANUAL_SUMMARIES = {
@@ -1278,7 +1284,16 @@ const MANUAL_SUMMARIES = {
     "The January 12 Mountain Village Merchant Meeting agenda hasn't been posted yet.",
 
   "telluride|2027-01-12|Town Council - Jan 12 2027":
-    "The January 12 Town Council agenda hasn't been posted yet."
+    "The January 12 Town Council agenda hasn't been posted yet.",
+
+  "norwood|2027-01-13|Board of Trustees Meeting":
+    "The January 13 Board of Trustees Meeting agenda hasn't been posted yet.",
+
+  "ridgway|2027-01-13|Ridgway Town Council Regular Meeting":
+    "The January 13 Ridgway Town Council Regular Meeting agenda hasn't been posted yet.",
+
+  "county|2027-01-13|Board of County Commissioners Meeting":
+    "The January 13 Board of County Commissioners agenda hasn't been posted yet."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -2686,6 +2701,30 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "SMPA prioritizes wildfire mitigation efforts",
+    source: "Telluride Times",
+    date: "December 14, 2026",
+    firstSeen: "2026-12-14",
+    newsTopic: "public-safety",
+    copy: "SMPA updated San Miguel County commissioners on its wildfire mitigation work, including replacing porcelain insulators system-wide after a 2019 ignition, partnering with Telluride Fire to deploy AI-powered smoke-detection cameras, and updating vegetation management plans. The co-op plans satellite system scans and a refreshed wildfire risk profile over the next two years. Recent rate increases have drawn community complaints, though SMPA says it intends to maintain its relationship with Tri-State for power supply.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_ca0f2f0d-ac90-4d69-a47f-29ee243843e8.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/a/e8/ae887e52-ba80-4f42-9a6b-80e3c8e3dadd/6b1c2614d1f1c.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "‘Commitment matters’: A conversation with local realtor Kiplynn Smith",
+    source: "Telluride Times",
+    date: "December 13, 2026",
+    firstSeen: "2026-12-14",
+    newsTopic: "housing",
+    copy: "Kiplynn Smith, a broker at Telluride Properties, wrapped up 2026 with two awards — TAR Realtor of the Year and CAR's Distinguished Service Award — after a busy stretch that included leading the coalition that defeated Ballot Question 300. She's focused on workforce housing, commercial property taxes, and forest management legislation, while opposing additional taxes targeting second-home owners.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/business/article_7cfead2e-5532-4f31-b419-6fefe7550150.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/a7/fa7af2c3-7802-43cb-9169-950aabfe790b/6b1d15e1432c1.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "The historic Rico Theatre prepares for a comeback",
     source: "Telluride Times",
     date: "December 13, 2026",
@@ -3371,6 +3410,15 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
+    title: "Town Council adopts 2027 fees and charges",
+    source: "Town of Telluride",
+    date: "November 24, 2026",
+    newsTopic: "government",
+    copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
+    href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
+    img: ""
+  },
+  {
     title: "Town Manager's Report",
     source: "Town of Ridgway",
     date: "December 7, 2026",
@@ -3384,7 +3432,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Ridgway Planning Commission Meeting Agenda for December 16, 2026 - Notice dated December 11, 2026",
     source: "Town of Ridgway",
-    date: "December 13, 2026",
+    date: "December 14, 2026",
     firstSeen: "2026-12-11",
     newsTopic: "community",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3406,7 +3454,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Notice and Call of 2027 Fiscal Year Budget Meetings of the Ridgway Town Council - Notice dated September 10, 2026",
     source: "Town of Ridgway",
-    date: "December 13, 2026",
+    date: "December 14, 2026",
     firstSeen: "2026-12-09",
     newsTopic: "government",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3417,7 +3465,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     source: "Town of Ridgway",
-    date: "December 13, 2026",
+    date: "December 14, 2026",
     firstSeen: "2026-12-09",
     newsTopic: "housing",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -4193,72 +4241,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 
 const KOTO_COMMUNITY_EVENTS = [
   {
-    title: "Holiday Prelude",
-    link: "https://koto.org/event/holiday-prelude/",
-    description: "Celebrate the magic of the season at Holiday Prelude in Mountain Village, December 12–13! Enjoy a weekend of free family fun featuring the Polar Express gondola, photos with Santa, holiday train rides, ice skating, dazzling light displays, and the all-new North Pole Passport Quest. Don’t miss Saturday’s tree lighting ceremony at 5:30 p.m. in Heritage Plaza. Visit the Town of Mountain Village website for the full schedule. Weekend Highlights & Activities Polar Express Gondola & Photos with Santa: On both Saturday and Sunday from 12:00 p.m. to 4:00 p.m., Santa’s elves will send children of all ages up the Polar Express gondola to visit and take photos with Santa in Heritage Plaza. NEW – North Pole Passport Quest: Pick up a North Pole Passport from Santa and his elves and explore participating Mountain Village businesses. …",
-    pubDate: "2026-12-12T00:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Mountain Village",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/HP-banner-scaled.png"
-  },
-  {
-    title: "Palm Arts Dance Presents: Neverland",
-    link: "https://koto.org/event/palm-arts-dance-presents-neverland/2026-12-13/",
-    description: "Palm Arts Dance Presents: Neverland Saturday, December 12th at 6pm Sunday, December 13th at 2pm Michael D. Palm Theatre 721 West Colorado Avenue Telluride, CO 81435 Reserved Seating Advance Tickets: $15 student, $20 adult Door Tickets: $20 student, $25 adult Tickets at www.telluridepalm.com Palm Arts Dance presents Neverland at the Michael D. Palm Theatre on Saturday, December 12th at 6pm and Sunday, December 13th at 2pm! From age three to eighteen, this performance will feature over 100 local dancers from Telluride, Norwood, Ridgway, and Rico. This year's winter production promises an enchanting journey filled with beautiful dancing, familiar characters, and a little magic. Palm Arts Dance is thrilled to be back on their newly rebuilt sprung stage floor after the devastating flood this past July. …",
-    pubDate: "2026-12-13T14:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Michael D. Palm Theater, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/11/Neverland-2026-PR-Image-4.93-x-3.87-in.png"
-  },
-  {
-    title: "Sound Immersion Session with Dustin Wells",
-    link: "https://koto.org/event/sound-immersion-session-with-dustin-wells/",
-    description: "An immersive sound journey is a live musical experience you take lying down. Musician and sound ceremony artist Dustin Wells surrounds the room with sacred instruments — gongs, shamanic drums, singing bowls, crystal bowls, wind chimes — woven live with synths, guitar, and voice into a single two-hour soundscape. The journey moves through a deliberate arc, from settling in to full sound to a quiet return, designed to guide the nervous system out of fight-or-flight and into the state where the body does its own healing. Come as you are; leave with what you came for. · Please arrive 30 minutes early to find your spot and get comfortable. · Suggested: bring what makes the floor feel like home — a yoga mat, pillow, blanket, or eye mask. Guests lie down if there's room, or sit as needed. …",
-    pubDate: "2026-12-13T14:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/immersive-sound-3.png"
-  },
-  {
-    title: "Tea and Tarot",
-    link: "https://koto.org/event/tea-and-tarot/2026-12-13/",
-    description: "Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective in the Telluride Room. Seating is limited; please sign up at telluridelibrary.org in advance.",
-    pubDate: "2026-12-13T14:30:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2025/04/tea-1.jpg"
-  },
-  {
-    title: "Telluride Choral Society's WinterSing 2026 Concert",
-    link: "https://koto.org/event/telluride-choral-societys-wintersing-2026-concert/2026-12-13/",
-    description: "The Telluride Choral Society presents WinterSing 2026 concerts! Friday, December 11th at 7:00 pm and Sunday, December 13th at 4:00 pm. Both at Christ Church, 434 W. Columbia. Tickets at the door.",
-    pubDate: "2026-12-13T16:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Christ Church Telluride, TELLURIDE",
-    imageUrl: ""
-  },
-  {
-    title: "Sunday Live Music in the Lounge at Mountain Lodge Telluride",
-    link: "https://koto.org/event/sunday-live-music-in-the-lounge-at-mountain-lodge-telluride/2026-12-13/",
-    description: "Live music in the lounge at Mountain Lodge Telluride in Mountain Village, Sundays from 6 to 9 PM all winter.",
-    pubDate: "2026-12-13T18:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Mountain Lodge Telluride, Mountain Village",
-    imageUrl: ""
-  },
-  {
     title: "Authors Uncovered: Amy Irvine and Rosemerry Wahtola Trommer",
     link: "https://koto.org/event/authors-uncovered-amy-irvine-and-rosemerry-wahtola-trommer/",
     description: "Join us on Monday, December 14th at 5:30 for an evening with Amy Irvine, in conversation with Rosemerry Wahtola Trommer, about Amy's new memoir, Almost Animal: A Memoir of Motherhood, Wildness, and the American West and Rosemerry's new poetry collection, The Wonderment. Almost Animal A descendant of Utah’s earliest Mormon inhabitants, Amy Irvine spent her young adulthood rebelling against the patriarchy that was her inheritance. She sought adventure outdoors, climbing granite walls, skiing backcountry powder, and fighting wildfires. She tested every limit imposed on her. But after the birth of her daughter, Irvine found herself in a situation uncannily similar to those of her pioneer forebears: isolated on a remote Colorado mesa, with a husband who was often gone, a child who was frequently and mysteriously ill, and a once remarkable life that was growing smaller and smaller. …",
@@ -4719,42 +4701,97 @@ const KOTO_COMMUNITY_EVENTS = [
     category: "Community Event",
     location: "Wilkinson Public Library, Telluride",
     imageUrl: "https://koto.org/wp-content/uploads/2025/04/tea-1.jpg"
+  },
+  {
+    title: "Sunday Live Music in the Lounge at Mountain Lodge Telluride",
+    link: "https://koto.org/event/sunday-live-music-in-the-lounge-at-mountain-lodge-telluride/2026-12-27/",
+    description: "Live music in the lounge at Mountain Lodge Telluride in Mountain Village, Sundays from 6 to 9 PM all winter.",
+    pubDate: "2026-12-27T18:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Mountain Lodge Telluride, Mountain Village",
+    imageUrl: ""
+  },
+  {
+    title: "Monday Movie Matinee: Dial M For Murder",
+    link: "https://koto.org/event/monday-movie-matinee-dial-m-for-murder/",
+    description: "Join us on the last Monday of each month for a Classic Movie Afternoon! Bring a dessert to share if you’d like, then sit back, relax, and enjoy a classic film from Kanopy. This December, we’ll be showing Dial M for Murder! This program is free and open to the public. Everyone is welcome!",
+    pubDate: "2026-12-28T13:30:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Wilkinson Public Library, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/12/monday-movie.png"
+  },
+  {
+    title: "Drop in Ping Pong at WPL",
+    link: "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-29/",
+    description: "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed – just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estará instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego clásico con familia y amigos. No necesita registrarse – ¡simplemente venga!",
+    pubDate: "2026-12-29T10:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Wilkinson Public Library, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/12/dec-7.png"
   }
 ];
 
 const WILKINSON_EVENTS = [
   {
-    title: "Gentle Yoga with Kristen Milord",
-    link: "https://telluridelibrary.libcal.com/event/16536475?hs=a",
-    description: "11:00 AM – 12:00 PM · Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also has mats, bolsters, blocks and blankets available to use. This class if free, but donations to support the instructor are welcome.",
-    pubDate: "2026-12-13T18:00:00.000Z",
+    title: "Community Cookie Swap Drop Off",
+    link: "https://telluridelibrary.libcal.com/event/18174821?hs=a",
+    description: "9:00 AM – 7:00 PM · Bake a dozen cookies and receive a variety of cookies in a festive holiday box, along with a recipe book from your fellow community members! All ages are welcome. Drop off your cookies with their recipe at the front desk on December 14th. Then come pick up your tin of all new home baked cookies and community cookie recipe book the following day on December 15th! Sign up to reserve your spot in the cookie swap today! &iexcl;Haz una docena de galletas y recibe una variedad de galletas en una caja festiva, junto con un libro de recetas de tus compa&ntilde;eros de la comunidad! Todas las edades son bienvenidas. Deje sus galletas con su receta en la recepci&oacute;n el 14 de diciembre. …",
+    pubDate: "2026-12-14T16:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "1st Floor Desk",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_07_11_37_28.jpg"
+  },
+  {
+    title: "Musik 4 Kinders",
+    link: "https://telluridelibrary.libcal.com/event/17874568?hs=a",
+    description: "10:30 AM – 11:30 AM · Music, Movement, and Joyful Learning for Kids! This program will be in the program room. &iexcl;M&uacute;sica, Movimiento, y Aprendizaje Alegre para ni&ntilde;os! Este programa ser&aacute; en la sala de programas.",
+    pubDate: "2026-12-14T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755632545.png"
+  },
+  {
+    title: "Savvy Seniors-Open Tech",
+    link: "https://telluridelibrary.libcal.com/event/17857302?hs=a",
+    description: "A weekly library program at Wilkinson Public Library offering senior citizens an interactive, wide-ranging exploration of technology, science, and other engaging topics. The Monday sessions run for one hour in Meeting Room #6.",
+    pubDate: "2026-12-14T20:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Meeting Room #6 - large",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_17_16_03_43.png"
+  },
+  {
+    title: "Crafts & Cocoa / Manualidades Y Chocolate Caliente",
+    link: "https://telluridelibrary.libcal.com/event/18068247?hs=a",
+    description: "A weekly drop-in program at Wilkinson Public Library inviting teens to spend an afternoon making crafts and enjoying hot cocoa, with all supplies and cocoa provided. The program is offered in both English and Spanish.",
+    pubDate: "2026-12-14T23:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Wilkinson Public Library",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_03_03_14_50_39.jpg"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_12_37_54.png"
   },
   {
-    title: "Drop-In Tech Time with Oliver",
-    link: "https://telluridelibrary.libcal.com/event/15970404?hs=a",
-    description: "1:00 PM – 3:00 PM · Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! P&aacute;sate por el 2&ordm; piso para Tech Time con Oliver (habla espa&ntilde;ol) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnolog&iacute;a (tel&eacute;fonos, tabletas, computadoras port&aacute;tiles, correo electr&oacute;nico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras port&aacute;tiles que nuestros usuarios pueden rentar, as&iacute; como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electr&oacute;nicos, audiolibros, pel&iacute;culas, m&uacute;sica, revistas y m&aacute;s.",
-    pubDate: "2026-12-13T20:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "2nd Floor Desk",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714410099.jpg"
-  },
-  {
-    title: "Sound Immersion with Dustin",
-    link: "https://telluridelibrary.libcal.com/event/17522897?hs=a",
-    description: "2:00 PM – 4:00 PM · An immersive sound journey is a live musical experience you take lying down. Musician and sound ceremony artist Dustin Wells surrounds the room with sacred instruments — gongs, shamanic drums, singing bowls, crystal bowls, wind chimes — woven live with synths, guitar, and voice into a single two-hour soundscape. The journey moves through a deliberate arc, from settling in to full sound to a quiet return, designed to guide the nervous system out of fight-or-flight and into the state where the body does its own healing. Come as you are; leave with what you came for. &middot; Please arrive 30 minutes early to find your spot and get comfortable. &middot; Suggested: bring what makes the floor feel like home — a yoga mat, pillow, blanket, or eye mask. Guests lie down if there&#39;s room, or sit as needed. …",
-    pubDate: "2026-12-13T21:00:00.000Z",
+    title: "Authors Uncovered: Amy Irvine and Rosemerry Wahtola Trommer",
+    link: "https://telluridelibrary.libcal.com/event/17071840?hs=a",
+    description: "5:30 PM – 7:00 PM · Join us on Monday, December 14th at 5:30 for an evening with Amy Irvine , in conversation with Rosemerry Wahtola Trommer , about Amy&#39;s new memoir, Almost Animal: A Memoir of Motherhood, Wildness, and the American West and Rosemerry&#39;s new poetry collection, The Wonderment . Almost Animal A descendant of Utah's earliest Mormon inhabitants, Amy Irvine spent her young adulthood rebelling against the patriarchy that was her inheritance. She sought adventure outdoors, climbing granite walls, skiing backcountry powder, and fighting wildfires. She tested every limit imposed on her. But after the birth of her daughter, Irvine found herself in a situation uncannily similar to those of her pioneer forebears: isolated on a remote Colorado mesa, with a husband who was often gone, a child who was frequently and mysteriously ill, and a once remarkable life that was growing smaller and smaller. …",
+    pubDate: "2026-12-15T00:30:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_11_16_18.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_03_12_54_41.jpg"
   }
 ];
 
@@ -4776,7 +4813,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Pyrenees, Great • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-05",
-    lastSeen: "2026-12-13"
+    lastSeen: "2026-12-14"
   },
   {
     id: "TEL-A-217",
@@ -4790,7 +4827,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Senior • Bengal • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-05",
-    lastSeen: "2026-12-13"
+    lastSeen: "2026-12-14"
   }
 ];
 
@@ -4981,6 +5018,18 @@ const ALIBI_EVENTS = [
     category: "Live Music",
     location: "The Alibi • Telluride, CO",
     imageUrl: "https://1v09t9hszk.ucarecd.net/3f3193e5-52d6-4bd5-9cef-2ea5822747c1/-/crop/3407x1705/0,1785/-/preview/"
+  },
+  {
+    title: "The Bright Light Social Hour",
+    link: "https://www.alibitelluride.com/calendar#eca-event=the-bright-light-social-hour",
+    description: "The Bright Light Social Hour performs a live music show at The Alibi in Telluride. Known for an expansive sound and a penchant for experimentation, the band brings an energetic and ambitious live performance to the stage.",
+    pubDate: "2027-02-11",
+    time: "9:00 PM",
+    source: "alibi",
+    sourceLabel: "The Alibi",
+    category: "Live Music",
+    location: "The Alibi • Telluride, CO",
+    imageUrl: "https://1v09t9hszk.ucarecd.net/795ce096-ef61-49ee-8989-1fad50608d24/-/crop/3677x1839/0,323/-/preview/"
   }
 ];
 
@@ -5015,45 +5064,6 @@ const CLUB_RED_SHOWS = [];
 const FRESH_FOOD_HUB_EVENTS = [];
 const SHERBINO_EVENTS = [
   {
-    title: "Colorado Gives Day 2026",
-    href: "https://sherbino.org/event/colorado-gives-day-2026-sherbino/",
-    date: "2026-12-08 00:00:00",
-    endDate: "2026-12-08 23:30:00",
-    location: "Ridgway, CO",
-    copy: "Support The Sherbino this Colorado Gives Day! Early giving is open now, and Colorado Gives Day is December 8, 2026. Help sustain live music, film, arts, cultural programming, and community gatherings in Ridgway. @ The Sherbino Joins Colorado Gives Day to Keep Arts, Culture, and Community Thriving in Ridgway Early giving is underway for the December 8 statewide celebration of generosity, supporting year-round cultural programming and the spaces that bring people together. The Sherbino (Ridgway Chautauqua) is joining thousands of Colorado nonprofits for Colorado Gives Day on Tuesday, December 8, 2026. The statewide giving movement encourages Coloradans to support the organizations that strengthen their communities. While Colorado Gives Day officially takes place December 8, early giving is open now, allowing supporters to make donations throughout November and early December. …",
-    imageUrl: "https://sherbino.org/wp-content/uploads/2026/11/Support-The-Sherbino_-Colorado-Gives-Day-1.png"
-  },
-  {
-    title: "Monthly Welcome Home Alliance Veteran's Coffee at the Sherbino",
-    href: "https://sherbino.org/event/monthly-welcome-home-alliance-veterans-coffee-at-the-sherbino/2026-12-08/",
-    date: "2026-12-08 10:00:00",
-    endDate: "2026-12-08 12:00:00",
-    location: "Ridgway, CO",
-    copy: "The Welcome Home Alliance hosts its monthly veterans' coffee gathering at the Sherbino in Ridgway, offering a relaxed space for veterans to connect with one another and with community support. It's a recurring informal meetup centered on camaraderie and peer connection for those who have served.",
-    imageUrl: "https://sherbino.org/wp-content/uploads/2023/01/Vet-Coffee.png",
-    description: "The Welcome Home Alliance hosts its monthly veterans' coffee gathering at the Sherbino in Ridgway, offering a relaxed space for veterans to connect with one another and with community support. It's a recurring informal meetup centered on camaraderie and peer connection for those who have served."
-  },
-  {
-    title: "Matchstick Productions ~ The Way Out ~ Presented by The Sherbino",
-    href: "https://sherbino.org/event/matchstick-productions-the-way-out-presented-by-the-sherbino/",
-    date: "2026-12-09 18:30:00",
-    endDate: "2026-12-09 20:00:00",
-    location: "The Sherbino, Ridgway",
-    copy: "Matchstick Productions' 34th annual ski film, *The Way Out*, screens at The Sherbino in Ridgway, celebrating the culture and lifestyle of skiing. Doors open at 6:00pm with the film beginning at 6:30pm, with discounted admission available for students and seniors.",
-    imageUrl: "https://sherbino.org/wp-content/uploads/2026/10/The-Way-out-Matchstick-banner-1.png",
-    description: "Matchstick Productions' 34th annual ski film, *The Way Out*, screens at The Sherbino in Ridgway, celebrating the culture and lifestyle of skiing. Doors open at 6:00pm with the film beginning at 6:30pm, with discounted admission available for students and seniors."
-  },
-  {
-    title: "The Sherbino Presents: Before Words There Were Birds: An Old Caw Medicine Show with Poetry, Storytelling, Music & More",
-    href: "https://sherbino.org/event/before-words-there-were-birds-december-12/",
-    date: "2026-12-12 18:00:00",
-    endDate: "2026-12-12 19:30:00",
-    location: "The Sherbino, Ridgway",
-    copy: "A multi-disciplinary live performance at The Sherbino in Ridgway, \"Before Words There Were Birds: An Old Caw Medicine Show\" brings together poetry, storytelling, music, and more in a seated evening show. The event features an ensemble of performers and poets in what promises to be an eclectic, genre-blending night of spoken and musical art.",
-    imageUrl: "https://sherbino.org/wp-content/uploads/2026/10/words-birds.png",
-    description: "A multi-disciplinary live performance at The Sherbino in Ridgway, \"Before Words There Were Birds: An Old Caw Medicine Show\" brings together poetry, storytelling, music, and more in a seated evening show. The event features an ensemble of performers and poets in what promises to be an eclectic, genre-blending night of spoken and musical art."
-  },
-  {
     title: "Mountainfilm on Tour – Ridgway",
     href: "https://sherbino.org/event/mountainfilm-on-tour-ridgway-2026/",
     date: "2026-12-15 18:30:00",
@@ -5081,6 +5091,26 @@ const SHERBINO_EVENTS = [
     location: "The Sherbino, Ridgway",
     copy: "Craig Childs brings his 2026 Dark Night program, ON FIRE, to The Sherbino on Saturday, December 19. @ Doors at 6:30 PM || Event Starts at 7 PM || Seated Event || This Event is Sold Out Reserved Section — $29 advanceReserved seats may be selected from the seating chart and will be assigned to you after purchase. Your name will be placed on the chair(s) you purchase. General Admission — $22 advanceGA seating is located behind the reserved section and is not assigned. Author and storyteller Craig Childs brings his 2026 Dark Night show, ON FIRE, to The Sherbino this December. …",
     imageUrl: "https://sherbino.org/wp-content/uploads/2026/09/childs-dark-night-26.png"
+  },
+  {
+    title: "Monthly Welcome Home Alliance Veteran's Coffee at the Sherbino",
+    href: "https://sherbino.org/event/monthly-welcome-home-alliance-veterans-coffee-at-the-sherbino/2027-01-12/",
+    date: "2027-01-12 10:00:00",
+    endDate: "2027-01-12 12:00:00",
+    location: "Ridgway, CO",
+    copy: "A recurring monthly gathering hosted by the Welcome Home Alliance brings veterans together for coffee at the Sherbino in Ridgway. The event offers a casual space for veterans to connect with one another and with community support resources.",
+    imageUrl: "https://sherbino.org/wp-content/uploads/2023/01/Vet-Coffee.png",
+    description: "A recurring monthly gathering hosted by the Welcome Home Alliance brings veterans together for coffee at the Sherbino in Ridgway. The event offers a casual space for veterans to connect with one another and with community support resources."
+  },
+  {
+    title: "2026 Sundance Short Film Tour",
+    href: "https://sherbino.org/event/2026-sundance-short-film-tour/",
+    date: "2027-01-12 18:00:00",
+    endDate: "2027-01-12 19:30:00",
+    location: "The Sherbino, Ridgway",
+    copy: "The 2026 Sundance Film Festival Short Film Tour brings a curated selection of short films from the renowned Sundance Film Festival to The Sherbino in Ridgway. The program contains adult language and mature subject matter that may not be suitable for all audiences.",
+    imageUrl: "https://sherbino.org/wp-content/uploads/2026/12/Sundance-Shorts-Films-banner-1.png",
+    description: "The 2026 Sundance Film Festival Short Film Tour brings a curated selection of short films from the renowned Sundance Film Festival to The Sherbino in Ridgway. The program contains adult language and mature subject matter that may not be suitable for all audiences."
   }
 ];
 
@@ -6444,28 +6474,6 @@ const NORWOOD_EVENTS = [
 ];
 
 const MOUNTAIN_VILLAGE_EVENTS = [
-  {
-    title: "Movies Under the Stars",
-    link: "https://townofmountainvillage.com/explore/events/all-events/movies-under-the-stars/",
-    description: "Movies Under the Stars is an outdoor film series hosted at the Conference Center Plaza in Mountain Village, screening movies on Saturday evenings at dusk. The series runs weekly from June 13 through August 15, 2026.",
-    pubDate: "2026-12-12T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/35410/mus_social_1200x628_2026.png"
-  },
-  {
-    title: "Mind Blown Telluride",
-    link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-7/",
-    description: "Magician Ty Gallenbeck presents Mind Blown Telluride. Since 2016 this highly acclaimed show has become a favorite of locals, tourist and celebrities.",
-    pubDate: "2026-12-12T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/49016/mountain_village_website.jpg"
-  },
   {
     title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
     link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
@@ -7853,6 +7861,23 @@ const LEGAL_NOTICES = [
     address: "South Fork of San Miguel River; NE1/4 NE1/4 Sec. 20, T. 42 N., R. 9 W., N.M.P.M. (diversion); SW1/4 SE1/4 Sec. 17, T. 42 N., R. 9 W., N.M.P.M. (Horse Pond); San Miguel County, CO",
     noticeKey: "26CW3061",
     caseNumber: "26CW3061"
+  },
+  {
+    title: "Request for Proposal -- County Jail Medical Provider",
+    entity: "San Miguel County",
+    entityClass: "ent-county",
+    entityLogo: "county",
+    icon: "🏛️",
+    iconClass: "type-rfp",
+    type: "Request for Proposal",
+    filterTag: "public-entity",
+    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
+    deadline: "Closes 2/20/2026",
+    expires: "2026-02-20",
+    dates: "12/14",
+    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
+    address: "",
+    smcBidID: "212"
   }
 ];
 

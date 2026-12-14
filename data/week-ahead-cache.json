@@ -1,26 +1,26 @@
 {
-  "hash": "4d76d9cbd7f80079e82df337104216256f457d06",
-  "lede": "The biggest thing happening in local government this week is Monday's school board double-header: a work session on a Reduction in Force resolution tied to enrollment that has fallen from 752 to 691 students, followed by a special meeting to certify the district's mill levy at 14.209 mills — generating an estimated $22.9 million and due to county commissioners by December 15. Monday evening Town Council takes up two consequential items: a resolution to establish a Sewer Authority and an intergovernmental agreement with Norwood on affordable housing allocation under Proposition 123.",
+  "hash": "6ec6b4c2dbd0858532c17058470840a5b59f0ffc",
+  "lede": "The biggest thing on the government calendar this week is Monday's school board double-header, where trustees will consider a Reduction in Force resolution tied to falling enrollment — the district is down more than 60 students in two years — and separately certify the mill levy that sends roughly $22.9 million to the schools. Monday the library is packed with community events, and Tuesday and Wednesday the Telluride Backcountry Film Festival and Backcountry Mingle are running alongside Mountainfilm on Tour in Ridgway.",
   "notable": [
     {
       "id": 0,
-      "stake": "Board could authorize staff layoffs as enrollment drops 61 students."
+      "stake": "Board votes on RIF resolution that could cut staff for 2027-28."
     },
     {
       "id": 4,
-      "stake": "Mill levy certification sets $22.9M school funding; deadline is Dec. 15."
+      "stake": "Board certifies mill levy setting school tax rate against $1.61B valuation."
     },
     {
       "id": 7,
-      "stake": "Four policies up for final approval; annual vote with binding district impact."
+      "stake": "Four policies up for final approval; annual vote items could affect district operations."
     },
     {
       "id": 9,
-      "stake": "Sewer Authority resolution and Prop 123 housing IGA both up for vote."
+      "stake": "Council votes on new Sewer Authority and Prop 123 affordable housing IGA with Norwood."
     },
     {
-      "id": 3,
-      "stake": "Fair board votes on proposed rule changes and adopts 2027 budget."
+      "id": 13,
+      "stake": "Public hearing on fee schedule changes affecting anyone who builds or subdivides in Ouray County."
     }
   ]
 }
