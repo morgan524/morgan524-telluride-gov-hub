@@ -3,7 +3,7 @@
 //
 // Morgan 2026-11-28 / 2026-12-05: "learn any new style he consistently uses to
 // apply to future as well." Each rule below is one John made on a real draft
-// (Nov 30 and Dec 7 2026 Week Ahead). Deterministic text fixes live here;
+// (Nov 30, Dec 7 and Dec 14 2026 Week Ahead). Deterministic text fixes live here;
 // the wording rules a regex can't apply (don't restate the meeting's name or
 // date, no item counts, spell out whose "staff") go to the AI writers through
 // HOUSE_STYLE_PROMPT.
@@ -17,8 +17,12 @@ const MONTHS = 'January|February|March|April|May|June|July|August|September|Octo
 // No serial (Oxford) comma: "drumming, body percussion, and dance" →
 // "drumming, body percussion and dance". Only short list items (no clause
 // punctuation, ≤ 40 chars each) so a comma joining two clauses is left alone.
+// The comma stays when the item before it already contains "and"/"or"
+// (Dec 14: John restored "natural systems and water, and community
+// resilience" — without it the last two items run together).
 function noOxfordComma(s) {
-  return s.replace(/((?:^|[\s(:—–])[^,.;:!?—–()\n]{1,40}, [^,.;:!?—–()\n]{1,40}),( (?:and|or) )/g, '$1$2');
+  return s.replace(/((?:^|[\s(:—–])[^,.;:!?—–()\n]{1,40}, ([^,.;:!?—–()\n]{1,40})),( (?:and|or) )/g,
+    (m, list, prev, conj) => (/\b(?:and|or)\b/.test(prev) ? m : list + conj));
 }
 
 // Full clock times (Nov 30 "6 to 9 PM" → "6:00 to 9:00 PM";
@@ -52,6 +56,22 @@ function punctuation(s) {
     .replace(/\b([NSEW])\. (?=[A-Z][a-z])/g, '$1 ');
 }
 
+// Event-copy cleanups (Dec 14 2026 draft):
+//  - an all-caps promo shout opening the blurb goes
+//    ("LIVE @ THE SHERIDAN OPERA HOUSE! Based on…" → "Based on…");
+//  - "Doors at 6:30 PM" → "Doors open at 6:30 PM";
+//  - a street "Ave" in prose is spelled out ("700 W Pacific Ave" → "700 W Pacific Avenue");
+//  - "Join us on Monday, December 14 at 5:30 for an evening…" → "Join us for an
+//    evening…" (the card already carries the date and time).
+const WEEKDAYS = 'Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday';
+function eventCopy(s) {
+  return s
+    .replace(/^(?:[A-Z0-9@&'’.,:\- ]*[A-Z]{2}[A-Z0-9@&'’.,:\- ]*!\s+)+(?=[A-Z][a-z])/, '')
+    .replace(/\bDoors at (?=\d)/g, 'Doors open at ')
+    .replace(/\b(\d+ (?:[NSEW] )?[A-Z][a-z]+) Ave\b\.?/g, '$1 Avenue')
+    .replace(new RegExp(`\\b(Join us) on (?:${WEEKDAYS}), (?:${MONTHS}) \\d{1,2}(?: at \\d{1,2}(?::\\d{2})?(?: ?[AP]M)?)? (?=for\\b)`, 'g'), '$1 ');
+}
+
 // A meeting's summary doesn't restate its own date — the card header already
 // carries body + date (Nov 30: "The December 2 Telluride Housing Authority
 // Subcommittee meeting has…" → "This meeting has…"; "The December 3 Mountain
@@ -66,7 +86,7 @@ function noSelfDate(s) {
 // Any running prose: summaries, the intro, Why-This-Matters text.
 function proseStyle(s, { year } = {}) {
   if (!s) return s;
-  return noOxfordComma(punctuation(plainDates(fullTimes(String(s)), year)));
+  return noOxfordComma(punctuation(eventCopy(plainDates(fullTimes(String(s)), year))));
 }
 
 // A title: a spaced hyphen used as a dash becomes an en dash
@@ -105,6 +125,8 @@ const HOUSE_STYLE_PROMPT = [
   'Do not count agenda items ("six resolutions"); say what they cover.',
   'Spell out abbreviations a reader may not know (write "updated bylaws", not "updated OVFD bylaws"), and say whose staff ("THA staff", "county staff") when "staff" alone is ambiguous.',
   'Give a meeting its proper name once, without doubling the town ("Special Telluride Housing Authority Subcommittee Meeting", not "Telluride Special Telluride Housing Authority…"), and drop a trailing "Meeting" from a body name used as a subject ("The Norwood Water Commission also meets Tuesday").',
+  'Spell out a body or acronym on first use, abbreviation in parentheses: "The Historic and Architectural Review Commission (HARC)", "an intergovernmental agreement (IGA)", "Sam Light of CIRSA (Colorado Intergovernmental Risk Sharing Agency)".',
+  'Name a district in full: "Telluride Fire Protection District", "the Telluride Regional Airport Authority", "Telluride R-1 School District" — never a bare "Fire District".',
   'Use complete sentences with a verb ("The regional transit authority board meeting discusses routes, funding and operations."), not "Board — topic, topic, topic." fragments.',
 ].map((x) => '- ' + x).join('\n');
 

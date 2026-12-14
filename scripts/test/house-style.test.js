@@ -1,5 +1,5 @@
 // John Metzger's Week Ahead edits, pinned as before → after pairs taken from
-// his tracked changes (Nov 30 and Dec 7 2026). See scripts/lib/house-style.js.
+// his tracked changes (Nov 30, Dec 7 and Dec 14 2026). See scripts/lib/house-style.js.
 const test = require('node:test');
 const assert = require('node:assert');
 const { proseStyle, titleStyle, locationStyle, noSelfDate } = require('../lib/house-style.js');
@@ -55,4 +55,18 @@ test('a meeting summary does not restate its own date', () => {
   assert.strictEqual(noSelfDate('Two public hearings anchor this December 8 meeting.'), 'Two public hearings anchor this meeting.');
   assert.strictEqual(noSelfDate('One substantive item on the December 10 agenda: the fee.'), 'One substantive item on the agenda: the fee.');
   assert.strictEqual(noSelfDate('Applicants were disqualified from the December 11 Spruce lottery.'), 'Applicants were disqualified from the December 11 Spruce lottery.');
+});
+
+test('Dec 14: serial comma kept when the item before it contains "and"', () => {
+  assert.strictEqual(proseStyle('transportation and land use, natural systems and water, and community resilience.'),
+    'transportation and land use, natural systems and water, and community resilience.');
+  assert.strictEqual(proseStyle('Pezzella, Smith, and Zoe Dohnal'), 'Pezzella, Smith and Zoe Dohnal');
+});
+
+test('Dec 14: event copy cleanups', () => {
+  assert.strictEqual(proseStyle('LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film.'), 'Based on the beloved holiday film.');
+  assert.strictEqual(proseStyle('Doors at 6:30 PM.'), 'Doors open at 6:30 PM.');
+  assert.strictEqual(proseStyle('covering Buildings C/B/A at 700 W Pacific Ave, all carried forward'), 'covering Buildings C/B/A at 700 W Pacific Avenue, all carried forward');
+  assert.strictEqual(proseStyle('Join us on Monday, December 14 at 5:30 for an evening with Amy Irvine.'), 'Join us for an evening with Amy Irvine.');
+  assert.strictEqual(proseStyle('Live music, NO COVER.'), 'Live music, NO COVER.');
 });
