@@ -974,7 +974,7 @@ const ENGAGE_MEETINGS = [
   }
 ];         // Engage Telluride project key dates
 const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-13';
-const LEGAL_NOTICES_CACHE_DATE = '2026-12-13';
+const LEGAL_NOTICES_CACHE_DATE = '2026-12-14';
 
 const MANUAL_SUMMARIES = {
   "school|2026-11-16|Telluride Board of Education Work Session":
@@ -3369,39 +3369,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     href: "https://www.telluridenews.com/news/article_e2561dff-af18-49cc-8cff-73674f6f972a.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/91/b913a9eb-0242-4b91-bd1c-934b1b0ca383/6b0ebd51cae85.image.jpg",
     imgHiRes: true
-  },
-  {
-    title: "'Winter blues' is rockin' good news in Telluride",
-    source: "Telluride Times",
-    date: "November 30, 2026",
-    firstSeen: "2026-12-01",
-    newsTopic: "community",
-    copy: "Telluride Blues & Brews 2027 runs Sept. 17–19, with tickets on sale in three waves: loyalty pre-sale Dec. 1, locals in-person Dec. 2 (101 E. Colorado Ave., noon–2 p.m., valid ID required), and public online Dec. 3. Early-bird three-day passes start at $300. Lineup comes later.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/arts_and_entertainment/article_a1210adf-c1f6-407f-96a6-0765acb1269d.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/7/a5/7a55d6a1-d3f9-40a0-bdaf-8cc393df079e/6b0d3086bfb51.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "'Before Words, There Were Birds'",
-    source: "Telluride Times",
-    date: "November 30, 2026",
-    firstSeen: "2026-11-30",
-    newsTopic: "arts-culture",
-    copy: "Four regional poets — Daiva Chesonis, Ellen Metrick, Rosemerry Wahtola Trommer, and Wendy Videlock — perform \"Before Words, There Were Birds\" at Ridgway's Sherbino Theater on Dec. 12. The show weaves original poetry with flute, frame drum, and humor across four themes: deep time, migration, birds and the human heart, and birds and the human listener.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/arts_and_entertainment/article_1005a694-83df-4373-9399-93aefa8368cf.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/1/bd/1bd1d934-6658-43b5-95bc-08e63d229f6e/6b0a079738f45.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Town Council adopts 2027 fees and charges",
-    source: "Town of Telluride",
-    date: "November 24, 2026",
-    newsTopic: "government",
-    copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
-    href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
-    img: ""
   },
   {
     title: "Town Manager's Report",
@@ -7886,23 +7853,6 @@ const LEGAL_NOTICES = [
     address: "South Fork of San Miguel River; NE1/4 NE1/4 Sec. 20, T. 42 N., R. 9 W., N.M.P.M. (diversion); SW1/4 SE1/4 Sec. 17, T. 42 N., R. 9 W., N.M.P.M. (Horse Pond); San Miguel County, CO",
     noticeKey: "26CW3061",
     caseNumber: "26CW3061"
-  },
-  {
-    title: "Request for Proposal -- County Jail Medical Provider",
-    entity: "San Miguel County",
-    entityClass: "ent-county",
-    entityLogo: "county",
-    icon: "🏛️",
-    iconClass: "type-rfp",
-    type: "Request for Proposal",
-    filterTag: "public-entity",
-    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
-    deadline: "Closes 2/20/2026",
-    expires: "2026-02-20",
-    dates: "12/13",
-    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
-    address: "",
-    smcBidID: "212"
   }
 ];
 
