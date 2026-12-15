@@ -980,7 +980,7 @@ const ENGAGE_MEETINGS = [
   }
 ];         // Engage Telluride project key dates
 const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-14';
-const LEGAL_NOTICES_CACHE_DATE = '2026-12-14';
+const LEGAL_NOTICES_CACHE_DATE = '2026-12-15';
 
 const MANUAL_SUMMARIES = {
   "school|2026-11-16|Telluride Board of Education Work Session":
@@ -3386,39 +3386,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "Telluride Ski Resort Opening Day rescheduled to Friday, Dec. 11",
-    source: "Telluride Times",
-    date: "December 1, 2026",
-    firstSeen: "2026-12-02",
-    newsTopic: "recreation",
-    copy: "Telski has pushed opening day back again — now targeting Friday, Dec. 11, after warm temps slowed snowmaking at lower elevations. The resort reports 24 inches of snow this season but needs a solid base on Lift 4 before it's safe to open. That's two delayed starts in a row; last on-time opening was Thanksgiving 2024.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_b62f1bdb-0d1e-4e0d-9a4c-ad249ec3dab3.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/0d/50dc3ff8-52cf-4f5e-b2fb-6491e46e0358/6b0f54c5f2950.image.png",
-    imgHiRes: true
-  },
-  {
-    title: "Backcountry Film Festival returns to Telluride",
-    source: "Telluride Times",
-    date: "December 1, 2026",
-    firstSeen: "2026-12-01",
-    newsTopic: "arts-culture",
-    copy: "The Backcountry Film Festival returns to Telluride on Dec. 15, hosted by Sheep Mountain Alliance at the Telluride Innovation Center. Now in its 22nd year, the event screens films celebrating human-powered winter adventures and raises money for public lands protection. A pre-party, giveaway, and confirmed matching donor are part of the night.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_e2561dff-af18-49cc-8cff-73674f6f972a.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/91/b913a9eb-0242-4b91-bd1c-934b1b0ca383/6b0ebd51cae85.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Town Council adopts 2027 fees and charges",
-    source: "Town of Telluride",
-    date: "November 24, 2026",
-    newsTopic: "government",
-    copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
-    href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
-    img: ""
-  },
-  {
     title: "Town Manager's Report",
     source: "Town of Ridgway",
     date: "December 7, 2026",
@@ -3542,14 +3509,6 @@ const KOTO_NEWSCASTS = [
     newsTopic: "land-use",
     copy: "Telski Delays Opening Day Again; Mountain Village’s 2027 Budget; Work Begins on Spur Subdivision",
     href: "https://koto.org/news/newscast-12-2-26/"
-  },
-  {
-    title: "Newscast 11-30-26",
-    source: "KOTO Community Radio",
-    date: "December 1, 2026",
-    newsTopic: "community",
-    copy: "Support Group Allows Community to Gather and Grieve; KOTO Hosts Bluegrass Tickets for Locals",
-    href: "https://koto.org/news/newscast-11-30-26/"
   }
 ];
 
@@ -7521,24 +7480,6 @@ const LEGAL_NOTICES = [
     caseNumber: "2026-10"
   },
   {
-    title: "Budget Notice -- Proposed 2027 Budget, Southwestern Water Conservation District",
-    entity: "Southwestern Water Conservation District",
-    entityClass: "ent-county",
-    entityLogo: "assessor",
-    icon: "💰",
-    iconClass: "type-tax",
-    type: "Tax & Finance",
-    filterTag: "tax-finance",
-    summary: "The Southwestern Water Conservation District (SWCD) has submitted its proposed 2027 budget for public inspection at its office at 841 E 2nd Avenue, Durango, Colorado, and online at swwcd.org. The budget will be considered at a regular board meeting on Monday, December 14, 2026 at 9:00 a.m., which may be attended in person or via Zoom. Any interested elector of SWCD may inspect the budget and file objections prior to final adoption.",
-    deadline: "2026-12-14",
-    expires: "2026-12-14",
-    dates: "10/29",
-    papers: ["ttimes_1029"],
-    url: "https://www.telluridenews.com/news/legals/article_3815f6d8-2031-4cb7-b480-2859616b3237.html",
-    address: "841 E 2nd Avenue, Durango, Colorado",
-    noticeKey: "swcd-budget-2027"
-  },
-  {
     title: "Request for Quote -- Request for Quote: Material Hauling",
     entity: "San Miguel County",
     entityClass: "ent-county",
@@ -7861,23 +7802,6 @@ const LEGAL_NOTICES = [
     address: "South Fork of San Miguel River; NE1/4 NE1/4 Sec. 20, T. 42 N., R. 9 W., N.M.P.M. (diversion); SW1/4 SE1/4 Sec. 17, T. 42 N., R. 9 W., N.M.P.M. (Horse Pond); San Miguel County, CO",
     noticeKey: "26CW3061",
     caseNumber: "26CW3061"
-  },
-  {
-    title: "Request for Proposal -- County Jail Medical Provider",
-    entity: "San Miguel County",
-    entityClass: "ent-county",
-    entityLogo: "county",
-    icon: "🏛️",
-    iconClass: "type-rfp",
-    type: "Request for Proposal",
-    filterTag: "public-entity",
-    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
-    deadline: "Closes 2/20/2026",
-    expires: "2026-02-20",
-    dates: "12/14",
-    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
-    address: "",
-    smcBidID: "212"
   }
 ];
 
