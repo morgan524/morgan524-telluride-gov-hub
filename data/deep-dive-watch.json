@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:20:57.293Z",
+ "generated": "2026-12-15T11:58:48.286Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -72,6 +72,18 @@
      "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8366",
      "zoomLink": "https://us06web.zoom.us/meeting/register/55nIyGdSRnGwsxXHqtuOyQ",
      "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams"
+    },
+    {
+     "source": "county",
+     "sourceLabel": "San Miguel County",
+     "title": "Planning Commission Meeting",
+     "date": "2027-01-14",
+     "time": "9:00 AM",
+     "location": "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
+     "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1080/files/agenda/2098",
+     "link": "https://sanmiguelcoco.portal.civicclerk.com/event/1080/files/agenda/2098",
+     "zoomLink": "https://us06web.zoom.us/j/82980643047?pwd=2Pee3lBGhoMgHl3jv5CNuzCmj4aa1Z.1",
+     "livestream": "https://www.youtube.com/@sanmiguelcountyco/streams"
     }
    ],
    "recent": [

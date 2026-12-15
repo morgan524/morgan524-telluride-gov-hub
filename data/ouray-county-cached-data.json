@@ -28,7 +28,7 @@
     "location": "Ouray County 4-H Event Center, 22739 Highway 550, Ridgway, CO 81432",
     "civicClerkId": 1083,
     "note": null,
-    "packetUrl": "https://ouraycoco.portal.civicclerk.com/event/1083/files/agenda/7623",
+    "packetUrl": "https://ouraycoco.portal.civicclerk.com/event/1083/files/agenda/7624",
     "board": "bocc",
     "agendaUrl": "https://ouraycoco.portal.civicclerk.com/event/1083/files/agenda/7622"
   },
@@ -229,6 +229,15 @@
     "title": "Board of County Commissioners Work Session",
     "location": "BOCC Room, Ouray County Courthouse, 541 4th Street, Ouray, CO 81427",
     "civicClerkId": 2179,
+    "note": null,
+    "board": "bocc"
+  },
+  {
+    "date": "April 14, 2027",
+    "time": "9:00 AM",
+    "title": "Board of County Commissioners Work Session",
+    "location": "BOCC Room, Ouray County Courthouse, 541 4th Street, Ouray, CO 81427",
+    "civicClerkId": 2203,
     "note": null,
     "board": "bocc"
   }

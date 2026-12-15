@@ -1,19 +1,5 @@
 [
   {
-    "id": "TEL-A-215",
-    "name": "Twinkles",
-    "species": "Dog",
-    "breed": "Pyrenees, Great",
-    "ageGroup": "Young Puppy",
-    "sex": "Female",
-    "photo": "https://new-s3.shelterluv.com/profile-pictures/59b3ad7dc29f64d8c5ee7d51c4828035/ba2ad7f65dcb529c34877782b8e8eeae.jpg",
-    "profileUrl": "https://www.shelterluv.com/embed/animal/215165866",
-    "summary": "Young Puppy • Pyrenees, Great • Female",
-    "firstSeen": "2026-12-05",
-    "revealDate": "2026-12-05",
-    "lastSeen": "2026-12-14"
-  },
-  {
     "id": "TEL-A-217",
     "name": "Wednesday",
     "species": "Cat",
@@ -25,6 +11,6 @@
     "summary": "Senior • Bengal • Female",
     "firstSeen": "2026-12-05",
     "revealDate": "2026-12-05",
-    "lastSeen": "2026-12-14"
+    "lastSeen": "2026-12-15"
   }
 ]

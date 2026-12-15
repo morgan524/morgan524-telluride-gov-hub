@@ -108,18 +108,6 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/58285/download_9.800x533.webp"
   },
   {
-    "title": "WinterSing!",
-    "link": "https://www.telluride.com/event/telluride-choral-society-wintersing/",
-    "description": "Telluride Choral Society's annual celebration of Holiday music featuring the Telluride adult Chorale and Youth Choir. A …",
-    "pubDate": "2026-12-11",
-    "endDate": "2026-12-13",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/45744/download_7.800x533.webp"
-  },
-  {
     "title": "Easy Jim",
     "link": "https://www.telluride.com/event/easy-jim/",
     "description": "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured the spirit of the band when it …",
@@ -188,6 +176,18 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/61598/1920_x_1005_px_cover_centered.800x533.webp"
+  },
+  {
+    "title": "Augment Music Project Live at The Alibi",
+    "link": "https://www.telluride.com/event/augment-music-project-live-at-the-alibi/",
+    "description": "Head to The Alibi this winter for Augment Music Project shows, sponsored by Telluride Arts.\n\nWinter 26-27 …",
+    "pubDate": "2026-12-16",
+    "endDate": "2027-03-31",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64824/augment_poster_instagram_post_4_5.800x533.webp"
   },
   {
     "title": "Wild Love Tigress",
@@ -266,6 +266,17 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/43838/img_0715_rb-2100x1335-500d5271-0938-4018-a4ed-fd9c1cfeb5de.800x533.webp"
+  },
+  {
+    "title": "Christ Presbyterian Church Christmas Eve Services",
+    "link": "https://www.telluride.com/event/christ-presbyterian-church-christmas-eve-services/",
+    "description": "Join the Christ Presbyterian Church community for a Christmas Eve service of lessons and carols. The first service will …",
+    "pubDate": "2026-12-24",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/51021/img_0925_2.800x533.webp"
   },
   {
     "title": "Christmas Day Buffet",
@@ -424,7 +435,7 @@
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
     "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64385/augment-at-show-bar-1.800x533.webp"
+    "imageUrl": "https://www.telluride.com/site/assets/files/64385/3.800x533.webp"
   },
   {
     "title": "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
@@ -617,5 +628,27 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/45399/23rd_comedy_fest_tb.800x533.webp"
+  },
+  {
+    "title": "ArtThrob",
+    "link": "https://www.telluride.com/event/artthrob/",
+    "description": "Show your love and support Ah Haa’s annual winter fundraiser! More details to come about 2027.",
+    "pubDate": "2027-02-13",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/46446/332517558_513349650926798_8312462454304678129_n.800x533.webp"
+  },
+  {
+    "title": "Robert Earl Keen",
+    "link": "https://www.telluride.com/event/robert-earl-keen/",
+    "description": "Beyond the Groove Productions and TMVOA present Robert Earl Keen Live at Club Red. Robert Earl Keen, a renowned …",
+    "pubDate": "2027-02-13",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64753/robert-earl-keen-2200px-1237px.800x533.webp"
   }
 ]

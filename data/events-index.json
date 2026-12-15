@@ -1,5 +1,19 @@
 [
   {
+    "title": "Guided Tour: Historic Beaumont Hotel & Spa",
+    "href": "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
+    "date": "2026-12-15",
+    "time": "1:30 PM",
+    "location": "Beaumont Hotel & Spa",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours…",
+    "type": "Community",
+    "endDate": "2027-02-12"
+  },
+  {
     "title": "Brain Health Fitness and Connection",
     "href": "https://koto.org/event/brain-health-fitness-and-connection/2026-12-15/",
     "date": "2026-12-15",
@@ -11,6 +25,71 @@
     "source": "KOTO Community Calendar",
     "desc": "A brain and body fitness program at Wilkinson Public Library, Ageless Grace® uses 21 chair-based exercises rooted in the science of neuroplasticity to promote cognitive and physical wellbeing. The program is designed to be accessible and…",
     "type": "Talks & Classes"
+  },
+  {
+    "title": "Storytime / Hora De Cuentos",
+    "href": "https://telluridelibrary.libcal.com/event/18240433?hs=a",
+    "date": "2026-12-15",
+    "time": "10:30 AM",
+    "location": "Kids Area",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi n en ingl s para ni os de todas las edades y sus padres o cuidadores.",
+    "type": "Family & Kids"
+  },
+  {
+    "title": "In Conversation with Smithsonian Curator, Matthew Shindell",
+    "href": "https://telluridelibrary.libcal.com/event/18071852?hs=a",
+    "date": "2026-12-15",
+    "time": "12:00 PM",
+    "location": "Wilkinson Public Library",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_13_30_27.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "12:00 PM – 1:00 PM · The Moon captivates our collective imagination, serving as a calendar, a mythic deity, an artistic muse, and a scientific frontier. Join us for a fascinating virtual conversation with Smithsonian National Air and Space…",
+    "type": "Community"
+  },
+  {
+    "title": "Community Cooke Swap Pick Up",
+    "href": "https://telluridelibrary.libcal.com/event/18174882?hs=a",
+    "date": "2026-12-15",
+    "time": "12:00 PM",
+    "location": "1st Floor Desk",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_07_11_41_32.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "12:00 PM – 7:00 PM · If you signed up for the Community Cookie Swap and baked a dozen cookies and dropped them off earlier this week, today is the day to come pick up your box of cookies! Enjoy your variety of holiday cookies, and…",
+    "type": "Community"
+  },
+  {
+    "title": "Teen Cook",
+    "href": "https://telluridelibrary.libcal.com/event/17486128?hs=a",
+    "date": "2026-12-15",
+    "time": "2:00 PM",
+    "location": "Teen Area",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_08_21_15_27_00.png",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "2:00 PM – 3:00 PM · Join the WPL Every Tuesday after school for Teen Cook. We will cook a different recipe from scratch, and have enough to share with those around!",
+    "type": "Community"
+  },
+  {
+    "title": "I Heart Art",
+    "href": "https://telluridelibrary.libcal.com/event/17292114?hs=a",
+    "date": "2026-12-15",
+    "time": "2:30 PM",
+    "location": "Kids Area",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_07_29_17_39_32.png",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "2:30 PM – 4:00 PM · Looking for a fun and enriching way to spend your afternoons? Join us Tuesdays for I Heart Art, designed especially for kids aged 5-12! Buscas una manera divertida de pasar tus tardes? Unete a nuestro programa…",
+    "type": "Arts & Film"
   },
   {
     "title": "JUST ADDED: After School Art Now Also on Tuesdays for Ages 5-8",
@@ -93,6 +172,19 @@
     "endDate": "2027-02-10"
   },
   {
+    "title": "Talking Gourds Presents: Stories and Poems with Alicia Rebecca Myers and Dan Rosenberg",
+    "href": "https://telluridelibrary.libcal.com/event/15798230?hs=a",
+    "date": "2026-12-15",
+    "time": "5:15 PM",
+    "location": "Magazine Room",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_05_04_15_58_44.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "5:15 PM – 7:00 PM · The Telluride Institute's Talking Gourds Poetry Program is hosting a live Stories & Poems series at the Wilkinson Public Library magazine room on the third Tuesday of every month at 5:15 pm. Following the featured poet…",
+    "type": "Community"
+  },
+  {
     "title": "Telluride Backcountry Film Festival",
     "href": "https://koto.org/event/telluride-backcountry-film-festival/",
     "date": "2026-12-15",
@@ -104,6 +196,32 @@
     "source": "KOTO Community Calendar",
     "desc": "Join Sheep Mountain Alliance for an evening celebrating human-powered adventure, winter storytelling, and public lands advocacy! In partnership with Winter Wildlands Alliance, the Backcountry Film Festival is part of an international tour…",
     "type": "Arts & Film"
+  },
+  {
+    "title": "Handmade Gift Tags with Cathy Barber",
+    "href": "https://telluridelibrary.libcal.com/event/17934021?hs=a",
+    "date": "2026-12-15",
+    "time": "5:30 PM",
+    "location": "Program Room",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_13_12_44.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "5:30 PM – 6:30 PM · Join us for a fun evening of making gift tags with all the paints, washi tape, scrapbook paper, and every other craft supply we have to offer! Cathy Barber will lead the creativity. Please sign up here in advance.",
+    "type": "Community"
+  },
+  {
+    "title": "Spanish Happy Hour",
+    "href": "https://telluridelibrary.libcal.com/event/16008006?hs=a",
+    "date": "2026-12-15",
+    "time": "5:30 PM",
+    "location": "La Cocina de Luz Restaurant",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_12_51_19.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "5:30 PM – 6:30 PM · Practice your Spanish skills with other Spanish speakers at La Cocina. The Library will provide appetizers, and the bar will be available for you to purchase a beverage of your choice. Registration is not required, but…",
+    "type": "Talks & Classes"
   },
   {
     "title": "Weekly Young Adult Gathering",
@@ -197,7 +315,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Group Float in warm healing waters every Wednesday @ 1:30pm. Receive gentle aquatic massage while listening to live sound therapy, vocals, bowls and more. Contact Christian 303-807-1039 to reserve your spot in advance. Please pay in…",
     "type": "Wellness",
-    "endDate": "2027-02-03"
+    "endDate": "2027-02-10"
   },
   {
     "title": "Toddler Storytime Art for Ages 2.5-5",
@@ -224,7 +342,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Join a self-led water aerobics group every Wednesday (and occasionally Tuesdays and Thursdays!) from 10–11 a.m. at the Ouray Hot Springs Pool. Get a workout, build community, and enjoy a fun, positive atmosphere! Please note: Water…",
     "type": "Community",
-    "endDate": "2027-02-03"
+    "endDate": "2027-02-10"
   },
   {
     "title": "After School Art for Ages 5-8",
@@ -267,17 +385,46 @@
     "type": "Festivals"
   },
   {
+    "title": "Undercurrents - Carmella Wilson and Ron Hoeksama",
+    "href": "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
+    "date": "2026-12-16",
+    "time": "5:00 PM",
+    "location": "Space to Create Gallery",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an…",
+    "type": "Arts & Film",
+    "endDate": "2027-01-21"
+  },
+  {
+    "title": "Augment Music Project Live at The Alibi",
+    "href": "https://www.telluride.com/event/augment-music-project-live-at-the-alibi/",
+    "date": "2026-12-16",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/64824/augment_poster_instagram_post_4_5.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Head to The Alibi this winter for Augment Music Project shows, sponsored by Telluride Arts. Winter 26-27 …",
+    "type": "Community",
+    "endDate": "2027-03-31"
+  },
+  {
     "title": "Zumba Fitness with Tamra",
     "href": "https://events.ourayridgwayevents.com/event/zumba-fitness-with-tamra",
     "date": "2026-12-16",
     "time": "5:30 PM",
     "location": "Ouray Community Center",
     "town": "Ouray",
-    "img": "https://localist-images.azureedge.net/photos/52277881680293/huge/750fd312cd1557c2c261d900f37eb36243b21d61.jpg",
+    "img": "https://localist-images.azureedge.net/photos/52277881680293/huge/d6dbc20d05a7eadb839eec05d28a97b9a11130cd.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
     "desc": "Zumba is a high-energy, Latin-inspired dance fitness program designed as a fun, accessible workout for all skill levels. It combines fast and slow rhythms with aerobic, interval-training moves to improve cardiovascular health, burn…",
-    "type": "Arts & Film"
+    "type": "Arts & Film",
+    "endDate": "2027-02-11"
   },
   {
     "title": "Open Studio Live Figure Drawing",
@@ -448,7 +595,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Steps Tavern Presents Karaoke Night. Doors Open at 8:00 PM every Thursday Night.",
     "type": "Community",
-    "endDate": "2027-02-05"
+    "endDate": "2027-02-12"
   },
   {
     "title": "Wild Love Tigress",
@@ -527,19 +674,6 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "The Ridgway High School Boys Basketball team hosts Caprock Academy at the Ridgway Secondary School gym. Admission supports the athletic program, and concessions will be available.",
     "type": "Outdoors & Sports"
-  },
-  {
-    "title": "Live Music in the Après Lounge at Mountain Lodge Telluride",
-    "href": "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-18/",
-    "date": "2026-12-18",
-    "time": "4:00 PM",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "town": "Mountain Village",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
-    "type": "Music"
   },
   {
     "title": "The Land Can't Wait: An Evening with Bears Ears Partnership",
@@ -659,17 +793,18 @@
     "type": "Community"
   },
   {
-    "title": "Live Music in the Après Lounge at Mountain Lodge Telluride",
-    "href": "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-19/",
+    "title": "Every Sat. Floating Sound Bath",
+    "href": "https://events.ourayridgwayevents.com/event/floating-sound-bath-4324",
     "date": "2026-12-19",
-    "time": "4:00 PM",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "town": "Mountain Village",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
+    "time": "3:00 PM",
+    "location": "Orvis Hot Springs",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54329446861527/huge/5ff492866a14a5e49ce0e515c6d714c1010eeea6.jpg",
     "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
-    "type": "Music"
+    "source": "Ouray Ridgway Calendar",
+    "desc": "A weekly group float session held every Saturday at Orvis Hot Springs, combining warm-water aquatic massage with live sound therapy including vocals and singing bowls. The experience is offered on a sliding scale and advance reservations…",
+    "type": "Wellness",
+    "endDate": "2027-02-06"
   },
   {
     "title": "Swimming with Santa",
@@ -815,6 +950,20 @@
     "type": "Community"
   },
   {
+    "title": "Live Jazz at Chloe's: Standard Alchemy Jazz",
+    "href": "https://events.ourayridgwayevents.com/event/live-music-in-the-garden-zan-waller-stefan-davenport-1540",
+    "date": "2026-12-20",
+    "time": "4:00 PM",
+    "location": "Chloe's Charcuterie & Wine",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/53950055817938/huge/4924d3606a12c233af2b47a380c304869dfaf267.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Standard Alchemy, featuring Zan Waller on trumpet and Stefan Davenport on guitar, performs swing, cocktail jazz, and Great American Songbook standards at Chloe's Charcuterie & Wine on Sunday afternoons from 4:00 to 7:00 p.m. The recurring…",
+    "type": "Music",
+    "endDate": "2027-02-07"
+  },
+  {
     "title": "From Mozart to Piazzolla",
     "href": "https://www.telluride.com/event/from-mozart-to-piazzolla-an-evening-of-piano-and-violin/",
     "date": "2026-12-20",
@@ -852,6 +1001,20 @@
     "source": "KOTO Community Calendar",
     "desc": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts…",
     "type": "Arts & Film"
+  },
+  {
+    "title": "Senior Lunch by Neighbor to Neighbor",
+    "href": "https://events.ourayridgwayevents.com/event/senior-lunch-by-neighbor-to-neighbor",
+    "date": "2026-12-21",
+    "time": "12:00 PM",
+    "location": "",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/51631061496012/huge/ef9e5facb2d933bc015ffe261fc1ecd0508088c8.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Senior Lunch Every Monday Seniors meet to share a wonderful lunch, have a chance to socialize and enjoy an entertaining program. Transportation is provided. Neighbor to Neighbor, 970-325-4586.",
+    "type": "Community",
+    "endDate": "2027-02-08"
   },
   {
     "title": "Winter Break - Ridgway Schools",
@@ -1024,17 +1187,17 @@
     "type": "Arts & Film"
   },
   {
-    "title": "Live Music in the Après Lounge at Mountain Lodge Telluride",
-    "href": "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-24/",
+    "title": "Christmas Eve Services",
+    "href": "https://koto.org/event/christmas-eve-services/2026-12-24/1/",
     "date": "2026-12-24",
-    "time": "4:00 PM",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "town": "Mountain Village",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
+    "time": "5:00 PM",
+    "location": "Christ Church Telluride, TELLURIDE",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/IMG_0925.jpeg",
     "category": "Community Event",
     "source": "KOTO Community Calendar",
-    "desc": "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
-    "type": "Music"
+    "desc": "Christ Presbyterian Church welcomes everyone to 3 different Christmas Eve services on Dec 24th. From 5:00pm- 5:30 pm, youre invited to an outdoor family service of carols and candles. Dress warmly, as the service is outdoors on the lawn of…",
+    "type": "Family & Kids"
   },
   {
     "title": "Christmas Eve Worship Service",
@@ -1061,6 +1224,19 @@
     "source": "Telluride.com",
     "desc": "The Christmas Eve Torchlight Parade will start at the top of the Gondola and head down into the Town of Telluride. …",
     "type": "Festivals"
+  },
+  {
+    "title": "Christ Presbyterian Church Christmas Eve Services",
+    "href": "https://www.telluride.com/event/christ-presbyterian-church-christmas-eve-services/",
+    "date": "2026-12-24",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/51021/img_0925_2.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Join the Christ Presbyterian Church community for a Christmas Eve service of lessons and carols. The first service will …",
+    "type": "Community"
   },
   {
     "title": "Live Music at Mountain Lodge",
@@ -1115,19 +1291,6 @@
     "type": "Community"
   },
   {
-    "title": "Live Music in the Après Lounge at Mountain Lodge Telluride",
-    "href": "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-25/",
-    "date": "2026-12-25",
-    "time": "4:00 PM",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "town": "Mountain Village",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
-    "type": "Music"
-  },
-  {
     "title": "Christmas Day Buffet",
     "href": "https://www.telluride.com/event/christmas-day-buffet-at-alloy-kitchen/",
     "date": "2026-12-25",
@@ -1165,19 +1328,6 @@
     "source": "Beacon",
     "desc": "Uphill skin to the top of lift 10; no experience necessary. $10 equipment rentals available.",
     "type": "Community"
-  },
-  {
-    "title": "Live Music in the Après Lounge at Mountain Lodge Telluride",
-    "href": "https://koto.org/event/live-music-in-the-apres-lounge-at-mountain-lodge-telluride/2026-12-26/",
-    "date": "2026-12-26",
-    "time": "4:00 PM",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "town": "Mountain Village",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Local live music in the Après Lounge at Mountain Lodge Telluride in Mountain Village, 4 to 7 PM on most Thursdays, Fridays and Saturdays all winter.",
-    "type": "Music"
   },
   {
     "title": "Holiday Programming",
@@ -1338,6 +1488,19 @@
     "type": "Outdoors & Sports"
   },
   {
+    "title": "Brain Health Fitness and Connection",
+    "href": "https://koto.org/event/brain-health-fitness-and-connection/2026-12-29/",
+    "date": "2026-12-29",
+    "time": "10:00 AM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/brain.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "A brain and body fitness program at Wilkinson Public Library, Ageless Grace® uses 21 chair-based exercises drawn from the science of neuroplasticity to support cognitive and physical wellbeing at any age. The program is designed to be…",
+    "type": "Talks & Classes"
+  },
+  {
     "title": "Karl Denson&#039;s Afro Sonic",
     "href": "https://www.telluride.com/event/karl-densons-afro-sonic/",
     "date": "2026-12-29",
@@ -1404,6 +1567,19 @@
     "type": "Talks & Classes"
   },
   {
+    "title": "Drop in Ping Pong at WPL",
+    "href": "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-30/",
+    "date": "2026-12-30",
+    "time": "10:00 AM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/dec-7.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and…",
+    "type": "Outdoors & Sports"
+  },
+  {
     "title": "Sabotage: A Beastie Boys Tribute",
     "href": "https://www.telluride.com/event/sabotage-a-beastie-boys-tribute/",
     "date": "2026-12-30",
@@ -1428,6 +1604,19 @@
     "source": "Telluride.com",
     "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
     "type": "Music"
+  },
+  {
+    "title": "Drop in Ping Pong at WPL",
+    "href": "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-31/",
+    "date": "2026-12-31",
+    "time": "10:00 AM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/dec-7.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and…",
+    "type": "Outdoors & Sports"
   },
   {
     "title": "New Year&#039;s Eve Torchlight Parade & Fireworks",
@@ -1560,6 +1749,19 @@
     "type": "Community"
   },
   {
+    "title": "Mind Blown Telluride",
+    "href": "https://koto.org/event/mind-blown-telluride/2027-01-01/",
+    "date": "2027-01-01",
+    "time": "7:30 PM",
+    "location": "Mountain Lodge Telluride, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing…",
+    "type": "Community"
+  },
+  {
     "title": "Falco & Book Play Jerry Garcia",
     "href": "https://www.telluride.com/event/falco-book-play-jerry-garcia/",
     "date": "2027-01-02",
@@ -1572,6 +1774,19 @@
     "desc": "Rewind to the ’60s! Break out the mod dresses, go-go boots, velvet sport coats and big hair. Ring in 2027 at a …",
     "type": "Arts & Film",
     "endDate": "2027-01-04"
+  },
+  {
+    "title": "Mind Blown Telluride",
+    "href": "https://koto.org/event/mind-blown-telluride/2027-01-02/",
+    "date": "2027-01-02",
+    "time": "7:30 PM",
+    "location": "Mountain Lodge Telluride, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing…",
+    "type": "Community"
   },
   {
     "title": "Sheridan Arts Foundation Holiday Rewind: A Tribute Concert Series: Falco and Book Play Jerry Garcia",
@@ -1600,16 +1815,42 @@
     "type": "Arts & Film"
   },
   {
-    "title": "Mind Blown Telluride",
-    "href": "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-7/",
-    "date": "2027-01-02",
-    "time": "",
-    "location": "Mountain Village, CO",
-    "town": "Mountain Village",
-    "img": "https://townofmountainvillage.com/site/assets/files/49016/mountain_village_website.jpg",
+    "title": "Drop in Tech Time w/Oliver",
+    "href": "https://koto.org/event/drop-in-tech-time-w-oliver/2027-01-03/",
+    "date": "2027-01-03",
+    "time": "1:00 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/tech-time-2.png",
     "category": "Community Event",
-    "source": "Mountain Village",
-    "desc": "Magician Ty Gallenbeck presents Mind Blown Telluride. Since 2016 this highly acclaimed show has become a favorite of locals, tourist and celebrities.",
+    "source": "KOTO Community Calendar",
+    "desc": "A free drop-in program at Wilkinson Public Library where Oliver is available on the second floor to answer questions about everyday technology such as phones, tablets, laptops, and email. Visitors can also learn about special library…",
+    "type": "Community"
+  },
+  {
+    "title": "Gentle Yoga w/Kristen Milord",
+    "href": "https://koto.org/event/gentle-yoga-w-kristen-milord/2027-01-03/",
+    "date": "2027-01-03",
+    "time": "11:00 AM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/gentle-yoga-kristen.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also…",
+    "type": "Wellness"
+  },
+  {
+    "title": "Tea and Tarot",
+    "href": "https://koto.org/event/tea-and-tarot/2027-01-03/",
+    "date": "2027-01-03",
+    "time": "2:30 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2025/04/tea-1.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective in the Telluride Room. Seating is limited; please sign up at telluridelibrary.org in advance.",
     "type": "Community"
   },
   {
@@ -1877,6 +2118,20 @@
     "type": "Community"
   },
   {
+    "title": "Main Street Committee",
+    "href": "https://events.ourayridgwayevents.com/event/main-street-committee",
+    "date": "2027-01-11",
+    "time": "9:00 AM",
+    "location": "The San Juan Room",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54677391892252/huge/4e440f51013a3bc680020e4b8c0f737885b2de8e.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "The Colorado Main Street Program offers support for community-led downtown economic vitality, design, organization, and promotion. Ouray Main Street meets on the 2nd Monday of every month. Let's get Ouray REV'D up for revitalization,…",
+    "type": "Community",
+    "endDate": "2027-02-08"
+  },
+  {
     "title": "Monthly Welcome Home Alliance Veteran's Coffee @ The Sherbino",
     "href": "https://events.ourayridgwayevents.com/event/monthly-welcome-home-alliance-veterans-coffee-the-sherbino",
     "date": "2027-01-12",
@@ -1929,6 +2184,19 @@
     "desc": "The Parks and Recreation Committee (PARC) is made up of community members who volunteer their time to support and enhance recreational opportunities in Ouray. PARC organizes safe, family-friendly events that bring the community together.…",
     "type": "Family & Kids",
     "endDate": "2027-02-02"
+  },
+  {
+    "title": "OPL Culinary Club",
+    "href": "https://events.ourayridgwayevents.com/event/opl-culinary-club",
+    "date": "2027-01-12",
+    "time": "5:30 PM",
+    "location": "Ouray Public Library",
+    "town": "Ouray",
+    "img": "https://localist-images.azureedge.net/photos/54756082511011/huge/d0c44695207139cff432aaf4e484aa5d116546f5.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "The Ouray Public Library Culinary Club will be making Senegalese Peanut Soup. If you would like to participate, please RSVP to programsouraypl@gmail.com to be added to the list and to receive the ingredient you will bring.",
+    "type": "Food & Drink"
   },
   {
     "title": "Weekly Young Adult Gathering",
@@ -1996,6 +2264,19 @@
     "type": "Outdoors & Sports"
   },
   {
+    "title": "OPL After School Craft Time",
+    "href": "https://events.ourayridgwayevents.com/event/opl-after-school-craft-time",
+    "date": "2027-01-14",
+    "time": "4:00 PM",
+    "location": "Ouray Public Library",
+    "town": "Ouray",
+    "img": "https://localist-images.azureedge.net/photos/54753890140197/huge/5d4b23ec4394ac3ece4cba0efb3d81349597657c.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "A free drop-in program at the Ouray Public Library where children can come in and work on a craft. It's an open, informal session welcoming kids to get creative after school.",
+    "type": "Family & Kids"
+  },
+  {
     "title": "Community Meditation",
     "href": "https://events.ourayridgwayevents.com/event/community-meditation-1981",
     "date": "2027-01-14",
@@ -2007,7 +2288,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Join us for a peer-led meditation series at the Decker Community Room. We will focus on practices for navigating Ridgway's quiet winter solitude! Free and open to the public!",
     "type": "Wellness",
-    "endDate": "2027-01-29"
+    "endDate": "2027-02-12"
   },
   {
     "title": "Ouray Economic Development Committee",
@@ -2020,7 +2301,8 @@
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
     "desc": "The Ouray Economic Development Committee (OEDC) works as the liaison between the City and the local business community. This includes creating and implementing an Economic Development Plan and economic development incentives to best serve…",
-    "type": "Community"
+    "type": "Community",
+    "endDate": "2027-02-11"
   },
   {
     "title": "Pink Fuzz w/ Megaface",
@@ -2204,6 +2486,19 @@
     "source": "Beacon",
     "desc": "Uphill skin to the top of lift 10; no experience necessary. $10 equipment rentals available.",
     "type": "Community"
+  },
+  {
+    "title": "OPL After School Story Time",
+    "href": "https://events.ourayridgwayevents.com/event/opl-after-school-story-time",
+    "date": "2027-01-21",
+    "time": "4:00 PM",
+    "location": "Ouray Public Library",
+    "town": "Ouray",
+    "img": "https://localist-images.azureedge.net/photos/54753932020434/huge/066d0372ae94884c34753916b06825492699d94f.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "The Ouray Public Library will be hosting an after school book reading for children.",
+    "type": "Family & Kids"
   },
   {
     "title": "Community Concert",
@@ -2704,6 +2999,19 @@
     "endDate": "2027-02-15"
   },
   {
+    "title": "PATT of Ouray School's Community Pasta Bar",
+    "href": "https://events.ourayridgwayevents.com/event/patt-of-ouray-schools-community-pasta-bar",
+    "date": "2027-02-11",
+    "time": "5:30 PM",
+    "location": "Ouray Community Center",
+    "town": "Ouray",
+    "img": "https://localist-images.azureedge.net/photos/54744959057137/huge/0e058fcfba267de0c40d3e5157d0ae8f6e9a66b3.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Ouray School's Parents and Teachers Together (PATT) hosts its annual community pasta bar at the Ouray Community Center, bringing families and neighbors together over a shared meal. The event includes an auction, with separate admission…",
+    "type": "Community"
+  },
+  {
     "title": "The Bright Light Social Hour",
     "href": "https://www.alibitelluride.com/calendar#eca-event=the-bright-light-social-hour",
     "date": "2027-02-11",
@@ -2715,5 +3023,57 @@
     "source": "The Alibi",
     "desc": "The Bright Light Social Hour performs a live music show at The Alibi in Telluride. Known for an expansive sound and a penchant for experimentation, the band brings an energetic and ambitious live performance to the stage.",
     "type": "Music"
+  },
+  {
+    "title": "Ridgway HS Boys Basketball vs. Mancos",
+    "href": "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-mancos",
+    "date": "2027-02-12",
+    "time": "3:00 PM",
+    "location": "Ridgway Secondary School",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54471197923973/huge/7b4424af770afad34f046bf1550797862a449a5a.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "A home boys basketball game at Ridgway Secondary School, with the Ridgway High School boys team facing off against Mancos. Admission supports the athletic program, and concessions will be available.",
+    "type": "Outdoors & Sports"
+  },
+  {
+    "title": "An Evening with LowDown Brass Band",
+    "href": "https://events.ourayridgwayevents.com/event/an-evening-with-lowdown-brass-band",
+    "date": "2027-02-12",
+    "time": "7:00 PM",
+    "location": "The Sherbino",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54736814007544/huge/58661ee04c02dfeac82dd3375d4d48018ac420ef.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Doors at 6:30 PM || Show at 7:00 PM || Dancehall-style show with limited seating || Tickets: $28 advance / $32 day of show A limited number of reserved tables are available. General Admission tickets can be found below the venue diagram,…",
+    "type": "Music"
+  },
+  {
+    "title": "ArtThrob",
+    "href": "https://www.telluride.com/event/artthrob/",
+    "date": "2027-02-13",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/46446/332517558_513349650926798_8312462454304678129_n.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Show your love and support Ah Haa’s annual winter fundraiser! More details to come about 2027.",
+    "type": "Community"
+  },
+  {
+    "title": "Robert Earl Keen",
+    "href": "https://www.telluride.com/event/robert-earl-keen/",
+    "date": "2027-02-13",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/64753/robert-earl-keen-2200px-1237px.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Beyond the Groove Productions and TMVOA present Robert Earl Keen Live at Club Red. Robert Earl Keen, a renowned …",
+    "type": "Community"
   }
 ]

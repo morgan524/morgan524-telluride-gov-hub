@@ -1,26 +1,26 @@
 {
-  "hash": "6ec6b4c2dbd0858532c17058470840a5b59f0ffc",
-  "lede": "The biggest thing on the government calendar this week is Monday's school board double-header, where trustees will consider a Reduction in Force resolution tied to falling enrollment — the district is down more than 60 students in two years — and separately certify the mill levy that sends roughly $22.9 million to the schools. Monday the library is packed with community events, and Tuesday and Wednesday the Telluride Backcountry Film Festival and Backcountry Mingle are running alongside Mountainfilm on Tour in Ridgway.",
+  "hash": "be159ce14d4d00e21b9518e02a828f2babea4a7b",
+  "lede": "The biggest item this week is Monday's Telluride Town Council meeting, where a resolution to establish a Sewer Authority — a governance change with real implications for how wastewater infrastructure gets managed and paid for — is on the table alongside an intergovernmental agreement with Norwood tied to Proposition 123 affordable housing compliance. San Miguel County's BOCC meets Tuesday with a public hearing on rezoning a Placerville parcel and an appeal over an employee housing mitigation fee decision. Ouray County's BOCC also holds a public hearing Monday on amending land-use and road fee schedules — worth knowing if you build or subdivide over there.",
   "notable": [
     {
-      "id": 0,
-      "stake": "Board votes on RIF resolution that could cut staff for 2027-28."
-    },
-    {
-      "id": 4,
-      "stake": "Board certifies mill levy setting school tax rate against $1.61B valuation."
+      "id": 3,
+      "stake": "Vote on Sewer Authority creation and Prop 123 affordable housing IGA with Norwood."
     },
     {
       "id": 7,
-      "stake": "Four policies up for final approval; annual vote items could affect district operations."
+      "stake": "Public hearing on Ouray County resolution to amend land use and road fee schedules."
     },
     {
-      "id": 9,
-      "stake": "Council votes on new Sewer Authority and Prop 123 affordable housing IGA with Norwood."
+      "id": 1,
+      "stake": "Board votes on second-reading approval of four district policies shaping school operations."
     },
     {
-      "id": 13,
-      "stake": "Public hearing on fee schedule changes affecting anyone who builds or subdivides in Ouray County."
+      "id": 10,
+      "stake": "HARC reviews large-scale Carhenge redevelopment and a Town-owned historic commercial site."
+    },
+    {
+      "id": 12,
+      "stake": "Public hearing on Placerville Park rezoning and appeal of employee housing mitigation fee ruling."
     }
   ]
 }
