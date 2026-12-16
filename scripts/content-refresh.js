@@ -5479,14 +5479,23 @@ function extractTractionRecTime(windowText) {
 function parseTractionRecAgendas(html, host) {
   const meetingRe = /\/(\d{4})-(\d{2})-(\d{2})-([a-z0-9-]*(?:board|meeting)[a-z0-9-]*)/g;
   const pdfRe = /\/files\/([a-z0-9]+)\/([^"'\s<>]*[Aa]genda[^"'\s<>]*\.pdf)/g;
+  // Some months the district posts one "Board Packet" PDF (agenda + materials)
+  // and no separate agenda: THD+Board+Packet_Dec.10.2026_NO+BUDGET.pdf. With
+  // only the agenda pattern the card showed no agenda at all.
+  const packetRe = /\/files\/([a-z0-9]+)\/([^"'\s<>]*[Pp]acket[^"'\s<>]*\.pdf)/g;
   const meetings = [];
   const pdfs = [];
+  const packets = [];
   let m;
   while ((m = meetingRe.exec(html)) !== null) {
     meetings.push({ pos: m.index, year: m[1], month: m[2], day: m[3], slug: m[4] });
   }
   while ((m = pdfRe.exec(html)) !== null) {
     pdfs.push({ pos: m.index, hash: m[1], name: m[2] });
+  }
+  while ((m = packetRe.exec(html)) !== null) {
+    if (/agenda/i.test(m[2])) continue;            // already counted as an agenda
+    packets.push({ pos: m.index, hash: m[1], name: m[2] });
   }
   // Dedupe meetings by date, keeping the FIRST occurrence (which is where
   // the card starts on the page); the duplicates are just second anchors
@@ -5510,13 +5519,19 @@ function parseTractionRecAgendas(html, host) {
     const nextPos = i + 1 < uniqMeetings.length ? uniqMeetings[i + 1].pos : Infinity;
     const candidate = pdfs.find(p => p.pos > mt.pos && p.pos < nextPos);
     const key = dateKeyFromYMD(mt.year, parseInt(mt.month, 10) - 1, mt.day);
+    const packet = packets.find(p => p.pos > mt.pos && p.pos < nextPos);
+    const packetFile = packet ? `https://${host}/files/${packet.hash}/${packet.name}` : null;
     let agendaUrl = null;
     if (candidate) {
       agendaUrl = `https://${host}/files/${candidate.hash}/${candidate.name}`;
-      map[key] = agendaUrl;
+    } else if (packetFile) {
+      agendaUrl = packetFile;                      // the packet IS the posted agenda
     }
+    if (agendaUrl) map[key] = agendaUrl;
     const cls = classifyTractionRecSlug(mt.slug);
     const entry = { date: key, agendaUrl, title: cls.title, special: cls.special };
+    // A separate packet button only when it is a different file from the agenda.
+    if (packetFile && packetFile !== agendaUrl) entry.packetUrl = packetFile;
     if (cls.title || cls.special) {
       const time = extractTractionRecTime(html.slice(mt.pos, mt.pos + 900));
       if (time) entry.time = time;
