@@ -1,26 +1,30 @@
 {
-  "hash": "be159ce14d4d00e21b9518e02a828f2babea4a7b",
-  "lede": "The biggest item this week is Monday's Telluride Town Council meeting, where a resolution to establish a Sewer Authority — a governance change with real implications for how wastewater infrastructure gets managed and paid for — is on the table alongside an intergovernmental agreement with Norwood tied to Proposition 123 affordable housing compliance. San Miguel County's BOCC meets Tuesday with a public hearing on rezoning a Placerville parcel and an appeal over an employee housing mitigation fee decision. Ouray County's BOCC also holds a public hearing Monday on amending land-use and road fee schedules — worth knowing if you build or subdivide over there.",
+  "hash": "8a1b9bcd514e25ea59bdd3075fcd6a6f257fa166",
+  "lede": "The biggest thing on the government calendar this week is Tuesday's SMART special session, where the board votes to hire a new Executive Director — a leadership call that matters a lot given the ongoing gondola funding fight and the contested 3A measure. That same day, P&Z holds public hearings on a lot consolidation at 335 W Colorado and the long-running Shandoka PUD redevelopment. Tuesday also brings the TMVOA budget vote, and Wednesday the BOCC meets to certify 2027 mill levies for every taxing entity in the county — the step that actually sets your property tax bill for the year.",
   "notable": [
     {
-      "id": 3,
-      "stake": "Vote on Sewer Authority creation and Prop 123 affordable housing IGA with Norwood."
+      "id": 2,
+      "stake": "Carhenge redevelopment and a large-scale Town-site proposal face preliminary HARC review."
     },
     {
-      "id": 7,
-      "stake": "Public hearing on Ouray County resolution to amend land use and road fee schedules."
+      "id": 4,
+      "stake": "Public hearing on rezoning Placerville fire station parcel; employee housing fee appeal heard."
     },
     {
-      "id": 1,
-      "stake": "Board votes on second-reading approval of four district policies shaping school operations."
+      "id": 8,
+      "stake": "TMVOA members vote on 2027 budget — majority can veto the board's adopted plan."
     },
     {
       "id": 10,
-      "stake": "HARC reviews large-scale Carhenge redevelopment and a Town-owned historic commercial site."
+      "stake": "Public hearings on 335 W Colorado lot consolidation and Shandoka PUD redevelopment."
     },
     {
       "id": 12,
-      "stake": "Public hearing on Placerville Park rezoning and appeal of employee housing mitigation fee ruling."
+      "stake": "SMART board votes to hire new Executive Director for the embattled regional transit authority."
+    },
+    {
+      "id": 13,
+      "stake": "BOCC certifies 2027 mill levies, setting property tax collections for the entire county."
     }
   ]
 }

@@ -24,18 +24,6 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/46449/mvwmplanetpic2.800x533.webp"
   },
   {
-    "title": "Live Music at Mountain Lodge",
-    "link": "https://www.telluride.com/event/live-music-at-alloy-kitchen/",
-    "description": "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 …",
-    "pubDate": "2026-11-26",
-    "endDate": "2027-04-05",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/62862/lodge-winter-2200x1237-6.800x533.webp"
-  },
-  {
     "title": "Mind Blown",
     "link": "https://www.telluride.com/event/mind-blown/",
     "description": "Magician Ty Gallenbeck presents Mind Blown Telluride. Since 2016 this highly acclaimed show has become a favorite of …",
@@ -120,18 +108,6 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/52961/easy_jim_gotoheaven_eventbrite-ezgif_com-webp-to-jpg-converter.800x533.webp"
   },
   {
-    "title": "Mountain Village Holiday Prelude",
-    "link": "https://www.telluride.com/event/mountain-village-holiday-prelude/",
-    "description": "Mountain Village will once again be transformed into the North Pole for this year’s Holiday Prelude celebration on …",
-    "pubDate": "2026-12-12",
-    "endDate": "2026-12-14",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/35913/holidayprelude-103.800x533.webp"
-  },
-  {
     "title": "Après at 9,545",
     "link": "https://www.telluride.com/event/apres-at-9-545/",
     "description": "Après at 9,545 kicks off the winter on the pool deck at Mountain Lodge Telluride, 9,545 feet up in Mountain Village. …",
@@ -142,18 +118,6 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/64198/lodge-winter-2200x1237.800x533.webp"
-  },
-  {
-    "title": "Palm Art Dance Presents: Neverland",
-    "link": "https://www.telluride.com/event/palm-art-dance-presents-neverland/",
-    "description": "Palm Arts Dance presents Neverland at the Michael D. Palm Theatre. From age three to eighteen, this performance will …",
-    "pubDate": "2026-12-12",
-    "endDate": "2026-12-14",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64374/neverland_2026_pr_image_4_93_x_3_87_in.800x533.webp"
   },
   {
     "title": "Backcountry Mingle",
@@ -222,6 +186,18 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/64645/bears_ears_flyer.800x533.webp"
+  },
+  {
+    "title": "Live Music at Mountain Lodge",
+    "link": "https://www.telluride.com/event/live-music-at-alloy-kitchen/",
+    "description": "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 …",
+    "pubDate": "2026-12-18",
+    "endDate": "2027-04-04",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/62862/download_9.800x533.webp"
   },
   {
     "title": "From Mozart to Piazzolla",

@@ -1,14 +1,5 @@
 [
   {
-    "date": "November 25, 2026",
-    "time": "9:30 AM",
-    "title": "Board of County Commissioners Work Session",
-    "type": "bocc",
-    "location": "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
-    "civicClerkId": 1106,
-    "note": null
-  },
-  {
     "date": "December 3, 2026",
     "time": "10:00 AM",
     "title": "Board of County Commissioner meeting -Special",
@@ -79,7 +70,9 @@
     "location": "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
     "civicClerkId": 1107,
     "note": null,
-    "special": true
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1107/files/agenda/2109",
+    "special": true,
+    "packetUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1107/files/agenda/2110"
   },
   {
     "date": "December 28, 2026",

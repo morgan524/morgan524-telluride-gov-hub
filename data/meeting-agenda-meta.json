@@ -412,7 +412,11 @@
   },
   "county|2026-12-18|Board of County Commissioners Special Meeting": {
     "sv": 4,
-    "ph": "7751bc604656aec0"
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1107/files/agenda/2109",
+    "zoomUrl": "https://us02web.zoom.us/meeting/register/jkYjVqBJQ1mvWNeFTAAFnA",
+    "meetingId": "858 1348 8023",
+    "passcode": "899403",
+    "phone": "719-359-4580"
   },
   "school|2026-11-20|Telluride Board of Education Special Meeting": {
     "agendaUrl": "https://files.smartsites.parentsquare.com/3403/112026_sm_packet.pdf",
@@ -532,7 +536,7 @@
   "telluride|2027-01-06|Commission for Community Assistance, Arts & Special Events - Jan 06 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8420",
     "sv": 4,
-    "ph": "91b36c678f0a1e6f"
+    "ph": "e75d0b5484f3327f"
   },
   "telluride|2027-01-06|Telluride Housing Authority Subcommittee - Jan 06 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8434",
@@ -607,6 +611,11 @@
     "meetingId": "829 8064 3047",
     "passcode": "782366",
     "phone": "970-728-3844",
+    "sv": 4
+  },
+  "telluride|2026-12-17|San Miguel Authority for Regional Transportation - Dec 17 2026": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8438",
+    "zoomUrl": "https://us02web.zoom.us/j/84485005849?pwd=Z7KukGIJbBtZ2qfvId0nNPlIPdA1yt.1",
     "sv": 4
   }
 }

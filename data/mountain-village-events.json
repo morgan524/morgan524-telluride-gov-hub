@@ -22,17 +22,6 @@
     "imageUrl": "https://townofmountainvillage.com/site/assets/files/50264/1920_x_1005_px_cover_centered.jpg"
   },
   {
-    "title": "Live Music at Mountain Lodge",
-    "link": "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
-    "description": "Live music returns to the Après Lounge at Mountain Lodge Telluride in Mountain Village, with local acts taking the stage most Thursdays from 4 to 7 p.m. throughout the winter season. It's a relaxed après-ski setting for catching live performances from the local music community.",
-    "pubDate": "2026-12-17T12:00:00.000Z",
-    "source": "mv",
-    "sourceLabel": "Mountain Village",
-    "category": "Community Event",
-    "location": "Mountain Village, CO",
-    "imageUrl": "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
-  },
-  {
     "title": "The Land Can&#039;t Wait: An Evening with Bears Ears Partnership",
     "link": "https://townofmountainvillage.com/explore/events/all-events/the-land-cant-wait-an-evening-with-bears-ears-partnership/",
     "description": "An evening event hosted by Patagonia Telluride, Bears Ears Partnership, and Visit With Respect, celebrating and honoring Bears Ears National Monument. The gathering brings together community members and partners to share appreciation for this significant landscape and the ongoing efforts to protect and steward it.",
@@ -262,5 +251,16 @@
     "category": "Community Event",
     "location": "Mountain Village, CO",
     "imageUrl": "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
+  },
+  {
+    "title": "Live Music at Mountain Lodge",
+    "link": "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
+    "description": "Mountain Lodge Telluride hosts a recurring live music series in its Après Lounge in Mountain Village, featuring local acts most Thursday afternoons. The performances run from 4 to 7 p.m., offering a regular winter gathering spot for the community.",
+    "pubDate": "2027-01-14T12:00:00.000Z",
+    "source": "mv",
+    "sourceLabel": "Mountain Village",
+    "category": "Community Event",
+    "location": "Mountain Village, CO",
+    "imageUrl": "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
   }
 ]

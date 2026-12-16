@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-15T11:58:48.288Z",
+ "generated": "2026-12-16T05:49:57.058Z",
  "pinned": false,
- "topic": "code",
- "topicLabel": "Code Changes & Accelerated Review",
- "headline": "Code Changes & Accelerated Review goes before Town Council on Tuesday, December 15",
- "blurb": "The big structural item is a resolution to establish a Sewer Authority — a governance move that could reshape how wastewater infrastructure gets managed and funded in town. Council also takes up an intergovernmental agreement with Norwood on affordable housing unit allocation for Proposition 123 compliance, which speaks to the ongoing regional scramble to meet state housing mandates. A third IGA covers the Southwestern Colorado Opioid Regional Council.",
+ "topic": "carhenge",
+ "topicLabel": "Carhenge / Shandoka",
+ "headline": "Carhenge / Shandoka goes before HARC Meeting on Wednesday, December 16",
+ "blurb": "The December 16 HARC meeting is dominated by the Carhenge Redevelopment Project — three separate preliminary large-scale applications covering Buildings E1/E2/E3, D1/D2, and C/B/A at 700 W Pacific Ave, all carried forward from July, August, and September hearings.",
  "images": [],
  "deepDive": {
-  "label": "Code Changes & Accelerated Review",
-  "href": "/deep-dive-code.html"
+  "label": "Carhenge / Shandoka",
+  "href": "/deep-dive-carhenge.html"
  },
  "meeting": {
-  "title": "Town Council",
+  "title": "HARC Meeting",
   "sourceLabel": "Town of Telluride",
-  "date": "2026-12-15",
-  "humanDate": "Tuesday, December 15",
-  "time": "9:30 AM",
-  "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-  "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047",
+  "date": "2026-12-16",
+  "humanDate": "Wednesday, December 16",
+  "time": "5:30 PM",
+  "location": "Rebekah Hall, 113 W Columbia Ave",
+  "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028",
   "hasAgenda": true,
-  "packetUrl": "https://telluride-co.civicweb.net/document/450218/",
-  "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047",
-  "zoomLink": "https://us06web.zoom.us/meeting/register/55nIyGdSRnGwsxXHqtuOyQ",
+  "packetUrl": "https://telluride-co.civicweb.net/document/450125/",
+  "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028",
+  "zoomLink": "https://us06web.zoom.us/meeting/register/KKzcuKFdTuyXzpw65k2aAA",
   "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams"
  }
 }

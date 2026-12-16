@@ -21,14 +21,14 @@
     "sourceLabel": "Ouray Ridgway Calendar",
     "category": "Community Event",
     "location": "Ouray County Fairgrounds and 4H Events Center",
-    "imageUrl": "https://localist-images.azureedge.net/photos/54648998656681/huge/89c79a2aa89293241476f235d9a5e6e52fea06af.jpg"
+    "imageUrl": "https://localist-images.azureedge.net/photos/54648998656681/huge/71db3a4d90dfd3fe16017e677d6af366a282b9ab.jpg"
   },
   {
     "title": "Guided Tour: Historic Beaumont Hotel & Spa",
     "link": "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
     "description": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
     "pubDate": "2026-12-15T20:30:00.000Z",
-    "endDate": "2027-02-12",
+    "endDate": "2027-02-13",
     "source": "oray",
     "sourceLabel": "Ouray Ridgway Calendar",
     "category": "Community Event",
@@ -324,7 +324,7 @@
     "link": "https://events.ourayridgwayevents.com/event/floating-sound-bath-4324",
     "description": "A weekly group float session held every Saturday at Orvis Hot Springs, combining warm-water aquatic massage with live sound therapy including vocals and singing bowls. The experience is offered on a sliding scale and advance reservations are required through the event organizer.",
     "pubDate": "2026-12-19T22:00:00.000Z",
-    "endDate": "2027-02-06",
+    "endDate": "2027-02-13",
     "source": "oray",
     "sourceLabel": "Ouray Ridgway Calendar",
     "category": "Community Event",
@@ -422,6 +422,17 @@
     "category": "Community Event",
     "location": "Ouray Hot Springs",
     "imageUrl": "https://localist-images.azureedge.net/photos/54673953779137/huge/468bea6b210602771f722aa0c5e967a7499201de.jpg"
+  },
+  {
+    "title": "Family Skate Day",
+    "link": "https://events.ourayridgwayevents.com/event/family-skate-day",
+    "description": "Lace up for a day of ice skating! Join us Saturday, January 2 from noon to 5 PM at the Rotary Park Ice Rink in Ouray for skating, games, and learn-to-skate sessions for all ages. 12:30 to 1 PM: Learn to Skate (Pre-K-4th Grade) 1 to 2 PM: Family Free Skate 2 to 3 PM: Learn to Skate (5th-8th Grade) Plus Hockey skills after 3! Don't have skates? Borrow equipment for free! Then warm up at the fire pit with s'mores and hot cocoa. Bring the whole family and ring in the new year on the ice!",
+    "pubDate": "2027-01-02T19:00:00.000Z",
+    "source": "oray",
+    "sourceLabel": "Ouray Ridgway Calendar",
+    "category": "Community Event",
+    "location": "Ouray Rotary Park",
+    "imageUrl": "https://localist-images.azureedge.net/photos/54790426651028/huge/e826174202cfdba2e9f0d00ae50c9d34ea7e096c.jpg"
   },
   {
     "title": "Mamas & Caregivers Connect - Prenatal, Postpartum, and Beyond",
@@ -795,5 +806,16 @@
     "category": "Community Event",
     "location": "The Sherbino",
     "imageUrl": "https://localist-images.azureedge.net/photos/54736814007544/huge/58661ee04c02dfeac82dd3375d4d48018ac420ef.jpg"
+  },
+  {
+    "title": "Ouray Winter Wine Festival",
+    "link": "https://events.ourayridgwayevents.com/event/ouray-winter-wine-festival-8376",
+    "description": "Ouray Winter Wine Festival | Saturday, February 13th 2027- Tickets Available Here Held in the beautiful and historic mining town of Ouray, Colorado, the 5th annual Ouray Winter Wine Festival boasts unique and upscale offerings from Western Colorado’s vineyards and local purveyors within the culinary and retail markets. Attendees will enjoy an intimate experience with complimentary sampling from participating wineries, distilleries, and cideries from Colorado’s Western Slope. All attendees will receive a branded wine tote, tasting notepad and pen, tasting glass, complimentary beverage tastings, and access to enjoy local entertainers. By the glass and/or bottle purchases can be enjoyed fireside amongst several lounge seating arrangements throughout all three floors of the venue. Attendees will also get to participate in a handpicked selection of unique culinary delights and interactive retail experiences as vendors won’t just be selling unique offerings but showcasing their craft and getting shoppers involved with their purchases. …",
+    "pubDate": "2027-02-13T19:00:00.000Z",
+    "source": "oray",
+    "sourceLabel": "Ouray Ridgway Calendar",
+    "category": "Community Event",
+    "location": "The Wright Opera House",
+    "imageUrl": "https://localist-images.azureedge.net/photos/54746610778322/huge/c335b222f548eefa28312ff12b4b03741d5121f9.jpg"
   }
 ]

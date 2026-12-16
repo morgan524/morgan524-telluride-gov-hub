@@ -11,19 +11,19 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours…",
     "type": "Community",
-    "endDate": "2027-02-12"
+    "endDate": "2027-02-13"
   },
   {
     "title": "Brain Health Fitness and Connection",
-    "href": "https://koto.org/event/brain-health-fitness-and-connection/2026-12-15/",
+    "href": "https://telluridelibrary.libcal.com/event/18008369?hs=a",
     "date": "2026-12-15",
     "time": "10:30 AM",
-    "location": "Wilkinson Public Library, Telluride",
+    "location": "Magazine Room",
     "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/brain.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "A brain and body fitness program at Wilkinson Public Library, Ageless Grace® uses 21 chair-based exercises rooted in the science of neuroplasticity to promote cognitive and physical wellbeing. The program is designed to be accessible and…",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_15_05_56.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "10:30 AM – 11:30 AM · Move your body. Ignite your brain. Connect. Have fun! Ageless Grace is a playful brain and body fitness program based on the science of neuroplasticity: the brain's ability to change and grow at any age. Using 21…",
     "type": "Talks & Classes"
   },
   {
@@ -172,6 +172,19 @@
     "endDate": "2027-02-10"
   },
   {
+    "title": "Backcountry Mingle",
+    "href": "https://www.telluride.com/event/backcountry-mingle/",
+    "date": "2026-12-15",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/64563/backcountry_mingle_poster.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Looking for someone to skin up with this winter? Join the Telluride Mountain Club and Christy Sports for an evening of …",
+    "type": "Community"
+  },
+  {
     "title": "Talking Gourds Presents: Stories and Poems with Alicia Rebecca Myers and Dan Rosenberg",
     "href": "https://telluridelibrary.libcal.com/event/15798230?hs=a",
     "date": "2026-12-15",
@@ -183,19 +196,6 @@
     "source": "Wilkinson Public Library",
     "desc": "5:15 PM – 7:00 PM · The Telluride Institute's Talking Gourds Poetry Program is hosting a live Stories & Poems series at the Wilkinson Public Library magazine room on the third Tuesday of every month at 5:15 pm. Following the featured poet…",
     "type": "Community"
-  },
-  {
-    "title": "Telluride Backcountry Film Festival",
-    "href": "https://koto.org/event/telluride-backcountry-film-festival/",
-    "date": "2026-12-15",
-    "time": "5:30 PM",
-    "location": "Telluride Science &#038; Innovation Center, TELLURIDE",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/11/1920-x-1005-px-Cover-Centered-scaled.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Join Sheep Mountain Alliance for an evening celebrating human-powered adventure, winter storytelling, and public lands advocacy! In partnership with Winter Wildlands Alliance, the Backcountry Film Festival is part of an international tour…",
-    "type": "Arts & Film"
   },
   {
     "title": "Handmade Gift Tags with Cathy Barber",
@@ -237,32 +237,6 @@
     "type": "Food & Drink"
   },
   {
-    "title": "Mountainfilm on Tour – Ridgway",
-    "href": "https://koto.org/event/mountainfilm-on-tour-ridgway/",
-    "date": "2026-12-15",
-    "time": "6:00 PM",
-    "location": "The Sherbino, Ridgway",
-    "town": "Ridgway",
-    "img": "https://koto.org/wp-content/uploads/2026/11/MTN-Film-Dec-15.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "December 15 @ 6:30 pm – 8:30 pm Doors: 6 || Show: 6:30 || $20 Advance or $15 student Advance || $25 @ DOOR adult, $18 student @ Door Citizen’s State Bank presents: Mountainfilm on Tour ~ Ridgway! at the Sherbino Theater. Mountainfilm on…",
-    "type": "Arts & Film"
-  },
-  {
-    "title": "Backcountry Mingle",
-    "href": "https://koto.org/event/backcountry-mingle/",
-    "date": "2026-12-15",
-    "time": "6:00 PM",
-    "location": "Christy Sports Main Street Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/Backcountry-Mingle-Poster.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Looking for someone to skin up with this winter? Join the Telluride Mountain Club and Christy Sports for an evening of community building as we gear up for touring season. Enjoy beer, charcuterSKI, and a little backcountry speed dating.…",
-    "type": "Food & Drink"
-  },
-  {
     "title": "Functional Fitness - Strength & Mobility Training For Women",
     "href": "https://events.ourayridgwayevents.com/event/functional-fitness-strength-mobility-training-for-women-8391",
     "date": "2026-12-15",
@@ -283,12 +257,25 @@
     "time": "9:00 AM",
     "location": "Ouray County Fairgrounds and 4H Events Center",
     "town": "Ouray",
-    "img": "https://localist-images.azureedge.net/photos/54648998656681/huge/89c79a2aa89293241476f235d9a5e6e52fea06af.jpg",
+    "img": "https://localist-images.azureedge.net/photos/54648998656681/huge/71db3a4d90dfd3fe16017e677d6af366a282b9ab.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
     "desc": "To see the calendar for each day's detailed schedule of events go to www.gotorocc.org/cimarron-gathering-place . Scheduled activities include: tai chi, Qi Gong, games, crafts, discussion groups, talks and more. All are welcome!!",
     "type": "Wellness",
     "endDate": "2026-12-31"
+  },
+  {
+    "title": "Mountainfilm on Tour – Ridgway",
+    "href": "https://sherbino.org/event/mountainfilm-on-tour-ridgway-2026/",
+    "date": "2026-12-15",
+    "time": "",
+    "location": "The Sherbino, Ridgway",
+    "town": "Ridgway",
+    "img": "https://sherbino.org/wp-content/uploads/2026/10/sherb-and-wca-EVENT-BANNERS-1920-x-1080-2.png",
+    "category": "",
+    "source": "Sherbino Theater",
+    "desc": "Mountainfilm on Tour brings a curated selection of short films from the acclaimed Telluride-based Mountainfilm festival to The Sherbino in Ridgway. The touring program typically features documentary and adventure films celebrating outdoor…",
+    "type": "Community"
   },
   {
     "title": "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
@@ -302,6 +289,19 @@
     "source": "Mountain Village",
     "desc": "This eco-grief workshop, hosted in Mountain Village, brings together Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners, and the Wilkinson Public Library to explore the emotional experience of living through…",
     "type": "Talks & Classes"
+  },
+  {
+    "title": "Telluride Backcountry Film Festival",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/telluride-backcountry-film-festival-1/",
+    "date": "2026-12-15",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/50264/1920_x_1005_px_cover_centered.jpg",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "Join Sheep Mountain Alliance for an evening celebrating human-powered adventure, winter storytelling, and public lands advocacy!",
+    "type": "Arts & Film"
   },
   {
     "title": "Weds Floating Sound Bath",
@@ -451,6 +451,19 @@
     "source": "Telluride Rotary",
     "desc": "Telluride Rotary Club meets the 1st & 3rd Wednesdays at 6:00 PM (gathering at 5:30) — 1st Wednesday at Mountain Lodge in Mountain Village, 3rd Wednesday at an announced Telluride location. A service club supporting scholarships, Youth…",
     "type": "Family & Kids"
+  },
+  {
+    "title": "Augment Music Series- Charlie & the Leatherheads",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-charlie-and-the-leatherheads",
+    "date": "2026-12-16",
+    "time": "7:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/aa0857ce-a662-411d-a8f8-049bcb82985b/-/crop/1136x1137/0,31/-/preview/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "Charlie & the Leatherheads take the stage at The Alibi as part of the Augment Music Series' Local Wednesdays programming. It's an evening of live music in Telluride, spotlighting local talent in one of the town's familiar gathering spots.",
+    "type": "Music"
   },
   {
     "title": "Vinyasa Yoga",
@@ -611,19 +624,6 @@
     "type": "Music"
   },
   {
-    "title": "Live Music at Mountain Lodge",
-    "href": "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
-    "date": "2026-12-17",
-    "time": "",
-    "location": "Mountain Village, CO",
-    "town": "Mountain Village",
-    "img": "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg",
-    "category": "Community Event",
-    "source": "Mountain Village",
-    "desc": "Live music returns to the Après Lounge at Mountain Lodge Telluride in Mountain Village, with local acts taking the stage most Thursdays from 4 to 7 p.m. throughout the winter season. It's a relaxed après-ski setting for catching live…",
-    "type": "Music"
-  },
-  {
     "title": "Up-Off Gymnastics, Dance, and Spanish",
     "href": "https://koto.org/event/up-off-gymnastics-dance-and-spanish/2026-12-18/",
     "date": "2026-12-18",
@@ -715,6 +715,20 @@
     "type": "Food & Drink"
   },
   {
+    "title": "Live Music at Mountain Lodge",
+    "href": "https://www.telluride.com/event/live-music-at-alloy-kitchen/",
+    "date": "2026-12-18",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/62862/download_9.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 …",
+    "type": "Music",
+    "endDate": "2027-04-04"
+  },
+  {
     "title": "Elf – The Musical",
     "href": "https://koto.org/event/elf-the-musical/2026-12-18/",
     "date": "2026-12-18",
@@ -767,6 +781,19 @@
     "type": "Community"
   },
   {
+    "title": "DJ Harry",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=dj-harry-1",
+    "date": "2026-12-18",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/e13aef1c-c96a-4479-9dc3-ebf76c0b3817/-/crop/1294x1295/0,353/-/preview/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "DJ Harry takes the stage at The Alibi for a late-night set on December 18th. A local legend in the Telluride music scene, this DJ promises a lively evening of dancing and good times at one of the town's favorite gathering spots.",
+    "type": "Music"
+  },
+  {
     "title": "Gin & Gingerbread",
     "href": "https://sherbino.org/event/gin-and-gingerbread-adult-holiday-workshop/",
     "date": "2026-12-18",
@@ -804,7 +831,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "A weekly group float session held every Saturday at Orvis Hot Springs, combining warm-water aquatic massage with live sound therapy including vocals and singing bowls. The experience is offered on a sliding scale and advance reservations…",
     "type": "Wellness",
-    "endDate": "2027-02-06"
+    "endDate": "2027-02-13"
   },
   {
     "title": "Swimming with Santa",
@@ -975,19 +1002,6 @@
     "source": "Telluride.com",
     "desc": "A piano and violin recital featuring works by Mozart, Piazzolla, Villa-Lobos, Elgar, and other composers, spanning classical and tango traditions. The program traces a musical journey from the elegance of the classical era to the…",
     "type": "Arts & Film"
-  },
-  {
-    "title": "Sunday Live Music in the Lounge at Mountain Lodge Telluride",
-    "href": "https://koto.org/event/sunday-live-music-in-the-lounge-at-mountain-lodge-telluride/2026-12-20/",
-    "date": "2026-12-20",
-    "time": "6:00 PM",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "town": "Mountain Village",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Live music in the lounge at Mountain Lodge Telluride in Mountain Village, Sundays from 6 to 9 PM all winter.",
-    "type": "Music"
   },
   {
     "title": "Elf – The Musical",
@@ -1174,6 +1188,19 @@
     "type": "Arts & Film"
   },
   {
+    "title": "Augment Music Series - Robin Lemmerz",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz",
+    "date": "2026-12-23",
+    "time": "7:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/b01268aa-623a-44bd-9821-cfc5d82e7239/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "Robin Lemmerz takes the stage at The Alibi as part of the Augment Music Series, a recurring local showcase presented by Augment and The Alibi. The Wednesday evening performance is free to attend.",
+    "type": "Community"
+  },
+  {
     "title": "Elf – The Musical",
     "href": "https://koto.org/event/elf-the-musical/2026-12-24/",
     "date": "2026-12-24",
@@ -1237,6 +1264,19 @@
     "source": "Telluride.com",
     "desc": "Join the Christ Presbyterian Church community for a Christmas Eve service of lessons and carols. The first service will …",
     "type": "Community"
+  },
+  {
+    "title": "DJ BRX",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=dj-brx",
+    "date": "2026-12-24",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/efa9a498-c8c1-4451-810f-b1140f112962/-/crop/1294x1295/0,0/-/preview/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "DJ BRX takes the stage at The Alibi on Christmas Eve for a late-night set. Cover is $5 at the door.",
+    "type": "Music"
   },
   {
     "title": "Live Music at Mountain Lodge",
@@ -1410,19 +1450,6 @@
     "type": "Community"
   },
   {
-    "title": "Sunday Live Music in the Lounge at Mountain Lodge Telluride",
-    "href": "https://koto.org/event/sunday-live-music-in-the-lounge-at-mountain-lodge-telluride/2026-12-27/",
-    "date": "2026-12-27",
-    "time": "6:00 PM",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "town": "Mountain Village",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Live music in the lounge at Mountain Lodge Telluride in Mountain Village, Sundays from 6 to 9 PM all winter.",
-    "type": "Music"
-  },
-  {
     "title": "Sheridan Arts Foundation Holiday Rewind: A Tribute Concert Series: Tease the Season: Holiday Burlesque, Ft. The House of Shimmy Shake",
     "href": "https://www.telluride.com/event/sheridan-arts-foundation-holiday-concert-series/",
     "date": "2026-12-27",
@@ -1591,6 +1618,19 @@
     "source": "Telluride.com",
     "desc": "Get ready to fight for your right to party. Sabotage brings the legendary sound, attitude, and high-energy chaos of …",
     "type": "Community"
+  },
+  {
+    "title": "Augment Music Series - Corey Hooker",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-1",
+    "date": "2026-12-30",
+    "time": "7:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/b01268aa-623a-44bd-9821-cfc5d82e7239/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "A free Wednesday night live music show at The Alibi, presented as part of the ongoing Augment Music Series in collaboration with the venue. Corey Hooker performs as part of the Local Wednesdays concert series.",
+    "type": "Music"
   },
   {
     "title": "Sheridan Arts Foundation Holiday Rewind: A Tribute Concert Series: Sabotage: A Beastie Boys Tribute",
@@ -1762,6 +1802,19 @@
     "type": "Community"
   },
   {
+    "title": "Family Skate Day",
+    "href": "https://events.ourayridgwayevents.com/event/family-skate-day",
+    "date": "2027-01-02",
+    "time": "12:00 PM",
+    "location": "Ouray Rotary Park",
+    "town": "Ouray",
+    "img": "https://localist-images.azureedge.net/photos/54790426651028/huge/e826174202cfdba2e9f0d00ae50c9d34ea7e096c.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Lace up for a day of ice skating! Join us Saturday, January 2 from noon to 5 PM at the Rotary Park Ice Rink in Ouray for skating, games, and learn-to-skate sessions for all ages. 12:30 to 1 PM: Learn to Skate (Pre-K-4th Grade) 1 to 2 PM:…",
+    "type": "Family & Kids"
+  },
+  {
     "title": "Falco & Book Play Jerry Garcia",
     "href": "https://www.telluride.com/event/falco-book-play-jerry-garcia/",
     "date": "2027-01-02",
@@ -1867,6 +1920,19 @@
     "type": "Arts & Film"
   },
   {
+    "title": "Gather and Grieve: Grief Support Group",
+    "href": "https://koto.org/event/gather-and-grieve-grief-support-group/2027-01-04/",
+    "date": "2027-01-04",
+    "time": "5:30 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/10/gather-and-grieve.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "This is a closed grief support group that offers a compassionate, welcoming, and confidential space for individuals navigating the many emotions and experiences of grief. In a supportive environment, members can share their stories, honor…",
+    "type": "Community"
+  },
+  {
     "title": "Mamas & Caregivers Connect - Prenatal, Postpartum, and Beyond",
     "href": "https://events.ourayridgwayevents.com/event/mamas-caregivers-connect-prenatal-postpartum-and-beyond",
     "date": "2027-01-05",
@@ -1879,6 +1945,32 @@
     "desc": "A recurring community gathering at the Ridgway Public Library for new and expecting mothers to connect and support one another through the prenatal and postpartum journey. The group focuses on breastfeeding confidence, physical recovery,…",
     "type": "Community",
     "endDate": "2027-02-02"
+  },
+  {
+    "title": "Humanities for Humans-Lunch and Learn",
+    "href": "https://koto.org/event/humanities-for-humans-lunch-and-learn/2027-01-05/",
+    "date": "2027-01-05",
+    "time": "12:00 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/humanities.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Humanities for Humans Connect with the ideas, stories, and history that shape our world. Ever felt like academic discussions are trapped in a tower? Humanities for Humans brings big ideas back to earth. Join us at the library for an…",
+    "type": "Talks & Classes"
+  },
+  {
+    "title": "Art for Grief for Men w/Daniel Kanow",
+    "href": "https://koto.org/event/art-for-grief-for-men-w-daniel-kanow/",
+    "date": "2027-01-05",
+    "time": "5:00 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/art.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Art for Grief for Men An In-Person Workshop with Daniel Kanow Sometimes what we carry is difficult to put into words. Art offers another way. Men experience grief in many different ways. Whether navigating the loss of a loved one, changes…",
+    "type": "Arts & Film"
   },
   {
     "title": "The Stews",
@@ -1944,6 +2036,19 @@
     "source": "Telluride Rotary",
     "desc": "Telluride Rotary Club meets the 1st & 3rd Wednesdays at 6:00 PM (gathering at 5:30) — 1st Wednesday at Mountain Lodge in Mountain Village, 3rd Wednesday at an announced Telluride location. A service club supporting scholarships, Youth…",
     "type": "Family & Kids"
+  },
+  {
+    "title": "Augment Music Series - Jack Haight",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-2",
+    "date": "2027-01-06",
+    "time": "7:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/b01268aa-623a-44bd-9821-cfc5d82e7239/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "A recurring local music series at The Alibi, Augment Music Series features Jack Haight in a free Wednesday night performance. The show is part of The Alibi's ongoing collaboration with Augment to spotlight live music in Telluride.",
+    "type": "Music"
   },
   {
     "title": "Movie Night @ The Wright: Echoes in The Canyon",
@@ -2090,6 +2195,19 @@
     "desc": "Free film screening with discussion afterwards. For movie details, sign up here (movie names released via email the week prior) www.ridgwayfilmclub.wordpress.com Sponsored by Ridgway Public Library.",
     "type": "Arts & Film",
     "endDate": "2027-02-07"
+  },
+  {
+    "title": "Phyphr // Adriance // DolfyPongo",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=phyphr-adriance-dolfypongo",
+    "date": "2027-01-09",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/1e9423ee-d009-4f7d-a14e-6d74175c0b53/-/crop/2495x1248/0,1440/-/preview/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "A late-night live music event at The Alibi featuring three acts — Phyphr, Adriance, and DolfyPongo. Phyphr's sound draws from soul bass, delta blues, and electronic influences, joining the other performers for a night of original music.",
+    "type": "Music"
   },
   {
     "title": "Movies Under the Stars",
@@ -2264,6 +2382,19 @@
     "type": "Outdoors & Sports"
   },
   {
+    "title": "Augment Music Series - Nicola's Big Mountain Blues",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-3",
+    "date": "2027-01-13",
+    "time": "7:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/f2cfaf2b-1534-41dd-b1ae-5414d0d9fd2e/-/crop/2976x1488/0,0/-/preview/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "Nicola's Big Mountain Blues brings a blend of blues, soulful Americana, and guitar-driven sound to The Alibi as part of the ongoing Augment Music Series. The evening features live music in an intimate Telluride setting.",
+    "type": "Music"
+  },
+  {
     "title": "OPL After School Craft Time",
     "href": "https://events.ourayridgwayevents.com/event/opl-after-school-craft-time",
     "date": "2027-01-14",
@@ -2291,6 +2422,19 @@
     "endDate": "2027-02-12"
   },
   {
+    "title": "Ouray County MAC Group Meeting",
+    "href": "https://ouraycountyco.gov/Calendar.aspx?EID=2380",
+    "date": "2027-01-14",
+    "time": "7:00 AM",
+    "location": "4-H Event Center - 22739 Highway 550 Ridgway CO 81432",
+    "town": "Ridgway",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-5.jpg",
+    "category": "Community Event",
+    "source": "Ouray County",
+    "desc": "A regular meeting of the Ouray County MAC (Multiple Agency Coordination) Group, held at the 4-H Event Center in Ridgway. Two or more Ouray County Commissioners may be in attendance.",
+    "type": "Community"
+  },
+  {
     "title": "Ouray Economic Development Committee",
     "href": "https://events.ourayridgwayevents.com/event/ouray-economic-development-committee",
     "date": "2027-01-14",
@@ -2315,6 +2459,19 @@
     "category": "Live Music",
     "source": "The Alibi",
     "desc": "Pink Fuzz, a Denver-based three-piece band led by a brother-sister duo, brings their sound to The Alibi for a night of live music with support from Megaface. The show begins at 9:00 PM.",
+    "type": "Music"
+  },
+  {
+    "title": "Live Music at Mountain Lodge",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
+    "date": "2027-01-14",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "Mountain Lodge Telluride hosts a recurring live music series in its Après Lounge in Mountain Village, featuring local acts most Thursday afternoons. The performances run from 4 to 7 p.m., offering a regular winter gathering spot for the…",
     "type": "Music"
   },
   {
@@ -2473,6 +2630,19 @@
     "source": "Telluride Rotary",
     "desc": "Telluride Rotary Club meets the 1st & 3rd Wednesdays at 6:00 PM (gathering at 5:30) — 1st Wednesday at Mountain Lodge in Mountain Village, 3rd Wednesday at an announced Telluride location. A service club supporting scholarships, Youth…",
     "type": "Family & Kids"
+  },
+  {
+    "title": "Augment Music Series - Lily Akers",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-4",
+    "date": "2027-01-20",
+    "time": "7:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/b01268aa-623a-44bd-9821-cfc5d82e7239/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "The Augment Music Series returns to The Alibi for its Local Wednesdays showcase, featuring a free performance by Lily Akers. This weekly series highlights local talent in an intimate bar setting in downtown Telluride.",
+    "type": "Community"
   },
   {
     "title": "Moonlight Skin and Skis",
@@ -2721,6 +2891,19 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "The Ouray Tourism Advisory Committee (TAC) represents a cross-section of the small businesses, nonprofits, and residents of Ouray. We educate ourselves about best practices in the tourism industry, tourism marketing, and the visitor…",
     "type": "Community"
+  },
+  {
+    "title": "Augment Music Series - Winnin' Ugly",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-5",
+    "date": "2027-01-27",
+    "time": "7:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/b01268aa-623a-44bd-9821-cfc5d82e7239/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "A free Wednesday night live music show at The Alibi, presented as part of the ongoing Augment Music Series in collaboration with the venue. Winnin' Ugly performs as part of the Local Wednesdays series, a recurring event spotlighting live…",
+    "type": "Music"
   },
   {
     "title": "Chill with Chamber Music! — Norwood",
@@ -2985,6 +3168,19 @@
     "type": "Community"
   },
   {
+    "title": "Augment Music Series - The Gold Kings",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-6",
+    "date": "2027-02-10",
+    "time": "7:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/b01268aa-623a-44bd-9821-cfc5d82e7239/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "A free Wednesday night concert at The Alibi, presented as part of the ongoing Augment Music Series partnership with the venue. The Gold Kings take the stage for a live performance open to the public at no charge.",
+    "type": "Music"
+  },
+  {
     "title": "Telluride Comedy Festival",
     "href": "https://www.telluride.com/event/telluride-comedy-festival/",
     "date": "2027-02-11",
@@ -3051,6 +3247,19 @@
     "type": "Music"
   },
   {
+    "title": "Ouray Winter Wine Festival",
+    "href": "https://events.ourayridgwayevents.com/event/ouray-winter-wine-festival-8376",
+    "date": "2027-02-13",
+    "time": "12:00 PM",
+    "location": "The Wright Opera House",
+    "town": "Ouray",
+    "img": "https://localist-images.azureedge.net/photos/54746610778322/huge/c335b222f548eefa28312ff12b4b03741d5121f9.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Ouray Winter Wine Festival | Saturday, February 13th 2027- Tickets Available Here Held in the beautiful and historic mining town of Ouray, Colorado, the 5th annual Ouray Winter Wine Festival boasts unique and upscale offerings from Western…",
+    "type": "Food & Drink"
+  },
+  {
     "title": "ArtThrob",
     "href": "https://www.telluride.com/event/artthrob/",
     "date": "2027-02-13",
@@ -3074,6 +3283,19 @@
     "category": "Community Event",
     "source": "Telluride.com",
     "desc": "Beyond the Groove Productions and TMVOA present Robert Earl Keen Live at Club Red. Robert Earl Keen, a renowned …",
+    "type": "Community"
+  },
+  {
+    "title": "Easy Jim Residency Night 1",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-4",
+    "date": "2027-02-13",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/5a0e2028-07e8-4974-b039-d62e8ab44ab4/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "Easy Jim is performing the first night of a residency at The Alibi in Telluride. The show begins at 9:00 PM.",
     "type": "Community"
   }
 ]

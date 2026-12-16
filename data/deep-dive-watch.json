@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T11:58:48.286Z",
+ "generated": "2026-12-16T05:49:57.055Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -49,30 +49,6 @@
    "label": "Code Changes & Accelerated Review",
    "lastUpdated": "2026-07-19",
    "upcoming": [
-    {
-     "source": "telluride",
-     "sourceLabel": "Town of Telluride",
-     "title": "Town Council",
-     "date": "2026-12-15",
-     "time": "9:30 AM",
-     "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047",
-     "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8047",
-     "zoomLink": "https://us06web.zoom.us/meeting/register/55nIyGdSRnGwsxXHqtuOyQ",
-     "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams"
-    },
-    {
-     "source": "telluride",
-     "sourceLabel": "Town of Telluride",
-     "title": "Special Joint Town Council",
-     "date": "2026-12-15",
-     "time": "5:00 PM",
-     "location": "Ah Haa School For the Arts - Launch Pad",
-     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8366",
-     "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8366",
-     "zoomLink": "https://us06web.zoom.us/meeting/register/55nIyGdSRnGwsxXHqtuOyQ",
-     "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams"
-    },
     {
      "source": "county",
      "sourceLabel": "San Miguel County",
