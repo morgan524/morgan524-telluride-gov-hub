@@ -696,14 +696,13 @@ const MED_CACHED_DATA = [
     location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom"
   },
   {
-    date: "December 24, 2026",
-    time: "8:30 AM - 11:30 AM",
+    date: "December 18, 2026",
+    time: "8:30 AM",
     title: "Regular Board Meeting",
-    agendaUrl: null,
+    agendaUrl: "https://www.tellmed.org/files/6375d1326/THD+Special+Bd+Mtg+Agenda+12.18.26.pdf",
     packetUrl: null,
-    special: false,
-    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom",
-    note: "Next scheduled meeting -- agenda posted before the meeting."
+    special: true,
+    location: "500 W Pacific Ave, Telluride / Zoom"
   },
   {
     date: "January 28, 2027",

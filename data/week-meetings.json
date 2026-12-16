@@ -180,6 +180,26 @@
     "hook": ""
   },
   {
+    "source": "med",
+    "sourceLabel": "Telluride Regional Medical Center",
+    "title": "Board Meeting -- Special Meeting",
+    "date": "2026-12-18",
+    "time": "8:30 AM",
+    "location": "500 W Pacific Ave, Telluride / Zoom",
+    "agendaUrl": "",
+    "packetUrl": "",
+    "link": "https://www.tellmed.org/files/6375d1326/THD+Special+Bd+Mtg+Agenda+12.18.26.pdf",
+    "hasAgenda": true,
+    "summary": "",
+    "zoomLink": "",
+    "zoomMeetingId": "",
+    "zoomPasscode": "",
+    "zoomPhone": "",
+    "livestream": "",
+    "commentEmail": "bodadmin@tellmed.org",
+    "hook": ""
+  },
+  {
     "source": "county",
     "sourceLabel": "San Miguel County",
     "title": "Board of County Commissioners Special Meeting",
@@ -257,26 +277,6 @@
     "zoomPhone": "",
     "livestream": "",
     "commentEmail": "cross@norwoodtown.com",
-    "hook": ""
-  },
-  {
-    "source": "med",
-    "sourceLabel": "Telluride Regional Medical Center",
-    "title": "Regular Board Meeting",
-    "date": "2026-12-24",
-    "time": "8:30 AM - 11:30 AM",
-    "location": "333 W Colorado Ave (2nd Floor), Telluride / Zoom",
-    "agendaUrl": "",
-    "packetUrl": "",
-    "link": "https://www.tellmed.org/board-meetings",
-    "hasAgenda": false,
-    "summary": "The December 24, 2026 Regular Board Meeting agenda hasn't been posted yet.",
-    "zoomLink": "",
-    "zoomMeetingId": "",
-    "zoomPasscode": "",
-    "zoomPhone": "",
-    "livestream": "",
-    "commentEmail": "bodadmin@tellmed.org",
     "hook": ""
   },
   {

@@ -5573,7 +5573,7 @@ function assembleBoardStubs(scraped, cadence, opts, now = new Date()) {
     if (isNaN(d) || d < lookback) continue;
     const stub = {
       date: s.date,
-      time: s.time || opts.time || null,
+      time: s.time || (s.noDefaultTime ? null : opts.time) || null,
       title: s.title || opts.title,
       agendaUrl: s.agendaUrl || null,
       packetUrl: s.packetUrl || null,
@@ -5594,6 +5594,15 @@ function assembleBoardStubs(scraped, cadence, opts, now = new Date()) {
     for (const occ of _nextOccurrences(cadence, now, placeholders, opts.skipMonths || [])) {
       const key = occ.date + '|' + (opts.board || '');
       if (byDate.has(key)) continue;
+      // oneRegularPerMonth: the body already held (or posted) its regular
+      // meeting for this month on another day, so the cadence date is not a
+      // meeting. The hospital district moved December 2026's regular meeting
+      // to Dec 10 and we still advertised a projected Dec 24 one.
+      if (opts.oneRegularPerMonth && [...byDate.values()].some(st => {
+        if (st.special || st.title !== opts.title) return false;
+        const d = new Date(st.date);
+        return d.getFullYear() === occ.jsDate.getFullYear() && d.getMonth() === occ.jsDate.getMonth();
+      })) continue;
       const stub = {
         date: occ.date, time: opts.time || null, title: opts.title,
         agendaUrl: null, packetUrl: null, special: false, location: opts.location
@@ -5611,16 +5620,26 @@ function assembleBoardStubs(scraped, cadence, opts, now = new Date()) {
 
 // Rebuild MED_CACHED_DATA: real Traction-Rec agendas + 4th-Thursday regulars.
 // (Verified cadence: the regular board meeting is the 4th Thursday every month.)
-async function rebuildMedMeetings() {
+async function rebuildMedMeetings(existing = []) {
   console.log('\n🏥 Rebuilding Hospital District meetings...');
   const result = await syncMedAgendas();             // { map, meetings } or null
   if (result === null) { console.warn('  Med: fetch failed — preserving existing MED_CACHED_DATA'); return null; }
-  const scraped = result.meetings;
+  // The listing page carries no location and often no time for a special
+  // meeting, and a special is often held somewhere other than the regular
+  // room. Keep what is already recorded for that special meeting; otherwise
+  // show no time (never the regular 8:30-11:30 block, which would be a guess).
+  const kept = new Map((existing || []).filter(e => e.special).map(e => [e.date, e]));
+  const scraped = result.meetings.map(mt => {
+    if (!mt.special) return mt;
+    const prev = kept.get(mt.date) || {};
+    return { ...mt, time: mt.time || prev.time || null, location: prev.location || undefined, noDefaultTime: true };
+  });
   return assembleBoardStubs(scraped, { nth: 4, weekday: 4 }, {
     title: 'Regular Board Meeting',
     time: '8:30 AM - 11:30 AM',
     location: '333 W Colorado Ave (2nd Floor), Telluride / Zoom',
     placeholders: 2,
+    oneRegularPerMonth: true,
     note: 'Next scheduled meeting -- agenda posted before the meeting.'
   });
 }
@@ -7957,9 +7976,9 @@ async function main() {
 
   // ── 0a2. Hospital District: rebuild MED_CACHED_DATA (real agendas + 4th-Thu) ──
   try {
-    const medStubs = await rebuildMedMeetings();
+    const existing = extractJsArray(govDataSrc, 'MED_CACHED_DATA') || [];
+    const medStubs = await rebuildMedMeetings(existing);
     if (medStubs && medStubs.length) {
-      const existing = extractJsArray(govDataSrc, 'MED_CACHED_DATA') || [];
       if (JSON.stringify(medStubs) !== JSON.stringify(existing)) {
         govDataSrc = replaceJsValue(govDataSrc, 'MED_CACHED_DATA', medStubs, false);
         govDataChanged = true;

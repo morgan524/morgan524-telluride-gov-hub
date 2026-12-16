@@ -9121,7 +9121,7 @@ function getMedMeetings() {
     }
 
     return {
-      title: m.special ? m.title + ' -- Special Meeting' : m.title,
+      title: m.special ? m.title.replace(/^Regular /, '') + ' -- Special Meeting' : m.title,
       link,
       description,
       eventDate,
