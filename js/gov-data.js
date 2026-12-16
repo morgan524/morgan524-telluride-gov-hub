@@ -729,15 +729,6 @@ const NORWOOD_CACHE_DATE = '2026-12-16';
 
 const NORWOOD_CACHED_DATA = [
   {
-    date: "December 9, 2026",
-    time: null,
-    title: "Board of Trustees Meeting",
-    agendaUrl: "https://www.norwoodtown.com/files/6023f6b38/12.09.2026+Board+of+Trustee+Agenda+ADA.pdf",
-    packetUrl: "https://www.norwoodtown.com/files/406c3ac38/12.09.2026+BOT+Supporting+Documents.pdf",
-    special: false,
-    board: "bot"
-  },
-  {
     date: "December 16, 2026",
     time: null,
     title: "Board of Trustees Work Session",
@@ -1205,16 +1196,6 @@ const TELLURIDE_HARC_URL = 'https://telluride.gov/100/Historic-and-Architectural
 const TELLURIDE_CACHE_DATE = '2026-12-16';
 
 const TELLURIDE_CACHED_DATA = [
-  {
-    date: "December 15, 2026",
-    title: "HARC Meeting",
-    board: "harc",
-    location: "Rebekah Hall, 113 W Columbia Ave",
-    civicWebId: 8367,
-    time: "5:00 PM",
-    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8367",
-    packetUrl: "https://telluride-co.civicweb.net/document/450235/"
-  },
   {
     date: "December 16, 2026",
     title: "HARC Meeting",

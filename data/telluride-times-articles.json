@@ -1,5 +1,31 @@
 [
   {
+    "title": "A ‘Sparklejollytwinklejingley’ kind of show",
+    "source": "Telluride Times",
+    "date": "December 16, 2026",
+    "firstSeen": "2026-12-16",
+    "newsTopic": "arts-culture",
+    "copy": "Telluride Theatre runs \"Elf the Musical\" at the Sheridan Opera House Dec. 17–24, with 18 local actors ranging from veterans to first-timers. The production is directed by artistic director Sasha Cucciniello, with choreography by Cat Lee Covert and music direction by Tagen Kaestner.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/arts_and_entertainment/article_bde54c72-9781-42a6-be4a-be7c6e20a507.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/7/c2/7c281715-45b6-4028-bb74-92c6454db60a/6b2112bea5686.image.jpg",
+    "imgHiRes": true
+  },
+  {
+    "title": "Letters to the Editor",
+    "source": "Telluride Times",
+    "date": "December 16, 2026",
+    "firstSeen": "2026-12-16",
+    "newsTopic": "health",
+    "copy": "The Telluride Hospital District board signed a letter of intent to explore handing management of the medical center to CommonSpirit Health, a $40B Catholic system. A community letter raises concerns about restricted services and CommonSpirit's regulatory and staffing record. A public board meeting is scheduled for Dec. 23 at 8:30 a.m.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/opinion/letters_to_editor/article_1cd63e56-0803-436b-a6c0-3adc5a2565ea.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    "letterAuthor": "Neonila Martyniuk Montrose",
+    "isLetter": true,
+    "imgHiRes": true
+  },
+  {
     "title": "Aplin-led THS girls’ basketball team swamps Lake County",
     "source": "Telluride Times",
     "date": "December 15, 2026",
@@ -695,6 +721,15 @@
     "href": "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
     "imgHiRes": true
+  },
+  {
+    "title": "Town Council adopts 2027 fees and charges",
+    "source": "Town of Telluride",
+    "date": "November 24, 2026",
+    "newsTopic": "government",
+    "copy": "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
+    "href": "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
+    "img": ""
   },
   {
     "title": "Town Manager's Report",

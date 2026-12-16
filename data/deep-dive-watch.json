@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T05:49:57.055Z",
+ "generated": "2026-12-16T16:58:10.456Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -64,6 +64,12 @@
    ],
    "recent": [
     {
+     "source": "telluride",
+     "date": "2026-12-15",
+     "title": "Town Council - Dec 15 2026",
+     "snippet": "The big structural item is a resolution to establish a Sewer Authority — a governance move that could reshape how wastewater infrastructure gets managed and funded in town. Council also takes up an…"
+    },
+    {
      "source": "county",
      "date": "2026-12-10",
      "title": "Planning Commission Meeting",
@@ -84,6 +90,7 @@
    ],
    "developments": [],
    "stale": [
+    "Code Changes & Accelerated Review: telluride discussed it on 2026-12-15 (\"Town Council - Dec 15 2026\") but the deep dive was last edited 2026-07-19.",
     "Code Changes & Accelerated Review: county discussed it on 2026-12-10 (\"Planning Commission Meeting\") but the deep dive was last edited 2026-07-19.",
     "Code Changes & Accelerated Review: telluride discussed it on 2026-12-04 (\"Special Town Council - Dec 04 2026\") but the deep dive was last edited 2026-07-19.",
     "Code Changes & Accelerated Review: county discussed it on 2026-12-03 (\"Board of County Commissioner meeting -Special\") but the deep dive was last edited 2026-07-19."
