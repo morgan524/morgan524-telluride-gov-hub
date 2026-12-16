@@ -1,30 +1,30 @@
 {
-  "hash": "4067d08cb0232c9890fb17c0e36234f9f0555bf2",
-  "lede": "The biggest thing on the board this week is Tuesday's San Miguel County special meeting, where commissioners will certify the 2027 mill levies for every taxing entity in the county — that's the moment property tax collections get locked in for the year, alongside two public hearings to amend current budgets. Before that, Wednesday's BOCC meeting opens with a rezoning public hearing in Placerville and a housing mitigation fee appeal, while HARC takes up the sprawling Carhenge redevelopment and P&Z holds public hearings on the Shandoka PUD and a lot consolidation on West Colorado.",
+  "hash": "072138926260428cb54c7b06943f14a2c08aa71e",
+  "lede": "The biggest thing on the board this week is the BOCC's public hearing Tuesday on rezoning the Placerville fire station parcel, plus a separate appeal over employee housing mitigation fees — both worth watching if you care about how land and affordability rules play out at the county level. SMART also votes Wednesday on a new Executive Director, a leadership call that matters given everything still swirling around the gondola and the 3A fallout. Throw in the Carhenge redevelopment back before HARC, the Shandoka PUD at P&Z, and TMVOA's 2027 budget vote, and it's a genuinely full week for anyone paying attention.",
   "notable": [
     {
       "id": 2,
-      "stake": "HARC votes on Carhenge redevelopment, a large-scale project at 700 W Pacific Ave."
+      "stake": "Carhenge redevelopment and a large-scale Town-site proposal face preliminary HARC review."
     },
     {
       "id": 4,
-      "stake": "Public hearing on Placerville Park rezoning and a housing mitigation fee appeal."
+      "stake": "Public hearing on Placerville Park rezoning and employee housing mitigation fee appeal."
     },
     {
       "id": 8,
-      "stake": "TMVOA members vote on the 2027 budget; majority can veto the board's adopted plan."
+      "stake": "TMVOA members vote on the 2027 budget — majority can veto the board's adopted plan."
     },
     {
       "id": 10,
-      "stake": "Public hearings on W Colorado lot consolidation and long-running Shandoka PUD."
+      "stake": "Public hearings on a Historic Commercial lot consolidation and the long-running Shandoka PUD."
     },
     {
       "id": 12,
-      "stake": "SMART board votes to hire a new Executive Director for the regional transit authority."
+      "stake": "SMART votes to hire a new Executive Director amid ongoing gondola funding controversy."
     },
     {
-      "id": 13,
-      "stake": "County certifies 2027 mill levies, setting property tax collections for all entities."
+      "id": 14,
+      "stake": "BOCC certifies 2027 mill levies and holds public hearings to adopt budget amendments."
     }
   ]
 }

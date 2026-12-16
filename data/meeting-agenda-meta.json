@@ -412,7 +412,7 @@
   },
   "county|2026-12-18|Board of County Commissioners Special Meeting": {
     "sv": 4,
-    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1107/files/agenda/2109",
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1107/files/agenda/2111",
     "zoomUrl": "https://us02web.zoom.us/meeting/register/jkYjVqBJQ1mvWNeFTAAFnA",
     "meetingId": "858 1348 8023",
     "passcode": "899403",
@@ -616,6 +616,13 @@
   "telluride|2026-12-17|San Miguel Authority for Regional Transportation - Dec 17 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8438",
     "zoomUrl": "https://us02web.zoom.us/j/84485005849?pwd=Z7KukGIJbBtZ2qfvId0nNPlIPdA1yt.1",
+    "sv": 4
+  },
+  "med|2026-12-18|Regular Board Meeting": {
+    "agendaUrl": "https://www.tellmed.org/files/6375d1326/THD+Special+Bd+Mtg+Agenda+12.18.26.pdf",
+    "zoomUrl": "https://us02web.zoom.us/j/2225137277?omn=84786813935&from=addon",
+    "meetingId": "222 513 7277",
+    "phone": "222 513 7277",
     "sv": 4
   }
 }

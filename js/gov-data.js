@@ -130,9 +130,9 @@ const COUNTY_CACHED_DATA = [
     location: "333 West Colorado Ave 2nd Fl, Telluride, CO 81435",
     civicClerkId: 1107,
     note: null,
-    agendaUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1107/files/agenda/2109",
+    agendaUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1107/files/agenda/2111",
     special: true,
-    packetUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1107/files/agenda/2110"
+    packetUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1107/files/agenda/2113"
   },
   {
     date: "December 28, 2026",
@@ -424,6 +424,16 @@ const MV_CACHE_DATE = '2026-12-16';
 
 const MV_CACHED_DATA = [
   {
+    date: "December 17, 2026",
+    time: "1:30 PM - 2:10 PM",
+    title: "Town Council Meeting",
+    board: "tc",
+    agendaUrl: "https://townofmountainvillage.com/site/assets/files/50425/december_17-_2026_special_town_council_meeting_agenda.pdf",
+    packetUrl: "https://townofmountainvillage.com/site/assets/files/50426/december_17-_2026_town_council_special_meeting_packet.pdf",
+    special: true,
+    location: "Town Hall, 455 Mountain Village Blvd, Suite A"
+  },
+  {
     date: "January 7, 2027",
     time: "10:00 AM - 3:00 PM",
     title: "Design Review Board",
@@ -472,17 +482,6 @@ const MV_CACHED_DATA = [
     time: "10:00 AM - 3:00 PM",
     title: "Design Review Board",
     board: "drb",
-    agendaUrl: null,
-    packetUrl: null,
-    special: false,
-    location: "Town Hall, 455 Mountain Village Blvd, Suite A",
-    note: "Agenda typically posted the Friday before."
-  },
-  {
-    date: "March 18, 2027",
-    time: "2:00 PM - 7:00 PM",
-    title: "Town Council Meeting",
-    board: "tc",
     agendaUrl: null,
     packetUrl: null,
     special: false,

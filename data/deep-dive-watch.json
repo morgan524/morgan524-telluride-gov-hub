@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:58:10.456Z",
+ "generated": "2026-12-16T23:57:31.283Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -40,7 +40,20 @@
   "medcenter": {
    "label": "Telluride Medical Center",
    "lastUpdated": "2026-09-27",
-   "upcoming": [],
+   "upcoming": [
+    {
+     "source": "med",
+     "sourceLabel": "Telluride Regional Medical Center",
+     "title": "Board Meeting -- Special Meeting",
+     "date": "2026-12-18",
+     "time": "8:30 AM",
+     "location": "500 W Pacific Ave, Telluride / Zoom",
+     "agendaUrl": "https://www.tellmed.org/files/6375d1326/THD+Special+Bd+Mtg+Agenda+12.18.26.pdf",
+     "link": "https://www.tellmed.org/files/6375d1326/THD+Special+Bd+Mtg+Agenda+12.18.26.pdf",
+     "zoomLink": "https://us02web.zoom.us/j/2225137277?omn=84786813935&from=addon",
+     "livestream": ""
+    }
+   ],
    "recent": [],
    "developments": [],
    "stale": []
