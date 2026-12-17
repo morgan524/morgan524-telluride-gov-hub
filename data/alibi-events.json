@@ -1,17 +1,5 @@
 [
   {
-    "title": "Augment Music Series- Charlie & the Leatherheads",
-    "link": "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-charlie-and-the-leatherheads",
-    "description": "Charlie & the Leatherheads take the stage at The Alibi as part of the Augment Music Series' Local Wednesdays programming. It's an evening of live music in Telluride, spotlighting local talent in one of the town's familiar gathering spots.",
-    "pubDate": "2026-12-16",
-    "time": "7:00 PM",
-    "source": "alibi",
-    "sourceLabel": "The Alibi",
-    "category": "Live Music",
-    "location": "The Alibi • Telluride, CO",
-    "imageUrl": "https://1v09t9hszk.ucarecd.net/aa0857ce-a662-411d-a8f8-049bcb82985b/-/crop/1136x1137/0,31/-/preview/"
-  },
-  {
     "title": "Wild Love Tigress",
     "link": "https://www.alibitelluride.com/calendar#eca-event=wild-love-tigress",
     "description": "Wild Love Tigress is a funk band performing live at The Alibi, bringing an expansive sound that includes horns and backing singers. The show starts at 9:00 PM.",
@@ -328,6 +316,18 @@
     "link": "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-4",
     "description": "Easy Jim is performing the first night of a residency at The Alibi in Telluride. The show begins at 9:00 PM.",
     "pubDate": "2027-02-13",
+    "time": "9:00 PM",
+    "source": "alibi",
+    "sourceLabel": "The Alibi",
+    "category": "Live Music",
+    "location": "The Alibi • Telluride, CO",
+    "imageUrl": "https://1v09t9hszk.ucarecd.net/5a0e2028-07e8-4974-b039-d62e8ab44ab4/"
+  },
+  {
+    "title": "Easy Jim Residency Night 2",
+    "link": "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-5",
+    "description": "Easy Jim continues their residency at The Alibi with a second night of live music. The show gets underway at 9:00 PM at the beloved Telluride bar and venue.",
+    "pubDate": "2027-02-14",
     "time": "9:00 PM",
     "source": "alibi",
     "sourceLabel": "The Alibi",

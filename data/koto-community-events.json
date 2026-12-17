@@ -504,5 +504,49 @@
     "category": "Community Event",
     "location": "Wilkinson Public Library, Telluride",
     "imageUrl": "https://koto.org/wp-content/uploads/2025/04/tea-1.jpg"
+  },
+  {
+    "title": "Savvy Seniors",
+    "link": "https://koto.org/event/savvy-seniors/2027-01-04/",
+    "description": "Join us every Monday for \"Savvy Seniors,\" an exciting and interactive class designed for senior citizens who are curious about the world around them! This unique program goes beyond basic tech lessons to explore a wide range of engaging topics, including science, technology, environmental awareness, art, and music. Each session features a guest expert who will guide participants through fun, hands-on activities—from planting your own herbs to creating art, experimenting with science, and even exploring the therapeutic power of music. Whether you’re looking to enhance your tech skills, discover new hobbies, or simply enjoy stimulating conversations with peers, this class has something for everyone.",
+    "pubDate": "2027-01-04T13:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/JAN-SAVVY-2.png"
+  },
+  {
+    "title": "Gather and Grieve: Grief Support Group",
+    "link": "https://koto.org/event/gather-and-grieve-grief-support-group/2027-01-04/",
+    "description": "This is a closed grief support group that offers a compassionate, welcoming, and confidential space for individuals navigating the many emotions and experiences of grief. In a supportive environment, members can share their stories, honor their losses, and connect with others who understand the complexities of the grieving process without fear of judgment or pressure to move forward before they are ready. Through gentle conversation, shared experiences, and creative outlets such as art, journaling, music, poetry, and other expressive activities, participants are invited to explore their feelings, honor their loved ones, and discover meaningful ways to express what words alone cannot always capture. As a closed group, membership remains consistent throughout the group experience, allowing trust, connection, and a sense of safety to develop over time. Each person is encouraged to participate at their own pace, with the freedom to share, create, listen, or simply be present. …",
+    "pubDate": "2027-01-04T17:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/10/gather-and-grieve.png"
+  },
+  {
+    "title": "Brain Health Fitness-Connection",
+    "link": "https://koto.org/event/brain-health-fitness-connection/2027-01-05/",
+    "description": "Move your body. Ignite your brain. Connect. Have fun! Ageless Grace® is a playful brain and body fitness program based on the science of neuroplasticity: the brain’s ability to change and grow at any age. Using 21 simple and fun exercises, performed seated in a chair, participants activate all five brain functions through lively, everyday movements. Perfect for all ages and abilities, Ageless Grace helps improve: Joint mobility & flexibility Balance & coordination Memory, focus & cognitive agility You’ll learn to respond, react, and recover with ease, while having a great time! We will also enjoy some refreshments and connecting after the class. Registration is recommended, walk-ins are accepted if there is space.",
+    "pubDate": "2027-01-05T10:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/brain-1.png"
+  },
+  {
+    "title": "Humanities for Humans-Lunch and Learn",
+    "link": "https://koto.org/event/humanities-for-humans-lunch-and-learn/2027-01-05/",
+    "description": "Humanities for Humans Connect with the ideas, stories, and history that shape our world. Ever felt like academic discussions are trapped in a tower? Humanities for Humans brings big ideas back to earth. Join us at the library for an approachable, thought-provoking journey through philosophy, literature, and history. Led by passionate local educators, this multi-disciplinary course breaks down complex topics into engaging, real-world conversations for everyone—no prior background required. Course Lineup & Instructors Philosophy with Andy Konigsmark- January Dive into the big questions of existence, ethics, and everyday logic. Andy makes deep thinking practical and accessible. Literature with David Lavender-February Explore timeless stories and hidden themes. David guides you through powerful texts to uncover what they teach us about ourselves. History with Daniel Zemke-March Travel through the pivotal moments and cultural shifts that built our modern world. Daniel brings the past to life with vivid storytelling.",
+    "pubDate": "2027-01-05T12:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/humanities.png"
   }
 ]

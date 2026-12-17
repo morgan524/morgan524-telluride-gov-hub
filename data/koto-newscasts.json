@@ -1,5 +1,13 @@
 [
   {
+    "title": "Newscast 12-16-26",
+    "source": "KOTO Community Radio",
+    "date": "December 17, 2026",
+    "newsTopic": "public-safety",
+    "copy": "So Long Signs; New Technology Helps SMPA Prevent Fires; Elf Brings Community Connection and Christmas Cheer",
+    "href": "https://koto.org/news/newscast-12-16-26/"
+  },
+  {
     "title": "Newscast 12-14-26",
     "source": "KOTO Community Radio",
     "date": "December 15, 2026",
@@ -54,13 +62,5 @@
     "newsTopic": "community",
     "copy": "Noel Night Lights Up Norwood; West End Roundup with the San Miguel Basin Forum; Nucla’s Cosmic Cowboys Wrangle Robots",
     "href": "https://koto.org/news/newscast-12-3-26/"
-  },
-  {
-    "title": "Newscast 12-2-26",
-    "source": "KOTO Community Radio",
-    "date": "December 3, 2026",
-    "newsTopic": "land-use",
-    "copy": "Telski Delays Opening Day Again; Mountain Village’s 2027 Budget; Work Begins on Spur Subdivision",
-    "href": "https://koto.org/news/newscast-12-2-26/"
   }
 ]

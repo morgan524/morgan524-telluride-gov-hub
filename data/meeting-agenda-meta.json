@@ -1,19 +1,4 @@
 {
-  "school|2026-11-16|Telluride Board of Education Work Session": {
-    "sv": 4,
-    "agendaUrl": "https://files.smartsites.parentsquare.com/3403/111626_ws_packet.pdf",
-    "zoomUrl": "https://telluridek12.zoom.us/j/86585124120?pwd=TGd6c3A3WFMvRTI2blBnUStwdVI5Zz09",
-    "meetingId": "865 8512 4120",
-    "passcode": "468668"
-  },
-  "norwood|2026-11-16|Planning and Zoning Commission Meeting": {
-    "sv": 4,
-    "agendaUrl": "https://www.norwoodtown.com/files/6a9b8d335/11.16.2026+P%26Z+BOA+AGENDA.pdf",
-    "zoomUrl": "https://us02web.zoom.us/j/85001344971",
-    "meetingId": "850 0134 4971",
-    "passcode": "8142302",
-    "phone": "970-327-4288"
-  },
   "fire|2026-11-17|Board of Directors Meeting": {
     "sv": 4,
     "agendaUrl": "https://www.telluridefire.com/files/db88b55e6/Agenda+-November+17th%2C+2026.pdf"
@@ -70,10 +55,6 @@
     "meetingId": "845 8283 9046",
     "passcode": "556147",
     "phone": "719-359-4580"
-  },
-  "smart|2026-11-16|SMART Gondola Advisory Committee": {
-    "sv": 4,
-    "ph": "b858cb282617fb09"
   },
   "mv|2026-11-19|Town Council Meeting": {
     "sv": 4,
@@ -174,10 +155,6 @@
     "passcode": "604217.",
     "phone": "719) 359-4580"
   },
-  "county|2026-11-16|Open Space Commission Meeting": {
-    "sv": 4,
-    "ph": "1ff606174e68cca5"
-  },
   "telluride|2026-12-04|Special Town Council - Dec 04 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8324",
     "sv": 4,
@@ -185,10 +162,6 @@
     "meetingId": "830 8270 2436",
     "passcode": "535925.",
     "phone": "719) 359-4580"
-  },
-  "county|2026-11-16|Open Space Commission Meeting 11/23": {
-    "sv": 4,
-    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1091/files/agenda/2075"
   },
   "telluride|2026-12-07|Open Space Commission - Dec 07 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8134",
@@ -273,10 +246,6 @@
   },
   "telluride|2026-12-03|Planning & Zoning Commission - Special Meeting - Dec 03 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8362",
-    "sv": 4
-  },
-  "ouraycity|2026-11-16|Ouray City Council Regular Meeting": {
-    "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=774802",
     "sv": 4
   },
   "school|2026-12-14|Telluride Board of Education Work Session": {

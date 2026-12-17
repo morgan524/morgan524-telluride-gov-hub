@@ -47,27 +47,6 @@
     "smcBidID": "211"
   },
   {
-    "title": "Sheriff's Foreclosure Sale -- HOA Lien, Unit 156A Tomboy Lodge (Sale No. 26-128)",
-    "entity": "The Tomboy Lodge Association, Inc. / San Miguel County Sheriff",
-    "entityClass": "ent-county",
-    "entityLogo": "assessor",
-    "icon": "💰",
-    "iconClass": "type-tax",
-    "type": "Tax & Finance",
-    "filterTag": "tax-finance",
-    "summary": "The San Miguel County Sheriff is conducting a foreclosure sale of Unit 156A at The Tomboy Lodge (619 West Colorado Avenue, Telluride) to satisfy an HOA lien of $15,449.81 held by The Tomboy Lodge Association, Inc., arising from Civil Action No. 2026 CV 30034. The property will be sold at public auction on December 16, 2026 at 10:00 a.m. on the steps of the San Miguel County District Courthouse. Parties with an interest in the property may have rights to redeem or cure the default under Colorado statutes.",
-    "deadline": "2026-12-16",
-    "expires": "2026-12-16",
-    "dates": "10/22",
-    "papers": [
-      "ttimes_1022"
-    ],
-    "url": "https://www.telluridenews.com/news/legals/article_1f99287a-8ec7-49ee-b0ca-9d501ba00b5f.html",
-    "address": "619 West Columbia Avenue, Unit 156A, Telluride, Colorado 81435",
-    "noticeKey": "foreclosure-26-128-tomboy-unit156a",
-    "caseNumber": "2026 CV 30034"
-  },
-  {
     "title": "Public Trustee Foreclosure Sale -- 65 Spruce Drive, Norwood (Sale No. 2026-09)",
     "entity": "Alpine Bank / San Miguel County Public Trustee",
     "entityClass": "ent-county",
@@ -125,26 +104,6 @@
     "url": "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=159",
     "address": "",
     "smcBidID": "159"
-  },
-  {
-    "title": "RFP -- Telluride Conference Center Management and Operation Agreement",
-    "entity": "Town of Mountain Village",
-    "entityClass": "ent-county",
-    "entityLogo": "county",
-    "icon": "🏛️",
-    "iconClass": "type-rfp",
-    "type": "Public Notice",
-    "filterTag": "public-entity",
-    "summary": "The Town of Mountain Village is seeking proposals from qualified firms to manage and operate the Town-owned Telluride Conference Center under a Management and Operation Agreement. An optional virtual information session is scheduled for November 17, 2026 at 10:00 AM, with details available in the RFP packet. All proposals must be submitted electronically by 5:00 PM on Wednesday, December 16, 2026; RFP packets are available at TMV Town Hall, 455 Mountain Village Blvd., Suite A, or at www.townofmountainvillage.com/rfp.",
-    "deadline": "2026-12-16",
-    "expires": "2026-12-16",
-    "dates": "11/5",
-    "papers": [
-      "ttimes_1105"
-    ],
-    "url": "https://www.telluridenews.com/news/legals/article_4fe133a6-ca5f-42a1-810d-63306c1b854d.html",
-    "address": "455 Mountain Village Blvd., Suite A, Mountain Village, CO",
-    "noticeKey": "rfp-tmv-conference-center-2026"
   },
   {
     "title": "Request for Proposal -- Lawson Hill Connector Trail Project",
@@ -462,6 +421,27 @@
     "caseNumber": "26CW3061"
   },
   {
+    "title": "Sheriff's Foreclosure Sale -- 619 West Columbia Avenue Unit 156A, Telluride (Sale No. 26-128)",
+    "entity": "San Miguel County Sheriff / The Tomboy Lodge Association, Inc.",
+    "entityClass": "ent-county",
+    "entityLogo": "assessor",
+    "icon": "💰",
+    "iconClass": "type-tax",
+    "type": "Tax & Finance",
+    "filterTag": "tax-finance",
+    "summary": "San Miguel County Sheriff Dan Covault is conducting a judicial foreclosure sale pursuant to a District Court Judgment and Decree (Civil Action No. 2026 CV 30034) in favor of The Tomboy Lodge Association, Inc. against Inperspective, LLC, to satisfy an outstanding HOA lien balance of $15,449.81. The property is Unit 156, Building A, The Tomboy Lodge, known as 619 West Columbia Avenue, Unit 156A, Telluride, CO 81435. The public auction is scheduled for December 16, 2026 at 10:00 A.M. on the steps of the San Miguel County District Courthouse, 305 West Colorado Avenue, Telluride.",
+    "deadline": "2026-12-16",
+    "expires": "2026-12-16",
+    "dates": "11/12",
+    "papers": [
+      "ttimes_1112"
+    ],
+    "url": "https://www.telluridenews.com/news/legals/article_88be68bb-ea46-4015-9b5f-01e0e2540cfc.html",
+    "address": "619 West Columbia Avenue, Unit 156A, Telluride, CO 81435 (Unit 156, Building A, The Tomboy Lodge, Reception No. 289112, San Miguel County)",
+    "noticeKey": "sheriffs-foreclosure-26-128-tomboy-lodge",
+    "caseNumber": "2026 CV 30034"
+  },
+  {
     "title": "Request for Proposal -- County Jail Medical Provider",
     "entity": "San Miguel County",
     "entityClass": "ent-county",
@@ -473,7 +453,7 @@
     "summary": "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
     "deadline": "Closes 2/20/2026",
     "expires": "2026-02-20",
-    "dates": "12/16",
+    "dates": "12/17",
     "url": "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
     "address": "",
     "smcBidID": "212"

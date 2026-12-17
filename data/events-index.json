@@ -202,19 +202,6 @@
     "type": "Family & Kids"
   },
   {
-    "title": "Augment Music Series- Charlie & the Leatherheads",
-    "href": "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-charlie-and-the-leatherheads",
-    "date": "2026-12-16",
-    "time": "7:00 PM",
-    "location": "The Alibi • Telluride, CO",
-    "town": "Telluride",
-    "img": "https://1v09t9hszk.ucarecd.net/aa0857ce-a662-411d-a8f8-049bcb82985b/-/crop/1136x1137/0,31/-/preview/",
-    "category": "Live Music",
-    "source": "The Alibi",
-    "desc": "Charlie & the Leatherheads take the stage at The Alibi as part of the Augment Music Series' Local Wednesdays programming. It's an evening of live music in Telluride, spotlighting local talent in one of the town's familiar gathering spots.",
-    "type": "Music"
-  },
-  {
     "title": "Vinyasa Yoga",
     "href": "https://events.ourayridgwayevents.com/event/vinyasa-yoga",
     "date": "2026-12-16",
@@ -1762,6 +1749,45 @@
     "type": "Arts & Film"
   },
   {
+    "title": "Savvy Seniors",
+    "href": "https://koto.org/event/savvy-seniors/2027-01-04/",
+    "date": "2027-01-04",
+    "time": "1:30 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/JAN-SAVVY-2.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Join us every Monday for \"Savvy Seniors,\" an exciting and interactive class designed for senior citizens who are curious about the world around them! This unique program goes beyond basic tech lessons to explore a wide range of engaging…",
+    "type": "Talks & Classes"
+  },
+  {
+    "title": "Gather and Grieve: Grief Support Group",
+    "href": "https://koto.org/event/gather-and-grieve-grief-support-group/2027-01-04/",
+    "date": "2027-01-04",
+    "time": "5:30 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/10/gather-and-grieve.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "This is a closed grief support group that offers a compassionate, welcoming, and confidential space for individuals navigating the many emotions and experiences of grief. In a supportive environment, members can share their stories, honor…",
+    "type": "Community"
+  },
+  {
+    "title": "Brain Health Fitness-Connection",
+    "href": "https://koto.org/event/brain-health-fitness-connection/2027-01-05/",
+    "date": "2027-01-05",
+    "time": "10:30 AM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/brain-1.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Move your body. Ignite your brain. Connect. Have fun! Ageless Grace® is a playful brain and body fitness program based on the science of neuroplasticity: the brain’s ability to change and grow at any age. Using 21 simple and fun exercises,…",
+    "type": "Talks & Classes"
+  },
+  {
     "title": "Mamas & Caregivers Connect - Prenatal, Postpartum, and Beyond",
     "href": "https://events.ourayridgwayevents.com/event/mamas-caregivers-connect-prenatal-postpartum-and-beyond",
     "date": "2027-01-05",
@@ -1774,6 +1800,19 @@
     "desc": "A recurring community gathering at the Ridgway Public Library for new and expecting mothers to connect and support one another through the prenatal and postpartum journey. The group focuses on breastfeeding confidence, physical recovery,…",
     "type": "Community",
     "endDate": "2027-02-02"
+  },
+  {
+    "title": "Humanities for Humans-Lunch and Learn",
+    "href": "https://koto.org/event/humanities-for-humans-lunch-and-learn/2027-01-05/",
+    "date": "2027-01-05",
+    "time": "12:00 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/humanities.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Humanities for Humans Connect with the ideas, stories, and history that shape our world. Ever felt like academic discussions are trapped in a tower? Humanities for Humans brings big ideas back to earth. Join us at the library for an…",
+    "type": "Talks & Classes"
   },
   {
     "title": "The Stews",
@@ -3140,5 +3179,18 @@
     "source": "The Alibi",
     "desc": "Easy Jim is performing the first night of a residency at The Alibi in Telluride. The show begins at 9:00 PM.",
     "type": "Community"
+  },
+  {
+    "title": "Easy Jim Residency Night 2",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-5",
+    "date": "2027-02-14",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/5a0e2028-07e8-4974-b039-d62e8ab44ab4/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "Easy Jim continues their residency at The Alibi with a second night of live music. The show gets underway at 9:00 PM at the beloved Telluride bar and venue.",
+    "type": "Music"
   }
 ]

@@ -1,30 +1,30 @@
 {
-  "hash": "072138926260428cb54c7b06943f14a2c08aa71e",
-  "lede": "The biggest thing on the board this week is the BOCC's public hearing Tuesday on rezoning the Placerville fire station parcel, plus a separate appeal over employee housing mitigation fees — both worth watching if you care about how land and affordability rules play out at the county level. SMART also votes Wednesday on a new Executive Director, a leadership call that matters given everything still swirling around the gondola and the 3A fallout. Throw in the Carhenge redevelopment back before HARC, the Shandoka PUD at P&Z, and TMVOA's 2027 budget vote, and it's a genuinely full week for anyone paying attention.",
+  "hash": "b1afe15371381b9ef5a19479cbce491bdd291ad6",
+  "lede": "The biggest thing on the board this week is Thursday's SMART special meeting, where directors vote to hire a new Executive Director for the regional transit authority — a leadership call with direct bearing on the gondola funding fight and the 3A aftermath. The same day, Telluride's Planning and Zoning Commission holds two public hearings, including the Shandoka Lot PUD on Black Bear Road, while TMVOA members face a live vote on the 2027 budget. Thursday also brings the county's mill levy certifications and a consequential question at the Medical Center about a potential CommonSpirit Health partnership.",
   "notable": [
     {
-      "id": 2,
-      "stake": "Carhenge redevelopment and a large-scale Town-site proposal face preliminary HARC review."
+      "id": 1,
+      "stake": "Members vote to accept or veto the 2027 TMVOA budget."
     },
     {
-      "id": 4,
-      "stake": "Public hearing on Placerville Park rezoning and employee housing mitigation fee appeal."
+      "id": 2,
+      "stake": "Whining Pig seeks approval to expand its licensed premises in two phases."
+    },
+    {
+      "id": 3,
+      "stake": "Two public hearings: a lot consolidation and the long-running Shandoka PUD."
+    },
+    {
+      "id": 5,
+      "stake": "SMART board votes to hire a new Executive Director for regional transit."
+    },
+    {
+      "id": 7,
+      "stake": "County certifies 2027 mill levies, setting property tax collections for all entities."
     },
     {
       "id": 8,
-      "stake": "TMVOA members vote on the 2027 budget — majority can veto the board's adopted plan."
-    },
-    {
-      "id": 10,
-      "stake": "Public hearings on a Historic Commercial lot consolidation and the long-running Shandoka PUD."
-    },
-    {
-      "id": 12,
-      "stake": "SMART votes to hire a new Executive Director amid ongoing gondola funding controversy."
-    },
-    {
-      "id": 14,
-      "stake": "BOCC certifies 2027 mill levies and holds public hearings to adopt budget amendments."
+      "stake": "Medical Center board decides whether to pursue a CommonSpirit Health partnership."
     }
   ]
 }

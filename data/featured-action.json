@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-16T23:57:31.285Z",
+ "generated": "2026-12-17T05:19:23.416Z",
  "pinned": false,
  "topic": "carhenge",
  "topicLabel": "Carhenge / Shandoka",
- "headline": "Carhenge / Shandoka goes before HARC Meeting on Wednesday, December 16",
- "blurb": "The December 16 HARC meeting is dominated by the Carhenge Redevelopment Project — three separate preliminary large-scale applications covering Buildings E1/E2/E3, D1/D2, and C/B/A at 700 W Pacific Ave, all carried forward from July, August, and September hearings.",
+ "headline": "Carhenge / Shandoka goes before Planning & Zoning Commission on Thursday, December 17",
+ "blurb": "Two public hearing items are on the docket. First is a preliminary small-scale subdivision at 335 W Colorado Avenue, where San Miguel County — the owner — is asking to consolidate three existing lots in the Historic Commercial zone into a single 9,375-square-foot lot.",
  "images": [],
  "deepDive": {
   "label": "Carhenge / Shandoka",
   "href": "/deep-dive-carhenge.html"
  },
  "meeting": {
-  "title": "HARC Meeting",
+  "title": "Planning & Zoning Commission",
   "sourceLabel": "Town of Telluride",
-  "date": "2026-12-16",
-  "humanDate": "Wednesday, December 16",
+  "date": "2026-12-17",
+  "humanDate": "Thursday, December 17",
   "time": "5:30 PM",
-  "location": "Rebekah Hall, 113 W Columbia Ave",
-  "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028",
+  "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+  "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
   "hasAgenda": true,
-  "packetUrl": "https://telluride-co.civicweb.net/document/450125/",
-  "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028",
-  "zoomLink": "https://us06web.zoom.us/meeting/register/KKzcuKFdTuyXzpw65k2aAA",
+  "packetUrl": "https://telluride-co.civicweb.net/document/450243/",
+  "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
+  "zoomLink": "https://us06web.zoom.us/meeting/register/OC4r5SGcR6S0q5DBnXPh8Q",
   "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams"
  }
 }
