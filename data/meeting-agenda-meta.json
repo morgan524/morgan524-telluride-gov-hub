@@ -556,7 +556,7 @@
   "telluride|2027-01-12|Town Council - Jan 12 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330",
     "sv": 4,
-    "ph": "0e228495dc74b352"
+    "ph": "c71fa85683a18a6e"
   },
   "norwood|2027-01-13|Board of Trustees Meeting": {
     "sv": 4,
@@ -593,5 +593,10 @@
     "meetingId": "222 513 7277",
     "phone": "222 513 7277",
     "sv": 4
+  },
+  "telluride|2027-01-12|Telluride Housing Authority - Jan 12 2027": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8451",
+    "sv": 4,
+    "ph": "15b6e4c26bb1862a"
   }
 }

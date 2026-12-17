@@ -694,7 +694,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Senior Lunch Every Monday Seniors meet to share a wonderful lunch, have a chance to socialize and enjoy an entertaining program. Transportation is provided. Neighbor to Neighbor, 970-325-4586.",
     "type": "Community",
-    "endDate": "2027-02-08"
+    "endDate": "2027-02-15"
   },
   {
     "title": "Winter Break - Ridgway Schools",
@@ -2822,6 +2822,19 @@
     "category": "Community Event",
     "source": "Telluride.com",
     "desc": "Local radio station KOTO presents the Annual KOTO Lip Sync Contest at the historic Sheridan Opera House.",
+    "type": "Arts & Film"
+  },
+  {
+    "title": "Lettuce",
+    "href": "https://www.telluride.com/event/lettuce/",
+    "date": "2027-01-30",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/64867/screenshot_2026-12-17_at_9_24_25_am.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "The album, Cook, isn’t just a nod to Lettuce’s musical heat; it’s an invitation to join the band at the table, …",
     "type": "Arts & Film"
   },
   {

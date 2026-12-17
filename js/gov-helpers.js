@@ -429,7 +429,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "telluride|2027-01-12|Town Council - Jan 12 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330","sv":4,"ph":"0e228495dc74b352"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330","sv":4,"ph":"c71fa85683a18a6e"},
 
   "norwood|2027-01-13|Board of Trustees Meeting":
     {"sv":4,"ph":"b858cb282617fb09"},
@@ -450,7 +450,10 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8438","zoomUrl":"https://us02web.zoom.us/j/84485005849?pwd=Z7KukGIJbBtZ2qfvId0nNPlIPdA1yt.1","sv":4},
 
   "med|2026-12-18|Regular Board Meeting":
-    {"agendaUrl":"https://www.tellmed.org/files/6375d1326/THD+Special+Bd+Mtg+Agenda+12.18.26.pdf","zoomUrl":"https://us02web.zoom.us/j/2225137277?omn=84786813935&from=addon","meetingId":"222 513 7277","phone":"222 513 7277","sv":4}
+    {"agendaUrl":"https://www.tellmed.org/files/6375d1326/THD+Special+Bd+Mtg+Agenda+12.18.26.pdf","zoomUrl":"https://us02web.zoom.us/j/2225137277?omn=84786813935&from=addon","meetingId":"222 513 7277","phone":"222 513 7277","sv":4},
+
+  "telluride|2027-01-12|Telluride Housing Authority - Jan 12 2027":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8451","sv":4,"ph":"15b6e4c26bb1862a"}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -740,11 +743,14 @@ const MEETING_PREVIEWS = {
   "med|2026-12-18|Regular Board Meeting":
     "Board will consider whether to continue exploring a potential partnership with CommonSpirit Health. The meeting will also include an opportunity for public comment. The session is open to the public both in person at the Wellness Annex in Telluride and via Zoom.",
 
+  "telluride|2027-01-12|Telluride Housing Authority - Jan 12 2027":
+    "The Telluride Housing Authority is expected to meet on January 12, 2027. Specific agenda items have not been detailed, but the board may address ongoing housing authority matters. Related ordinances recently passed include updates to the Energy Mitigation Program and a suspension of the Open Space Fund dedication for 2027.",
+
   "telluride|2026-12-17|San Miguel Authority for Regional Transportation - Dec 17 2026":
     "Board will consider approving the meeting agenda and consent items, and voting on a resolution to offer employment to Steve Spade as SMART Executive Director. The meeting will be held virtually via Zoom and will include a public comment period for non-agendized items.",
 
   "telluride|2026-12-17|Liquor Licensing Authority - Dec 17 2026":
-    "The Liquor Licensing Authority will consider a permit application from FA Whining Pig Bars 10 LLC for a permanent modification of premises at 138 East Colorado Ave., and approve minutes from the November 19, 2026 meeting.",
+    "The Liquor Licensing Authority will consider a permit application from FA Whining Pig Bars 10 LLC for a permanent modification of premises at 138 East Colorado Ave. The board will also approve minutes from its November 19, 2026 meeting.",
 
   "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026":
     "The Planning & Zoning Commission is expected to hold a public hearing on a Preliminary Small Scale Subdivision application for 335 W Colorado Avenue. Commissioners will also approve minutes from the November 19 meeting and hear staff announcements and public comment on non-agenda items."
@@ -767,7 +773,7 @@ const REGIONAL_NEWS_ARTICLES = [
     date: "December 17, 2026",
     newsTopic: "community",
     copy: "",
-    href: "https://www.ouraynews.com/2026/12/16/suite-dreams/?ta_paidstory",
+    href: "https://www.ouraynews.com/2026/12/16/suite-dreams/",
     img: ""
   },
   {
@@ -811,13 +817,13 @@ const REGIONAL_NEWS_ARTICLES = [
     img: ""
   },
   {
-    title: "Send us your celebrations!",
+    title: "Good For You!",
     source: "Ouray County Plaindealer",
     sourceKey: "ouray-plaindealer",
     date: "December 17, 2026",
     newsTopic: "community",
     copy: "The “Good For You!” page is a place for reader-submitted photos illustrating community, celebrations and more. Want to submit a photo for publication? Here are some guidelines for submissions: This page is dedicated to photos of people doing community-related activities here in the region or celebra",
-    href: "https://www.ouraynews.com/2026/12/16/send-us-celebrations-20261217-0308-261848/?ta_paidstory",
+    href: "https://www.ouraynews.com/2026/12/16/send-us-celebrations-20261217-0308-261848/",
     img: ""
   },
   {
@@ -1242,7 +1248,10 @@ const MANUAL_SUMMARIES = {
     "The San Miguel Authority for Regional Transportation (SMART) board convenes in a special session via Zoom to vote on hiring Steve Spade as SMART's new Executive Director. That's the single substantive action on the agenda — a leadership decision for the regional transit authority that has been at the center of the gondola funding debate and the contested 3A ballot measure.",
 
   "med|2026-12-18|Regular Board Meeting":
-    "One item drives this special meeting: whether to continue exploring a partnership with CommonSpirit Health. That's the whole of it — a single consequential question about the district's future affiliation that the board will take up before adjourning."
+    "One item drives this special meeting: whether to continue exploring a partnership with CommonSpirit Health. That's the whole of it — a single consequential question about the district's future affiliation that the board will take up before adjourning.",
+
+  "telluride|2027-01-12|Telluride Housing Authority - Jan 12 2027":
+    "The January 12 Telluride Housing Authority agenda hasn't been posted yet."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -2648,6 +2657,18 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "Chalkboard",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "government",
+    copy: "Local birthdays and recurring community listings for the Norwood-Naturita area, including board meetings, senior meals, food pantry hours, AA meetings, and youth programs. The food pantry runs Sundays 3–6 p.m. at Norwood School; senior meals are Mondays and Thursdays at noon, free with donations welcome.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/norwood_post/article_1b1cf514-a021-4ec9-aef7-e6c0a16ce02d.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/d2/fd232f50-b99e-4e98-9ce4-6d31140e2894/6b1d737dd264a.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "Keeping agricultural land in local hands",
     source: "Telluride Times",
     date: "December 17, 2026",
@@ -2767,7 +2788,7 @@ const TELLURIDE_TIMES_ARTICLES = [
     copy: "Colorado Trappers and Predator Hunters Association head Dan Gates promoted the failed Right to Hunt ballot measure and has repeatedly made claims about the Polis administration and wildlife science that don't hold up to scrutiny. His invocation of the North American Model of Wildlife Conservation and CPW's scientific credentials has drawn sharp criticism from those who say the agency often follows political pressure over biology.",
     claudeSummary: true,
     href: "https://www.telluridenews.com/opinion/columnists/article_8112a7e0-a213-4072-af20-a2fdec5eb34b.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    img: "",
     isLetter: true,
     imgHiRes: true
   },
@@ -3406,6 +3427,15 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
+    title: "Town Council adopts 2027 fees and charges",
+    source: "Town of Telluride",
+    date: "November 24, 2026",
+    newsTopic: "government",
+    copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
+    href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
+    img: ""
+  },
+  {
     title: "All County offices closed at 12:00 p.m. on Thursday 12/17",
     source: "San Miguel County",
     date: "December 16, 2026",
@@ -3426,17 +3456,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     img: ""
   },
   {
-    title: "Ridgway Planning Commission Meeting Agenda for December 16, 2026 - Notice dated December 11, 2026",
-    source: "Town of Ridgway",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-11",
-    newsTopic: "community",
-    copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
-    claudeSummary: false,
-    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/00-2026.12.16-%28PC-Agenda%29-acc.pdf",
-    img: ""
-  },
-  {
     title: "Ridgway Youth Advisory Council Meeting Agenda",
     source: "Town of Ridgway",
     date: "December 17, 2026",
@@ -3445,17 +3464,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
     claudeSummary: false,
     href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/YAC-Meeting-Agenda-%26-Packet---December-17%2C-2026.pdf",
-    img: ""
-  },
-  {
-    title: "Notice and Call of 2027 Fiscal Year Budget Meetings of the Ridgway Town Council - Notice dated September 10, 2026",
-    source: "Town of Ridgway",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-09",
-    newsTopic: "government",
-    copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
-    claudeSummary: false,
-    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Budget-meetings-notice-2026.pdf",
     img: ""
   },
   {
@@ -6061,7 +6069,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/senior-lunch-by-neighbor-to-neighbor",
     description: "Senior Lunch Every Monday Seniors meet to share a wonderful lunch, have a chance to socialize and enjoy an entertaining program. Transportation is provided. Neighbor to Neighbor, 970-325-4586.",
     pubDate: "2026-12-21T19:00:00.000Z",
-    endDate: "2027-02-08",
+    endDate: "2027-02-15",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6631,6 +6639,17 @@ const NORWOOD_EVENTS = [
     link: "https://www.norwoodtown.com/2026-12-16-board-of-trustees-work-session",
     description: "A work session of the Town of Norwood Board of Trustees, held in Norwood. These sessions allow board members to discuss town business and policy matters in an informal setting outside of regular public meetings.",
     pubDate: "2026-12-16T12:00:00.000Z",
+    source: "norwood",
+    sourceLabel: "Town of Norwood",
+    category: "Government Meeting",
+    location: "Norwood, CO",
+    imageUrl: ""
+  },
+  {
+    title: "Planning And Zoning Commission 12 21 2026 P Z Boa Metting Cancelled Meeting",
+    link: "https://www.norwoodtown.com/2026-12-21-planning-and-zoning-commission-12-21-2026-p-z-boa-metting-cancelled",
+    description: "The Town of Norwood Planning and Zoning Commission and Board of Adjustment meeting originally scheduled for December 21, 2026, has been cancelled. No meeting will be held on this date.",
+    pubDate: "2026-12-21T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
     category: "Government Meeting",
@@ -7490,6 +7509,17 @@ const TELLURIDE_COM_EVENTS = [
     imageUrl: "https://www.telluride.com/site/assets/files/43998/142305303_5020736287998688_2446105765743191808_n.800x533.webp"
   },
   {
+    title: "Lettuce",
+    link: "https://www.telluride.com/event/lettuce/",
+    description: "The album, Cook, isn’t just a nod to Lettuce’s musical heat; it’s an invitation to join the band at the table, …",
+    pubDate: "2027-01-30",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/64867/screenshot_2026-12-17_at_9_24_25_am.800x533.webp"
+  },
+  {
     title: "Brainstory",
     link: "https://www.telluride.com/event/brainstory/",
     description: "Based in L.A. but hailing from the Inland Empire's own Rialto, CA, two-thirds of Brainstory, Kevin and Tony Martin are …",
@@ -8051,6 +8081,23 @@ const LEGAL_NOTICES = [
     address: "305 West Colorado Avenue, Telluride, Colorado 81435 (San Miguel County District Court)",
     noticeKey: "2026CV30052-summons-koll",
     caseNumber: "2026CV30052"
+  },
+  {
+    title: "Request for Proposal -- County Jail Medical Provider",
+    entity: "San Miguel County",
+    entityClass: "ent-county",
+    entityLogo: "county",
+    icon: "🏛️",
+    iconClass: "type-rfp",
+    type: "Request for Proposal",
+    filterTag: "public-entity",
+    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
+    deadline: "Closes 2/20/2026",
+    expires: "2026-02-20",
+    dates: "12/17",
+    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
+    address: "",
+    smcBidID: "212"
   }
 ];
 
@@ -9604,6 +9651,15 @@ const TELLURIDE_BOARD_MEETINGS = [
     location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     time: "9:00 AM",
     civicwebId: 8434
+  },
+  {
+    date: "January 12, 2027",
+    title: "Telluride Housing Authority",
+    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8451",
+    hasAgenda: false,
+    location: "Rebekah Hall, 113 W Columbia Ave",
+    time: "3:00 PM",
+    civicwebId: 8451
   },
   {
     date: "January 12, 2027",

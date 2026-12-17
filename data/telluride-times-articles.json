@@ -1,5 +1,17 @@
 [
   {
+    "title": "Chalkboard",
+    "source": "Telluride Times",
+    "date": "December 17, 2026",
+    "firstSeen": "2026-12-17",
+    "newsTopic": "government",
+    "copy": "Local birthdays and recurring community listings for the Norwood-Naturita area, including board meetings, senior meals, food pantry hours, AA meetings, and youth programs. The food pantry runs Sundays 3–6 p.m. at Norwood School; senior meals are Mondays and Thursdays at noon, free with donations welcome.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/norwood_post/article_1b1cf514-a021-4ec9-aef7-e6c0a16ce02d.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/d2/fd232f50-b99e-4e98-9ce4-6d31140e2894/6b1d737dd264a.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "Keeping agricultural land in local hands",
     "source": "Telluride Times",
     "date": "December 17, 2026",
@@ -119,7 +131,7 @@
     "copy": "Colorado Trappers and Predator Hunters Association head Dan Gates promoted the failed Right to Hunt ballot measure and has repeatedly made claims about the Polis administration and wildlife science that don't hold up to scrutiny. His invocation of the North American Model of Wildlife Conservation and CPW's scientific credentials has drawn sharp criticism from those who say the agency often follows political pressure over biology.",
     "claudeSummary": true,
     "href": "https://www.telluridenews.com/opinion/columnists/article_8112a7e0-a213-4072-af20-a2fdec5eb34b.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    "img": "",
     "isLetter": true,
     "imgHiRes": true
   },
@@ -758,6 +770,15 @@
     "imgHiRes": true
   },
   {
+    "title": "Town Council adopts 2027 fees and charges",
+    "source": "Town of Telluride",
+    "date": "November 24, 2026",
+    "newsTopic": "government",
+    "copy": "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
+    "href": "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
+    "img": ""
+  },
+  {
     "title": "All County offices closed at 12:00 p.m. on Thursday 12/17",
     "source": "San Miguel County",
     "date": "December 16, 2026",
@@ -778,17 +799,6 @@
     "img": ""
   },
   {
-    "title": "Ridgway Planning Commission Meeting Agenda for December 16, 2026 - Notice dated December 11, 2026",
-    "source": "Town of Ridgway",
-    "date": "December 17, 2026",
-    "firstSeen": "2026-12-11",
-    "newsTopic": "community",
-    "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
-    "claudeSummary": false,
-    "href": "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/00-2026.12.16-%28PC-Agenda%29-acc.pdf",
-    "img": ""
-  },
-  {
     "title": "Ridgway Youth Advisory Council Meeting Agenda",
     "source": "Town of Ridgway",
     "date": "December 17, 2026",
@@ -797,17 +807,6 @@
     "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
     "claudeSummary": false,
     "href": "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/YAC-Meeting-Agenda-%26-Packet---December-17%2C-2026.pdf",
-    "img": ""
-  },
-  {
-    "title": "Notice and Call of 2027 Fiscal Year Budget Meetings of the Ridgway Town Council - Notice dated September 10, 2026",
-    "source": "Town of Ridgway",
-    "date": "December 17, 2026",
-    "firstSeen": "2026-12-09",
-    "newsTopic": "government",
-    "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
-    "claudeSummary": false,
-    "href": "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/Budget-meetings-notice-2026.pdf",
     "img": ""
   },
   {
