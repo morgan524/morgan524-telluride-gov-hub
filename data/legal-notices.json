@@ -421,25 +421,45 @@
     "caseNumber": "26CW3061"
   },
   {
-    "title": "Sheriff's Foreclosure Sale -- 619 West Columbia Avenue Unit 156A, Telluride (Sale No. 26-128)",
-    "entity": "San Miguel County Sheriff / The Tomboy Lodge Association, Inc.",
+    "title": "Public Hearing -- Land Use Code Amendment, Employee Housing Impact Mitigation Fee Update (COL-000318)",
+    "entity": "San Miguel County Board of County Commissioners / San Miguel County Planning Department",
     "entityClass": "ent-county",
-    "entityLogo": "assessor",
-    "icon": "💰",
-    "iconClass": "type-tax",
-    "type": "Tax & Finance",
-    "filterTag": "tax-finance",
-    "summary": "San Miguel County Sheriff Dan Covault is conducting a judicial foreclosure sale pursuant to a District Court Judgment and Decree (Civil Action No. 2026 CV 30034) in favor of The Tomboy Lodge Association, Inc. against Inperspective, LLC, to satisfy an outstanding HOA lien balance of $15,449.81. The property is Unit 156, Building A, The Tomboy Lodge, known as 619 West Columbia Avenue, Unit 156A, Telluride, CO 81435. The public auction is scheduled for December 16, 2026 at 10:00 A.M. on the steps of the San Miguel County District Courthouse, 305 West Colorado Avenue, Telluride.",
-    "deadline": "2026-12-16",
-    "expires": "2026-12-16",
-    "dates": "11/12",
+    "entityLogo": "county",
+    "icon": "🏛️",
+    "iconClass": "type-rfp",
+    "type": "Public Notice",
+    "filterTag": "public-entity",
+    "summary": "The San Miguel County Board of County Commissioners is being asked to consider an amendment to Land Use Code Section 5-1303G that would raise the Employee Housing Impact Mitigation Fee exemption threshold to 2,500 sq. ft. or less and lower the impact mitigation rate for proposed residences 8,500 sq. ft. or smaller. A public hearing is scheduled for 10:00 a.m. on Wednesday, January 6, 2027, at 333 West Colorado Avenue, 2nd Floor, Telluride, CO, and online. Written comments must be received by noon on December 31, 2026, to ensure full consideration.",
+    "deadline": "2027-01-06",
+    "expires": "2027-01-06",
+    "dates": "12/17",
     "papers": [
-      "ttimes_1112"
+      "ttimes_1217"
     ],
-    "url": "https://www.telluridenews.com/news/legals/article_88be68bb-ea46-4015-9b5f-01e0e2540cfc.html",
-    "address": "619 West Columbia Avenue, Unit 156A, Telluride, CO 81435 (Unit 156, Building A, The Tomboy Lodge, Reception No. 289112, San Miguel County)",
-    "noticeKey": "sheriffs-foreclosure-26-128-tomboy-lodge",
-    "caseNumber": "2026 CV 30034"
+    "url": "https://www.telluridenews.com/news/legals/article_12f96260-d6f2-4250-87f6-6454f44e47b6.html",
+    "address": "333 West Colorado Avenue, 2nd Floor, Telluride, CO 81435",
+    "noticeKey": "luc-amendment-5-1303G-2027"
+  },
+  {
+    "title": "Summons -- Quiet Title / Civil Action, Dianne M. Pauls Revocable Trust v. Banzet et al., Served on Donald M. Koll (2026CV30052)",
+    "entity": "Dianne M. Pauls Revocable Trust (Trustees: Dianne M. Pauls, Kara P. Gray, Trevor C. Pauls)",
+    "entityClass": "ent-county",
+    "entityLogo": "county",
+    "icon": "🏛️",
+    "iconClass": "type-rfp",
+    "type": "Public Notice",
+    "filterTag": "public-entity",
+    "summary": "Trustees of the Dianne M. Pauls Revocable Trust have filed a civil complaint in San Miguel County District Court, naming as defendants the unknown heirs of Henry G. Banzet, Donald M. Koll, William Parsons, the San Miguel County Board of Commissioners, and all unknown persons claiming an interest in the subject property. This summons is directed to Donald M. Koll (deceased) and his unknown heirs, requiring a written answer or response to be filed within 21 days of in-state service or 35 days of out-of-state service. Failure to respond may result in a default judgment being entered against the named defendants.",
+    "deadline": "2026-12-18",
+    "expires": "2027-02-17",
+    "dates": "12/17",
+    "papers": [
+      "ttimes_1217"
+    ],
+    "url": "https://www.telluridenews.com/news/legals/article_12f96260-d6f2-4250-87f6-6454f44e47b6.html",
+    "address": "305 West Colorado Avenue, Telluride, Colorado 81435 (San Miguel County District Court)",
+    "noticeKey": "2026CV30052-summons-koll",
+    "caseNumber": "2026CV30052"
   },
   {
     "title": "Request for Proposal -- County Jail Medical Provider",

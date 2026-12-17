@@ -227,5 +227,14 @@
     "location": "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
     "civicClerkId": 1082,
     "note": null
+  },
+  {
+    "date": "March 17, 2027",
+    "time": "9:30 AM",
+    "title": "Board of County Commissioners Meeting",
+    "type": "bocc",
+    "location": "333 West Colorado Ave, 2nd Floor, Telluride, CO 81435",
+    "civicClerkId": 1148,
+    "note": null
   }
 ]

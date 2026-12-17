@@ -465,6 +465,14 @@ const DEEP_DIVE_UPDATES = [];
 // (data/daily-questions.json); votes live in Firestore daily_questions/{date}.
 const DAILY_QUESTIONS = [
   {
+    date: "2026-12-17",
+    title: "Fewer kids, fewer teachers — that's the math",
+    body: "Enrollment at Telluride's school district has dropped from 752 students in 2025-26 to 691 this year, with projections pointing to roughly 670 next fall. The board is drafting a resolution to reduce teaching positions — exact FTE and cost savings still blank — with formal adoption set for January 19. Some will say the numbers speak for themselves: a district can't carry staffing that outpaces students. Others will push back — teachers are hard to recruit up here, and cuts made in a down year can hollow out a program for a generation. How do you weigh enrollment reality against the cost of losing staff you may not get back?",
+    choices: ["Follow the enrollment numbers", "Protect staffing now", "Find another way to cut", "It's complicated"],
+    sourceUrl: "/gov-hub.html",
+    topics: ["meeting"]
+  },
+  {
     date: "2026-12-16",
     title: "SMART needs a new boss — and they've got one in mind",
     body: "The regional transit board is set to vote on a resolution to offer employment to Steve Spade as SMART Executive Director. That's a straightforward vote, but who runs the bus system up here matters — the ED shapes priorities, partnerships, and how well the service actually works for workers and residents, not just visitors. Some will say getting someone in place quickly is the right call. Others may wonder whether a virtual special meeting is enough scrutiny for a hire this consequential.\n\nDo you think a decision like this deserves more public process, or is a board vote enough?",
@@ -695,14 +703,6 @@ const DAILY_QUESTIONS = [
     choices: ["It's the system working as intended", "Too many exceptions breaks the rules", "Time to revisit the guidelines", "It's complicated"],
     sourceUrl: "/gov-hub.html",
     topics: ["meeting"]
-  },
-  {
-    date: "2026-11-17",
-    title: "Old buildings, new changes — who decides what fits?",
-    body: "The Historic and Architectural Review Commission is set to take up applications for Certificates of Appropriateness — meaning proposed changes to structures or signs in Telluride need their sign-off before moving forward. Some residents see that oversight as exactly right: the town's historic character doesn't protect itself. Others find the process slow and subjective — a barrier to owners who want to maintain or improve their own property. Neither complaint is wrong.\n\nWhere do you come down — is design review a fair trade for preserving what makes this place worth living in, or does it put too much control in the hands of a commission?",
-    choices: ["Fair trade for what we have", "Too much control over owners", "Depends on the project"],
-    sourceUrl: "/gov-hub.html",
-    topics: ["meeting"]
   }
 ];
 
@@ -741,22 +741,13 @@ const MEETING_PREVIEWS = {
     "Board will consider whether to continue exploring a potential partnership with CommonSpirit Health. The meeting will also include an opportunity for public comment. The session is open to the public both in person at the Wellness Annex in Telluride and via Zoom.",
 
   "telluride|2026-12-17|San Miguel Authority for Regional Transportation - Dec 17 2026":
-    "Board will consider approving the agenda and consent items, and voting on a resolution to offer employment to Steve Spade as SMART Executive Director. The special meeting will be held virtually via Zoom on December 17, 2026.",
+    "Board will consider approving the meeting agenda and consent items, and voting on a resolution to offer employment to Steve Spade as SMART Executive Director. The meeting will be held virtually via Zoom and will include a public comment period for non-agendized items.",
 
   "telluride|2026-12-17|Liquor Licensing Authority - Dec 17 2026":
-    "The Liquor Licensing Authority will consider a permit application from FA Whining Pig Bars 10 LLC for a permanent modification of premises at 138 East Colorado Ave., and will review and approve draft minutes from the November 19, 2026 meeting.",
+    "The Liquor Licensing Authority will consider a permit application from FA Whining Pig Bars 10 LLC for a permanent modification of premises at 138 East Colorado Ave., and approve minutes from the November 19, 2026 meeting.",
 
   "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026":
-    "The Planning & Zoning Commission will hold a public hearing on a Preliminary Small Scale Subdivision application for 335 W Colorado Avenue. Commissioners will also approve minutes from the November 19 meeting and hear staff announcements and public comment on non-agenda items.",
-
-  "telluride|2026-12-16|Historic & Architectural Review Commission Chair - Dec 16 2026":
-    "The Historic & Architectural Review Commission is expected to consider an application for a minor scale remodel and addition related to the Kowalski property. The meeting will be held in hybrid format at Rebekah Hall on December 16, 2026.",
-
-  "telluride|2026-12-16|Historic & Architectural Review Commission - Dec 16 2026":
-    "The Historic & Architectural Review Commission is expected to approve November meeting minutes, adopt the 2026 HARC Annual Report, and conduct a site walk at 335 W Colorado Avenue ahead of a related subdivision application scheduled for Planning & Zoning review the following day.",
-
-  "telluride|2026-12-16|Parks & Recreation Commission - Dec 16 2026":
-    "The Parks & Recreation Commission will consider approving use of North Spruce Park for a 2027 Skijoring and Winter Celebration event, an update to the Town Park Pavilion advertising plan, and an expanded pavilion use request from the Telluride Film Festival for August 2027."
+    "The Planning & Zoning Commission is expected to hold a public hearing on a Preliminary Small Scale Subdivision application for 335 W Colorado Avenue. Commissioners will also approve minutes from the November 19 meeting and hear staff announcements and public comment on non-agenda items."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -2657,6 +2648,154 @@ const MEETING_RECAPS = [
 ];
 
 const TELLURIDE_TIMES_ARTICLES = [
+  {
+    title: "Keeping agricultural land in local hands",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "community",
+    copy: "Colorado West Land Trust bought three Montrose County farms totaling 456 acres for $4 million, with plans to place conservation easements on the land and eventually sell it to local producers at below-market prices. The pilot project aims to keep water tied to working farmland rather than development.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/norwood_post/article_08c2d32c-2b93-4b37-bc40-2eb8ef493039.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/a/8e/a8eec37a-678c-4338-b581-d40587239f2e/6b1c48aeccc5b.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Upcoming youth events",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "community",
+    copy: "Telluride wrestlers head to Grand Junction for the Warrior Classic on Dec. 18–19, while the basketball teams travel to Plateau Valley on the 19th. Winter Break begins the 18th.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/norwood_post/article_62766e43-55e0-49a2-a2db-71a0678108e3.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/8/38/838dd221-207e-46a2-aef7-d62575a091fd/6b1c536a7889e.image.png",
+    imgHiRes: true
+  },
+  {
+    title: "Medical transportation available for veterans",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "health",
+    copy: "Veterans in Ouray and San Miguel Counties now have access to free non-emergency medical transportation to VA appointments in Montrose and Grand Junction, running on alternating Wednesdays. Pickup spots in Norwood, Placerville, and Ridgway — rides must be booked online 48 hours ahead with DD-214 or VA letter ready.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news_release/article_ca1a3f61-5288-4117-aa6c-507367b0d3d2.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/a2/ba2d2b9e-970b-4e25-a84c-47d9d7572f3f/6b1fddac9749f.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "‘Tis the season of giving, and generosity helps our animals and people",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "health",
+    copy: "Second Chance Humane Society in Ridgway is an independent nonprofit — no government funding, no national org backing — relying on thrift sales (~65% of costs), grants, and donations to operate year-round. December is their critical fundraising window. They also support community pets through clinics, a pet pantry, and surrender intake.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news_release/article_61490e28-7e24-492b-80bc-b8bb11ff7c8e.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/40/0401443d-8883-4334-b89f-9685f84af9b3/6b1fe2b2a2784.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Celebrating Chanukah",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "community",
+    copy: "Over 45 people gathered at Heritage Plaza on Dec. 8 for the fifth annual Chanukah in the Rockies menorah lighting. Rabbi Mendy Hirsch spoke on adding light and meaning, quoting a rabbi lost in the Bondi attack. The crowd sang together and shared donuts, latkes, and kids' crafts.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/arts_and_entertainment/article_9c2b4f8f-4181-4a8a-a32e-cb9754d4020f.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/d2/5d28f9bc-c101-4af9-add5-9f936814da74/6b1fcb39cd309.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Heart rocks: evidence of the love that surrounds us",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "community",
+    copy: "A Telluride Times writer shares a personal piece about collecting heart-shaped rocks gifted by her children from their mountain adventures, and the recent loss of her closest friend of 42 years to cancer. It's a quiet, intimate reflection on love, grief, and the small things that carry meaning.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/opinion/columnists/article_6de3e982-b2db-4ccb-8bf4-d1aa4fad6ecc.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/3/21/321a96c9-def9-4ec6-ae2e-a01e75be7829/6b1fdbd651b7f.image.jpg",
+    isLetter: true,
+    imgHiRes: true
+  },
+  {
+    title: "Adorn the Angel Tree",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "recreation",
+    copy: "The community Angel Tree at Placerville Park, by the schoolhouse, is decorated again this year. Started 23 years ago to honor Cody Simonian and Jessica Craft, the tree grows a little fuller each season. Residents are welcome to hang an ornament in memory of someone they've lost.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/arts_and_entertainment/article_c1e16db7-d968-4ae0-bf80-ef5befaa9c7e.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Fascinating medical mystery tours",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "health",
+    copy: "A local writer spent months puzzling over a persistent bitter taste that made even water unpleasant, chasing down supplements, post-Covid theories, and AI rabbit holes before a routine dental cleaning pointed toward an unexpected connection with jaw dislocations. Sometimes the answers show up where you least expect them.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/opinion/columnists/article_ebc40dc0-8059-4cc7-8541-4b5cb9ee05c4.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/bd/5bdc26c4-6939-48cd-9d14-22c0c20b0eae/6b1fdc4758826.image.jpg",
+    isLetter: true,
+    imgHiRes: true
+  },
+  {
+    title: "Heartbeat of skiing",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "recreation",
+    copy: "Early-season Nordic skiing on the mesa — fresh dusting over thin snow, scrapy stretches, a few stones and pinecones poking through. The kind of morning that reminds you why people live here. Snow needs more layers, but the season's edges are here.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/opinion/columnists/article_59a0fe7c-1e26-41c8-a16b-2cb1af902c8a.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/d4/bd4baee4-58f2-460f-b286-f572c52f0454/6b1fdc076c43c.image.jpg",
+    isLetter: true,
+    imgHiRes: true
+  },
+  {
+    title: "Dan Gates, Watergate and North American Model of Wildlife Conservation",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "government",
+    copy: "Colorado Trappers and Predator Hunters Association head Dan Gates promoted the failed Right to Hunt ballot measure and has repeatedly made claims about the Polis administration and wildlife science that don't hold up to scrutiny. His invocation of the North American Model of Wildlife Conservation and CPW's scientific credentials has drawn sharp criticism from those who say the agency often follows political pressure over biology.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/opinion/columnists/article_8112a7e0-a213-4072-af20-a2fdec5eb34b.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    isLetter: true,
+    imgHiRes: true
+  },
+  {
+    title: "Legals and Public Notices for Dec. 17-23, 2026",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "public-safety",
+    copy: "The Telluride Ski Ranches Association has filed a foreclosure action against Kevin and Krista Kirton over Lot 7 in Filing 4A. A sheriff's sale is scheduled for January 6, 2027 at 10 a.m. on the steps of 305 W. Colorado Ave. in Telluride. Cash or certified funds required; notice-to-cure deadline is 15 days prior to sale.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/legals/article_12f96260-d6f2-4250-87f6-6454f44e47b6.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Elisabeth Gick",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "community",
+    copy: "Elisabeth Gick, who came to Telluride over forty years ago and never left, passed away December 3rd. She ran China Rose Greenhouse, co-founded OtterSpaces Landscape Design, served MountainFilm, and helped preserve the Valley Floor. A celebration of life is planned for this summer — all are welcome.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/obituaries/article_decf39e2-585d-47f0-82b5-3065fcfdb006.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/4/64/464c0b8f-0f96-4975-8918-a385f6b5ac03/6b22ac4cbf073.image.jpg",
+    imgHiRes: true
+  },
   {
     title: "Updated: Hospital district board vote on CommonSpirit moved to Dec. 18",
     source: "Telluride Times",
@@ -4683,48 +4822,92 @@ const KOTO_COMMUNITY_EVENTS = [
 
 const WILKINSON_EVENTS = [
   {
-    title: "Beans & Books",
-    link: "https://telluridelibrary.libcal.com/event/16249446?hs=a",
-    description: "8:30 AM – 9:30 AM · What better way to start out your day than by sipping on a hot cup of coffee while chatting with other bibliophiles about books? It&#39;s a chance to talk about whatever you have been reading (or listening to) and hear about what other folks have been reading (or listening to). Drop in anytime at the beautiful Coffee Cowboy General Store on the corner of Pacific and Willow the third Wednesday of every month!",
-    pubDate: "2026-12-16T15:30:00.000Z",
+    title: "Yin Yang Yoga with Miriah",
+    link: "https://telluridelibrary.libcal.com/event/18155143?hs=a",
+    description: "9:00 AM – 10:00 AM · Yin Yang yoga is a combination of Vinyasa Flow (yang) incorporating Hatha and Kundalini with Yin Restorative poses.  We&#39;ll be warming up with some movement and Vinyasa flow and settle into longer yin restorative poses. Best of both worlds. Bring your own mat if you can; the library has a limited supply. This class is free and open to the public of all skill levels. Donations to the instructor are welcome.  Miriah has been local to Telluride area for over ten years and have been teaching yoga for six years. She owns her own herbal business, makes herbal products and co-hosts a weekly podcast. She also is an avid snowboarder, photographer, sticker artist and comedian.",
+    pubDate: "2026-12-17T16:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
-    location: "Coffee Cowboy General Store",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1762980178.jpg"
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_05_08_13_53_35.jpg"
   },
   {
-    title: "Kids Cook",
-    link: "https://telluridelibrary.libcal.com/event/17292154?hs=a",
-    description: "3:30 PM – 4:30 PM · Join us every Wednesday for a fun and tasty adventure in the kitchen! Learn how to make delicious and creative snacks using safe cooking tools alongside other young chefs. Free and open to kids ages 5-12.  &Uuml;nete a nosotros todos los mi&eacute;rcoles para una divertida y sabrosa aventura en la cocina. Aprende a hacer bocadillos deliciosos y creativos usando herramientas de cocina seguras junto a otros j&oacute;venes chefs. Gratis y abierto para ni&ntilde;os de 5 a 12 a&ntilde;os.",
-    pubDate: "2026-12-16T22:30:00.000Z",
+    title: "Storytime / Hora De Cuentos",
+    link: "https://telluridelibrary.libcal.com/event/18240434?hs=a",
+    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
+    pubDate: "2026-12-17T17:30:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Kids Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_23_17_15_25.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
   },
   {
-    title: "Songs of the Season: Winter!",
-    link: "https://telluridelibrary.libcal.com/event/16258354?hs=a",
-    description: "5:30 PM – 6:30 PM · Join Oliver & Jackson in a Seasonal Sing Along event, focusing on songs relevant to each coming season. Bring an instrument, just your voice, or even dancing shoes. All are invited. Chords and lyrics will be displayed.",
-    pubDate: "2026-12-17T00:30:00.000Z",
+    title: "Littles On the Move",
+    link: "https://telluridelibrary.libcal.com/event/13960374?hs=a",
+    description: "3:30 PM – 4:30 PM · Join us at this inclusive and welcoming playgroup for children ages 0-3 and their grownups. We have tunnels, a ball pit, instruments, and sensory activities. &Uacute;nase a nosotros en este grupo de juego inclusivo y acogedor para ni&ntilde;os de 0 a 3 a&ntilde;os y sus adultos. Habr&aacute; t&uacute;neles, piscina de bolas, instrumentos y actividades sensoriales.",
+    pubDate: "2026-12-17T22:30:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
-    location: "Magazine Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1769024137.jpg"
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714667770.png"
   },
   {
-    title: "The Classics Taproom Society: The Catcher in the Rye with Julia Caulfield",
-    link: "https://telluridelibrary.libcal.com/event/17298308?hs=a",
-    description: "5:30 PM – 6:30 PM · The Classics Taproom Society: Old Books. Fresh Pours. New Conversations. Discover the magic of classic literature in our newest book club, where we celebrate the milestones of timeless works! With the upcoming 50th, 75th, and 100th anniversaries of these literary treasures in 2026 and 2027, there's no better time to dive deep into great stories. Each month features a passionate guest moderator who will guide you through rich discussions. Telluride Brewing Company will be offering $5 TBC beers and 10% off food during the book club. …",
-    pubDate: "2026-12-17T00:30:00.000Z",
+    title: "Decoración De Galletas Familiares",
+    link: "https://telluridelibrary.libcal.com/event/18042752?hs=a",
+    description: "3:30 PM – 5:30 PM · &iexcl;Acomp&aacute;&ntilde;anos en Ah Haa! Tendremos galletas y decoraciones, y estaremos ah&iacute; hasta que se acaben las galletas ;)",
+    pubDate: "2026-12-17T22:30:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
-    location: "Telluride Brewing Company",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_07_14_40_57.jpg"
+    location: "Ahh Haa School of Arts",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_18_17_01_49.png"
+  },
+  {
+    title: "The Spark Lab: Cookie Decoration at Ah Haa",
+    link: "https://telluridelibrary.libcal.com/event/17292180?hs=a",
+    description: "3:30 PM – 5:30 PM · Join us at Ah Haa! We'll have cookies and fun decorations, and we'll be there until the cookies run out ;)",
+    pubDate: "2026-12-17T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Wilkinson Public Library",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_18_17_09_32.png"
+  },
+  {
+    title: "Teen & Kid Chess Club",
+    link: "https://telluridelibrary.libcal.com/event/18058593?hs=a",
+    description: "4:00 PM – 5:00 PM · Join the WPL every Thursday after school in December for our Teen & Kid Chess Club. This is a chess club open to all levels of players. Boards will be provided.  &iexcl;&Uacute;nete a la WPL todos los jueves despu&eacute;s de la escuela en diciembre para nuestro Club de Ajedrez para ninos y adolescentes! Es un club abierto a jugadores de todos los niveles. Se proporcionar&aacute;n los tableros.",
+    pubDate: "2026-12-17T23:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Teen Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_13_23_26.jpg"
+  },
+  {
+    title: "Cancer Support Group",
+    link: "https://telluridelibrary.libcal.com/event/16067717?hs=a",
+    description: "5:00 PM – 6:00 PM · Join us for a supportive and compassionate space at our Cancer Support Group held every 3rd Thursday of the month from 5:00 PM to 6:00 PM . This group is designed for individuals currently experiencing cancer and for those who are in remission, offering a safe and welcoming environment for sharing personal stories, experiences, and encouragement. Whether you&#39;re navigating your cancer journey or reflecting on the road to recovery, this group provides emotional support and the opportunity to connect with others who understand your unique challenges. Come and find strength in the community, share your experiences, and know you&#39;re not alone in your journey.",
+    pubDate: "2026-12-18T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Meeting Room #6 - large",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_02_26_11_55_25.jpg"
+  },
+  {
+    title: "Movie Screening: The Ascent with TASP",
+    link: "https://telluridelibrary.libcal.com/event/17816244?hs=a",
+    description: "5:30 PM – 7:00 PM · The Ascent is a highly acclaimed 2026 documentary that chronicles the inspiring and harrowing true story of Mandy Horvath, who sets out to crawl to the summit of Kilimanjaro on her hands. Premiering at the SXSW Film Festival, the film took home the prestigious Audience Award for Best Documentary Feature.  The film follows Horvath&#39;s incredible six-day, 50-mile journey as she attempts to become the first female bilateral amputee to crawl to the 19,341 foot summit of Africa&#39;s highest peak without the use of prosthetic equipment. Intercut ith the mountain climb is a parallel narrative investigating the tragic night in 2014 when Horvath lost her legs. Beyond the adventure and mystery, the documentary is fundamentally about recovering from trauma, processing grief, and learning how to trust other people again.",
+    pubDate: "2026-12-18T00:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_15_15_18.jpg"
   }
 ];
 
@@ -5689,134 +5872,6 @@ const OURAY_COUNTY_EVENTS = [
 
 const OURAY_RIDGWAY_EVENTS = [
   {
-    title: "Vinyasa Yoga",
-    link: "https://events.ourayridgwayevents.com/event/vinyasa-yoga",
-    description: "Vinyasa Yoga: Wednesdays 8:15-9:15 am This is a dynamic practice that will challenge, strengthen, and uplift you both physically and mentally. This practice moves through seven doorways or stages, starting by creating sacred space and connecting with your breath. Then we light the fire through a series of warmups and vinyasa flow including Surya Namaskar (sun salutations) A, B & C. The warm up prepares the body for strong holding postures and finishes with yin and conscious surrender in savasana. A sweat towel, water, mat and a sense of adventure are strongly suggested. Jenn Turner is a yoga teacher, functional fitness instructor, and retreat facilitator with more than 500 hours of yoga training and 12+ years of experience. Her work weaves together functional movement, breath, strength, mindfulness, and play to help people reconnect with their bodies and inner wisdom. …",
-    pubDate: "2026-12-16T15:15:00.000Z",
-    endDate: "2026-12-30",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Decker Community Room",
-    imageUrl: "https://localist-images.azureedge.net/photos/54236148198717/huge/0ef86c6c8928d585b372ede1a89f6b6b76659d21.jpg"
-  },
-  {
-    title: "Toddler Storytime Art for Ages 2.5-5",
-    link: "https://events.ourayridgwayevents.com/event/toddler-storytimeartfor-ages-25-5",
-    description: "TODDLER STORYTIME ART FOR AGES 2.5-5 Wednesdays, 10:00am–11:00am Cora Annex, 145N Cora St, Ridgway Registration: www.weehawkenarts.org Session 1 (4 weeks • $70): September 16 – October 7Session 2 (4 weeks • $70): October 21 – November 11Session 3 (3 weeks • $55): December 2 – December 16Come join us for Storytime + Art! Each week, your child will enjoy story time with songs and finger rhymes, a process‑art project, and a variety of creative sensory play. We end with a quick cleanup, circle time, and movement songs. This class gently supports preschool prep and helps your child develop important school‑readiness skills—such as fine‑motor coordination, independence, and the ability to listen and follow directions—in a warm, supportive setting. Children will grow in: Social, language, and communication skillsFine‑ and gross‑motor coordinationListening and direction‑following abilitiesConfidence, creativity, and imaginationParents and caregivers stay to support their child—but we handle the mess! …",
-    pubDate: "2026-12-16T17:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "The Annex on Cora",
-    imageUrl: "https://localist-images.azureedge.net/photos/53780434962919/huge/3aff831f26d7f9d4824893f89d8fd88416047a44.jpg"
-  },
-  {
-    title: "Water Aerobics",
-    link: "https://events.ourayridgwayevents.com/event/water-aerobics",
-    description: "Join a self-led water aerobics group every Wednesday (and occasionally Tuesdays and Thursdays!) from 10–11 a.m. at the Ouray Hot Springs Pool. Get a workout, build community, and enjoy a fun, positive atmosphere! Please note: Water aerobics takes place during member-only hours and is open to Ouray Hot Springs members only.",
-    pubDate: "2026-12-16T17:00:00.000Z",
-    endDate: "2027-02-10",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Ouray Hot Springs",
-    imageUrl: "https://localist-images.azureedge.net/photos/53887699628224/huge/262efc04b203189edcde410b9973aac1ca778195.jpg"
-  },
-  {
-    title: "Guided Tour: Historic Beaumont Hotel & Spa",
-    link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
-    description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
-    pubDate: "2026-12-16T20:30:00.000Z",
-    endDate: "2027-02-13",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Beaumont Hotel & Spa",
-    imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
-  },
-  {
-    title: "Weds Floating Sound Bath",
-    link: "https://events.ourayridgwayevents.com/event/floating-sound-bath",
-    description: "Group Float in warm healing waters every Wednesday @ 1:30pm. Receive gentle aquatic massage while listening to live sound therapy, vocals, bowls and more. Contact Christian 303-807-1039 to reserve your spot in advance. Please pay in advance. Sliding scale: $35-$85/person.Pay Cash at indoor pool or Venmo to @GOLDENTHREADSTHERAPY. *Orvis entry fee pay seperately.",
-    pubDate: "2026-12-16T20:30:00.000Z",
-    endDate: "2027-02-10",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Orvis Hot Springs",
-    imageUrl: "https://localist-images.azureedge.net/photos/54329351687325/huge/1e81b72abc42fb73374205a2bd7143bee62a33ef.jpg"
-  },
-  {
-    title: "After School Art for Ages 5-8",
-    link: "https://events.ourayridgwayevents.com/event/afterschool-artfor-ages-5-8-861",
-    description: "AFTER SCHOOL ART FOR AGES 5-8 Thursdays, 3:15–4:30 pm Cora Annex, 145N Cora St, Ridgway Registration: www.weehawkenarts.org Session 1 (4 weeks • $85): September 17 – October 8Session 2 (4 weeks • $85): October 22 – November 12Session 3 (3 weeks • $70): December 3 – December 17Each week, students will explore exciting themes and projects while experimenting with a wide variety of art materials—such as watercolor and acrylic paints, oil and chalk pastels, clay, collage, printmaking, and more. Through open-ended projects, students are encouraged to explore their creativity, make artistic choices, take creative risks, and discover their unique artistic voice. Our classes nurture imaginative thinking and storytelling, helping children express big ideas and emotions through visual narratives and personal creations. In addition to sparking imagination, our signature art projects support the development of fine motor skills, confidence, and social-emotional development in a fun group environment. …",
-    pubDate: "2026-12-16T22:15:00.000Z",
-    endDate: "2026-12-23",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "The Annex on Cora",
-    imageUrl: "https://localist-images.azureedge.net/photos/53780725919104/huge/846566299e8e325221de54dd5a54a0fd6427fbf5.jpg"
-  },
-  {
-    title: "After School Art for Ages 8-12",
-    link: "https://events.ourayridgwayevents.com/event/afterschool-artfor-ages-8-12-7427",
-    description: "AFTER SCHOOL ART FOR AGES 8-12 Wednesdays, 3:15–4:45 pm Cora Annex, 145N Cora St, Ridgway Registration: www.weehawkenarts.org Session 1 (4 weeks • $85): September 16 – October 7Session 2 (4 weeks • $85): October 21 – November 11Session 3 (3 weeks • $70): December 2 – December 16Each week, students will explore an exciting theme while experimenting with a wide range of materials and techniques. Drawing inspiration from well-known artists and design styles, young artists will be supported in discovering their own unique creative voice in a fun, nurturing, studio-like setting. These classes are designed to foster a love of the arts through hands-on exploration, age-appropriate projects, and a focus on the joy of the creative process. A student art reception will be held in December. Students will take home their collected works in the days following the event. …",
-    pubDate: "2026-12-16T22:15:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "The Annex on Cora",
-    imageUrl: "https://localist-images.azureedge.net/photos/53780624349826/huge/2ad5a3657f19d47b14c7833f838ac040c0836f38.jpg"
-  },
-  {
-    title: "In the Bleak Midwinter: A Celebration of Mothers and Other Wondrous with Rosemary Wahtola Trommer & Amy Irvine, and Musician Jack Haight",
-    link: "https://events.ourayridgwayevents.com/event/in-the-bleak-midwinter-a-celebration-of-mothers-and-other-wondrous-with-rosemary-wahtola-trommer-amy-irvine-and-musician-jack-haight",
-    description: "How, in the darkest times, do we grow in ways not possible in the light? Join Western Slope writers Amy Irvine and Rosemerry Wahtola Trommer at the historic Wright Opera House for an intimate evening of music, story, poetry, song and conversation. To open the evening, we’re delighted to welcome local guitarist and songwriter Jack Haight. Amy and Rosemerry have been friends for over 20 years, having met when their children were infants. Two decades later, both women have accomplished the impossible—surviving the gravity of motherhood and managing to still remain artists. In fact, the creative impulse itself is what allowed them to not only endure but to thrive. Amy’s newest memoir, Almost Animal: Motherhood, Wildness and the American West, explores the rewilding of one woman who lost herself entirely to the challenges of an outback life and her child’s mysterious illness. …",
-    pubDate: "2026-12-17T00:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "The Wright Opera House",
-    imageUrl: "https://localist-images.azureedge.net/photos/54736166963941/huge/74992d829285c267b0fc1a02abfd79cb30da3285.jpg"
-  },
-  {
-    title: "Undercurrents - Carmella Wilson and Ron Hoeksama",
-    link: "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
-    description: "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an interest in the forces that exist beneath the visible. Through movement and the internal arts, Carmella Wilson explores the relationship between the body, energy, and creative expression. Ron Hoeksema explores color, light, and abstraction, inviting new ways of seeing and experiencing the world. Together, their work offers an opportunity to discover what moves beneath the surface. Opening night is December 4 at Noel Night, from 5 to 8 PM. Come meet the artists and enjoy an evening of art and community.",
-    pubDate: "2026-12-17T00:00:00.000Z",
-    endDate: "2027-01-21",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Space to Create Gallery",
-    imageUrl: "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg"
-  },
-  {
-    title: "Zumba Fitness with Tamra",
-    link: "https://events.ourayridgwayevents.com/event/zumba-fitness-with-tamra",
-    description: "Zumba is a high-energy, Latin-inspired dance fitness program designed as a fun, accessible workout for all skill levels. It combines fast and slow rhythms with aerobic, interval-training moves to improve cardiovascular health, burn calories, and tone muscles. Classes are often described as a \"fitness party\" that reduces stress. All levels of fitness and dance experience are welcome. Classes are $12 to drop in. Class packs are available for purchase (5 classes for $50, 10 classes for $95). And starting in January 2026, for members of the Ouray Hot Springs & Fitness Center, classes are only $6 (individual or in 5 or 10 packs). For more information, check out the instructor's website: https://zumba.com/p/zumbafitnesswithTamra or email Tamra at tamra.nichols@icloud.com . For updated class information, including last-minute changes or cancellations, follow the instructor's Zumba Facebook page at https://www.facebook.com/ZumbaFitnesswithTamra .",
-    pubDate: "2026-12-17T00:30:00.000Z",
-    endDate: "2027-02-11",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Ouray Community Center",
-    imageUrl: "https://localist-images.azureedge.net/photos/52277881680293/huge/d6dbc20d05a7eadb839eec05d28a97b9a11130cd.jpg"
-  },
-  {
-    title: "Open Studio Live Figure Drawing",
-    link: "https://events.ourayridgwayevents.com/event/open-studio-live-figure-drawing-8461",
-    description: "​✏️ Open Studio Figure Drawing (Clothed) 🎨 ​Skip the reference photos and join us for an open-studio evening of live figure drawing! ​Join us for a relaxed, uninstructed open studio figure drawing session featuring a live, clothed model. Whether you're an experienced artist or just beginning to explore figure drawing, this is an opportunity to develop your skills, experiment with different mediums, and enjoy creating alongside others. ​We'll provide a live model, painting boards, newsprint, and charcoal (easels coming soon!) . You're welcome to work in the medium of your choice and bring any additional materials you'd like to use. All skill levels are welcome! ✧˖°🎨 ​This is a donation-based uninstructed class. There is no set admission price; contributions of any amount are welcome. …",
-    pubDate: "2026-12-17T01:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Decker Community Room 675 Clinton St, Ridgway, CO 81432, USA",
-    imageUrl: "https://localist-images.azureedge.net/photos/54735835558634/huge/3fc8ad8de7315b4ed1674f38a8cba7b028fe5eb5.jpg"
-  },
-  {
     title: "Functional Fitness - Strength & Mobility Training For Women",
     link: "https://events.ourayridgwayevents.com/event/functional-fitness-strength-mobility-training-for-women-8391",
     description: "Welcome to Ridgway's functional strength and mobility training for women. Functional means we focus on movements that mimic everyday activities and improve overall mobility, strength and fitness. Exercises often work multiple muscle groups simultaneously, improving coordination and stability. I love the female group setting because we get a chance to really connect and not only get stronger physically but build real community. Come for a drop in and get a taste or commit long term to transformation, vitality and longevity. All levels are welcome. Let's do hard things together! Every Tuesday & Thursday 8:15-9:15 am / Please check the website for dates and sign up! Location: 1075 Sherman St, Suite 201 / Weehawken Dance Studio (RIGS Building on the corner of Sherman and Amelia) Parking and entrance to the building are on N. Amelia St. …",
@@ -5839,6 +5894,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray County Fairgrounds and 4H Events Center",
     imageUrl: "https://localist-images.azureedge.net/photos/54648998656681/huge/71db3a4d90dfd3fe16017e677d6af366a282b9ab.jpg"
+  },
+  {
+    title: "Guided Tour: Historic Beaumont Hotel & Spa",
+    link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
+    description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
+    pubDate: "2026-12-17T20:30:00.000Z",
+    endDate: "2027-02-13",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Beaumont Hotel & Spa",
+    imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
   },
   {
     title: "Ouray Public Library After School Children's Story Time",
@@ -5917,6 +5984,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "687 N Cora Street, Ridgway, CO 81432",
     imageUrl: "https://localist-images.azureedge.net/photos/52577810192311/huge/0773d8a866e30d9392f3bfb00a66acb1613d8a4b.jpg"
+  },
+  {
+    title: "Undercurrents - Carmella Wilson and Ron Hoeksama",
+    link: "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
+    description: "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an interest in the forces that exist beneath the visible. Through movement and the internal arts, Carmella Wilson explores the relationship between the body, energy, and creative expression. Ron Hoeksema explores color, light, and abstraction, inviting new ways of seeing and experiencing the world. Together, their work offers an opportunity to discover what moves beneath the surface. Opening night is December 4 at Noel Night, from 5 to 8 PM. Come meet the artists and enjoy an evening of art and community.",
+    pubDate: "2026-12-19T00:00:00.000Z",
+    endDate: "2027-01-21",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Space to Create Gallery",
+    imageUrl: "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg"
   },
   {
     title: "Gin & Gingerbread House Decorating (Ages 21+)",
@@ -6023,6 +6102,41 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54598024244665/huge/700b24ef8a9d8d38ff0de4ff40a0b473ff7c7b12.jpg"
   },
   {
+    title: "Water Aerobics",
+    link: "https://events.ourayridgwayevents.com/event/water-aerobics",
+    description: "Join a self-led water aerobics group every Wednesday (and occasionally Tuesdays and Thursdays!) from 10–11 a.m. at the Ouray Hot Springs Pool. Get a workout, build community, and enjoy a fun, positive atmosphere! Please note: Water aerobics takes place during member-only hours and is open to Ouray Hot Springs members only.",
+    pubDate: "2026-12-23T17:00:00.000Z",
+    endDate: "2027-02-10",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray Hot Springs",
+    imageUrl: "https://localist-images.azureedge.net/photos/53887699628224/huge/262efc04b203189edcde410b9973aac1ca778195.jpg"
+  },
+  {
+    title: "Weds Floating Sound Bath",
+    link: "https://events.ourayridgwayevents.com/event/floating-sound-bath",
+    description: "Group Float in warm healing waters every Wednesday @ 1:30pm. Receive gentle aquatic massage while listening to live sound therapy, vocals, bowls and more. Contact Christian 303-807-1039 to reserve your spot in advance. Please pay in advance. Sliding scale: $35-$85/person.Pay Cash at indoor pool or Venmo to @GOLDENTHREADSTHERAPY. *Orvis entry fee pay seperately.",
+    pubDate: "2026-12-23T20:30:00.000Z",
+    endDate: "2027-02-10",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Orvis Hot Springs",
+    imageUrl: "https://localist-images.azureedge.net/photos/54329351687325/huge/1e81b72abc42fb73374205a2bd7143bee62a33ef.jpg"
+  },
+  {
+    title: "After School Art for Ages 5-8",
+    link: "https://events.ourayridgwayevents.com/event/afterschool-artfor-ages-5-8-861",
+    description: "AFTER SCHOOL ART FOR AGES 5-8 Thursdays, 3:15–4:30 pm Cora Annex, 145N Cora St, Ridgway Registration: www.weehawkenarts.org Session 1 (4 weeks • $85): September 17 – October 8Session 2 (4 weeks • $85): October 22 – November 12Session 3 (3 weeks • $70): December 3 – December 17Each week, students will explore exciting themes and projects while experimenting with a wide variety of art materials—such as watercolor and acrylic paints, oil and chalk pastels, clay, collage, printmaking, and more. Through open-ended projects, students are encouraged to explore their creativity, make artistic choices, take creative risks, and discover their unique artistic voice. Our classes nurture imaginative thinking and storytelling, helping children express big ideas and emotions through visual narratives and personal creations. In addition to sparking imagination, our signature art projects support the development of fine motor skills, confidence, and social-emotional development in a fun group environment. …",
+    pubDate: "2026-12-23T22:15:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "The Annex on Cora",
+    imageUrl: "https://localist-images.azureedge.net/photos/53780725919104/huge/846566299e8e325221de54dd5a54a0fd6427fbf5.jpg"
+  },
+  {
     title: "Community Conversation",
     link: "https://events.ourayridgwayevents.com/event/community-conversation",
     description: "What's working well in Ouray? What could work better? Stop by the Community Center at City Hall and talk to resident and City Council member Dave Doherty to share your ideas. Dates: Dec. 29, 2026 from 5:30-7:30 PM Jan. 27, 2027 from 5:30-7:30 PM Feb. 24, 2027 from 5:30-7:30 PM If you have questions about this event/opportunity, feel free to reach out to Dave at ddoherty@cityofouray.com or 970-318-8342.",
@@ -6033,6 +6147,17 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray Community Center",
     imageUrl: "https://localist-images.azureedge.net/photos/54603706241349/huge/7e6afe735d02217c66034b9b4fe23c45b7cae0a4.jpg"
+  },
+  {
+    title: "Vinyasa Yoga",
+    link: "https://events.ourayridgwayevents.com/event/vinyasa-yoga",
+    description: "Vinyasa Yoga: Wednesdays 8:15-9:15 am This is a dynamic practice that will challenge, strengthen, and uplift you both physically and mentally. This practice moves through seven doorways or stages, starting by creating sacred space and connecting with your breath. Then we light the fire through a series of warmups and vinyasa flow including Surya Namaskar (sun salutations) A, B & C. The warm up prepares the body for strong holding postures and finishes with yin and conscious surrender in savasana. A sweat towel, water, mat and a sense of adventure are strongly suggested. Jenn Turner is a yoga teacher, functional fitness instructor, and retreat facilitator with more than 500 hours of yoga training and 12+ years of experience. Her work weaves together functional movement, breath, strength, mindfulness, and play to help people reconnect with their bodies and inner wisdom. …",
+    pubDate: "2026-12-30T15:15:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Decker Community Room",
+    imageUrl: "https://localist-images.azureedge.net/photos/54236148198717/huge/0ef86c6c8928d585b372ede1a89f6b6b76659d21.jpg"
   },
   {
     title: "New Year's Eve - Ouray Elks #492 Karaoke",
@@ -6102,6 +6227,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray Community Center, San Juan Room",
     imageUrl: "https://localist-images.azureedge.net/photos/50382168464273/huge/9567987a01fc4f1da8e171fabd1eb5b7bdbdccfa.jpg"
+  },
+  {
+    title: "Zumba Fitness with Tamra",
+    link: "https://events.ourayridgwayevents.com/event/zumba-fitness-with-tamra",
+    description: "Zumba is a high-energy, Latin-inspired dance fitness program designed as a fun, accessible workout for all skill levels. It combines fast and slow rhythms with aerobic, interval-training moves to improve cardiovascular health, burn calories, and tone muscles. Classes are often described as a \"fitness party\" that reduces stress. All levels of fitness and dance experience are welcome. Classes are $12 to drop in. Class packs are available for purchase (5 classes for $50, 10 classes for $95). And starting in January 2026, for members of the Ouray Hot Springs & Fitness Center, classes are only $6 (individual or in 5 or 10 packs). For more information, check out the instructor's website: https://zumba.com/p/zumbafitnesswithTamra or email Tamra at tamra.nichols@icloud.com . For updated class information, including last-minute changes or cancellations, follow the instructor's Zumba Facebook page at https://www.facebook.com/ZumbaFitnesswithTamra .",
+    pubDate: "2027-01-07T00:30:00.000Z",
+    endDate: "2027-02-11",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray Community Center",
+    imageUrl: "https://localist-images.azureedge.net/photos/52277881680293/huge/d6dbc20d05a7eadb839eec05d28a97b9a11130cd.jpg"
   },
   {
     title: "Movie Night @ The Wright: Echoes in The Canyon",
@@ -6473,21 +6610,21 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "The Wright Opera House",
     imageUrl: "https://localist-images.azureedge.net/photos/54746610778322/huge/c335b222f548eefa28312ff12b4b03741d5121f9.jpg"
+  },
+  {
+    title: "Mid-Winter Break - Ridgway Schools",
+    link: "https://events.ourayridgwayevents.com/event/mid-winter-break-ridgway-schools",
+    description: "Mid-winter break for Ridgway Schools, with students out of class for the holiday period. This community calendar listing marks the break dates for families in the Ridgway school district.",
+    pubDate: "2027-02-15T07:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "",
+    imageUrl: "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg"
   }
 ];
 
 const NORWOOD_EVENTS = [
-  {
-    title: "Norwood Sanitation District Meeting Canceled Rescheduled",
-    link: "https://www.norwoodtown.com/2026-12-10-norwood-sanitation-district-meeting-canceled-rescheduled",
-    description: "A previously scheduled Norwood Sanitation District meeting has been canceled and will be rescheduled. Check with the Town of Norwood for updates on the new meeting date and time.",
-    pubDate: "2026-12-10T12:00:00.000Z",
-    source: "norwood",
-    sourceLabel: "Town of Norwood",
-    category: "Government Meeting",
-    location: "Norwood, CO",
-    imageUrl: ""
-  },
   {
     title: "Norwood Sanitation District Meeting",
     link: "https://www.norwoodtown.com/2026-12-14-norwood-sanitation-district-meeting-meeting",
@@ -6776,6 +6913,28 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
+  },
+  {
+    title: "Movies Under the Stars",
+    link: "https://townofmountainvillage.com/explore/events/all-events/movies-under-the-stars/",
+    description: "Movies Under the Stars is a recurring outdoor film series held at the Conference Center Plaza in Mountain Village, screening on Saturday evenings at dusk from June 13 through August 15. The long-running community event brings together residents and visitors for movies under the open sky throughout the summer season.",
+    pubDate: "2027-01-16T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/35410/mus_social_1200x628_2026.png"
+  },
+  {
+    title: "Mind Blown Telluride",
+    link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-7/",
+    description: "Magician Ty Gallenbeck presents Mind Blown Telluride. Since 2016 this highly acclaimed show has become a favorite of locals, tourist and celebrities.",
+    pubDate: "2027-01-16T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/49016/mountain_village_website.jpg"
   }
 ];
 
@@ -7867,23 +8026,41 @@ const LEGAL_NOTICES = [
     caseNumber: "26CW3061"
   },
   {
-    title: "Sheriff's Foreclosure Sale -- 619 West Columbia Avenue Unit 156A, Telluride (Sale No. 26-128)",
-    entity: "San Miguel County Sheriff / The Tomboy Lodge Association, Inc.",
+    title: "Public Hearing -- Land Use Code Amendment, Employee Housing Impact Mitigation Fee Update (COL-000318)",
+    entity: "San Miguel County Board of County Commissioners / San Miguel County Planning Department",
     entityClass: "ent-county",
-    entityLogo: "assessor",
-    icon: "💰",
-    iconClass: "type-tax",
-    type: "Tax & Finance",
-    filterTag: "tax-finance",
-    summary: "San Miguel County Sheriff Dan Covault is conducting a judicial foreclosure sale pursuant to a District Court Judgment and Decree (Civil Action No. 2026 CV 30034) in favor of The Tomboy Lodge Association, Inc. against Inperspective, LLC, to satisfy an outstanding HOA lien balance of $15,449.81. The property is Unit 156, Building A, The Tomboy Lodge, known as 619 West Columbia Avenue, Unit 156A, Telluride, CO 81435. The public auction is scheduled for December 16, 2026 at 10:00 A.M. on the steps of the San Miguel County District Courthouse, 305 West Colorado Avenue, Telluride.",
-    deadline: "2026-12-16",
-    expires: "2026-12-16",
-    dates: "11/12",
-    papers: ["ttimes_1112"],
-    url: "https://www.telluridenews.com/news/legals/article_88be68bb-ea46-4015-9b5f-01e0e2540cfc.html",
-    address: "619 West Columbia Avenue, Unit 156A, Telluride, CO 81435 (Unit 156, Building A, The Tomboy Lodge, Reception No. 289112, San Miguel County)",
-    noticeKey: "sheriffs-foreclosure-26-128-tomboy-lodge",
-    caseNumber: "2026 CV 30034"
+    entityLogo: "county",
+    icon: "🏛️",
+    iconClass: "type-rfp",
+    type: "Public Notice",
+    filterTag: "public-entity",
+    summary: "The San Miguel County Board of County Commissioners is being asked to consider an amendment to Land Use Code Section 5-1303G that would raise the Employee Housing Impact Mitigation Fee exemption threshold to 2,500 sq. ft. or less and lower the impact mitigation rate for proposed residences 8,500 sq. ft. or smaller. A public hearing is scheduled for 10:00 a.m. on Wednesday, January 6, 2027, at 333 West Colorado Avenue, 2nd Floor, Telluride, CO, and online. Written comments must be received by noon on December 31, 2026, to ensure full consideration.",
+    deadline: "2027-01-06",
+    expires: "2027-01-06",
+    dates: "12/17",
+    papers: ["ttimes_1217"],
+    url: "https://www.telluridenews.com/news/legals/article_12f96260-d6f2-4250-87f6-6454f44e47b6.html",
+    address: "333 West Colorado Avenue, 2nd Floor, Telluride, CO 81435",
+    noticeKey: "luc-amendment-5-1303G-2027"
+  },
+  {
+    title: "Summons -- Quiet Title / Civil Action, Dianne M. Pauls Revocable Trust v. Banzet et al., Served on Donald M. Koll (2026CV30052)",
+    entity: "Dianne M. Pauls Revocable Trust (Trustees: Dianne M. Pauls, Kara P. Gray, Trevor C. Pauls)",
+    entityClass: "ent-county",
+    entityLogo: "county",
+    icon: "🏛️",
+    iconClass: "type-rfp",
+    type: "Public Notice",
+    filterTag: "public-entity",
+    summary: "Trustees of the Dianne M. Pauls Revocable Trust have filed a civil complaint in San Miguel County District Court, naming as defendants the unknown heirs of Henry G. Banzet, Donald M. Koll, William Parsons, the San Miguel County Board of Commissioners, and all unknown persons claiming an interest in the subject property. This summons is directed to Donald M. Koll (deceased) and his unknown heirs, requiring a written answer or response to be filed within 21 days of in-state service or 35 days of out-of-state service. Failure to respond may result in a default judgment being entered against the named defendants.",
+    deadline: "2026-12-18",
+    expires: "2027-02-17",
+    dates: "12/17",
+    papers: ["ttimes_1217"],
+    url: "https://www.telluridenews.com/news/legals/article_12f96260-d6f2-4250-87f6-6454f44e47b6.html",
+    address: "305 West Colorado Avenue, Telluride, Colorado 81435 (San Miguel County District Court)",
+    noticeKey: "2026CV30052-summons-koll",
+    caseNumber: "2026CV30052"
   },
   {
     title: "Request for Proposal -- County Jail Medical Provider",

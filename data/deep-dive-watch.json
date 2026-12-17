@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T05:19:23.413Z",
+ "generated": "2026-12-17T12:44:50.646Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -18,9 +18,17 @@
      "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams"
     }
    ],
-   "recent": [],
+   "recent": [
+    {
+     "source": "telluride",
+     "date": "2026-12-16",
+     "title": "Historic & Architectural Review Commission - Dec 16 2026",
+     "snippet": "The December 16 HARC meeting is dominated by the Carhenge Redevelopment Project — three separate preliminary large-scale applications covering Buildings E1/E2/E3, D1/D2, and C/B/A at 700 W Pacific…"
+    }
+   ],
    "developments": [],
    "stale": [
+    "Carhenge / Shandoka: telluride discussed it on 2026-12-16 (\"Historic & Architectural Review Commission - Dec 16 2026\") but the deep dive was last edited 2026-10-26.",
     "Carhenge / Shandoka: timeline entry \"Council resolution puts the Carhenge consolidation decision…\" (Oct 27, 2026) is still marked upcoming but the date has passed.",
     "Carhenge / Shandoka: timeline entry \"HARC takes up Shandoka's four buildings\" (Nov 18, 2026) is still marked upcoming but the date has passed."
    ]
@@ -113,19 +121,12 @@
      "date": "2026-12-03",
      "title": "Board of County Commissioner meeting -Special",
      "snippet": "A special BOCC session with two distinct parts. First, budget adjustments for 2027: the board will work through potential amendments including clarifying the wildfire mitigation budget, a $50,000…"
-    },
-    {
-     "source": "telluride",
-     "date": "2026-12-02",
-     "title": "Ecology Commission - Dec 02 2026",
-     "snippet": "The Ecology Commission takes up a proposed ordinance that would phase out combustion-powered lawn and garden equipment townwide — first for leaf blowers by January 1, 2028, then for all other covered…"
     }
    ],
    "developments": [],
    "stale": [
     "Wildfire Resiliency: county discussed it on 2026-12-09 (\"Board of County Commissioners Regular Meeting\") but the deep dive was last edited 2026-06-01.",
-    "Wildfire Resiliency: county discussed it on 2026-12-03 (\"Board of County Commissioner meeting -Special\") but the deep dive was last edited 2026-06-01.",
-    "Wildfire Resiliency: telluride discussed it on 2026-12-02 (\"Ecology Commission - Dec 02 2026\") but the deep dive was last edited 2026-06-01."
+    "Wildfire Resiliency: county discussed it on 2026-12-03 (\"Board of County Commissioner meeting -Special\") but the deep dive was last edited 2026-06-01."
    ]
   },
   "diamond": {

@@ -1,22 +1,18 @@
 {
-  "hash": "b1afe15371381b9ef5a19479cbce491bdd291ad6",
-  "lede": "The biggest thing on the board this week is Thursday's SMART special meeting, where directors vote to hire a new Executive Director for the regional transit authority — a leadership call with direct bearing on the gondola funding fight and the 3A aftermath. The same day, Telluride's Planning and Zoning Commission holds two public hearings, including the Shandoka Lot PUD on Black Bear Road, while TMVOA members face a live vote on the 2027 budget. Thursday also brings the county's mill levy certifications and a consequential question at the Medical Center about a potential CommonSpirit Health partnership.",
+  "hash": "389a5cd2aab34ce0c4b5260ab0a5d114195752ba",
+  "lede": "The biggest thing on the board this week is Thursday's TMVOA budget meeting, where members can actually vote to veto the 2027 budget — that's real HOA law power, and it doesn't come around often. Same day, the Town's Planning and Zoning Commission holds public hearings on the Shandoka Lot redevelopment at 860 Black Bear Road and a lot consolidation on West Colorado, while SMART convenes a special Zoom session to vote on a new Executive Director. Thursday into Friday, the County certifies 2027 mill levies and the Medical Center board takes up whether to pursue a partnership with CommonSpirit Health.",
   "notable": [
     {
       "id": 1,
-      "stake": "Members vote to accept or veto the 2027 TMVOA budget."
-    },
-    {
-      "id": 2,
-      "stake": "Whining Pig seeks approval to expand its licensed premises in two phases."
+      "stake": "Members can veto the 2027 TMVOA budget under Colorado HOA law."
     },
     {
       "id": 3,
-      "stake": "Two public hearings: a lot consolidation and the long-running Shandoka PUD."
+      "stake": "Public hearings on Shandoka PUD and a West Colorado lot consolidation."
     },
     {
       "id": 5,
-      "stake": "SMART board votes to hire a new Executive Director for regional transit."
+      "stake": "SMART votes to hire a new Executive Director amid gondola funding debate."
     },
     {
       "id": 7,
@@ -24,7 +20,11 @@
     },
     {
       "id": 8,
-      "stake": "Medical Center board decides whether to pursue a CommonSpirit Health partnership."
+      "stake": "Medical Center board decides whether to pursue CommonSpirit Health partnership."
+    },
+    {
+      "id": 2,
+      "stake": "Whining Pig seeks permanent expansion of its licensed premises on Colorado Ave."
     }
   ]
 }

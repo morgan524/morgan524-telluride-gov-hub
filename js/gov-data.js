@@ -287,6 +287,15 @@ const COUNTY_CACHED_DATA = [
     location: "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
     civicClerkId: 1082,
     note: null
+  },
+  {
+    date: "March 17, 2027",
+    time: "9:30 AM",
+    title: "Board of County Commissioners Meeting",
+    type: "bocc",
+    location: "333 West Colorado Ave, 2nd Floor, Telluride, CO 81435",
+    civicClerkId: 1148,
+    note: null
   }
 ];
 
@@ -1174,16 +1183,6 @@ const TELLURIDE_HARC_URL = 'https://telluride.gov/100/Historic-and-Architectural
 const TELLURIDE_CACHE_DATE = '2026-12-17';
 
 const TELLURIDE_CACHED_DATA = [
-  {
-    date: "December 16, 2026",
-    title: "HARC Meeting",
-    board: "harc",
-    location: "Rebekah Hall, 113 W Columbia Ave",
-    civicWebId: 8028,
-    time: "5:30 PM",
-    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8028",
-    packetUrl: "https://telluride-co.civicweb.net/document/450125/"
-  },
   {
     date: "January 20, 2027",
     title: "HARC Meeting",
