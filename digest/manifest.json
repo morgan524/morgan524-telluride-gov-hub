@@ -8,6 +8,14 @@
       "weekStart": "2026-12-21",
       "audience": "Weekly Update",
       "file": "digest/week.html"
+    },
+    "past": {
+      "name": "Past Meetings",
+      "subject": "Past Meetings - December 11 - December 17, 2026",
+      "covers": "Meetings December 11 - December 17, 2026",
+      "weekStart": "2026-12-21",
+      "audience": "Past Meetings",
+      "file": "digest/past.html"
     }
   }
 }
