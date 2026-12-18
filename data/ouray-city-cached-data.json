@@ -28,5 +28,15 @@
     "boardbookId": 781408,
     "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=781408",
     "packetUrl": "https://meetings.boardbook.org/Public/DownloadAgenda/2503?meeting=781408"
+  },
+  {
+    "date": "December 21, 2026",
+    "time": "6:00 PM",
+    "title": "Ouray City Council Regular Meeting",
+    "board": "council",
+    "location": "Ouray Community Center, 320 6th Ave, Ouray, CO 81427",
+    "boardbookId": 779022,
+    "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=779022",
+    "packetUrl": "https://meetings.boardbook.org/Public/DownloadAgenda/2503?meeting=779022"
   }
 ]

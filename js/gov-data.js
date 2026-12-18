@@ -143,7 +143,7 @@ const COUNTY_CACHED_DATA = [
     civicClerkId: 1188,
     note: null,
     special: true,
-    packetUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1188/files/agenda/2116"
+    packetUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1188/files/agenda/2117"
   },
   {
     date: "December 28, 2026",
@@ -379,10 +379,18 @@ const TMVOA_CACHED_DATA = [
   },
   {
     date: "December 17, 2026",
-    title: "TMVOA Members Budget Meeting",
-    board: "other",
+    title: "TMVOA Members Budget &amp; Board of Directors Meeting",
+    board: "board",
     agendaUrl: "https://tmvoa.org/site/assets/files/4893/tmvoa_members_meeting_agenda_12_17_26-1.pdf",
     packetUrl: "https://tmvoa.org/site/assets/files/4893/tmvoa_members_meeting_packet_12_17_26_v2.pdf",
+    location: "Mountain Village, CO (see agenda for Zoom link)"
+  },
+  {
+    date: "December 17, 2026",
+    title: "TMVOA Members Budget &amp; Board of Directors Meeting December 17, 2026 Part 2",
+    board: "board",
+    agendaUrl: "https://tmvoa.org/site/assets/files/5056/tmvoa_members_meeting_agenda_12_17_26.pdf",
+    packetUrl: "https://tmvoa.org/site/assets/files/5056/tmvoa_members_meeting_packet_12_17_26_v2.pdf",
     location: "Mountain Village, CO (see agenda for Zoom link)"
   },
   {
@@ -435,16 +443,6 @@ const MV_CACHE_DATE = '2026-12-18';
 
 const MV_CACHED_DATA = [
   {
-    date: "December 17, 2026",
-    time: "1:30 PM - 2:10 PM",
-    title: "Town Council Meeting",
-    board: "tc",
-    agendaUrl: "https://townofmountainvillage.com/site/assets/files/50425/december_17-_2026_special_town_council_meeting_agenda.pdf",
-    packetUrl: "https://townofmountainvillage.com/site/assets/files/50426/december_17-_2026_town_council_special_meeting_packet.pdf",
-    special: true,
-    location: "Town Hall, 455 Mountain Village Blvd, Suite A"
-  },
-  {
     date: "January 7, 2027",
     time: "10:00 AM - 3:00 PM",
     title: "Design Review Board",
@@ -493,6 +491,17 @@ const MV_CACHED_DATA = [
     time: "10:00 AM - 3:00 PM",
     title: "Design Review Board",
     board: "drb",
+    agendaUrl: null,
+    packetUrl: null,
+    special: false,
+    location: "Town Hall, 455 Mountain Village Blvd, Suite A",
+    note: "Agenda typically posted the Friday before."
+  },
+  {
+    date: "March 18, 2027",
+    time: "2:00 PM - 7:00 PM",
+    title: "Town Council Meeting",
+    board: "tc",
     agendaUrl: null,
     packetUrl: null,
     special: false,
@@ -1130,6 +1139,16 @@ const OURAY_CITY_CACHED_DATA = [
     boardbookId: 781408,
     agendaUrl: "https://meetings.boardbook.org/Public/Agenda/2503?meeting=781408",
     packetUrl: "https://meetings.boardbook.org/Public/DownloadAgenda/2503?meeting=781408"
+  },
+  {
+    date: "December 21, 2026",
+    time: "6:00 PM",
+    title: "Ouray City Council Regular Meeting",
+    board: "council",
+    location: "Ouray Community Center, 320 6th Ave, Ouray, CO 81427",
+    boardbookId: 779022,
+    agendaUrl: "https://meetings.boardbook.org/Public/Agenda/2503?meeting=779022",
+    packetUrl: "https://meetings.boardbook.org/Public/DownloadAgenda/2503?meeting=779022"
   }
 ];
 

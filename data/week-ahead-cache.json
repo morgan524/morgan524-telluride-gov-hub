@@ -1,6 +1,6 @@
 {
-  "hash": "1488dfbc68c2e4a67ce6ae87618f4fec8c928629",
-  "lede": "The biggest thing on the government calendar this week is Telluride Medical Center's board meeting Thursday to decide whether to keep pursuing a partnership with CommonSpirit Health — a question that could reshape how this valley gets its healthcare for years to come. Same day, the County Commissioners meet to certify mill levies for every taxing entity in San Miguel County, locking in what property owners will pay in 2027. On the community side, it's a full week: Bears Ears Partnership talks land conservation Friday at KOTO, Craig Childs brings his Dark Night storytelling event over the weekend, and the library is running a string of holiday programming for kids and families.",
+  "hash": "064efe4eb79a8a4d9f497a35bd599725db0ad77e",
+  "lede": "The biggest thing on the government calendar this week is a decision about Telluride Medical Center's future: the board meets Thursday to decide whether to keep pursuing a partnership with CommonSpirit Health, which would reshape how this valley gets its healthcare for years to come. The county commissioners also convene twice — Thursday and Sunday — to certify the 2027 mill levies, locking in what every property taxpayer in San Miguel County will owe next year. On the community side, Bears Ears Partnership is in town Friday evening, and the holiday calendar is packed through the week.",
   "notable": [
     {
       "id": 0,
@@ -8,11 +8,15 @@
     },
     {
       "id": 1,
-      "stake": "Board decides whether to continue pursuing a CommonSpirit Health partnership for the medical center."
+      "stake": "Board decides whether to keep pursuing a CommonSpirit Health partnership for the medical center."
     },
     {
       "id": 6,
-      "stake": "Commissioners vote to certify 2027 mill levies, setting property tax collections for all county taxing entities."
+      "stake": "Commissioners vote to certify 2027 mill levies, setting property tax collections countywide."
+    },
+    {
+      "id": 7,
+      "stake": "Public hearings on two ordinances and first reading of natural medicine facility regulations."
     }
   ]
 }

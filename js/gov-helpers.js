@@ -408,7 +408,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "telluride|2027-01-12|Town Council - Jan 12 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330","sv":4,"ph":"0e228495dc74b352"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330","sv":4,"ph":"a3abcdff82cb3f5b"},
 
   "norwood|2027-01-13|Board of Trustees Meeting":
     {"sv":4,"ph":"b858cb282617fb09"},
@@ -438,7 +438,10 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://www.norwoodtown.com/files/bfe769a7e/12.17.2026+P%26Z+BOA+Agenda+-+Cancel.docx","sv":4},
 
   "county|2026-12-21|Board of County Commissioner Special Meeting":
-    {"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/1188/files/agenda/2115","sv":4}
+    {"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/1188/files/agenda/2115","sv":4},
+
+  "ouraycity|2026-12-21|Ouray City Council Regular Meeting":
+    {"agendaUrl":"https://meetings.boardbook.org/Public/Agenda/2503?meeting=779022","sv":4}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -729,7 +732,10 @@ const MEETING_PREVIEWS = {
     "The Norwood Planning and Zoning Commission's scheduled meeting for December 21, 2026 has been cancelled. No agenda items or planning and zoning matters will be heard at this time.",
 
   "county|2026-12-21|Board of County Commissioner Special Meeting":
-    "Board will consider certifying tax levies and revenue for all taxing entities for 2027, with Finance Director Ramona Rummel presenting the motion. The meeting is a brief special session scheduled for approximately 15 minutes."
+    "Board will consider certifying tax levies and revenue for all taxing entities for 2027, with Finance Director Ramona Rummel presenting the motion. The meeting is a brief special session scheduled for approximately 15 minutes.",
+
+  "ouraycity|2026-12-21|Ouray City Council Regular Meeting":
+    "Council is expected to consider remote participation by Councilor Hart, approve consent items including liquor licenses and permits for the Wright Opera House, and hold public hearings on second readings of ordinances amending city code regarding the fire department and Main Street Committee membership."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -1212,7 +1218,10 @@ const MANUAL_SUMMARIES = {
     "The December 21 Norwood Planning and Zoning Commission / Board of Adjustment meeting has been cancelled.",
 
   "county|2026-12-21|Board of County Commissioner Special Meeting":
-    "A short, focused session — just one substantive item on the table. Finance Director Ramona Rummel brings the annual levy certification: the Board of County Commissioners (BOCC) votes to certify the mill levies and revenue figures for all taxing entities operating in San Miguel County for 2027. It's a required step in the budget calendar, not a discretionary one, and the meeting is set to adjourn by 9:45 AM."
+    "A short, focused session — just one substantive item on the table. Finance Director Ramona Rummel brings the annual levy certification: the Board of County Commissioners (BOCC) votes to certify the mill levies and revenue figures for all taxing entities operating in San Miguel County for 2027. It's a required step in the budget calendar, not a discretionary one, and the meeting is set to adjourn by 9:45 AM.",
+
+  "ouraycity|2026-12-21|Ouray City Council Regular Meeting":
+    "Two ordinances reach second reading and public hearing: one amending the municipal code's fire department provisions, the other adjusting membership of the Main Street Committee. A third ordinance — first reading — would impose time, place and manner restrictions on natural medicine facilities, the kind of local regulation Colorado municipalities have been working through since voters legalized psychedelic-assisted therapy. On the resolution side, Council takes up a second amendment to the Mineral Farms water use agreement (extending service outside city limits), a memorandum of understanding (MOU) with Ouray County, a commercial lease for city office space at 320 Sixth Avenue, a vision statement for the Ouray Ice Park, and a master service agreement with Circular Action Alliance for participation in the state's producer responsibility recycling program. The consent agenda covers routine liquor and event permits for the Friends of the Wright Opera House and Cie Gallery."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -3586,6 +3595,15 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
+    title: "Town Council adopts 2027 fees and charges",
+    source: "Town of Telluride",
+    date: "November 24, 2026",
+    newsTopic: "government",
+    copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
+    href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
+    img: ""
+  },
+  {
     title: "Town Manager's Report",
     source: "Town of Ridgway",
     date: "December 7, 2026",
@@ -4396,28 +4414,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 })();
 
 const KOTO_COMMUNITY_EVENTS = [
-  {
-    title: "Up-Off Gymnastics, Dance, and Spanish",
-    link: "https://koto.org/event/up-off-gymnastics-dance-and-spanish/2026-12-18/",
-    description: "We are a MOBILE family business offering non-competitive Gymnastics, Preschool Spanish, & Dance classes to the San Miguel County area. Tia Uphoff was a competitive gymnast and an instructor for 20+ years, helping children develop balance, flexibility, strength and proper tumbling techniques while using positive reinforcement and encouragement for success. Infant to Age 5 — Padres & Pequenos Class – $10.00 per class This class invites adults & kids to participate in Educational songs, in English & Spanish, with intro to gymnastics. Sign up at any time and get started weekly. Fridays — 11:15-11:40 am @ Lone Cone Library Norwood K to 3rd Grade week Session 8 Week Winter Session $150 for the 8 sessions. Thursdays – 430-530 pm @ Lone Cone Library Norwood For more information and to register: Contact Tia @ liv2danz247@gmail.com or find us on Facebook!",
-    pubDate: "2026-12-18T10:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Lone Cone Library Norwood",
-    imageUrl: "https://koto.org/wp-content/uploads/2025/06/Messenger_creation_3FA37E27-C0AC-4E9D-ABF5-592710E68D81.jpeg"
-  },
-  {
-    title: "Coffee, Croissants & Cribbage",
-    link: "https://koto.org/event/coffee-croissants-cribbage-2/",
-    description: "Coffee, croissants and cribbage is back! Come by the library Magazine Room 10-11:30am for friendly competition, free coffee and pastries, and community connection. May the nibs be with you.",
-    pubDate: "2026-12-18T10:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/dec-6.png"
-  },
   {
     title: "The Land Can't Wait: An Evening with Bears Ears Partnership",
     link: "https://koto.org/event/the-land-cant-wait-an-evening-with-bears-ears-partnership/",
@@ -5904,7 +5900,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
     description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
     pubDate: "2026-12-18T20:30:00.000Z",
-    endDate: "2027-02-13",
+    endDate: "2027-02-16",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -8023,6 +8019,23 @@ const LEGAL_NOTICES = [
     address: "305 West Colorado Avenue, Telluride, Colorado 81435 (San Miguel County District Court)",
     noticeKey: "2026CV30052-summons-koll",
     caseNumber: "2026CV30052"
+  },
+  {
+    title: "Request for Proposal -- County Jail Medical Provider",
+    entity: "San Miguel County",
+    entityClass: "ent-county",
+    entityLogo: "county",
+    icon: "🏛️",
+    iconClass: "type-rfp",
+    type: "Request for Proposal",
+    filterTag: "public-entity",
+    summary: "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
+    deadline: "Closes 2/20/2026",
+    expires: "2026-02-20",
+    dates: "12/18",
+    url: "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
+    address: "",
+    smcBidID: "212"
   }
 ];
 

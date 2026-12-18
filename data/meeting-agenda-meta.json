@@ -515,7 +515,7 @@
   "telluride|2027-01-12|Town Council - Jan 12 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330",
     "sv": 4,
-    "ph": "0e228495dc74b352"
+    "ph": "a3abcdff82cb3f5b"
   },
   "norwood|2027-01-13|Board of Trustees Meeting": {
     "sv": 4,
@@ -564,6 +564,10 @@
   },
   "county|2026-12-21|Board of County Commissioner Special Meeting": {
     "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1188/files/agenda/2115",
+    "sv": 4
+  },
+  "ouraycity|2026-12-21|Ouray City Council Regular Meeting": {
+    "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=779022",
     "sv": 4
   }
 }

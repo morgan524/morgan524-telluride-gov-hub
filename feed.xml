@@ -6,14 +6,14 @@
     <atom:link href="https://livabletelluride.org/feed.xml" rel="self" type="application/rss+xml" />
     <description>This week&apos;s upcoming Gov-Hub meetings and community events across the Telluride region (Town of Telluride, Mountain Village, San Miguel County, the Sheridan Opera House, The Alibi, Wilkinson Library, KOTO, telluride.com, and more).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:35:20 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:47:56 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>📅 The Week Ahead — Dec 18–24</title>
       <link>https://livabletelluride.org/events.html</link>
       <guid isPermaLink="false">https://livabletelluride.org/week-ahead/2026-50</guid>
-      <pubDate>Fri, 18 Dec 2026 17:35:20 GMT</pubDate>
-      <description><![CDATA[The biggest thing on the government calendar this week is Telluride Medical Center's board meeting Thursday to decide whether to keep pursuing a partnership with CommonSpirit Health — a question that could reshape how this valley gets its healthcare for years to come. Same day, the County Commissioners meet to certify mill levies for every taxing entity in San Miguel County, locking in what property owners will pay in 2027. On the community side, it's a full week: Bears Ears Partnership talks land conservation Friday at KOTO, Craig Childs brings his Dark Night storytelling event over the weekend, and the library is running a string of holiday programming for kids and families.]]></description>
+      <pubDate>Fri, 18 Dec 2026 21:47:56 GMT</pubDate>
+      <description><![CDATA[The biggest thing on the government calendar this week is a decision about Telluride Medical Center's future: the board meets Thursday to decide whether to keep pursuing a partnership with CommonSpirit Health, which would reshape how this valley gets its healthcare for years to come. The county commissioners also convene twice — Thursday and Sunday — to certify the 2027 mill levies, locking in what every property taxpayer in San Miguel County will owe next year. On the community side, Bears Ears Partnership is in town Friday evening, and the holiday calendar is packed through the week.]]></description>
       <category>The Week Ahead</category>
     </item>
     <item>
@@ -38,7 +38,7 @@ A short end-of-year budget meeting with three financial housekeeping items. Firs
 
 One item drives this special meeting: whether to continue exploring a partnership with CommonSpirit Health. That's the whole of it — a single consequential question about the district's future affiliation that the board will take up before adjourning.
 
-⚡ Why it matters: Board decides whether to continue pursuing a CommonSpirit Health partnership for the medical center.]]></description>
+⚡ Why it matters: Board decides whether to keep pursuing a CommonSpirit Health partnership for the medical center.]]></description>
       <category>Meeting</category>
       <category>Telluride Medical Center</category>
     </item>
@@ -118,19 +118,6 @@ Live music all winter at Mountain Lodge Telluride in Mountain Village. Local act
       <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_12_03_45.jpg" medium="image" />
       <category>Community Event</category>
       <category>Wilkinson Public Library</category>
-    </item>
-    <item>
-      <title>[Fri, Dec 18] Up-Off Gymnastics, Dance, and Spanish</title>
-      <link>https://koto.org/event/up-off-gymnastics-dance-and-spanish/2026-12-18/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/up%20off%20gymnastics%20dance%7C2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2025/06/Messenger_creation_3FA37E27-C0AC-4E9D-ABF5-592710E68D81.jpeg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
-📍 Lone Cone Library Norwood
-
-We are a MOBILE family business offering non-competitive Gymnastics, Preschool Spanish, & Dance classes to the San Miguel County area. Tia Uphoff was a competitive gymnast and an instructor for 20+ years, helping children develop balance, flexibility, strength and proper tumbling techniques while using positive reinforcement and encouragement for success. Infant to Age 5 — Padres & Pequenos Class – $10.00 per class This class invites adults & kids to participate in Educational songs, in English & Spanish, with intro to gymnastics. Sign up at any time and get started weekly. Fridays — 11:15-11:40 am @ Lone Cone Library Norwood K to 3rd Grade week Session 8 Week Winter Session $150 for the 8 sessions. Thursdays – 430-530 pm @ Lone Cone Library Norwood For more information and to register: Contact Tia @ liv2danz247@gmail.com or find us on Facebook!]]></description>
-      <media:content url="https://koto.org/wp-content/uploads/2025/06/Messenger_creation_3FA37E27-C0AC-4E9D-ABF5-592710E68D81.jpeg" medium="image" />
-      <category>Community Event</category>
-      <category>KOTO</category>
     </item>
     <item>
       <title>[Fri, Dec 18] You &amp; Me / Tu Y Yo</title>
@@ -404,20 +391,22 @@ The December 21 Norwood Planning and Zoning Commission / Board of Adjustment mee
 
 A short, focused session — just one substantive item on the table. Finance Director Ramona Rummel brings the annual levy certification: the Board of County Commissioners (BOCC) votes to certify the mill levies and revenue figures for all taxing entities operating in San Miguel County for 2027. It's a required step in the budget calendar, not a discretionary one, and the meeting is set to adjourn by 9:45 AM.
 
-⚡ Why it matters: Commissioners vote to certify 2027 mill levies, setting property tax collections for all county taxing entities.]]></description>
+⚡ Why it matters: Commissioners vote to certify 2027 mill levies, setting property tax collections countywide.]]></description>
       <category>Meeting</category>
       <category>San Miguel County</category>
     </item>
     <item>
-      <title>[Meeting] Ouray City Council Regular Meeting — 2026-12-21</title>
-      <link>https://meetings.boardbook.org/Public/Organization/2503</link>
+      <title>⚡ [Meeting] Ouray City Council Regular Meeting — 2026-12-21</title>
+      <link>https://livabletelluride.org/gov-hub.html</link>
       <guid isPermaLink="false">https://livabletelluride.org/meeting/ouraycity%7C2026-12-21%7COuray%20City%20Council%20Regular%20Meeting</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[City of Ouray • 2026-12-21
+      <description><![CDATA[ouraycity • 2026-12-21
 
-Regular meeting on the City of Ouray's published schedule. The agenda is usually posted on BoardBook about a week ahead.]]></description>
+Two ordinances reach second reading and public hearing: one amending the municipal code's fire department provisions, the other adjusting membership of the Main Street Committee. A third ordinance — first reading — would impose time, place and manner restrictions on natural medicine facilities, the kind of local regulation Colorado municipalities have been working through since voters legalized psychedelic-assisted therapy. On the resolution side, Council takes up a second amendment to the Mineral Farms water use agreement (extending service outside city limits), a memorandum of understanding (MOU) with Ouray County, a commercial lease for city office space at 320 Sixth Avenue, a vision statement for the Ouray Ice Park, and a master service agreement with Circular Action Alliance for participation in the state's producer responsibility recycling program. The consent agenda covers routine liquor and event permits for the Friends of the Wright Opera House and Cie Gallery.
+
+⚡ Why it matters: Public hearings on two ordinances and first reading of natural medicine facility regulations.]]></description>
       <category>Meeting</category>
-      <category>City of Ouray</category>
+      <category>ouraycity</category>
     </item>
     <item>
       <title>[Mon, Dec 21] Elf – The Musical</title>
@@ -431,6 +420,19 @@ LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilario
       <media:content url="https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg" medium="image" />
       <category>Community Event</category>
       <category>KOTO</category>
+    </item>
+    <item>
+      <title>[Tue, Dec 22] The Very Merry Market</title>
+      <link>https://www.telluride.com/event/the-very-merry-market/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/the%20very%20merry%20market%7C2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/60167/website_event_header_image_2000x1000.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
+📍 Telluride, CO
+
+Celebrate the season at The Very Merry Market - a cozy, one-day holiday makers’ market inside the Telluride …]]></description>
+      <media:content url="https://www.telluride.com/site/assets/files/60167/website_event_header_image_2000x1000.800x533.webp" medium="image" />
+      <category>Community Event</category>
+      <category>Telluride.com</category>
     </item>
     <item>
       <title>[Meeting] Regular Board Meeting — 2026-12-24</title>

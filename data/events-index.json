@@ -37,32 +37,19 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours…",
     "type": "Community",
-    "endDate": "2027-02-13"
+    "endDate": "2027-02-16"
   },
   {
-    "title": "Up-Off Gymnastics, Dance, and Spanish",
-    "href": "https://koto.org/event/up-off-gymnastics-dance-and-spanish/2026-12-18/",
+    "title": "Coffee, Croissants and Cribbage",
+    "href": "https://telluridelibrary.libcal.com/event/18070073?hs=a",
     "date": "2026-12-18",
     "time": "10:00 AM",
-    "location": "Lone Cone Library Norwood",
-    "town": "Norwood",
-    "img": "https://koto.org/wp-content/uploads/2025/06/Messenger_creation_3FA37E27-C0AC-4E9D-ABF5-592710E68D81.jpeg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "We are a MOBILE family business offering non-competitive Gymnastics, Preschool Spanish, & Dance classes to the San Miguel County area. Tia Uphoff was a competitive gymnast and an instructor for 20+ years, helping children develop balance,…",
-    "type": "Music"
-  },
-  {
-    "title": "Coffee, Croissants & Cribbage",
-    "href": "https://koto.org/event/coffee-croissants-cribbage-2/",
-    "date": "2026-12-18",
-    "time": "10:00 AM",
-    "location": "Wilkinson Public Library, Telluride",
+    "location": "Magazine Room",
     "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/dec-6.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Coffee, croissants and cribbage is back! Come by the library Magazine Room 10-11:30am for friendly competition, free coffee and pastries, and community connection. May the nibs be with you.",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_12_03_45.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "10:00 AM – 11:30 AM · Coffee, croissants and cribbage is back! Come by the library Magazine Room 10-11:30am for friendly competition, free coffee and pastries, and community connection. May the nibs be with you.",
     "type": "Community"
   },
   {
