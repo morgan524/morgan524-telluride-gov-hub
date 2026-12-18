@@ -1,23 +1,10 @@
 {
- "generated": "2026-12-17T19:40:30.999Z",
+ "generated": "2026-12-18T00:23:52.776Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
    "lastUpdated": "2026-10-26",
-   "upcoming": [
-    {
-     "source": "telluride",
-     "sourceLabel": "Town of Telluride",
-     "title": "Planning & Zoning Commission",
-     "date": "2026-12-17",
-     "time": "5:30 PM",
-     "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
-     "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
-     "zoomLink": "https://us06web.zoom.us/meeting/register/OC4r5SGcR6S0q5DBnXPh8Q",
-     "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams"
-    }
-   ],
+   "upcoming": [],
    "recent": [
     {
      "source": "telluride",

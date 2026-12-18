@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-17T19:40:31.002Z",
+ "generated": "2026-12-18T00:23:52.777Z",
  "pinned": false,
- "topic": "carhenge",
- "topicLabel": "Carhenge / Shandoka",
- "headline": "Carhenge / Shandoka goes before Planning & Zoning Commission on Thursday, December 17",
- "blurb": "Two public hearing items are on the docket. First is a preliminary small-scale subdivision at 335 W Colorado Avenue, where San Miguel County — the owner — is asking to consolidate three existing lots in the Historic Commercial zone into a single 9,375-square-foot lot.",
+ "topic": "medcenter",
+ "topicLabel": "Telluride Medical Center",
+ "headline": "Telluride Medical Center goes before Board Meeting -- Special Meeting on Friday, December 18",
+ "blurb": "One item drives this special meeting: whether to continue exploring a partnership with CommonSpirit Health. That's the whole of it — a single consequential question about the district's future affiliation that the board will take up before adjourning.",
  "images": [],
  "deepDive": {
-  "label": "Carhenge / Shandoka",
-  "href": "/deep-dive-carhenge.html"
+  "label": "Telluride Medical Center",
+  "href": "/deep-dive-medcenter.html"
  },
  "meeting": {
-  "title": "Planning & Zoning Commission",
-  "sourceLabel": "Town of Telluride",
-  "date": "2026-12-17",
-  "humanDate": "Thursday, December 17",
-  "time": "5:30 PM",
-  "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-  "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
+  "title": "Board Meeting -- Special Meeting",
+  "sourceLabel": "Telluride Regional Medical Center",
+  "date": "2026-12-18",
+  "humanDate": "Friday, December 18",
+  "time": "8:30 AM",
+  "location": "500 W Pacific Ave, Telluride / Zoom",
+  "agendaUrl": "https://www.tellmed.org/files/6375d1326/THD+Special+Bd+Mtg+Agenda+12.18.26.pdf",
   "hasAgenda": true,
-  "packetUrl": "https://telluride-co.civicweb.net/document/450243/",
-  "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8110",
-  "zoomLink": "https://us06web.zoom.us/meeting/register/OC4r5SGcR6S0q5DBnXPh8Q",
-  "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams"
+  "packetUrl": "",
+  "link": "https://www.tellmed.org/files/6375d1326/THD+Special+Bd+Mtg+Agenda+12.18.26.pdf",
+  "zoomLink": "https://us02web.zoom.us/j/2225137277?omn=84786813935&from=addon",
+  "livestream": ""
  }
 }

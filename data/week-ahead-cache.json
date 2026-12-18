@@ -1,30 +1,18 @@
 {
-  "hash": "389a5cd2aab34ce0c4b5260ab0a5d114195752ba",
-  "lede": "The biggest thing on the board this week is Thursday's TMVOA budget meeting, where members can actually vote to veto the 2027 budget — that's real HOA law power, and it doesn't come around often. Same day, the Town's Planning and Zoning Commission holds public hearings on the Shandoka Lot redevelopment at 860 Black Bear Road and a lot consolidation on West Colorado, while SMART convenes a special Zoom session to vote on a new Executive Director. Thursday into Friday, the County certifies 2027 mill levies and the Medical Center board takes up whether to pursue a partnership with CommonSpirit Health.",
+  "hash": "1949febb2cb70e43691367fca61594a432fafc3b",
+  "lede": "The biggest thing on the calendar this week is the Telluride Medical Center board taking up — in what appears to be a specially called meeting on December 18 — whether to keep pursuing a partnership with CommonSpirit Health, a decision that could reshape how this valley gets its healthcare for a long time. Same day, the San Miguel County commissioners meet to certify 2027 mill levies and hold two public hearings on budget amendments, which is how your property tax picture for next year gets locked in. On the community side, Friday evening brings a Bears Ears Partnership talk for anyone paying attention to public lands.",
   "notable": [
     {
+      "id": 0,
+      "stake": "Board sets 2027 mill levies and holds public hearings on county budget amendments."
+    },
+    {
       "id": 1,
-      "stake": "Members can veto the 2027 TMVOA budget under Colorado HOA law."
-    },
-    {
-      "id": 3,
-      "stake": "Public hearings on Shandoka PUD and a West Colorado lot consolidation."
-    },
-    {
-      "id": 5,
-      "stake": "SMART votes to hire a new Executive Director amid gondola funding debate."
-    },
-    {
-      "id": 7,
-      "stake": "County certifies 2027 mill levies, setting property tax collections for all entities."
-    },
-    {
-      "id": 8,
-      "stake": "Medical Center board decides whether to pursue CommonSpirit Health partnership."
+      "stake": "Board decides whether to keep pursuing a CommonSpirit Health partnership — major for local healthcare."
     },
     {
       "id": 2,
-      "stake": "Whining Pig seeks permanent expansion of its licensed premises on Colorado Ave."
+      "stake": "Same CommonSpirit partnership question; attend whichever session is open to the public."
     }
   ]
 }
