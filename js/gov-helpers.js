@@ -435,7 +435,10 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8451","sv":4,"ph":"5f91e2820cb1d1ac"},
 
   "norwood|2026-12-21|Planning and Zoning Commission 12.21.2026 P&amp;Z BOA Metting Cancelled Meeting":
-    {"agendaUrl":"https://www.norwoodtown.com/files/bfe769a7e/12.17.2026+P%26Z+BOA+Agenda+-+Cancel.docx","sv":4}
+    {"agendaUrl":"https://www.norwoodtown.com/files/bfe769a7e/12.17.2026+P%26Z+BOA+Agenda+-+Cancel.docx","sv":4},
+
+  "county|2026-12-21|Board of County Commissioner Special Meeting":
+    {"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/1188/files/agenda/2115","sv":4}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -725,8 +728,8 @@ const MEETING_PREVIEWS = {
   "norwood|2026-12-21|Planning and Zoning Commission 12.21.2026 P&amp;Z BOA Metting Cancelled Meeting":
     "The Norwood Planning and Zoning Commission's scheduled meeting for December 21, 2026 has been cancelled. No agenda items or planning and zoning matters will be heard at this time.",
 
-  "county|2026-12-18|Board of County Commissioners Special Meeting":
-    "Board will consider a proposed amendment to the Land Use Code updating the Employee Housing Impact Mitigation Fee exemption threshold, and will hold a public hearing on 2026 supplemental budget requests for San Miguel County and the Solid Waste Disposal District."
+  "county|2026-12-21|Board of County Commissioner Special Meeting":
+    "Board will consider certifying tax levies and revenue for all taxing entities for 2027, with Finance Director Ramona Rummel presenting the motion. The meeting is a brief special session scheduled for approximately 15 minutes."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -746,7 +749,7 @@ const REGIONAL_NEWS_ARTICLES = [
     date: "December 17, 2026",
     newsTopic: "community",
     copy: "",
-    href: "https://www.ouraynews.com/2026/12/16/suite-dreams/?ta_paidstory",
+    href: "https://www.ouraynews.com/2026/12/16/suite-dreams/",
     img: ""
   },
   {
@@ -790,13 +793,13 @@ const REGIONAL_NEWS_ARTICLES = [
     img: ""
   },
   {
-    title: "Send us your celebrations!",
+    title: "Good For You!",
     source: "Ouray County Plaindealer",
     sourceKey: "ouray-plaindealer",
     date: "December 17, 2026",
     newsTopic: "community",
     copy: "The “Good For You!” page is a place for reader-submitted photos illustrating community, celebrations and more. Want to submit a photo for publication? Here are some guidelines for submissions: This page is dedicated to photos of people doing community-related activities here in the region or celebra",
-    href: "https://www.ouraynews.com/2026/12/16/send-us-celebrations-20261217-0308-261848/?ta_paidstory",
+    href: "https://www.ouraynews.com/2026/12/16/send-us-celebrations-20261217-0308-261848/",
     img: ""
   },
   {
@@ -901,17 +904,7 @@ const REGIONAL_NEWS_ARTICLES = [
   }
 ];  // 7 regional feeds (West End, Ouray, …)
 const SMC_ALERTS = [
-  {
-    title: "All County offices closed at 12:00 p.m. on Thursday 12/17",
-    source: "San Miguel County",
-    sourceLabel: "San Miguel County",
-    category: "Alert",
-    date: "2026-12-16",
-    pubDate: "2026-12-16T22:00:15.000Z",
-    copy: "All County offices will close at 12:0 p.m. noon on Thursday, 12/17. We apologize gor any inconvenience.",
-    href: "https://www.sanmiguelcountyco.gov/AlertCenter.aspx?AID=558",
-    img: ""
-  }
+
 ];              // SMC AlertCenter items
 const ENGAGE_MEETINGS = [
   {
@@ -1216,7 +1209,10 @@ const MANUAL_SUMMARIES = {
     "The January 12 Telluride Housing Authority agenda hasn't been posted yet.",
 
   "norwood|2026-12-21|Planning and Zoning Commission 12.21.2026 P&amp;Z BOA Metting Cancelled Meeting":
-    "The December 21 Norwood Planning and Zoning Commission / Board of Adjustment meeting has been cancelled."
+    "The December 21 Norwood Planning and Zoning Commission / Board of Adjustment meeting has been cancelled.",
+
+  "county|2026-12-21|Board of County Commissioner Special Meeting":
+    "A short, focused session — just one substantive item on the table. Finance Director Ramona Rummel brings the annual levy certification: the Board of County Commissioners (BOCC) votes to certify the mill levies and revenue figures for all taxing entities operating in San Miguel County for 2027. It's a required step in the budget calendar, not a discretionary one, and the meeting is set to adjourn by 9:45 AM."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -2618,6 +2614,42 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "Soil: Where It All Begins",
+    source: "Telluride Times",
+    date: "December 18, 2026",
+    firstSeen: "2026-12-18",
+    newsTopic: "education",
+    copy: "Students across the district competed in the Shavano Conservation District's annual poster contest, this year focused on soil conservation. The goal is getting young people thinking about natural resources early. Winners were recently recognized.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/norwood_post/article_6967f9a8-c977-440e-9e78-d3b7531823d7.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/c/82/c826f691-c745-4c75-906f-d310cba51005/6b1d75c80e6de.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Future Farmers of American congratulations",
+    source: "Telluride Times",
+    date: "December 18, 2026",
+    firstSeen: "2026-12-18",
+    newsTopic: "education",
+    copy: "JD Johnson, a Norwood student, received a $1,750 FFA Supervised Agricultural Experience grant to buy a trap thrower for shotgun skills training. The project benefits students of all ages while building JD's own leadership along the way.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/norwood_post/article_f6baf3ea-da5e-436d-9733-a2756c2dc414.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/c0/dc05e85a-2fc0-44dc-99ee-403ca60adca1/6b1d74ca81974.image.png",
+    imgHiRes: true
+  },
+  {
+    title: "Miners trounce Panthers",
+    source: "Telluride Times",
+    date: "December 18, 2026",
+    firstSeen: "2026-12-18",
+    newsTopic: "community",
+    copy: "Telluride's boys basketball team bounced back from a rough Friday with a 67-41 win over Lake County at the Grand Mesa Classic in Collbran. Senior Gage Wilson led with 14 points and 14 rebounds, while 11 different Miners scored. Reserves outscored Lake County's bench 18-0.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/sports/article_af1cbe6b-0c8a-4f85-a748-23e413a02234.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/3c/93c5cdce-6397-4d32-bde6-0b8b66abe132/6b205a690f197.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "Better living this winter with second languages and games",
     source: "Telluride Times",
     date: "December 18, 2026",
@@ -3370,15 +3402,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     newsTopic: "government",
     copy: "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
     href: "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
-    img: ""
-  },
-  {
-    title: "All County offices closed at 12:00 p.m. on Thursday 12/17",
-    source: "San Miguel County",
-    date: "December 16, 2026",
-    newsTopic: "community",
-    copy: "All County offices will close at 12:0 p.m. noon on Thursday, 12/17. We apologize gor any inconvenience.",
-    href: "https://www.sanmiguelcountyco.gov/AlertCenter.aspx?AID=558",
     img: ""
   },
   {
@@ -5696,84 +5719,16 @@ const OURAY_COUNTY_EVENTS = [
 
 const OURAY_RIDGWAY_EVENTS = [
   {
-    title: "Functional Fitness - Strength & Mobility Training For Women",
-    link: "https://events.ourayridgwayevents.com/event/functional-fitness-strength-mobility-training-for-women-8391",
-    description: "Welcome to Ridgway's functional strength and mobility training for women. Functional means we focus on movements that mimic everyday activities and improve overall mobility, strength and fitness. Exercises often work multiple muscle groups simultaneously, improving coordination and stability. I love the female group setting because we get a chance to really connect and not only get stronger physically but build real community. Come for a drop in and get a taste or commit long term to transformation, vitality and longevity. All levels are welcome. Let's do hard things together! Every Tuesday & Thursday 8:15-9:15 am / Please check the website for dates and sign up! Location: 1075 Sherman St, Suite 201 / Weehawken Dance Studio (RIGS Building on the corner of Sherman and Amelia) Parking and entrance to the building are on N. Amelia St. …",
-    pubDate: "2026-12-17T15:15:00.000Z",
-    endDate: "2026-12-31",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Weehawken Ridgway (Old Schoolhouse)",
-    imageUrl: "https://localist-images.azureedge.net/photos/54236057466628/huge/10f1882bcc97fe1b7ad4209e2431edd0781a413f.jpg"
-  },
-  {
-    title: "Cimarron Gathering Place: Tuesdays & Thursdays",
-    link: "https://events.ourayridgwayevents.com/event/cimarron-gathering-place-5106",
-    description: "To see the calendar for each day's detailed schedule of events go to www.gotorocc.org/cimarron-gathering-place . Scheduled activities include: tai chi, Qi Gong, games, crafts, discussion groups, talks and more. All are welcome!!",
-    pubDate: "2026-12-17T16:00:00.000Z",
-    endDate: "2026-12-31",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Ouray County Fairgrounds and 4H Events Center",
-    imageUrl: "https://localist-images.azureedge.net/photos/54648998656681/huge/71db3a4d90dfd3fe16017e677d6af366a282b9ab.jpg"
-  },
-  {
     title: "Guided Tour: Historic Beaumont Hotel & Spa",
     link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
     description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
-    pubDate: "2026-12-17T20:30:00.000Z",
+    pubDate: "2026-12-18T20:30:00.000Z",
     endDate: "2027-02-13",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
     location: "Beaumont Hotel & Spa",
     imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
-  },
-  {
-    title: "Ouray Public Library After School Children's Story Time",
-    link: "https://events.ourayridgwayevents.com/event/ouray-public-library-after-school-childrens-story-time",
-    description: "Join us to hear the history of hot chocolate and try a little taste of the treat!",
-    pubDate: "2026-12-17T23:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Ouray Public Library",
-    imageUrl: "https://localist-images.azureedge.net/photos/54569117759347/huge/93ff06125c7a9f8445abc08502f3b43eae8bd4be.jpg"
-  },
-  {
-    title: "Ouray Chamber Business After Hours",
-    link: "https://events.ourayridgwayevents.com/event/ouray-chamber-business-after-hours-4193",
-    description: "Join Alpine Bank for the December Business After Hours sponsored by the Ouray Chamber. This is an annual holiday event hosted by Alpine Bank, and a really fun evening with the community! There will be food, drinks, an UGLY SWEATER CONTEST, and prizes!",
-    pubDate: "2026-12-18T00:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Alpine Bank Ouray",
-    imageUrl: "https://localist-images.azureedge.net/photos/54658718782847/huge/1353eb6508462e6d3f834c003ee4568ed4f6fa73.jpg"
-  },
-  {
-    title: "Floating Lotus Trivia Night – December 2026",
-    link: "https://events.ourayridgwayevents.com/event/floating-lotus-trivia-night-december-2026",
-    description: "Trivia Night at Floating Lotus Brewery! Join us Thursday, December 3 and Thursday, December 17 from 7–9 PM for a lively night of questions, drinks and friendly competition. Grab a table, bring your team, and learn more at floatinglotusbrewery.com.",
-    pubDate: "2026-12-18T02:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Floating Lotus Brewery",
-    imageUrl: "https://localist-images.azureedge.net/photos/51579855188578/huge/de5019ffbfacf4a9f5e85d8a14961584c70e7873.jpg"
-  },
-  {
-    title: "Movie Night @ The Wright: How The Grinch Stole Christmas",
-    link: "https://events.ourayridgwayevents.com/event/movie-night-the-wright-how-the-grinch-stole-christmas",
-    description: "Dr. Seuss’ How the Grinch Stole Christmas (2000) brings the beloved storybook to life, with Jim Carrey as the Grinch, a grumpy green loner who lives high on Mount Crumpit with his loyal dog, Max. Down below, the Whos of Whoville love Christmas more than anything, and the Grinch can’t stand one bit of it. When a kind and curious little girl named Cindy Lou Who starts to wonder why the Grinch is so grouchy, she sets out to bring him back into the town’s celebration. But the Grinch has a plan of his own, and it involves a Santa suit, a sleigh, and every present in Whoville. Along the way, he learns that Christmas might mean a little bit more than he thought. A colorful, silly, and big-hearted holiday comedy, directed by Ron Howard and narrated by Anthony Hopkins, and one the whole family can enjoy together. …",
-    pubDate: "2026-12-18T02:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "The Wright Opera House",
-    imageUrl: "https://localist-images.azureedge.net/photos/54736227994107/huge/bc19dd3f9a5000faee0a5421c1e509b9747207af.jpg"
   },
   {
     title: "Ridgway HS Boys Basketball vs. Caprock Academy",
@@ -5891,6 +5846,30 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/51631061496012/huge/ef9e5facb2d933bc015ffe261fc1ecd0508088c8.jpg"
   },
   {
+    title: "Functional Fitness - Strength & Mobility Training For Women",
+    link: "https://events.ourayridgwayevents.com/event/functional-fitness-strength-mobility-training-for-women-8391",
+    description: "Welcome to Ridgway's functional strength and mobility training for women. Functional means we focus on movements that mimic everyday activities and improve overall mobility, strength and fitness. Exercises often work multiple muscle groups simultaneously, improving coordination and stability. I love the female group setting because we get a chance to really connect and not only get stronger physically but build real community. Come for a drop in and get a taste or commit long term to transformation, vitality and longevity. All levels are welcome. Let's do hard things together! Every Tuesday & Thursday 8:15-9:15 am / Please check the website for dates and sign up! Location: 1075 Sherman St, Suite 201 / Weehawken Dance Studio (RIGS Building on the corner of Sherman and Amelia) Parking and entrance to the building are on N. Amelia St. …",
+    pubDate: "2026-12-22T15:15:00.000Z",
+    endDate: "2026-12-31",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Weehawken Ridgway (Old Schoolhouse)",
+    imageUrl: "https://localist-images.azureedge.net/photos/54236057466628/huge/10f1882bcc97fe1b7ad4209e2431edd0781a413f.jpg"
+  },
+  {
+    title: "Cimarron Gathering Place: Tuesdays & Thursdays",
+    link: "https://events.ourayridgwayevents.com/event/cimarron-gathering-place-5106",
+    description: "To see the calendar for each day's detailed schedule of events go to www.gotorocc.org/cimarron-gathering-place . Scheduled activities include: tai chi, Qi Gong, games, crafts, discussion groups, talks and more. All are welcome!!",
+    pubDate: "2026-12-22T16:00:00.000Z",
+    endDate: "2026-12-31",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray County Fairgrounds and 4H Events Center",
+    imageUrl: "https://localist-images.azureedge.net/photos/54648998656681/huge/71db3a4d90dfd3fe16017e677d6af366a282b9ab.jpg"
+  },
+  {
     title: "Brooke White",
     link: "https://events.ourayridgwayevents.com/event/brooke-white-6996",
     description: "Live Music\\ https://coloradoboydepot.com/calendar/",
@@ -5906,7 +5885,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
     description: "Enjoy an evening of music with songwriters from near and far all winter long.",
     pubDate: "2026-12-23T00:00:00.000Z",
-    endDate: "2027-02-10",
+    endDate: "2027-02-16",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -5981,6 +5960,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray Elks Lodge #492",
     imageUrl: "https://localist-images.azureedge.net/photos/54790288844954/huge/da98a55ad4553b9c74d64ea13c24f315ddfe5678.jpg"
+  },
+  {
+    title: "Steps Tavern Presents Karaoke Night",
+    link: "https://events.ourayridgwayevents.com/event/steps-tavern-presents-karaoke-night-6356",
+    description: "Steps Tavern Presents Karaoke Night. Doors Open at 8:00 PM every Thursday Night.",
+    pubDate: "2027-01-01T03:00:00.000Z",
+    endDate: "2027-02-12",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Steps Tavern",
+    imageUrl: "https://localist-images.azureedge.net/photos/54808965147887/huge/ced11df7ce850168900e6e83b1535552b7793f6e.jpg"
   },
   {
     title: "Polar Plunge",
@@ -6439,6 +6430,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/mid-winter-break-ridgway-schools",
     description: "",
     pubDate: "2027-02-15T07:00:00.000Z",
+    endDate: "2027-02-16",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",

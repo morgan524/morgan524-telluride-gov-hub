@@ -75,6 +75,17 @@
     "packetUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1107/files/agenda/2114"
   },
   {
+    "date": "December 21, 2026",
+    "time": "9:30 AM",
+    "title": "Board of County Commissioner Special Meeting",
+    "type": "other",
+    "location": "333 West Colorado Ave 2nd Floor, Telluride, CO 81435",
+    "civicClerkId": 1188,
+    "note": null,
+    "special": true,
+    "packetUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1188/files/agenda/2116"
+  },
+  {
     "date": "December 28, 2026",
     "time": "4:00 PM",
     "title": "Open Space Commission Meeting",

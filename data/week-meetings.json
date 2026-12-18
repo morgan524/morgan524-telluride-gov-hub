@@ -40,6 +40,26 @@
     "hook": ""
   },
   {
+    "source": "county",
+    "sourceLabel": "San Miguel County",
+    "title": "Board of County Commissioner Special Meeting",
+    "date": "2026-12-21",
+    "time": "9:30 AM",
+    "location": "333 West Colorado Ave 2nd Floor, Telluride, CO 81435",
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1188/files",
+    "packetUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1188/files/agenda/2116",
+    "link": "https://sanmiguelcoco.portal.civicclerk.com/event/1188/files",
+    "hasAgenda": true,
+    "summary": "A short, focused session — just one substantive item on the table. Finance Director Ramona Rummel brings the annual levy certification: the Board of County Commissioners (BOCC) votes to certify the mill levies and revenue figures for all taxing entities operating in San Miguel County for 2027. It's a required step in the budget calendar, not a discretionary one, and the meeting is set to adjourn by 9:45 AM.",
+    "zoomLink": "",
+    "zoomMeetingId": "",
+    "zoomPasscode": "",
+    "zoomPhone": "",
+    "livestream": "https://www.youtube.com/@sanmiguelcountyco/streams",
+    "commentEmail": "bocc@sanmiguelcountyco.gov",
+    "hook": ""
+  },
+  {
     "source": "smart",
     "sourceLabel": "SMART Transit",
     "title": "SMART Gondola Advisory Committee",
