@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18 09:21 UTC",
+  "generated": "2026-12-18 17:36 UTC",
   "digests": {
     "weekly": {
       "name": "The Week Ahead Outlook",
@@ -12,7 +12,7 @@
     "past": {
       "name": "Past Meetings",
       "subject": "Past Meetings - December 11 - December 17, 2026",
-      "covers": "Meetings December 11 - December 17, 2026",
+      "covers": "Meetings Dec 14 to Dec 18, 2026",
       "weekStart": "2026-12-21",
       "audience": "Past Meetings",
       "file": "digest/past.html"
