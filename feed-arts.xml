@@ -6,7 +6,7 @@
     <atom:link href="https://livabletelluride.org/feed-arts.xml" rel="self" type="application/rss+xml" />
     <description>Concerts, film, theater, gallery openings, and festivals — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:21:13 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>[Fri, Dec 18] DJ Harry</title>
@@ -44,7 +44,7 @@ Live music all winter at Mountain Lodge Telluride in Mountain Village. Local act
 
 A short end-of-year budget meeting with three financial housekeeping items. First, the Board certifies the 2027 mill levies and revenue for all taxing entities in the county — the annual step that sets property tax collections for the coming year. Then two public hearings: one to adopt Resolution 2026-55 increasing 2026 budget appropriations for the county, and one where the Board sits as the San Miguel County Solid Waste Disposal District to approve a supplemental budget increase for that district via Resolution 2026-57. All three items are presented by Finance Director Ramona Rummel.
 
-⚡ Why it matters: Board sets 2027 mill levies and holds public hearings on county budget amendments.]]></description>
+⚡ Why it matters: Board sets 2027 property tax mill levies; two public budget hearings open.]]></description>
       <category>Meeting</category>
       <category>San Miguel County</category>
     </item>
@@ -57,7 +57,7 @@ A short end-of-year budget meeting with three financial housekeeping items. Firs
 
 One item drives this special meeting: whether to continue exploring a partnership with CommonSpirit Health. That's the whole of it — a single consequential question about the district's future affiliation that the board will take up before adjourning.
 
-⚡ Why it matters: Board decides whether to keep pursuing a CommonSpirit Health partnership — major for local healthcare.]]></description>
+⚡ Why it matters: Board votes on whether to pursue CommonSpirit Health partnership for the medical center.]]></description>
       <category>Meeting</category>
       <category>Telluride Medical Center</category>
     </item>
@@ -70,34 +70,22 @@ One item drives this special meeting: whether to continue exploring a partnershi
 
 One item drives this special meeting: whether to continue exploring a partnership with CommonSpirit Health. That's the whole of it — a single consequential question about the district's future affiliation that the board will take up before adjourning.
 
-⚡ Why it matters: Same CommonSpirit partnership question; attend whichever session is open to the public.]]></description>
+⚡ Why it matters: Same CommonSpirit affiliation question — consequential vote on the district's future.]]></description>
       <category>Meeting</category>
       <category>Medical Center</category>
     </item>
     <item>
-      <title>[Fri, Dec 18] Live Music: The Telluride Gold Kings</title>
-      <link>https://koto.org/event/live-music-the-telluride-gold-kings-4/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/live%20music%20the%20telluride%7C2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
-      <description><![CDATA[🎫 KOTO
-📍 Sheridan Historic Bar, Telluride
+      <title>[Fri, Dec 18] No School Movie Matinee: Home Alone</title>
+      <link>https://telluridelibrary.libcal.com/event/17282949?hs=a</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/no%20school%20movie%20matinee%7C2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 20:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_05_16_13_18.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
+📍 Program Room
 
-The Telluride Gold Kings start their Thursday evening shows for the winter at the Sheridan Historic Bar]]></description>
+1:00 PM – 3:00 PM · Kick off winter break with a showing of Home Alone at the library! &iexcl;Comienza la vacaciones de invierno con una proyecci&oacute;n de Mi Pobre Angelito en la biblioteca!]]></description>
+      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_05_16_13_18.png" medium="image" />
       <category>Community Event</category>
-      <category>KOTO</category>
-    </item>
-    <item>
-      <title>[Fri, Dec 18] Telluride Gold Kings Play the Sheridan Historic Bar</title>
-      <link>https://koto.org/event/telluride-gold-kings-play-the-sheridan-historic-bar-2/2026-12-17/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/telluride%20gold%20kings%20play%7C2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/GoldKings_July4-1.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
-📍 Sheridan Historic Bar, Telluride
-
-The Telluride Gold Kings play their weekly show at the Sheridan Historic Bar (note: No show on December 24 or 31)]]></description>
-      <media:content url="https://koto.org/wp-content/uploads/2026/12/GoldKings_July4-1.jpg" medium="image" />
-      <category>Community Event</category>
-      <category>KOTO</category>
+      <category>Wilkinson Public Library</category>
     </item>
     <item>
       <title>[Fri, Dec 18] The Land Can&apos;t Wait: An Evening with Bears Ears Partnership</title>

@@ -450,6 +450,14 @@ const DEEP_DIVE_UPDATES = [];
 // (data/daily-questions.json); votes live in Firestore daily_questions/{date}.
 const DAILY_QUESTIONS = [
   {
+    date: "2026-12-18",
+    title: "Your land, the county's fee — who wins?",
+    body: "At Tuesday's BOCC meeting, Allison and Gavin Ramsay are appealing the Acting Planning Director's dismissal of their employee housing mitigation fee challenge on Lot 3 Saddlehorn Lane. The case isn't resolved yet — the board still has to hear it.\n\nThe tension is real. Some residents see mitigation fees as a necessary tool for keeping workforce housing funded as development pressure grows. Others see them as an overreach that burdens individual landowners with a problem the whole community created.\n\nWhere do you come down — and does it matter whose lot it is?",
+    choices: ["Fees are a fair share", "Too much on the landowner", "Depends on the project", "It's complicated"],
+    sourceUrl: "/gov-hub.html",
+    topics: ["meeting"]
+  },
+  {
     date: "2026-12-17",
     title: "Fewer kids, fewer teachers — that's the math",
     body: "Enrollment at Telluride's school district has dropped from 752 students in 2025-26 to 691 this year, with projections pointing to roughly 670 next fall. The board is drafting a resolution to reduce teaching positions — exact FTE and cost savings still blank — with formal adoption set for January 19. Some will say the numbers speak for themselves: a district can't carry staffing that outpaces students. Others will push back — teachers are hard to recruit up here, and cuts made in a down year can hollow out a program for a generation. How do you weigh enrollment reality against the cost of losing staff you may not get back?",
@@ -680,14 +688,6 @@ const DAILY_QUESTIONS = [
     choices: ["Review is overdue", "Not worth the cost", "Depends on the scope", "It's complicated"],
     sourceUrl: "/gov-hub.html",
     topics: ["meeting"]
-  },
-  {
-    date: "2026-11-18",
-    title: "Exception or precedent?",
-    body: "The Telluride Housing Authority Subcommittee has a stack of requests on its plate — residents including Nichole Zangara, Jim Riley, and Anthony and Melannie Tavano are asking for exceptions to the Affordable Housing Guidelines around lenders and mortgages. That's a lot of individual cases at once.\n\nSome will see this as the system working: real people hitting real obstacles, and a process that lets them ask for relief. Others will wonder whether a pile of exception requests signals that the underlying guidelines need a harder look — or whether exceptions, granted often enough, quietly become the new rule.\n\nSo: when residents need exceptions to make affordable housing work for them, is that a feature of the system or a sign something's off?",
-    choices: ["It's the system working as intended", "Too many exceptions breaks the rules", "Time to revisit the guidelines", "It's complicated"],
-    sourceUrl: "/gov-hub.html",
-    topics: ["meeting"]
   }
 ];
 
@@ -725,17 +725,8 @@ const MEETING_PREVIEWS = {
   "norwood|2026-12-21|Planning and Zoning Commission 12.21.2026 P&amp;Z BOA Metting Cancelled Meeting":
     "The Norwood Planning and Zoning Commission's scheduled meeting for December 21, 2026 has been cancelled. No agenda items or planning and zoning matters will be heard at this time.",
 
-  "telluride|2026-12-17|San Miguel Authority for Regional Transportation - Dec 17 2026":
-    "Board will consider approving the meeting agenda and consent items, and voting on a resolution to offer employment to Steve Spade as the SMART Executive Director. The special meeting will be held virtually via Zoom on December 17, 2026.",
-
-  "telluride|2026-12-17|Liquor Licensing Authority - Dec 17 2026":
-    "The Liquor Licensing Authority will consider a permit application from FA Whining Pig Bars 10 LLC for a permanent modification of premises at 138 East Colorado Ave., and will review and approve draft minutes from the November 19, 2026 meeting.",
-
-  "telluride|2026-12-17|Planning & Zoning Commission - Dec 17 2026":
-    "The Telluride Planning & Zoning Commission will consider a preliminary small-scale subdivision application for 335 W Colorado Avenue at a December 17 public hearing. The commission will also approve minutes from its November meeting and hear staff announcements and public comment on non-agenda items.",
-
   "county|2026-12-18|Board of County Commissioners Special Meeting":
-    "Board will consider a Land Use Code amendment to update the Employee Housing Impact Mitigation Fee, review proposed 2026 supplemental budget requests for the county and Solid Waste Disposal District, and address routine county business during this special meeting in Telluride."
+    "Board will consider a proposed amendment to the Land Use Code updating the Employee Housing Impact Mitigation Fee exemption threshold, and will hold a public hearing on 2026 supplemental budget requests for San Miguel County and the Solid Waste Disposal District."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -755,7 +746,7 @@ const REGIONAL_NEWS_ARTICLES = [
     date: "December 17, 2026",
     newsTopic: "community",
     copy: "",
-    href: "https://www.ouraynews.com/2026/12/16/suite-dreams/",
+    href: "https://www.ouraynews.com/2026/12/16/suite-dreams/?ta_paidstory",
     img: ""
   },
   {
@@ -799,13 +790,13 @@ const REGIONAL_NEWS_ARTICLES = [
     img: ""
   },
   {
-    title: "Good For You!",
+    title: "Send us your celebrations!",
     source: "Ouray County Plaindealer",
     sourceKey: "ouray-plaindealer",
     date: "December 17, 2026",
     newsTopic: "community",
     copy: "The “Good For You!” page is a place for reader-submitted photos illustrating community, celebrations and more. Want to submit a photo for publication? Here are some guidelines for submissions: This page is dedicated to photos of people doing community-related activities here in the region or celebra",
-    href: "https://www.ouraynews.com/2026/12/16/send-us-celebrations-20261217-0308-261848/",
+    href: "https://www.ouraynews.com/2026/12/16/send-us-celebrations-20261217-0308-261848/?ta_paidstory",
     img: ""
   },
   {
@@ -3442,6 +3433,14 @@ const TELLURIDE_TIMES_ARTICLES = [
 
 const KOTO_NEWSCASTS = [
   {
+    title: "Newscast 12-17-26",
+    source: "KOTO Community Radio",
+    date: "December 18, 2026",
+    newsTopic: "government",
+    copy: "Norwood Approves 2027 Budget; West End Roundup with the San Miguel Basin Forum; A Shrink and a Shaman Walk into a Bar",
+    href: "https://koto.org/news/newscast-12-17-26/"
+  },
+  {
     title: "Newscast 12-16-26",
     source: "KOTO Community Radio",
     date: "December 17, 2026",
@@ -3496,14 +3495,6 @@ const KOTO_NEWSCASTS = [
     newsTopic: "community",
     copy: "Local Photographer Captures \"Where the West Rises\"; Chanukah Celebration Brings Light in the Darkness; Cat Movie Fisher with Risho Unda",
     href: "https://koto.org/news/newscast-12-4-26/"
-  },
-  {
-    title: "Newscast 12-3-26",
-    source: "KOTO Community Radio",
-    date: "December 4, 2026",
-    newsTopic: "community",
-    copy: "Noel Night Lights Up Norwood; West End Roundup with the San Miguel Basin Forum; Nucla’s Cosmic Cowboys Wrangle Robots",
-    href: "https://koto.org/news/newscast-12-3-26/"
   }
 ];
 
@@ -3515,14 +3506,6 @@ const KOTO_FEATURED_STORIES = [
     newsTopic: "community",
     copy: "Twice a week, the West End Hammers gather at the old Huntem Tires building in Nucla for wrestling practice. They take winning seriously — while also building confidence and community within the team.",
     href: "https://koto.org/news/west-end-hammers-hit-the-mats/"
-  },
-  {
-    title: "Nucla’s Cosmic Cowboys Wrangle Robots",
-    source: "KOTO Community Radio",
-    date: "December 4, 2026",
-    newsTopic: "education",
-    copy: "Nucla's Cosmic Cowboys take their LEGO robotics skills to competitions across the state. The team is part of an afterschool STEM program that aims to improve students' math scores — despite recent funding cuts.",
-    href: "https://koto.org/news/nuclas-cosmic-cowboys-wrangle-robots/"
   }
 ];
 
@@ -4214,61 +4197,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 
 const KOTO_COMMUNITY_EVENTS = [
   {
-    title: "Salon Night at Telluride Arts HQ",
-    link: "https://koto.org/event/salon-night-at-telluride-arts-hq/2026-12-17/",
-    description: "Salon Nights are inspired by the legendary Parisian salons—those lively gatherings where artists, thinkers, and dreamers came together to meet up, debate, collaborate, and inspire. We’re bringing that spirit into the present and rooting it here in Telluride. These are evenings for conversation and connection, not lectures or formal programming. They are casual, open, and intentionally unstructured, designed to create the atmosphere where ideas can collide, new friendships form, and creativity sparks. Imagine an evening where musicians talk with writers, painters meet photographers, filmmakers share stories with ceramicists—and the unexpected happens!",
-    pubDate: "2026-12-17T17:30:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Telluride Arts HQ, TELLURIDE",
-    imageUrl: "https://koto.org/wp-content/uploads/2025/12/Screenshot-2025-12-17-at-4.37.19-PM.png"
-  },
-  {
-    title: "Movie Screening: The Ascent with TASP",
-    link: "https://koto.org/event/movie-screening-the-ascent-with-tasp/",
-    description: "The Ascent is a highly acclaimed 2026 documentary that chronicles the inspiring and harrowing true story of Mandy Horvath, who sets out to crawl to the summit of Kilimanjaro on her hands. Premiering at the SXSW Film Festival, the film took home the prestigious Audience Award for Best Documentary Feature. The film follows Horvath's incredible six-day, 50-mile journey as she attempts to become the first female bilateral amputee to crawl to the 19,341 foot summit of Africa's highest peak without the use of prosthetic equipment. Intercut ith the mountain climb is a parallel narrative investigating the tragic night in 2014 when Horvath lost her legs. Beyond the adventure and mystery, the documentary is fundamentally about recovering from trauma, processing grief, and learning how to trust other people again.",
-    pubDate: "2026-12-17T17:30:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/AscentTASP.png"
-  },
-  {
-    title: "Live Music: The Telluride Gold Kings",
-    link: "https://koto.org/event/live-music-the-telluride-gold-kings-4/",
-    description: "The Telluride Gold Kings start their Thursday evening shows for the winter at the Sheridan Historic Bar",
-    pubDate: "2026-12-17T18:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Sheridan Historic Bar, Telluride",
-    imageUrl: ""
-  },
-  {
-    title: "Elf – The Musical",
-    link: "https://koto.org/event/elf-the-musical/2026-12-17/",
-    description: "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
-    pubDate: "2026-12-17T18:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Sheridan Opera House, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
-  },
-  {
-    title: "Telluride Gold Kings Play the Sheridan Historic Bar",
-    link: "https://koto.org/event/telluride-gold-kings-play-the-sheridan-historic-bar-2/2026-12-17/",
-    description: "The Telluride Gold Kings play their weekly show at the Sheridan Historic Bar (note: No show on December 24 or 31)",
-    pubDate: "2026-12-17T18:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Sheridan Historic Bar, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/GoldKings_July4-1.jpg"
-  },
-  {
     title: "Up-Off Gymnastics, Dance, and Spanish",
     link: "https://koto.org/event/up-off-gymnastics-dance-and-spanish/2026-12-18/",
     description: "We are a MOBILE family business offering non-competitive Gymnastics, Preschool Spanish, & Dance classes to the San Miguel County area. Tia Uphoff was a competitive gymnast and an instructor for 20+ years, helping children develop balance, flexibility, strength and proper tumbling techniques while using positive reinforcement and encouragement for success. Infant to Age 5 — Padres & Pequenos Class – $10.00 per class This class invites adults & kids to participate in Educational songs, in English & Spanish, with intro to gymnastics. Sign up at any time and get started weekly. Fridays — 11:15-11:40 am @ Lone Cone Library Norwood K to 3rd Grade week Session 8 Week Winter Session $150 for the 8 sessions. Thursdays – 430-530 pm @ Lone Cone Library Norwood For more information and to register: Contact Tia @ liv2danz247@gmail.com or find us on Facebook!",
@@ -4767,92 +4695,59 @@ const KOTO_COMMUNITY_EVENTS = [
 
 const WILKINSON_EVENTS = [
   {
-    title: "Yin Yang Yoga with Miriah",
-    link: "https://telluridelibrary.libcal.com/event/18155143?hs=a",
-    description: "9:00 AM – 10:00 AM · Yin Yang yoga is a combination of Vinyasa Flow (yang) incorporating Hatha and Kundalini with Yin Restorative poses.  We&#39;ll be warming up with some movement and Vinyasa flow and settle into longer yin restorative poses. Best of both worlds. Bring your own mat if you can; the library has a limited supply. This class is free and open to the public of all skill levels. Donations to the instructor are welcome.  Miriah has been local to Telluride area for over ten years and have been teaching yoga for six years. She owns her own herbal business, makes herbal products and co-hosts a weekly podcast. She also is an avid snowboarder, photographer, sticker artist and comedian.",
-    pubDate: "2026-12-17T16:00:00.000Z",
+    title: "Yoga for ALL with Jane & Jay",
+    link: "https://telluridelibrary.libcal.com/event/18155483?hs=a",
+    description: "8:30 AM – 9:45 AM · Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv Light. Donations are accepted. All bodies welcome.",
+    pubDate: "2026-12-18T15:30:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_05_08_13_53_35.jpg"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1715278303.jpg"
   },
   {
-    title: "Storytime / Hora De Cuentos",
-    link: "https://telluridelibrary.libcal.com/event/18240434?hs=a",
-    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
-    pubDate: "2026-12-17T17:30:00.000Z",
+    title: "Coffee, Croissants and Cribbage",
+    link: "https://telluridelibrary.libcal.com/event/18070073?hs=a",
+    description: "10:00 AM – 11:30 AM · Coffee, croissants and cribbage is back! Come by the library Magazine Room 10-11:30am for friendly competition, free coffee and pastries, and community connection. May the nibs be with you.",
+    pubDate: "2026-12-18T17:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_12_03_45.jpg"
+  },
+  {
+    title: "You & Me / Tu Y Yo",
+    link: "https://telluridelibrary.libcal.com/event/17874703?hs=a",
+    description: "10:30 AM – 11:00 AM · Join us every Friday for a fun and engaging parent-child program designed for preschoolers! Each week, we explore a new theme through hands-on activities that spark creativity.    &iexcl;Acomp&aacute;&ntilde;enos todos los viernes en un programa divertido y din&aacute;mico para padres e hijos, dise&ntilde;ado para ni&ntilde;os en edad preescolar! Cada semana exploramos un tema nuevo a trav&eacute;s de actividades pr&aacute;cticas que estimulan la creatividad.",
+    pubDate: "2026-12-18T17:30:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Kids Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_30_13_07_23.png"
   },
   {
-    title: "Littles On the Move",
-    link: "https://telluridelibrary.libcal.com/event/13960374?hs=a",
-    description: "3:30 PM – 4:30 PM · Join us at this inclusive and welcoming playgroup for children ages 0-3 and their grownups. We have tunnels, a ball pit, instruments, and sensory activities. &Uacute;nase a nosotros en este grupo de juego inclusivo y acogedor para ni&ntilde;os de 0 a 3 a&ntilde;os y sus adultos. Habr&aacute; t&uacute;neles, piscina de bolas, instrumentos y actividades sensoriales.",
-    pubDate: "2026-12-17T22:30:00.000Z",
+    title: "No School Movie Matinee: Home Alone",
+    link: "https://telluridelibrary.libcal.com/event/17282949?hs=a",
+    description: "1:00 PM – 3:00 PM · Kick off winter break with a showing of Home Alone at the library! &iexcl;Comienza la vacaciones de invierno con una proyecci&oacute;n de Mi Pobre Angelito en la biblioteca!",
+    pubDate: "2026-12-18T20:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714667770.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_05_16_13_18.png"
   },
   {
-    title: "Decoración De Galletas Familiares",
-    link: "https://telluridelibrary.libcal.com/event/18042752?hs=a",
-    description: "3:30 PM – 5:30 PM · &iexcl;Acomp&aacute;&ntilde;anos en Ah Haa! Tendremos galletas y decoraciones, y estaremos ah&iacute; hasta que se acaben las galletas ;)",
-    pubDate: "2026-12-17T22:30:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Ahh Haa School of Arts",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_18_17_01_49.png"
-  },
-  {
-    title: "The Spark Lab: Cookie Decoration at Ah Haa",
-    link: "https://telluridelibrary.libcal.com/event/17292180?hs=a",
-    description: "3:30 PM – 5:30 PM · Join us at Ah Haa! We'll have cookies and fun decorations, and we'll be there until the cookies run out ;)",
-    pubDate: "2026-12-17T22:30:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Wilkinson Public Library",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_18_17_09_32.png"
-  },
-  {
-    title: "Teen & Kid Chess Club",
-    link: "https://telluridelibrary.libcal.com/event/18058593?hs=a",
-    description: "4:00 PM – 5:00 PM · Join the WPL every Thursday after school in December for our Teen & Kid Chess Club. This is a chess club open to all levels of players. Boards will be provided.  &iexcl;&Uacute;nete a la WPL todos los jueves despu&eacute;s de la escuela en diciembre para nuestro Club de Ajedrez para ninos y adolescentes! Es un club abierto a jugadores de todos los niveles. Se proporcionar&aacute;n los tableros.",
-    pubDate: "2026-12-17T23:00:00.000Z",
+    title: "Teen Cookie Decorating / Decoración De Galletas Para Adolescentes",
+    link: "https://telluridelibrary.libcal.com/event/18062055?hs=a",
+    description: "1:00 PM – 3:00 PM · Join us at the library for an afternoon of frosting, sprinkles, and creativity. We will provide the cookies and all the decorating supplies. This program is for teens in 6th-12th grades. Acomp&aacute;&ntilde;enos en la biblioteca para una tarde de glaseado, chispas de colores, y creatividad. Nosotros proporcionaremos las galletas y todos los materiales para decorar. Este programa es para adolescentes en grados 6 a 12.",
+    pubDate: "2026-12-18T20:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Teen Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_13_23_26.jpg"
-  },
-  {
-    title: "Cancer Support Group",
-    link: "https://telluridelibrary.libcal.com/event/16067717?hs=a",
-    description: "5:00 PM – 6:00 PM · Join us for a supportive and compassionate space at our Cancer Support Group held every 3rd Thursday of the month from 5:00 PM to 6:00 PM . This group is designed for individuals currently experiencing cancer and for those who are in remission, offering a safe and welcoming environment for sharing personal stories, experiences, and encouragement. Whether you&#39;re navigating your cancer journey or reflecting on the road to recovery, this group provides emotional support and the opportunity to connect with others who understand your unique challenges. Come and find strength in the community, share your experiences, and know you&#39;re not alone in your journey.",
-    pubDate: "2026-12-18T00:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Meeting Room #6 - large",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_02_26_11_55_25.jpg"
-  },
-  {
-    title: "Movie Screening: The Ascent with TASP",
-    link: "https://telluridelibrary.libcal.com/event/17816244?hs=a",
-    description: "5:30 PM – 7:00 PM · The Ascent is a highly acclaimed 2026 documentary that chronicles the inspiring and harrowing true story of Mandy Horvath, who sets out to crawl to the summit of Kilimanjaro on her hands. Premiering at the SXSW Film Festival, the film took home the prestigious Audience Award for Best Documentary Feature.  The film follows Horvath&#39;s incredible six-day, 50-mile journey as she attempts to become the first female bilateral amputee to crawl to the 19,341 foot summit of Africa&#39;s highest peak without the use of prosthetic equipment. Intercut ith the mountain climb is a parallel narrative investigating the tragic night in 2014 when Horvath lost her legs. Beyond the adventure and mystery, the documentary is fundamentally about recovering from trauma, processing grief, and learning how to trust other people again.",
-    pubDate: "2026-12-18T00:30:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_15_15_18.jpg"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_17_05_24.png"
   }
 ];
 
@@ -4886,18 +4781,6 @@ const HUMANE_SOCIETY_ANIMALS = [
  * Seeded 2026-05-29 with 3 events so the Events tab shows content
  * on Day 1; bot overwrites on first run. */
 const ALIBI_EVENTS = [
-  {
-    title: "Wild Love Tigress",
-    link: "https://www.alibitelluride.com/calendar#eca-event=wild-love-tigress",
-    description: "An explosive funk band complete with horns, backing singers and the full spectru...",
-    pubDate: "2026-12-17",
-    time: "9:00 PM",
-    source: "alibi",
-    sourceLabel: "The Alibi",
-    category: "Live Music",
-    location: "The Alibi • Telluride, CO",
-    imageUrl: "https://1v09t9hszk.ucarecd.net/abac4fc9-1234-481d-af73-ae5227ee3cfb/-/crop/660x330/0,96/-/preview/"
-  },
   {
     title: "DJ Harry",
     link: "https://www.alibitelluride.com/calendar#eca-event=dj-harry-1",

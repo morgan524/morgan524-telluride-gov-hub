@@ -1,11 +1,17 @@
 {
- "generated": "2026-12-18T00:23:52.776Z",
+ "generated": "2026-12-18T09:21:05.832Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
    "lastUpdated": "2026-10-26",
    "upcoming": [],
    "recent": [
+    {
+     "source": "telluride",
+     "date": "2026-12-17",
+     "title": "Planning & Zoning Commission - Dec 17 2026",
+     "snippet": "Two public hearing items are on the docket. First is a preliminary small-scale subdivision at 335 W Colorado Avenue, where San Miguel County — the owner — is asking to consolidate three existing lots…"
+    },
     {
      "source": "telluride",
      "date": "2026-12-16",
@@ -15,9 +21,11 @@
    ],
    "developments": [],
    "stale": [
+    "Carhenge / Shandoka: telluride discussed it on 2026-12-17 (\"Planning & Zoning Commission - Dec 17 2026\") but the deep dive was last edited 2026-10-26.",
     "Carhenge / Shandoka: telluride discussed it on 2026-12-16 (\"Historic & Architectural Review Commission - Dec 16 2026\") but the deep dive was last edited 2026-10-26.",
     "Carhenge / Shandoka: timeline entry \"Council resolution puts the Carhenge consolidation decision…\" (Oct 27, 2026) is still marked upcoming but the date has passed.",
-    "Carhenge / Shandoka: timeline entry \"HARC takes up Shandoka's four buildings\" (Nov 18, 2026) is still marked upcoming but the date has passed."
+    "Carhenge / Shandoka: timeline entry \"HARC takes up Shandoka's four buildings\" (Nov 18, 2026) is still marked upcoming but the date has passed.",
+    "Carhenge / Shandoka: timeline entry \"Shandoka Preliminary PUD returns to P&Z\" (Dec 17, 2026) is still marked upcoming but the date has passed."
    ]
   },
   "medcenter": {
@@ -76,20 +84,13 @@
      "date": "2026-12-04",
      "title": "Special Town Council - Dec 04 2026",
      "snippet": "This special meeting is a single-item public hearing: Town Council sits as an appellate body to review a challenge to HARC's September 16, 2026 approval of a new construction project at 208 S Fir…"
-    },
-    {
-     "source": "county",
-     "date": "2026-12-03",
-     "title": "Board of County Commissioner meeting -Special",
-     "snippet": "A special BOCC session with two distinct parts. First, budget adjustments for 2027: the board will work through potential amendments including clarifying the wildfire mitigation budget, a $50,000…"
     }
    ],
    "developments": [],
    "stale": [
     "Code Changes & Accelerated Review: telluride discussed it on 2026-12-15 (\"Town Council - Dec 15 2026\") but the deep dive was last edited 2026-07-19.",
     "Code Changes & Accelerated Review: county discussed it on 2026-12-10 (\"Planning Commission Meeting\") but the deep dive was last edited 2026-07-19.",
-    "Code Changes & Accelerated Review: telluride discussed it on 2026-12-04 (\"Special Town Council - Dec 04 2026\") but the deep dive was last edited 2026-07-19.",
-    "Code Changes & Accelerated Review: county discussed it on 2026-12-03 (\"Board of County Commissioner meeting -Special\") but the deep dive was last edited 2026-07-19."
+    "Code Changes & Accelerated Review: telluride discussed it on 2026-12-04 (\"Special Town Council - Dec 04 2026\") but the deep dive was last edited 2026-07-19."
    ]
   },
   "wildfire": {
@@ -102,18 +103,11 @@
      "date": "2026-12-09",
      "title": "Board of County Commissioners Regular Meeting",
      "snippet": "The December 9 BOCC regular meeting is anchored by budget and tax resolutions for 2027. Finance Director Ramona Rummel brings six resolutions covering San Miguel County's budget adoption, fund…"
-    },
-    {
-     "source": "county",
-     "date": "2026-12-03",
-     "title": "Board of County Commissioner meeting -Special",
-     "snippet": "A special BOCC session with two distinct parts. First, budget adjustments for 2027: the board will work through potential amendments including clarifying the wildfire mitigation budget, a $50,000…"
     }
    ],
    "developments": [],
    "stale": [
-    "Wildfire Resiliency: county discussed it on 2026-12-09 (\"Board of County Commissioners Regular Meeting\") but the deep dive was last edited 2026-06-01.",
-    "Wildfire Resiliency: county discussed it on 2026-12-03 (\"Board of County Commissioner meeting -Special\") but the deep dive was last edited 2026-06-01."
+    "Wildfire Resiliency: county discussed it on 2026-12-09 (\"Board of County Commissioners Regular Meeting\") but the deep dive was last edited 2026-06-01."
    ]
   },
   "diamond": {
@@ -143,15 +137,15 @@
    ],
    "recent": [
     {
-     "source": "tmvoa",
-     "date": "2026-12-03",
-     "title": "TMVOA Board of Directors Budget Meeting #3",
-     "snippet": "The Telluride Mountain Village Owners Association holds its third budget board meeting to adopt the 2027 budget by resolution — the main event. Also on the action list: approval of a SMART IGA, which…"
+     "source": "telluride",
+     "date": "2026-12-17",
+     "title": "San Miguel Authority for Regional Transportation - Dec 17 2026",
+     "snippet": "The San Miguel Authority for Regional Transportation (SMART) board convenes in a special session via Zoom to vote on hiring Steve Spade as SMART's new Executive Director. That's the single…"
     }
    ],
    "developments": [],
    "stale": [
-    "Gondola 3A: tmvoa discussed it on 2026-12-03 (\"TMVOA Board of Directors Budget Meeting #3\") but the deep dive was last edited 2026-07-20."
+    "Gondola 3A: telluride discussed it on 2026-12-17 (\"San Miguel Authority for Regional Transportation - Dec 17…\") but the deep dive was last edited 2026-07-20."
    ]
   },
   "norwoodwater": {

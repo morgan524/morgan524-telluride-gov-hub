@@ -1,5 +1,13 @@
 [
   {
+    "title": "Newscast 12-17-26",
+    "source": "KOTO Community Radio",
+    "date": "December 18, 2026",
+    "newsTopic": "government",
+    "copy": "Norwood Approves 2027 Budget; West End Roundup with the San Miguel Basin Forum; A Shrink and a Shaman Walk into a Bar",
+    "href": "https://koto.org/news/newscast-12-17-26/"
+  },
+  {
     "title": "Newscast 12-16-26",
     "source": "KOTO Community Radio",
     "date": "December 17, 2026",
@@ -54,13 +62,5 @@
     "newsTopic": "community",
     "copy": "Local Photographer Captures \"Where the West Rises\"; Chanukah Celebration Brings Light in the Darkness; Cat Movie Fisher with Risho Unda",
     "href": "https://koto.org/news/newscast-12-4-26/"
-  },
-  {
-    "title": "Newscast 12-3-26",
-    "source": "KOTO Community Radio",
-    "date": "December 4, 2026",
-    "newsTopic": "community",
-    "copy": "Noel Night Lights Up Norwood; West End Roundup with the San Miguel Basin Forum; Nucla’s Cosmic Cowboys Wrangle Robots",
-    "href": "https://koto.org/news/newscast-12-3-26/"
   }
 ]
