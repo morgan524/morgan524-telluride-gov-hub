@@ -2584,8 +2584,8 @@ const TELLURIDE_TIMES_ARTICLES = [
     date: "December 19, 2026",
     firstSeen: "2026-12-19",
     newsTopic: "government",
-    copy: "Every so often in a community that doesn’t always flock to attend public government meetings, there’s an outcry of outrage over a new development — the proposed paving of a significant piece of a park, for example, or the perception…",
-    claudeSummary: false,
+    copy: "Town Council unanimously agreed to pause Telluride's new wayfinding sign project after residents and council members alike said the installed signs are too large, too bright, and out of scale with the historic downtown. The $2.3 million, five-year project — partly grant-funded — aimed to direct visitors to parking but drew sharp criticism once signs went up. Council acknowledged the approval process fell short.",
+    claudeSummary: true,
     href: "https://www.telluridenews.com/news/article_745ff5b0-9bd7-42e8-a7c2-b88a9a2b92c7.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/1/d4/1d415027-6931-479f-b092-ab23ef78b891/6b248faf2ddb2.image.jpg",
     imgHiRes: true
@@ -5677,58 +5677,13 @@ const OURAY_RIDGWAY_EVENTS = [
     title: "Guided Tour: Historic Beaumont Hotel & Spa",
     link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
     description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
-    pubDate: "2026-12-18T20:30:00.000Z",
+    pubDate: "2026-12-19T20:30:00.000Z",
     endDate: "2027-02-16",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
     location: "Beaumont Hotel & Spa",
     imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
-  },
-  {
-    title: "Ridgway HS Boys Basketball vs. Caprock Academy",
-    link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-caprock-academy",
-    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Caprock Academy! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
-    pubDate: "2026-12-18T22:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Ridgway Secondary School",
-    imageUrl: "https://localist-images.azureedge.net/photos/54471009862513/huge/f3b17047226a66cb00188aee2e68e967d398ed1c.jpg"
-  },
-  {
-    title: "Ridgway Wrecking Crew",
-    link: "https://events.ourayridgwayevents.com/event/ridgway-wrecking-crew-1374",
-    description: "Live Music\\ https://coloradoboydepot.com/calendar/",
-    pubDate: "2026-12-18T23:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "687 N Cora Street, Ridgway, CO 81432",
-    imageUrl: "https://localist-images.azureedge.net/photos/52577810192311/huge/0773d8a866e30d9392f3bfb00a66acb1613d8a4b.jpg"
-  },
-  {
-    title: "Undercurrents - Carmella Wilson and Ron Hoeksama",
-    link: "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
-    description: "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an interest in the forces that exist beneath the visible. Through movement and the internal arts, Carmella Wilson explores the relationship between the body, energy, and creative expression. Ron Hoeksema explores color, light, and abstraction, inviting new ways of seeing and experiencing the world. Together, their work offers an opportunity to discover what moves beneath the surface. Opening night is December 4 at Noel Night, from 5 to 8 PM. Come meet the artists and enjoy an evening of art and community.",
-    pubDate: "2026-12-19T00:00:00.000Z",
-    endDate: "2027-01-21",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Space to Create Gallery",
-    imageUrl: "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg"
-  },
-  {
-    title: "Gin & Gingerbread House Decorating (Ages 21+)",
-    link: "https://events.ourayridgwayevents.com/event/gin-gingerbreadhouse-decorating-ages-21",
-    description: "Gin & Gingerbread House Decorating Friday, December 18th, 6:00pm-8:00pm (ages 21+ only), Sherbino Ridgway $45 for one gingerbread house for one person decorating$65 for one gingerbread house for two people decorating$90 for one gingerbread house for four people decoratingWeehawken’s beloved adult gingerbread house decorating event is back for another year! Join us for a fun evening of festive creativity, sweet treats, and a little holiday cheer. Register on your own, as a couple, or with a group of up to four. You’ll arrive to find an assembled gingerbread house ready for a little holiday magic! Frosting, decorating materials, and an adult beverage are included. Feel free to bring extra treats and decorations from home to make your creation uniquely yours. Please bring a sheet pan or large box lid to safely transport your gingerbread house home. Ages 21+ only. …",
-    pubDate: "2026-12-19T01:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "The Sherbino",
-    imageUrl: "https://localist-images.azureedge.net/photos/54347322700001/huge/bea31d08c13f2b64cf129913f16be0253c37e409.jpg"
   },
   {
     title: "Every Sat. Floating Sound Bath",
@@ -5799,6 +5754,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "",
     imageUrl: "https://localist-images.azureedge.net/photos/51631061496012/huge/ef9e5facb2d933bc015ffe261fc1ecd0508088c8.jpg"
+  },
+  {
+    title: "Undercurrents - Carmella Wilson and Ron Hoeksama",
+    link: "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
+    description: "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an interest in the forces that exist beneath the visible. Through movement and the internal arts, Carmella Wilson explores the relationship between the body, energy, and creative expression. Ron Hoeksema explores color, light, and abstraction, inviting new ways of seeing and experiencing the world. Together, their work offers an opportunity to discover what moves beneath the surface. Opening night is December 4 at Noel Night, from 5 to 8 PM. Come meet the artists and enjoy an evening of art and community.",
+    pubDate: "2026-12-22T00:00:00.000Z",
+    endDate: "2027-01-21",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Space to Create Gallery",
+    imageUrl: "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg"
   },
   {
     title: "Functional Fitness - Strength & Mobility Training For Women",
@@ -6387,7 +6354,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/mid-winter-break-ridgway-schools",
     description: "",
     pubDate: "2027-02-15T07:00:00.000Z",
-    endDate: "2027-02-16",
+    endDate: "2027-02-17",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6454,17 +6421,6 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
-  },
-  {
-    title: "The Land Can&#039;t Wait: An Evening with Bears Ears Partnership",
-    link: "https://townofmountainvillage.com/explore/events/all-events/the-land-cant-wait-an-evening-with-bears-ears-partnership/",
-    description: "Join Patagonia Telluride, Bears Ears Partnership, and Visit With Respect for an evening of appreciation for Bears Ears National Monument. Together,",
-    pubDate: "2026-12-18T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/50377/bears_ears_flyer_1.png"
   },
   {
     title: "Movies Under the Stars",
