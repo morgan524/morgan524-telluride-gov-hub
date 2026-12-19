@@ -1,5 +1,13 @@
 [
   {
+    "title": "Newscast 12-18-26",
+    "source": "KOTO Community Radio",
+    "date": "December 19, 2026",
+    "newsTopic": "government",
+    "copy": "Hospital District Terminates Potential Partnership with CommonSpirit; County Commissioner Lance Waring Bids Farewell; Telluride School District Searches for New Superintendent",
+    "href": "https://koto.org/news/newscast-12-18-26/"
+  },
+  {
     "title": "Newscast 12-17-26",
     "source": "KOTO Community Radio",
     "date": "December 18, 2026",
@@ -54,13 +62,5 @@
     "newsTopic": "housing",
     "copy": "Montrose Helps County Meet Housing Goals; Backcountry Chats are Back",
     "href": "https://koto.org/news/newscast-12-7-26/"
-  },
-  {
-    "title": "Newscast 12-4-26",
-    "source": "KOTO Community Radio",
-    "date": "December 5, 2026",
-    "newsTopic": "community",
-    "copy": "Local Photographer Captures \"Where the West Rises\"; Chanukah Celebration Brings Light in the Darkness; Cat Movie Fisher with Risho Unda",
-    "href": "https://koto.org/news/newscast-12-4-26/"
   }
 ]

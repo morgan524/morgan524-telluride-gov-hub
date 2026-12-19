@@ -318,26 +318,6 @@
     "noticeKey": "rfp-mtnvillage-village-court-burn-2027"
   },
   {
-    "title": "Public Hearing -- Proposed 2026 Supplemental Budget Requests (San Miguel County & Solid Waste Disposal District)",
-    "entity": "San Miguel County Board of County Commissioners / San Miguel County Solid Waste Disposal District",
-    "entityClass": "ent-county",
-    "entityLogo": "assessor",
-    "icon": "💰",
-    "iconClass": "type-tax",
-    "type": "Tax & Finance",
-    "filterTag": "tax-finance",
-    "summary": "San Miguel County and the San Miguel County Solid Waste Disposal District have published proposed 2026 supplemental budget requests for public review. A public hearing will be held on Friday, December 18, 2026 at 9:35 AM during the regular Board of County Commissioners meeting at 333 W. Colorado Avenue, Telluride, CO 81435. Any interested elector may inspect the proposed requests at the County Commissioners' office, the Finance Office in Norwood, or at www.sanmiguelcountyco.gov, and may file objections prior to final adoption on December 18, 2026.",
-    "deadline": "2026-12-18",
-    "expires": "2026-12-18",
-    "dates": "12/10",
-    "papers": [
-      "ttimes_1210"
-    ],
-    "url": "https://www.telluridenews.com/news/legals/article_c42b55b3-ceba-4b3b-9155-cb94762bf47f.html",
-    "address": "333 W. Colorado Avenue, Telluride, CO 81435 / 1120 Summit Street, Norwood, CO 81423",
-    "noticeKey": "san-miguel-county-2026-supplemental-budget"
-  },
-  {
     "title": "Water Court Application -- Findings of Reasonable Diligence, Skyline Ranch Water Rights (26CW3061)",
     "entity": "Colorado District Court, Water Division No. 4",
     "entityClass": "ent-county",
@@ -411,7 +391,7 @@
     "summary": "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
     "deadline": "Closes 2/20/2026",
     "expires": "2026-02-20",
-    "dates": "12/18",
+    "dates": "12/19",
     "url": "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
     "address": "",
     "smcBidID": "212"

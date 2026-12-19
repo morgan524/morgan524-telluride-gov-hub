@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-18T21:47:48.201Z",
+ "generated": "2026-12-19T04:36:48.152Z",
  "pinned": false,
- "topic": "medcenter",
- "topicLabel": "Telluride Medical Center",
- "headline": "Telluride Medical Center goes before Board Meeting -- Special Meeting on Friday, December 18",
- "blurb": "One item drives this special meeting: whether to continue exploring a partnership with CommonSpirit Health. That's the whole of it — a single consequential question about the district's future affiliation that the board will take up before adjourning.",
+ "topic": "gondola",
+ "topicLabel": "Gondola 3A",
+ "headline": "Gondola 3A goes before SMART Gondola Advisory Committee on Monday, December 21",
+ "blurb": "The December 21 SMART Gondola Advisory Committee agenda hasn't been posted yet.",
  "images": [],
  "deepDive": {
-  "label": "Telluride Medical Center",
-  "href": "/deep-dive-medcenter.html"
+  "label": "Gondola 3A",
+  "href": "/deep-dive-gondola.html"
  },
  "meeting": {
-  "title": "Board Meeting -- Special Meeting",
-  "sourceLabel": "Telluride Regional Medical Center",
-  "date": "2026-12-18",
-  "humanDate": "Friday, December 18",
-  "time": "8:30 AM",
-  "location": "500 W Pacific Ave, Telluride / Zoom",
-  "agendaUrl": "https://www.tellmed.org/files/6375d1326/THD+Special+Bd+Mtg+Agenda+12.18.26.pdf",
-  "hasAgenda": true,
+  "title": "SMART Gondola Advisory Committee",
+  "sourceLabel": "SMART Transit",
+  "date": "2026-12-21",
+  "humanDate": "Monday, December 21",
+  "time": "3:00 PM",
+  "location": "Virtual (Zoom link in the agenda)",
+  "agendaUrl": "",
+  "hasAgenda": false,
   "packetUrl": "",
-  "link": "https://www.tellmed.org/files/6375d1326/THD+Special+Bd+Mtg+Agenda+12.18.26.pdf",
-  "zoomLink": "https://us02web.zoom.us/j/2225137277?omn=84786813935&from=addon",
+  "link": "https://smarttelluride.colorado.gov/board-meetings",
+  "zoomLink": "",
   "livestream": ""
  }
 }

@@ -1,37 +1,4 @@
 {
-  "rico|2026-11-18|Rico Board of Trustees Regular Meeting": {
-    "sv": 4,
-    "ph": "b858cb282617fb09"
-  },
-  "telluride|2026-11-18|Historic & Architectural Review Commission Chair - Nov 18 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8027",
-    "sv": 4,
-    "zoomUrl": "https://us06web.zoom.us/meeting/register/dRjdHtmeTB6DmemBLALAFw",
-    "meetingId": "854 0207 9752",
-    "passcode": "775535.",
-    "phone": "301-715-8592"
-  },
-  "telluride|2026-11-18|Historic & Architectural Review Commission - Nov 18 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8026",
-    "sv": 4,
-    "zoomUrl": "https://us06web.zoom.us/meeting/register/KKzcuKFdTuyXzpw65k2aAA",
-    "meetingId": "812 9136 3866",
-    "passcode": "440860.",
-    "phone": "301-715-8592"
-  },
-  "telluride|2026-11-18|Parks & Recreation Commission - Nov 18 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8084",
-    "sv": 4,
-    "zoomUrl": "https://us06web.zoom.us/meeting/register/tZIufu6srzwsH9X0sfxgA_In-LUt0azBIi8Z"
-  },
-  "county|2026-11-18|Board of County Commissioners Meeting": {
-    "sv": 4,
-    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/902/files/agenda/2077",
-    "zoomUrl": "https://us02web.zoom.us/meeting/register/3oa6IAwwScu2-a0JGVOl8Q",
-    "meetingId": "845 8283 9046",
-    "passcode": "556147",
-    "phone": "719-359-4580"
-  },
   "mv|2026-11-19|Town Council Meeting": {
     "sv": 4,
     "agendaUrl": "https://townofmountainvillage.com/site/assets/files/50275/november_19-_2026_town_council_meeting_agenda.pdf",
@@ -195,14 +162,6 @@
     "sv": 4,
     "ph": "b858cb282617fb09"
   },
-  "ouray|2026-11-18|Board of County Commissioners Work Session": {
-    "agendaUrl": "https://ouraycoco.portal.civicclerk.com/event/1130/files/agenda/7600",
-    "zoomUrl": "https://us06web.zoom.us/j/87606375697?pwd=F4epE8XNbLwY5HjLUYeETbwoQsL0ps.1",
-    "meetingId": "876 0637 5697",
-    "passcode": "946299",
-    "phone": "346-248-7799",
-    "sv": 4
-  },
   "telluride|2026-12-03|Planning & Zoning Commission - Special Meeting - Dec 03 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8362",
     "sv": 4
@@ -290,22 +249,6 @@
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8364",
     "sv": 4,
     "ph": "2f3612d70d8225e4"
-  },
-  "telluride|2026-11-18|Telluride Housing Authority Subcommittee Special Meeting - Nov 18 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8363",
-    "zoomUrl": "https://us06web.zoom.us/meeting/register/vCd8aZy5TLOCOVod7PLOyQ",
-    "meetingId": "896 9784 6227",
-    "passcode": "734380.",
-    "phone": "719) 359-4580",
-    "sv": 4
-  },
-  "norwood|2026-11-18|Board of Trustees Meeting": {
-    "agendaUrl": "https://www.norwoodtown.com/files/8ec8087d1/11.18.2026+Board+of+Trustee+Agenda+ADA.pdf",
-    "zoomUrl": "https://us02web.zoom.us/j/87556267477?pwd=VmNTcmQ3S3lpTWJFbS80TVZ3NjU5Zz09",
-    "meetingId": "875 5626 7477",
-    "passcode": "8142301",
-    "phone": "970-327-4288",
-    "sv": 4
   },
   "airport|2026-12-17|TRAA Board of Commissioners Meeting": {
     "sv": 4,
@@ -515,7 +458,7 @@
   "telluride|2027-01-12|Town Council - Jan 12 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330",
     "sv": 4,
-    "ph": "a3abcdff82cb3f5b"
+    "ph": "0e228495dc74b352"
   },
   "norwood|2027-01-13|Board of Trustees Meeting": {
     "sv": 4,
@@ -569,5 +512,9 @@
   "ouraycity|2026-12-21|Ouray City Council Regular Meeting": {
     "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=779022",
     "sv": 4
+  },
+  "norwood|2027-01-18|Planning and Zoning Commission Meeting": {
+    "sv": 4,
+    "ph": "b858cb282617fb09"
   }
 }

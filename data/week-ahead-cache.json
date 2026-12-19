@@ -1,22 +1,14 @@
 {
-  "hash": "064efe4eb79a8a4d9f497a35bd599725db0ad77e",
-  "lede": "The biggest thing on the government calendar this week is a decision about Telluride Medical Center's future: the board meets Thursday to decide whether to keep pursuing a partnership with CommonSpirit Health, which would reshape how this valley gets its healthcare for years to come. The county commissioners also convene twice — Thursday and Sunday — to certify the 2027 mill levies, locking in what every property taxpayer in San Miguel County will owe next year. On the community side, Bears Ears Partnership is in town Friday evening, and the holiday calendar is packed through the week.",
+  "hash": "6c154d95f8da08cc2223a5060fbbd05cfd284b5c",
+  "lede": "The most consequential meeting this week is the San Miguel County BOCC special session on Monday, where commissioners vote to certify mill levies and revenue figures for every taxing entity in the county — locking in 2027 property tax numbers for the whole region. Ouray City Council is also worth watching, with two ordinances hitting second reading and public hearing, plus a first-reading measure that would regulate natural medicine facilities. On the lighter side, the week builds toward Christmas Eve's Torchlight Parade and 'Elf – The Musical' runs through the holiday stretch.",
   "notable": [
     {
-      "id": 0,
-      "stake": "Board certifies 2027 mill levies and votes on budget amendments affecting county finances."
+      "id": 3,
+      "stake": "BOCC votes to certify 2027 mill levies for all county taxing entities."
     },
     {
-      "id": 1,
-      "stake": "Board decides whether to keep pursuing a CommonSpirit Health partnership for the medical center."
-    },
-    {
-      "id": 6,
-      "stake": "Commissioners vote to certify 2027 mill levies, setting property tax collections countywide."
-    },
-    {
-      "id": 7,
-      "stake": "Public hearings on two ordinances and first reading of natural medicine facility regulations."
+      "id": 4,
+      "stake": "Two ordinances up for public hearing; new natural medicine facility restrictions introduced."
     }
   ]
 }
