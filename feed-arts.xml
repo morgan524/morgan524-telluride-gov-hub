@@ -6,7 +6,7 @@
     <atom:link href="https://livabletelluride.org/feed-arts.xml" rel="self" type="application/rss+xml" />
     <description>Concerts, film, theater, gallery openings, and festivals — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:36:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:46:07 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>[Sat, Dec 19] Joint Point</title>
@@ -21,6 +21,19 @@ Joint Point is an original jam band from Colorado. They blend adventurous rock, 
       <media:content url="https://1v09t9hszk.ucarecd.net/5caa6e55-bef5-4af0-b673-ba480ad8ced1/-/crop/2048x820/0,163/-/preview/" medium="image" />
       <category>Community Event</category>
       <category>The Alibi</category>
+    </item>
+    <item>
+      <title>[Sat, Dec 19] Yoga With/con Lauren</title>
+      <link>https://telluridelibrary.libcal.com/event/17482794?hs=a</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/yoga%20with%20con%20lauren%7C2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 17:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_23_17_28_04.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
+📍 Program Room
+
+10:00 AM – 11:00 AM · Move, breathe, and energize in this dynamic bilingual class, led by Lauren Norton, designed to uplift your body and mind! Blending the strength and flow of Pilates, the rhythm and energy of dance, and the grounding presence of yoga and breathwork, this session will leave you feeling strong, balanced, and revitalized. Open to all levels, this fun and fast-paced class welcomes everyone looking to build strength, flexibility, and mindfulness in a supportive community space. This class is free, but donations for the instructor are welcome. Mu&eacute;vase, respire y ll&eacute;nese de energ&iacute;a en esta din&aacute;mica clase biling&uuml;e, dirigido por Lauren Norton, dise&ntilde;ada para fortalecer su cuerpo y mente. Combinando la fuerza y fluidez del pilates, el ritmo y la energ&iacute;a de la danza, y la presencia equilibrante del yoga y la respiraci&oacute;n, esta sesi&oacute;n le dejar&aacute; sinti&eacute;ndose fuerte, en armon&iacute;a y revitalizado/a. …]]></description>
+      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_23_17_28_04.jpg" medium="image" />
+      <category>Community Event</category>
+      <category>Wilkinson Public Library</category>
     </item>
     <item>
       <title>[Meeting] Planning and Zoning Commission Meeting — 2026-12-21</title>
@@ -77,7 +90,7 @@ A short, focused session — just one substantive item on the table. Finance Dir
 
 Two ordinances reach second reading and public hearing: one amending the municipal code's fire department provisions, the other adjusting membership of the Main Street Committee. A third ordinance — first reading — would impose time, place and manner restrictions on natural medicine facilities, the kind of local regulation Colorado municipalities have been working through since voters legalized psychedelic-assisted therapy. On the resolution side, Council takes up a second amendment to the Mineral Farms water use agreement (extending service outside city limits), a memorandum of understanding (MOU) with Ouray County, a commercial lease for city office space at 320 Sixth Avenue, a vision statement for the Ouray Ice Park, and a master service agreement with Circular Action Alliance for participation in the state's producer responsibility recycling program. The consent agenda covers routine liquor and event permits for the Friends of the Wright Opera House and Cie Gallery.
 
-⚡ Why it matters: Two ordinances up for public hearing; new natural medicine facility restrictions introduced.]]></description>
+⚡ Why it matters: Public hearings on two ordinances; first reading on natural medicine facility regulations.]]></description>
       <category>Meeting</category>
       <category>ouraycity</category>
     </item>

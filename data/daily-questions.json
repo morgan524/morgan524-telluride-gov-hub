@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "Town wants a Sewer Authority — is that simpler or just different?",
+    "body": "Telluride Town Council is considering a resolution to establish a Sewer Authority — a governance change that would shift how wastewater infrastructure is managed and funded. It's not a small thing: who controls the pipes shapes who pays, who decides, and how fast things move. Some will see a dedicated authority as cleaner accountability and a steadier funding path. Others will wonder whether spinning off a new entity just adds another layer between residents and their elected council. Nothing's decided yet — this is a resolution, not a done deal.\n\nSo: does a separate Sewer Authority sound like better governance to you, or like a step away from direct public control?",
+    "choices": [
+      "Better governance this way",
+      "Keep it under council",
+      "Depends on the structure",
+      "It's complicated"
+    ],
+    "sourceUrl": "/gov-hub.html",
+    "topics": [
+      "meeting"
+    ]
+  },
+  {
     "date": "2026-12-18",
     "title": "Your land, the county's fee — who wins?",
     "body": "At Tuesday's BOCC meeting, Allison and Gavin Ramsay are appealing the Acting Planning Director's dismissal of their employee housing mitigation fee challenge on Lot 3 Saddlehorn Lane. The case isn't resolved yet — the board still has to hear it.\n\nThe tension is real. Some residents see mitigation fees as a necessary tool for keeping workforce housing funded as development pressure grows. Others see them as an overreach that burdens individual landowners with a problem the whole community created.\n\nWhere do you come down — and does it matter whose lot it is?",
@@ -422,21 +437,6 @@
       "Reasonable one-year pause",
       "Bad precedent for open space",
       "Depends on what else is cut",
-      "It's complicated"
-    ],
-    "sourceUrl": "/gov-hub.html",
-    "topics": [
-      "meeting"
-    ]
-  },
-  {
-    "date": "2026-11-19",
-    "title": "Should the town rethink how it rents to its own workers?",
-    "body": "The Resident Advisory Committee is taking up consulting services for a comprehensive review of Telluride's employee rental housing policies. That means the rules governing who gets town-owned housing, on what terms, could change.\n\nSome residents will say the current policies need a hard look — the workforce has shifted and the housing crunch is real. Others will push back on spending consulting dollars to revisit a system that, however imperfect, is already running.\n\nWhat do you think — is a full policy review the right move, or not worth the cost?",
-    "choices": [
-      "Review is overdue",
-      "Not worth the cost",
-      "Depends on the scope",
       "It's complicated"
     ],
     "sourceUrl": "/gov-hub.html",

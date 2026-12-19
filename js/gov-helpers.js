@@ -435,6 +435,14 @@ const DEEP_DIVE_UPDATES = [];
 // (data/daily-questions.json); votes live in Firestore daily_questions/{date}.
 const DAILY_QUESTIONS = [
   {
+    date: "2026-12-19",
+    title: "Town wants a Sewer Authority — is that simpler or just different?",
+    body: "Telluride Town Council is considering a resolution to establish a Sewer Authority — a governance change that would shift how wastewater infrastructure is managed and funded. It's not a small thing: who controls the pipes shapes who pays, who decides, and how fast things move. Some will see a dedicated authority as cleaner accountability and a steadier funding path. Others will wonder whether spinning off a new entity just adds another layer between residents and their elected council. Nothing's decided yet — this is a resolution, not a done deal.\n\nSo: does a separate Sewer Authority sound like better governance to you, or like a step away from direct public control?",
+    choices: ["Better governance this way", "Keep it under council", "Depends on the structure", "It's complicated"],
+    sourceUrl: "/gov-hub.html",
+    topics: ["meeting"]
+  },
+  {
     date: "2026-12-18",
     title: "Your land, the county's fee — who wins?",
     body: "At Tuesday's BOCC meeting, Allison and Gavin Ramsay are appealing the Acting Planning Director's dismissal of their employee housing mitigation fee challenge on Lot 3 Saddlehorn Lane. The case isn't resolved yet — the board still has to hear it.\n\nThe tension is real. Some residents see mitigation fees as a necessary tool for keeping workforce housing funded as development pressure grows. Others see them as an overreach that burdens individual landowners with a problem the whole community created.\n\nWhere do you come down — and does it matter whose lot it is?",
@@ -665,14 +673,6 @@ const DAILY_QUESTIONS = [
     choices: ["Reasonable one-year pause", "Bad precedent for open space", "Depends on what else is cut", "It's complicated"],
     sourceUrl: "/gov-hub.html",
     topics: ["meeting"]
-  },
-  {
-    date: "2026-11-19",
-    title: "Should the town rethink how it rents to its own workers?",
-    body: "The Resident Advisory Committee is taking up consulting services for a comprehensive review of Telluride's employee rental housing policies. That means the rules governing who gets town-owned housing, on what terms, could change.\n\nSome residents will say the current policies need a hard look — the workforce has shifted and the housing crunch is real. Others will push back on spending consulting dollars to revisit a system that, however imperfect, is already running.\n\nWhat do you think — is a full policy review the right move, or not worth the cost?",
-    choices: ["Review is overdue", "Not worth the cost", "Depends on the scope", "It's complicated"],
-    sourceUrl: "/gov-hub.html",
-    topics: ["meeting"]
   }
 ];
 
@@ -734,7 +734,7 @@ const REGIONAL_NEWS_ARTICLES = [
     date: "December 17, 2026",
     newsTopic: "community",
     copy: "",
-    href: "https://www.ouraynews.com/2026/12/16/suite-dreams/?ta_paidstory",
+    href: "https://www.ouraynews.com/2026/12/16/suite-dreams/",
     img: ""
   },
   {
@@ -778,13 +778,13 @@ const REGIONAL_NEWS_ARTICLES = [
     img: ""
   },
   {
-    title: "Send us your celebrations!",
+    title: "Good For You!",
     source: "Ouray County Plaindealer",
     sourceKey: "ouray-plaindealer",
     date: "December 17, 2026",
     newsTopic: "community",
     copy: "The “Good For You!” page is a place for reader-submitted photos illustrating community, celebrations and more. Want to submit a photo for publication? Here are some guidelines for submissions: This page is dedicated to photos of people doing community-related activities here in the region or celebra",
-    href: "https://www.ouraynews.com/2026/12/16/send-us-celebrations-20261217-0308-261848/?ta_paidstory",
+    href: "https://www.ouraynews.com/2026/12/16/send-us-celebrations-20261217-0308-261848/",
     img: ""
   },
   {
@@ -2770,6 +2770,30 @@ const MEETING_RECAPS = [
 ];
 
 const TELLURIDE_TIMES_ARTICLES = [
+  {
+    title: "Telluride Town Council 'presses pause' on wayfinding signs",
+    source: "Telluride Times",
+    date: "December 19, 2026",
+    firstSeen: "2026-12-19",
+    newsTopic: "government",
+    copy: "Every so often in a community that doesn’t always flock to attend public government meetings, there’s an outcry of outrage over a new development — the proposed paving of a significant piece of a park, for example, or the perception…",
+    claudeSummary: false,
+    href: "https://www.telluridenews.com/news/article_745ff5b0-9bd7-42e8-a7c2-b88a9a2b92c7.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/1/d4/1d415027-6931-479f-b092-ab23ef78b891/6b248faf2ddb2.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Telluride Rewind",
+    source: "Telluride Times",
+    date: "December 19, 2026",
+    firstSeen: "2026-12-19",
+    newsTopic: "community",
+    copy: "The Roma Bar & Café marked its 100th year of operation in 1997, then home to an 1860 Brunswick bar and fireside dining — that bar still anchors the downstairs at Wood Ear today. And in December 2001, Prospect Bowl finally opened after 30-plus years in the making, drawing nearly the whole mountain to its fresh runs on day one.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_81e0caef-b250-4bef-9b96-e7345905f15e.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/47/547a9efb-c471-4519-9c94-d67cb59093ac/6b256bec1b1f9.image.jpg",
+    imgHiRes: true
+  },
   {
     title: "THD board votes unanimously to end partnership talks with CommonSpirit",
     source: "Telluride Times",
@@ -4837,59 +4861,15 @@ const KOTO_COMMUNITY_EVENTS = [
 
 const WILKINSON_EVENTS = [
   {
-    title: "Yoga for ALL with Jane & Jay",
-    link: "https://telluridelibrary.libcal.com/event/18155483?hs=a",
-    description: "8:30 AM – 9:45 AM · Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv Light. Donations are accepted. All bodies welcome.",
-    pubDate: "2026-12-18T15:30:00.000Z",
+    title: "Yoga With/con Lauren",
+    link: "https://telluridelibrary.libcal.com/event/17482794?hs=a",
+    description: "10:00 AM – 11:00 AM · Move, breathe, and energize in this dynamic bilingual class, led by Lauren Norton, designed to uplift your body and mind! Blending the strength and flow of Pilates, the rhythm and energy of dance, and the grounding presence of yoga and breathwork, this session will leave you feeling strong, balanced, and revitalized. Open to all levels, this fun and fast-paced class welcomes everyone looking to build strength, flexibility, and mindfulness in a supportive community space. This class is free, but donations for the instructor are welcome. Mu&eacute;vase, respire y ll&eacute;nese de energ&iacute;a en esta din&aacute;mica clase biling&uuml;e, dirigido por Lauren Norton, dise&ntilde;ada para fortalecer su cuerpo y mente. Combinando la fuerza y fluidez del pilates, el ritmo y la energ&iacute;a de la danza, y la presencia equilibrante del yoga y la respiraci&oacute;n, esta sesi&oacute;n le dejar&aacute; sinti&eacute;ndose fuerte, en armon&iacute;a y revitalizado/a. …",
+    pubDate: "2026-12-19T17:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1715278303.jpg"
-  },
-  {
-    title: "Coffee, Croissants and Cribbage",
-    link: "https://telluridelibrary.libcal.com/event/18070073?hs=a",
-    description: "10:00 AM – 11:30 AM · Coffee, croissants and cribbage is back! Come by the library Magazine Room 10-11:30am for friendly competition, free coffee and pastries, and community connection. May the nibs be with you.",
-    pubDate: "2026-12-18T17:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Magazine Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_12_03_45.jpg"
-  },
-  {
-    title: "You & Me / Tu Y Yo",
-    link: "https://telluridelibrary.libcal.com/event/17874703?hs=a",
-    description: "10:30 AM – 11:00 AM · Join us every Friday for a fun and engaging parent-child program designed for preschoolers! Each week, we explore a new theme through hands-on activities that spark creativity.    &iexcl;Acomp&aacute;&ntilde;enos todos los viernes en un programa divertido y din&aacute;mico para padres e hijos, dise&ntilde;ado para ni&ntilde;os en edad preescolar! Cada semana exploramos un tema nuevo a trav&eacute;s de actividades pr&aacute;cticas que estimulan la creatividad.",
-    pubDate: "2026-12-18T17:30:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Kids Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_30_13_07_23.png"
-  },
-  {
-    title: "No School Movie Matinee: Home Alone",
-    link: "https://telluridelibrary.libcal.com/event/17282949?hs=a",
-    description: "1:00 PM – 3:00 PM · Kick off winter break with a showing of Home Alone at the library! &iexcl;Comienza la vacaciones de invierno con una proyecci&oacute;n de Mi Pobre Angelito en la biblioteca!",
-    pubDate: "2026-12-18T20:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_05_16_13_18.png"
-  },
-  {
-    title: "Teen Cookie Decorating / Decoración De Galletas Para Adolescentes",
-    link: "https://telluridelibrary.libcal.com/event/18062055?hs=a",
-    description: "1:00 PM – 3:00 PM · Join us at the library for an afternoon of frosting, sprinkles, and creativity. We will provide the cookies and all the decorating supplies. This program is for teens in 6th-12th grades. Acomp&aacute;&ntilde;enos en la biblioteca para una tarde de glaseado, chispas de colores, y creatividad. Nosotros proporcionaremos las galletas y todos los materiales para decorar. Este programa es para adolescentes en grados 6 a 12.",
-    pubDate: "2026-12-18T20:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Teen Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_17_05_24.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_23_17_28_04.jpg"
   }
 ];
 
@@ -4979,18 +4959,6 @@ const HUMANE_SOCIETY_ANIMALS = [
  * Seeded 2026-05-29 with 3 events so the Events tab shows content
  * on Day 1; bot overwrites on first run. */
 const ALIBI_EVENTS = [
-  {
-    title: "DJ Harry",
-    link: "https://www.alibitelluride.com/calendar#eca-event=dj-harry-1",
-    description: "Local Legend",
-    pubDate: "2026-12-18",
-    time: "9:00 PM",
-    source: "alibi",
-    sourceLabel: "The Alibi",
-    category: "Live Music",
-    location: "The Alibi • Telluride, CO",
-    imageUrl: "https://1v09t9hszk.ucarecd.net/e13aef1c-c96a-4479-9dc3-ebf76c0b3817/-/crop/1294x1295/0,353/-/preview/"
-  },
   {
     title: "Joint Point",
     link: "https://www.alibitelluride.com/calendar#eca-event=joint-point",

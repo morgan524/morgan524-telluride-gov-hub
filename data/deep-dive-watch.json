@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T04:36:48.150Z",
+ "generated": "2026-12-19T11:46:01.029Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -32,9 +32,18 @@
    "label": "Telluride Medical Center",
    "lastUpdated": "2026-09-27",
    "upcoming": [],
-   "recent": [],
+   "recent": [
+    {
+     "source": "med",
+     "date": "2026-12-18",
+     "title": "Regular Board Meeting",
+     "snippet": "One item drives this special meeting: whether to continue exploring a partnership with CommonSpirit Health. That's the whole of it — a single consequential question about the district's future…"
+    }
+   ],
    "developments": [],
-   "stale": []
+   "stale": [
+    "Telluride Medical Center: med discussed it on 2026-12-18 (\"Regular Board Meeting\") but the deep dive was last edited 2026-09-27."
+   ]
   },
   "code": {
    "label": "Code Changes & Accelerated Review",
@@ -65,19 +74,12 @@
      "date": "2026-12-10",
      "title": "Planning Commission Meeting",
      "snippet": "One substantive item on the December 10 agenda: the Planning Commission takes up proposed amendments to Land Use Code Section 5-1303 G, the county's Affordable Housing Impact Mitigation Fee. The…"
-    },
-    {
-     "source": "telluride",
-     "date": "2026-12-04",
-     "title": "Special Town Council - Dec 04 2026",
-     "snippet": "This special meeting is a single-item public hearing: Town Council sits as an appellate body to review a challenge to HARC's September 16, 2026 approval of a new construction project at 208 S Fir…"
     }
    ],
    "developments": [],
    "stale": [
     "Code Changes & Accelerated Review: telluride discussed it on 2026-12-15 (\"Town Council - Dec 15 2026\") but the deep dive was last edited 2026-07-19.",
-    "Code Changes & Accelerated Review: county discussed it on 2026-12-10 (\"Planning Commission Meeting\") but the deep dive was last edited 2026-07-19.",
-    "Code Changes & Accelerated Review: telluride discussed it on 2026-12-04 (\"Special Town Council - Dec 04 2026\") but the deep dive was last edited 2026-07-19."
+    "Code Changes & Accelerated Review: county discussed it on 2026-12-10 (\"Planning Commission Meeting\") but the deep dive was last edited 2026-07-19."
    ]
   },
   "wildfire": {
