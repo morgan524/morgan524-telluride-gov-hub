@@ -378,22 +378,5 @@
     "address": "305 West Colorado Avenue, Telluride, Colorado 81435 (San Miguel County District Court)",
     "noticeKey": "2026CV30052-summons-koll",
     "caseNumber": "2026CV30052"
-  },
-  {
-    "title": "Request for Proposal -- County Jail Medical Provider",
-    "entity": "San Miguel County",
-    "entityClass": "ent-county",
-    "entityLogo": "county",
-    "icon": "🏛️",
-    "iconClass": "type-rfp",
-    "type": "Request for Proposal",
-    "filterTag": "public-entity",
-    "summary": "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
-    "deadline": "Closes 2/20/2026",
-    "expires": "2026-02-20",
-    "dates": "12/19",
-    "url": "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
-    "address": "",
-    "smcBidID": "212"
   }
 ]
