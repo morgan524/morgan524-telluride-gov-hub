@@ -24,10 +24,13 @@ button.on{background:#1f5f3a;color:#fff;border-color:#1f5f3a}
 #hint{background:#fff;border:1px solid #c9d3da;border-radius:8px;padding:6px 10px;font-size:15.5px;font-weight:600;color:#1f3a4d;box-shadow:0 1px 5px rgba(0,0,0,.12)}#hint .t{display:none}@media(pointer:coarse){#hint .m{display:none}#hint .t{display:inline}}
 #exit{pointer-events:auto;background:#1f3a4d;color:#fff;text-decoration:none;border-radius:8px;padding:7px 12px;font-size:15.5px;font-weight:700;box-shadow:0 1px 5px rgba(0,0,0,.2);white-space:nowrap}#exit:hover{filter:brightness(1.2)}#head{justify-content:flex-start}
 @media(min-width:701px){#side{display:flex;flex-direction:column}#side::before,#side::after{content:'';flex:1 0 0}#side>*{flex:0 0 auto}}
+#load{position:fixed;left:0;top:0;width:56%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;pointer-events:none;z-index:5;font:700 18px/1.2 Inter,-apple-system,Arial,sans-serif;color:#183747}#load i{width:54px;height:54px;border-radius:50%;border:6px solid #c9d3da;border-top-color:#1f4d3a;animation:ldspin .9s linear infinite}@keyframes ldspin{to{transform:rotate(360deg)}}#load[hidden]{display:none}@media(max-width:700px){#load{width:100%;height:50%}}
 </style>
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 </head><body>
 <canvas id="c"></canvas>
+<div id="load" role="status" aria-live="polite"><i></i><span>Loading</span></div>
+<script>(function(){var t=setInterval(function(){var s=document.getElementById("side-t");if(window.__rendered||(s&&/could not/.test(s.textContent))){document.getElementById("load").hidden=true;clearInterval(t)}},150)})()</script>
 <div id="head"><a id="exit" href="../carhenge.html#gallery-3d" onclick="window.close()">← Exit 3D view</a><div><b>__HEAD__</b><i>__SUB__</i></div><div id="hint"><span class="m">Click and drag with the mouse to turn around</span><span class="t">Drag with a finger to turn around</span></div></div>
 <div id="bar"></div>
 <div id="side"><h2 id="side-t"></h2><p id="side-s"></p><a id="side-a" target="_blank" rel="noopener" hidden><img id="side-i" alt=""></a><p class="note" id="side-n" hidden>__SHOTNOTE__</p><h3>Where the views are taken from</h3><a class="key" href="__KEY__" target="_blank" rel="noopener"><img src="__KEY__" alt="Plan showing the six numbered camera positions"></a></div>
