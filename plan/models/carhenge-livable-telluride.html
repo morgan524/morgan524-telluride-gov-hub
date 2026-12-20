@@ -18,6 +18,7 @@ button.on{background:#1f5f3a;color:#fff;border-color:#1f5f3a}
 @media(max-width:700px){#head i{display:none}#c{width:100%;height:50%}#head{right:8px}#bar{right:8px;bottom:calc(50% + 8px);flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}#bar button{flex:0 0 auto;white-space:nowrap}#side{top:50%;width:100%;height:50%;border-left:0;border-top:1px solid #c9d3da}}
 #hint{background:#fff;border:1px solid #c9d3da;border-radius:8px;padding:6px 10px;font-size:15.5px;font-weight:600;color:#1f3a4d;box-shadow:0 1px 5px rgba(0,0,0,.12)}#hint .t{display:none}@media(pointer:coarse){#hint .m{display:none}#hint .t{display:inline}}
 #exit{pointer-events:auto;background:#1f3a4d;color:#fff;text-decoration:none;border-radius:8px;padding:7px 12px;font-size:15.5px;font-weight:700;box-shadow:0 1px 5px rgba(0,0,0,.2);white-space:nowrap}#exit:hover{filter:brightness(1.2)}#head{justify-content:flex-start}
+@media(min-width:701px){#side{display:flex;flex-direction:column}#side::before,#side::after{content:'';flex:1 0 0}#side>*{flex:0 0 auto}}
 </style>
 <style>#head i{display:block;font-style:normal;color:#1f4d3a;font-weight:600}</style>
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
