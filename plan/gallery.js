@@ -73,7 +73,7 @@ const galleries={
   headline:"Shandoka Lot L comparison",
   kicker:"Mahoney Drive · Black Bear Road",
   intro:"Compare a shallow parking structure topped by a neighborhood park with the Town’s larger parking and housing complex.",
-  hero:["shandoka-aerial","town-lotl-187"],
+  hero:["shandoka-aerial","town-lotl-188"],
   featured:{our:["shandoka-mahoney","shandoka-black-bear","shandoka-river","shandoka-field"],town:["town-lotl-lt-render-3","town-lotl-lt-render-5","town-lotl-lt-render-6","town-lotl-188"]},
   our:[
    photo("shandoka-aerial","Aerial · rooftop field and existing neighborhood","massing",sOur+" · photo-informed visualization"),
@@ -118,7 +118,7 @@ const galleries={
    ...[
     [182,"Building 4 · looking northwest"],[183,"Buildings 3 and 4 · looking southeast"],[184,"Building 3 · looking west"],[185,"Building 3 · looking southwest"],[186,"Building 3 · looking southeast"]
    ].map(([n,title])=>photo("town-lotl-"+n,title,"architecture",sTown+" · p. "+n)),
-   photo("town-lotl-187","Roof and surrounding public-facing spaces","public",sTown+" · p. 187"),
+   photo("town-lotl-lt-render-green","Town Design Plan: Render by Livable Telluride · interior green and pedestrian walk between the buildings","public","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
    ...[
     [167,"Building 1 · east and west elevations"],[168,"Building 1 · north and south elevations"],[169,"Building 2 · elevations"],[170,"Building 3 · elevations"],[171,"Building 4 · elevations"],[172,"Site and building height plan"]
    ].map(([n,title])=>photo("town-lotl-"+n,title,n===172?"plans":"elevations",sTown+" · p. "+n,"housing",true)),
