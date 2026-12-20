@@ -286,15 +286,15 @@ if(QS.get('render')==='color'){
    for(const [nm,b] of Object.entries(B)){const fw=frame(b.w),fp=frame(b.p),S=nm.startsWith('South');
     const bmin=(fp.o[0]-fw.o[0])*fw.v[0]+(fp.o[1]-fw.o[1])*fw.v[1],bmax=bmin+fp.W,ang=Math.atan2(-fw.u[0],fw.u[1]);
     const frs=S?[.2,.8]:(fw.L>200?[.1,.37,.63,.9]:[.13,.5,.87]);
-    for(const side of S?[1]:[0,1])for(const fr of frs){const ac=fw.L*fr,a0=ac-14,a1=ac+14,b0=side?fw.W-2:bmin,b1=side?bmax:2,bf=side?b1:b0;
+    for(const side of S?[1]:[0,1])for(const fr of frs){const ac=fw.L*fr,a0=ac-14,a1=ac+14,b0=side?fw.W/2:bmin,b1=side?bmax:fw.W/2,bf=side?b1:b0;
      const q=[pt(fw,a0,b0),pt(fw,a1,b0),pt(fw,a1,b1),pt(fw,a0,b1)],c0=pt(fw,ac,0),uc=c0[0]*fw.u[0]+c0[1]*fw.u[1];
      scene.add(solid(q,ang,P,v=>P+30+10*(1-Math.abs(v-uc)/14),[uc],wallM));
-     const pos=[],t=(a,bb,z)=>{const p=pt(fw,a,bb);pos.push(p[0],z,-p[1])},y0=b0-(side?1:1.6),y1=b1+(side?1.6:1);
+     const pos=[],t=(a,bb,z)=>{const p=pt(fw,a,bb);pos.push(p[0],z,-p[1])},y0=b0-(side?0:1.6),y1=b1+(side?1.6:0);
      for(const sg of [-1,1]){const ae=ac+sg*15.6,ze=P+40.5-15.6*10/14,zr=P+40.5;t(ae,y0,ze);t(ac,y0,zr);t(ac,y1,zr);t(ae,y0,ze);t(ac,y1,zr);t(ae,y1,ze)}
      const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.computeVertexNormals();const r=new THREE.Mesh(g,roofM);r.castShadow=true;scene.add(r);
      const gf={o:pt(fw,a0,bf),u:fw.u,v:fw.v,L:28,W:1},o=side?.16:-.16;
      for(let fl=0;fl<3;fl++)for(const c of [8,20]){win(gf,c,o,P+fl*10+5.2,5.4,5.2,true)}
-     win(gf,14,o,P+33.5,4,3.2,true);put('stone',gf,14,o*.9,P+5,28.3,10,.25)}}
+     put('stone',gf,14,o*.9,P+5,28.3,10,.25)}}
    // stair and elevator links between the South buildings
    for(const [x0,x1] of [[165.5,181],[326.5,341.5]]){const m=prism([[x0,10],[x1,10],[x1,26],[x0,26]],P,P+30,mk(0x3d3a37));m.castShadow=m.receiveShadow=true;scene.add(m)}
    // Chair 7: pedestrian ramp up 7 ft to the plaza, and the lower garage walk-out beside it
