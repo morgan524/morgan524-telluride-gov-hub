@@ -17,7 +17,7 @@ const galleries={
   headline:"Carhenge comparison",
   kicker:"Lift 7 · Lots 34 & 34B",
   intro:"Two approaches to workforce housing, parking and a walkable neighborhood at the base of Chair 7.",
-  hero:["carhenge-aerial-v2","town-carhenge-plaza"],
+  hero:["carhenge-aerial-v2","town-lt-render-aerial"],
   featured:{our:["carhenge-aerial-v2","carhenge-promenade","carhenge-gables","carhenge-east-end"],town:["town-carhenge-aerial-dec-2","town-carhenge-line-river","town-carhenge-line-hillside","town-carhenge-bridge"]},
   our:[
    photo("carhenge-north-arrival","View 1 · North arrival from Tomboy Bridge, looking south","public",cOur+" · illustrative render","parking"),
@@ -54,6 +54,7 @@ const galleries={
    photo("carhenge-gable-detail","Typical gable and private porch","architecture",cOur+" · A-313R","housing",true)
   ],
   town:[
+   photo("town-lt-render-aerial","Town Design Plan: Render by Livable Telluride · aerial view · whole site from above the river, looking south","massing","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s footprints and elevations · not a Town render or a surveyed camera match"),
    photo("town-carhenge-plaza","Community plaza and park","public",cTown+" · p. 17"),
    photo("town-lt-render-1","Town Design Plan: Render by Livable Telluride · View 1 · D2 interior residential court, looking east","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
    photo("town-lt-render-2","Town Design Plan: Render by Livable Telluride · View 2 · E3 / E4 hillside passage, looking south, uphill","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),

@@ -157,7 +157,7 @@ function compare(){
  <nav class="jump-nav" aria-label="On this page"><a href="#overview">Overview</a><a href="#gallery">Renderings & drawings</a><a href="#numbers">Compare the numbers</a><a href="#topics">Construction & trade-offs</a><a href="#feedback">Community feedback</a><a href="#contract">Backman Village agreement</a></nav>
  ${costStrip()}
  <div class="hero-compare" id="overview">${heroCard("our",g.hero[0])}${heroCard("town",g.hero[1])}</div>
- <p class="visual-note">Independent renderings are illustrative; Town images are from the applicant’s published materials. Views may be from different camera positions.</p>
+ <p class="visual-note">${currentSite==="carhenge"?"Both images are illustrative renders by Livable Telluride. The Town image shows the Town’s Dec. 16, 2026 design and is not a Town exhibit.":"Independent renderings are illustrative; Town images are from the applicant’s published materials."} Views may be from different camera positions.</p>
  ${gallerySection()}
  <section class="section" id="numbers"><div class="section-heading"><h2>Compare the numbers</h2><p>Same site, different program. See the overall trade-offs before looking at cost and engineering assumptions.</p></div>${metrics(c)}</section>
  <section class="section" id="cost-engineering"><div class="section-heading"><h2>Costs & buildability</h2><p>Independent planning scenarios, not Town contractor estimates or approved budgets.</p></div><div class="analysis-grid${currentSite==="shandoka"?" even":""}">${chart(c)}${currentSite==="shandoka"?parkCost():""}${engineering(c)}</div>${currentSite==="carhenge"?circulation():""}</section>
