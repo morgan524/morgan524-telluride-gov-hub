@@ -183,3 +183,13 @@ dialog{border:0;padding:0;color:var(--ink);border-radius:15px;box-shadow:0 24px 
 .ttl-rest{font-weight:400}
 .model3d-name strong{font-weight:800}
 .model3d-note strong{font-weight:800;color:var(--ink)}
+
+.cost-strip{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:18px 0 10px}
+.cost-strip-item{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:14px 20px;border:1px solid var(--line,#d8ddd6);border-radius:12px;background:#fff}
+.cost-strip-item.proposal-our{border-left:6px solid #2d5f45}
+.cost-strip-item.proposal-town{border-left:6px solid #3f5f7d}
+.cost-strip-label{font-size:15.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#56635c;flex:1 0 100%}
+.cost-strip-item b{font-size:30px;font-weight:800;line-height:1.1;color:var(--ink,#16303d)}
+.cost-strip-what{font-size:16px;color:#4a5751}
+.cost-strip-note{font-size:15.5px;color:#56635c;margin:0 0 22px}
+@media(max-width:800px){.cost-strip{grid-template-columns:1fr;gap:10px}.cost-strip-item b{font-size:26px}}

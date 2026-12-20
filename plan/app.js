@@ -57,6 +57,11 @@ function projectSources(){
 function planDownloads(){const car=currentSite==="carhenge",name=car?"Carhenge":"Shandoka Lot L",ic='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>';
  const btn=(cls,href,label,size,note)=>`<a class="plan-download ${cls}" href="${href}" target="_blank" rel="noopener" download>${ic}<span><b>${label}</b><small>${note||"Full "+name+" plans"} · PDF, ${size}</small></span></a>`;
  return `<div class="plan-downloads" aria-label="Download the full plans">${btn("our",car?links.car:links.sh,"Download the Livable Telluride plans",car?"10 MB":"24 MB")}${btn("town",car?links.tcHarc:links.ts,"Download the Town’s plans",car?"28 MB":"35 MB",car?"Carhenge, May 2026 HARC application":"")}</div>`}
+function costStrip(){
+ const c=currentSite==="carhenge"?[["$74.5–119.3M","147 homes, garage and site"],["$233.1–316.5M","220 homes, garage, commercial space and site"]]:[["$26.4–44.6M","Garage, rooftop park, walkway and site"],["$92.9–156.7M","Garage, housing, mixed-use space and site"]];
+ return `<div class="cost-strip" aria-label="Overall estimated construction cost">${["our","town"].map((k,i)=>`<div class="cost-strip-item proposal-${k}"><span class="cost-strip-label">Overall estimated cost</span><b>${c[i][0]}</b><span class="cost-strip-what">${c[i][1]}</span></div>`).join("")}</div>
+ <p class="cost-strip-note">Independent Livable Telluride estimates of hard construction cost for both designs, not Town budgets or contractor bids. Excludes land, financing and escalation. <a href="#numbers">See how the numbers compare</a>.</p>`;
+}
 function heroCard(kind,file){
  const p=projects[kind].find(x=>x.id===currentSite),im=catalogue(kind,file);
  return `<article class="hero-card proposal-${kind}">
@@ -146,6 +151,7 @@ function compare(){
  return `<section class="intro project-intro"><div><p class="eyebrow">${g.kicker}</p><h1>${g.headline}</h1></div><div class="intro-aside"><p>${g.intro}</p><p class="micro">Preliminary proposals · Independent study, not approved plans</p></div></section>
  ${planDownloads()}
  <nav class="jump-nav" aria-label="On this page"><a href="#overview">Overview</a><a href="#gallery">Renderings & drawings</a><a href="#numbers">Compare the numbers</a><a href="#topics">Construction & trade-offs</a><a href="#feedback">Community feedback</a><a href="#contract">Backman Village agreement</a></nav>
+ ${costStrip()}
  <div class="hero-compare" id="overview">${heroCard("our",g.hero[0])}${heroCard("town",g.hero[1])}</div>
  <p class="visual-note">Independent renderings are illustrative; Town images are from the applicant’s published materials. Views may be from different camera positions.</p>
  ${gallerySection()}
