@@ -78,7 +78,6 @@ const galleries={
   our:[
    photo("shandoka-aerial","Aerial · rooftop field and existing neighborhood","massing",sOur+" · photo-informed visualization"),
    photo("shandoka-massing-context","Neighborhood massing · coordinated model","massing",sOur+" · p. 23"),
-   photo("shandoka-massing-roof","Roof landscape · coordinated model","massing",sOur+" · p. 24"),
    photo("shandoka-mahoney","Mahoney Drive · arrival and vehicle access","street",sOur+" · p. 26","parking"),
    photo("shandoka-black-bear","Black Bear Road · existing sheds","street",sOur+" · p. 27"),
    photo("shandoka-river","River frontage · Hanging Flume and existing trail","street",sOur+" · p. 28"),
