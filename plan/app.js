@@ -2,7 +2,7 @@
 const page=document.body.dataset.page||"our";
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
-const ttl=t=>{const L="Town Design Plan",e=esc(t);return e.startsWith(L)?`<strong>${L}</strong><span class="ttl-rest">${e.slice(L.length)}</span>`:e};
+const ttl=(t,kind)=>{const e=esc(t),T="Town Design Plan",O="Livable Telluride Design";if(e.startsWith(T))return `<strong>${T}</strong><span class="ttl-rest">${e.slice(T.length)}</span>`;return kind==="our"?`<strong>${O}</strong><span class="ttl-rest">: ${e}</span>`:e};
 const asset=name=>"assets/"+name+".jpg";
 const link=(url,label,cls="doc-link")=>`<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
 const talk='<span class="talk-icon" aria-hidden="true"></span>';
@@ -62,7 +62,7 @@ function heroCard(kind,file){
  return `<article class="hero-card proposal-${kind}">
   <div class="hero-label"><span class="proposal-key"></span><b>${proposalLabel(kind)}</b><span>${kind==="our"?"December 2026":currentSite==="carhenge"?"May 2026":"December 2026"}</span></div>
   <button class="hero-visual" data-gallery-open="${file}" data-kind="${kind}" aria-label="Enlarge ${esc(im.title)}"><img src="${asset(file)}" alt="${esc(im.title)}"><span class="enlarge-tag">View full image</span></button>
-  <div class="hero-caption"><span>${ttl(im.title)}</span><small>${esc(im.credit)}</small></div>
+  <div class="hero-caption"><span>${ttl(im.title,kind)}</span><small>${esc(im.credit)}</small></div>
   <div class="hero-body"><h2>${p.title}</h2><p>${p.intro}</p><div class="stats hero-stats">${p.stats.map(stat).join("")}</div>
    <div class="hero-actions"><a href="#gallery">Explore drawings and renders</a><button class="plain-button" data-comment="general" data-site="${currentSite}" data-proposal="${esc(proposalLabel(kind))}">${talk} Give feedback</button></div>
   </div></article>`;
@@ -72,7 +72,7 @@ function currentImages(kind){
  return chosenGroup==="featured"?g.featured[kind].map(id=>catalogue(kind,id)).filter(Boolean):g[kind].filter(im=>im.category===chosenGroup||(im.also||[]).includes(chosenGroup));
 }
 function galleryTile(im,kind){
- return `<button class="render-tile ${im.sheet?"sheet-tile":""}" data-gallery-open="${im.file}" data-kind="${kind}" data-group="${chosenGroup}" aria-label="Enlarge ${esc(im.title)}"><div class="render-image"><img src="assets/thumbs/${im.file}.jpg" loading="lazy" alt="${esc(im.title)}"><span class="render-expand" aria-hidden="true">⤢</span></div><div class="render-title"><b>${ttl(im.title)}</b><small>${esc(im.credit)}</small></div></button>`;
+ return `<button class="render-tile ${im.sheet?"sheet-tile":""}" data-gallery-open="${im.file}" data-kind="${kind}" data-group="${chosenGroup}" aria-label="Enlarge ${esc(im.title)}"><div class="render-image"><img src="assets/thumbs/${im.file}.jpg" loading="lazy" alt="${esc(im.title)}"><span class="render-expand" aria-hidden="true">⤢</span></div><div class="render-title"><b>${ttl(im.title,kind)}</b><small>${esc(im.credit)}</small></div></button>`;
 }
 function gallerySide(kind){
  const images=currentImages(kind), key=chosenGroup+"|"+kind, expanded=galleryExpanded[key],limit=6;
@@ -166,7 +166,7 @@ function showGallery(kind,id){
 }
 function updateGalleryLightbox(){
  const {kind,im}=lightboxSet[lightboxIndex],d=$("#lightbox");
- $("#lightbox-title").innerHTML=ttl(im.title);
+ $("#lightbox-title").innerHTML=ttl(im.title,kind);
  $("#lightbox-img").src=asset(im.file);
  $("#lightbox-img").alt=im.title;
  $("#lightbox-credit").textContent=im.credit;

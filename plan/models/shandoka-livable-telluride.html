@@ -30,6 +30,7 @@ button.on{background:#1f5f3a;color:#fff;border-color:#1f5f3a}
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
 const canvas=document.getElementById('c'),bar=document.getElementById('bar'),$=id=>document.getElementById(id);
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
 const scene=new THREE.Scene();scene.background=new THREE.Color(0xd9e8f2);
@@ -47,7 +48,7 @@ const META={1:{P:[60,132,132],T:[14,0,4],H:54,o:1,n:0,l:'Overview',t:'Overview /
 const RA=1617/972;let curH=0,curV=40;
 const lens=()=>{cam.fov=curH?Math.min(84,2*Math.atan(Math.tan(curH*Math.PI/360)/cam.aspect)*180/Math.PI):curV;cam.updateProjectionMatrix()};
 const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;lens();window.__dirty=true};addEventListener('resize',fit);fit();
-$('side-t').textContent='Loading the 3D model…';new GLTFLoader().load('shandoka-livable-telluride.glb',g=>{
+$('side-t').textContent='Loading the 3D model…';new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load('shandoka-livable-telluride.glb?m=4',g=>{
  const root=g.scenes[0];root.scale.z=-1; /* the file has north as +z, which mirrors the site; flip it to match the plans */ scene.add(root);root.updateMatrixWorld(true);
  let LIST=[];
  const CTX=new THREE.MeshStandardMaterial({color:0xffffff,roughness:1,transparent:true,opacity:.55,depthWrite:false,side:THREE.FrontSide});
