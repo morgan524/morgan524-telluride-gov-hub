@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shandoka Lot L 3D model · Town design</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1d2a33;background:#d9e8f2}
+#c{position:fixed;left:0;top:0;width:56%;height:100%;display:block;touch-action:none}
+#head{position:fixed;top:8px;left:8px;right:calc(44% + 8px);display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;justify-content:space-between;pointer-events:none}
+#head>div{background:rgba(255,255,255,.93);border:1px solid #c9d3da;border-radius:8px;padding:7px 11px;font-size:15.5px;max-width:560px;pointer-events:auto}
+#head b{display:block;font-size:16.5px}
+#bar{position:fixed;left:8px;right:calc(44% + 8px);bottom:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:rgba(255,255,255,.93);border:1px solid #c9d3da;border-radius:8px;padding:7px 9px}
+#bar span{font-size:15.5px;color:#4a5a66;margin-left:auto}
+button{font:inherit;font-size:15.5px;padding:6px 10px;border:1px solid #9fb0bb;border-radius:6px;background:#fff;color:#1d2a33;cursor:pointer}
+button.on{background:#1f5f3a;color:#fff;border-color:#1f5f3a}
+#old{display:none!important}
+#side{position:fixed;right:0;top:0;width:44%;height:100%;box-sizing:border-box;background:#fff;border-left:1px solid #c9d3da;overflow:auto;padding:11px 13px;font-size:15.5px}#side h2{font-size:17px;margin:0 0 2px}#side h3{font-size:15.5px;margin:12px 0 5px;color:#4a5a66;text-transform:uppercase;letter-spacing:.04em}#side p{margin:0 0 8px}#side img{display:block;width:100%;height:auto;border:1px solid #c9d3da;border-radius:6px}#side .note{color:#4a5a66;margin-top:7px}#side [hidden]{display:none}#side .key img{width:auto;max-width:100%;max-height:205px;margin:0 auto}#side.all .key img{width:100%;max-height:none}#head i{display:none}
+#head i{font-style:normal}@media(max-width:1000px){#bar span{display:none}}
+@media(max-width:700px){#head i{display:none}#c{width:100%;height:50%}#head{right:8px}#bar{right:8px;bottom:calc(50% + 8px);flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}#bar button{flex:0 0 auto;white-space:nowrap}#side{top:50%;width:100%;height:50%;border-left:0;border-top:1px solid #c9d3da}}
+</style>
+<style>#head i{display:block;font-style:normal;color:#1f4d3a;font-weight:600}</style>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+</head><body>
+<canvas id="c"></canvas>
+<div id="head"><div><b>Town design, December 2026</b><i>Created by Livable Telluride</i></div></div>
+<div id="bar"></div>
+<div id="side"><h2 id="side-t"></h2><p id="side-s"></p><a id="side-a" target="_blank" rel="noopener" hidden><img id="side-i" alt=""></a><p class="note" id="side-n" hidden>Created by Livable Telluride: an independent illustration of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits. Not a Town render and not a surveyed camera match.</p><h3>Where the views are taken from</h3><a class="key" href="../assets/town-lotl-lt-render-locations.jpg" target="_blank" rel="noopener"><img src="../assets/town-lotl-lt-render-locations.jpg" alt="Plan showing the six numbered camera positions"></a></div>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const canvas=document.getElementById('c'),bar=document.getElementById('bar'),$=id=>document.getElementById(id);
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+const scene=new THREE.Scene();scene.background=new THREE.Color(0xd9e8f2);
+const cam=new THREE.PerspectiveCamera(40,1,.3,1500),ctl=new OrbitControls(cam,canvas);ctl.minDistance=3;ctl.maxDistance=600;ctl.maxPolarAngle=Math.PI*.497;ctl.zoomSpeed=1.2;
+const hemi=new THREE.HemisphereLight(0xffffff,0xb9b4a8,1.15);scene.add(hemi);
+const sun=new THREE.DirectionalLight(0xffffff,1.9);sun.position.set(110,150,120);sun.castShadow=true;sun.shadow.mapSize.set(4096,4096);Object.assign(sun.shadow.camera,{left:-190,right:190,top:190,bottom:-190,near:1,far:500});sun.shadow.bias=-.0004;sun.shadow.normalBias=.05;scene.add(sun);
+// shown colours: the file's massing is near-white; tint it so buildings, roofs and ground read apart
+const TINT={'Site ground':0xdcd9cf,'Riparian landscape':0x9fb98a,'River':0x7fb0c8,'Walks and plaza':0xd9cdb4,'Roads':0x9a9c9c,'Proposal walls':0xc8a57c,'Proposal roofs':0x3f444a,'Proposal garage':0xb9b3a6,'Roof planting':0x8fae6c,'Rooftop equipment':0x2f3a48,'Existing context walls':0xe9e7e1,'Existing context roofs':0xb4b7b9,'Tree crowns':0x6f9a5a,'Tree trunks':0x7a6a55};
+const META=[
+ {n:1,l:'1 · Aerial, SE corner',t:'Aerial from Black Bear / Mahoney',d:'looking northwest from above the southeast corner',w:'Overall garage roof, street-facing housing, riverfront row and western buildings.'},
+ {n:2,l:'2 · Aerial, west end',t:'Aerial from the turnaround side',d:'looking northeast over the west end (direction inferred)',w:'Western housing and childcare blocks, courtyard and garage roof.'},
+ {n:3,l:'3 · Mahoney Drive',t:'Mahoney Drive frontage',d:'looking west across Mahoney Drive',w:'Eastern facade, public-facing ground-floor space and garage entry.'},
+ {n:4,l:'4 · Corner',t:'Black Bear Road / Mahoney corner',d:'looking northwest from the intersection',w:'The relationship of the two principal street facades.'},
+ {n:5,l:'5 · Black Bear Road',t:'Black Bear Road frontage',d:'looking northeast along Black Bear Road',w:'From the west approach: the long southern garage facade and attached street-facing buildings.'},
+ {n:6,l:'6 · Bridge',t:'Mahoney Drive bridge approach',d:'looking southwest from the river crossing',w:'Riverfront housing seen from the Mahoney Drive bridge, with the river and park corridor in front.'}];
+const RA=1617/972;let curH=0,curV=40;
+const lens=()=>{cam.fov=curH?Math.min(84,2*Math.atan(Math.tan(curH*Math.PI/360)/cam.aspect)*180/Math.PI):curV;cam.updateProjectionMatrix()};
+const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;lens();window.__dirty=true};addEventListener('resize',fit);fit();
+new GLTFLoader().load('shandoka-town.glb',g=>{
+ const root=g.scenes[0];scene.add(root);root.updateMatrixWorld(true);
+ const LIST=[['Overview',[30,185,200],[-8,0,2],55]];
+ const nmOf=o=>(o.name||'').replace(/_/g,' ');root.traverse(o=>{
+  if(o.isMesh){if(/^Camera /.test(nmOf(o))||/^Camera /.test(nmOf(o.parent))){o.visible=false;return}
+   const nm=TINT[nmOf(o)]!==undefined?nmOf(o):nmOf(o.parent);o.material=new THREE.MeshStandardMaterial({color:TINT[nm]??0xdddddd,roughness:.9,side:THREE.DoubleSide});o.castShadow=!/ground|River|Roads|Walks|Riparian/.test(nm);o.receiveShadow=true}
+  if(o.isCamera){const m=META[parseInt((nmOf(o)+' '+nmOf(o.parent)).match(/View 0?(\d)/)[1])-1],p=new THREE.Vector3(),q=new THREE.Quaternion();o.getWorldPosition(p);o.getWorldQuaternion(q);
+   const f=new THREE.Vector3(0,0,-1).applyQuaternion(q),dist=f.y<-.2?p.y/-f.y:45,t=p.clone().addScaledVector(f,dist);
+   m.h=2*Math.atan(Math.tan(o.fov*Math.PI/360)*RA)*180/Math.PI*(p.y>20?.75:1);m.img='../assets/town-lotl-lt-render-'+m.n+'.jpg';LIST[m.n]=[m.l,p.toArray(),t.toArray(),o.fov,m]}});
+ const pins=[];
+ LIST.forEach((v,i)=>{const m=v[4];if(!m)return;const cv=document.createElement('canvas');cv.width=cv.height=128;const c=cv.getContext('2d');
+  c.fillStyle='#b0302a';c.beginPath();c.arc(64,64,56,0,7);c.fill();c.lineWidth=8;c.strokeStyle='#fff';c.stroke();c.fillStyle='#fff';c.font='bold 76px Helvetica,Arial';c.textAlign='center';c.textBaseline='middle';c.fillText(m.n,64,69);
+  const air=v[1][1]>20,base=new THREE.Vector3(v[1][0],air?14:v[1][1]+4,v[1][2]);
+  const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),depthTest:false,sizeAttenuation:false}));sp.scale.set(.05,.05,1);sp.position.copy(base);sp.renderOrder=21;sp.userData.i=i;
+  const d=new THREE.Vector3(v[2][0]-v[1][0],0,v[2][2]-v[1][2]).normalize(),am=new THREE.MeshBasicMaterial({color:0xb0302a,depthTest:false,transparent:true,opacity:.95});
+  const a=new THREE.Group(),sh=new THREE.Mesh(new THREE.CylinderGeometry(.35,.35,7,8),am),hd=new THREE.Mesh(new THREE.ConeGeometry(1.1,2.8,12),am);sh.position.y=5;hd.position.y=9.9;sh.renderOrder=hd.renderOrder=20;a.add(sh,hd);
+  a.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d);a.position.copy(base);const grp=new THREE.Group();grp.add(sp,a);scene.add(grp);pins.push(grp)});
+ const show=v=>{const [label,p,t,fov,m]=v;curV=fov;curH=(m&&m.h)||0;lens();cam.position.set(...p);ctl.target.set(...t);ctl.update();
+  [...bar.querySelectorAll('button[data-v]')].forEach(b=>b.classList.toggle('on',b.dataset.v===label));$('side-t').textContent=m?'View '+m.n+' · '+m.t:'Choose a numbered view';$('side-s').textContent=m?m.d.charAt(0).toUpperCase()+m.d.slice(1)+'. '+m.w:'Pick a numbered button, or tap a marker in the model, to stand at that spot and see the render made from the same place.';
+  $('side-a').hidden=$('side-n').hidden=!m;if(m){$('side-a').href=m.img;$('side-i').src=m.img;$('side-i').alt='Livable Telluride render of the Town design: '+m.t}$('side').scrollTop=0;$('side').classList.toggle('all',!m);window.__dirty=true};
+ for(const v of LIST){const b=document.createElement('button');b.textContent=v[0];b.dataset.v=v[0];b.onclick=()=>show(v);bar.appendChild(b)}
+ const rc=new THREE.Raycaster();let d0=null;canvas.addEventListener('pointerdown',e=>{d0=[e.clientX,e.clientY]});
+ canvas.addEventListener('pointerup',e=>{if(!d0||Math.hypot(e.clientX-d0[0],e.clientY-d0[1])>5)return;const r=canvas.getBoundingClientRect();rc.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),cam);
+  const h=rc.intersectObjects(pins.filter(x=>x.visible).map(x=>x.children[0]))[0];if(h)show(LIST[h.object.userData.i])});
+ const tip=document.createElement('span');tip.textContent='Tap a numbered marker to stand there · '+(matchMedia('(pointer:coarse)').matches?'drag to turn · pinch to zoom':'drag to turn · scroll to zoom · right-drag to move');bar.appendChild(tip);
+ ctl.addEventListener('change',()=>{window.__dirty=true});show(LIST[0]);
+ let n=0;(function loop(){requestAnimationFrame(loop);if(window.__dirty||n<10){window.__dirty=false;const up=cam.position.y>75;pins.forEach(x=>{x.visible=up});renderer.render(scene,cam);if(++n===10)window.__rendered=true}})();
+ window.__ready=true;window.__show=i=>show(LIST[i]);window.__list=LIST},undefined,e=>{$('side-t').textContent='The 3D model could not be loaded.';console.error(e)});
+</script></body></html>
