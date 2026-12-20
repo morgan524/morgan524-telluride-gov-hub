@@ -47,11 +47,11 @@ const META={1:{o:1,z:.72,n:0,l:'Overview',t:'Overview / whole site from the nort
 const RA=1617/972;let curH=0,curV=40;
 const lens=()=>{cam.fov=curH?Math.min(84,2*Math.atan(Math.tan(curH*Math.PI/360)/cam.aspect)*180/Math.PI):curV;cam.updateProjectionMatrix()};
 const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;lens();window.__dirty=true};addEventListener('resize',fit);fit();
-$('side-t').textContent='Loading the 3D model…';new GLTFLoader().load('carhenge-livable-telluride.glb',g=>{
+$('side-t').textContent='Loading the 3D model…';new GLTFLoader().load('carhenge-livable-telluride.glb?m=2',g=>{
  const root=g.scenes[0];scene.add(root);root.updateMatrixWorld(true);
  const LIST=[];
  const nmOf=o=>(o.name||'').replace(/_/g,' ');root.traverse(o=>{
-  if(o.isMesh){o.castShadow=!/Site|Plaza/.test(nmOf(o)+nmOf(o.parent));o.receiveShadow=true;for(const m of [].concat(o.material)){m.side=THREE.DoubleSide;if(m.map)m.map.anisotropy=8}}
+  if(o.isMesh){o.castShadow=!/Site|Plaza/.test(nmOf(o)+nmOf(o.parent));o.receiveShadow=true;for(const m of [].concat(o.material)){m.side=THREE.DoubleSide;if(m.map)m.map.anisotropy=8;}}
   if(o.isCamera){const k=(nmOf(o)+' '+nmOf(o.parent)).match(/(\d\d) \|/),m=k&&META[parseInt(k[1])];if(!m)return;const p=new THREE.Vector3(),q=new THREE.Quaternion();o.getWorldPosition(p);o.getWorldQuaternion(q);
    const f=new THREE.Vector3(0,0,-1).applyQuaternion(q),dist=f.y<-.2?p.y/-f.y:45,t=p.clone().addScaledVector(f,dist);
    m.h=m.H||2*Math.atan(Math.tan(o.fov*Math.PI/360)*(o.aspect||1.75))*180/Math.PI*(m.z||1);if(m.P){p.fromArray(m.P);t.fromArray(m.T)}m.img='../assets/'+m.img+'.jpg';LIST[m.n]=[m.l,p.toArray(),t.toArray(),o.fov,m]}});
