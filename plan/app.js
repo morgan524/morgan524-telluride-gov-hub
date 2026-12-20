@@ -10,7 +10,7 @@ const topicLabels={housing:"Housing & public space",parking:"Parking & access",c
 const pageNames={our:"Independent concept",town:"Town proposal",compare:"Both proposals"};
 const params=new URLSearchParams(location.search);
 let currentSite=document.body.dataset.site==="carhenge"?"carhenge":"shandoka";
-let chosenGroup="featured", galleryExpanded={our:false,town:false}, lightboxSet=[], lightboxIndex=0;
+let chosenGroup="featured", galleryExpanded={}, lightboxSet=[], lightboxIndex=0;
 let currentFilter="All";
 const illustrative=[
  {site:"carhenge",proposal:"Livable Telluride",topic:"housing",stance:"Like",body:"I like the idea of breaking the housing into smaller buildings with outdoor spaces.",example:true},
@@ -71,18 +71,18 @@ function currentImages(kind){
  return chosenGroup==="featured"?g.featured[kind].map(id=>catalogue(kind,id)).filter(Boolean):g[kind].filter(im=>im.category===chosenGroup||(im.also||[]).includes(chosenGroup));
 }
 function galleryTile(im,kind){
- return `<button class="render-tile ${im.sheet?"sheet-tile":""}" data-gallery-open="${im.file}" data-kind="${kind}" aria-label="Enlarge ${esc(im.title)}"><div class="render-image"><img src="assets/thumbs/${im.file}.jpg" loading="lazy" alt="${esc(im.title)}"><span class="render-expand" aria-hidden="true">⤢</span></div><div class="render-title"><b>${esc(im.title)}</b><small>${esc(im.credit)}</small></div></button>`;
+ return `<button class="render-tile ${im.sheet?"sheet-tile":""}" data-gallery-open="${im.file}" data-kind="${kind}" data-group="${chosenGroup}" aria-label="Enlarge ${esc(im.title)}"><div class="render-image"><img src="assets/thumbs/${im.file}.jpg" loading="lazy" alt="${esc(im.title)}"><span class="render-expand" aria-hidden="true">⤢</span></div><div class="render-title"><b>${esc(im.title)}</b><small>${esc(im.credit)}</small></div></button>`;
 }
 function gallerySide(kind){
- const images=currentImages(kind), expanded=galleryExpanded[kind],limit=chosenGroup==="featured"?4:6;
+ const images=currentImages(kind), key=chosenGroup+"|"+kind, expanded=galleryExpanded[key],limit=6;
  const displayed=expanded?images:images.slice(0,limit);
  return `<section class="gallery-side proposal-${kind}" aria-label="${proposalLabel(kind)} gallery"><div class="gallery-side-head"><b><span class="proposal-key"></span>${proposalLabel(kind)}</b><span>${images.length} ${images.length===1?"view":"views"}</span></div>
- <div class="render-grid">${displayed.map(im=>galleryTile(im,kind)).join("")}</div>
- ${images.length>limit?`<button class="gallery-more" data-gallery-more="${kind}">${expanded?"Show fewer views":"Show "+(images.length-limit)+" more views"}</button>`:""}
+ <div class="render-grid">${displayed.length?displayed.map(im=>galleryTile(im,kind)).join(""):`<p class="gallery-empty">No published views in this group.</p>`}</div>
+ ${images.length>limit?`<button class="gallery-more" data-gallery-more="${key}">${expanded?"Show fewer views":"Show "+(images.length-limit)+" more views"}</button>`:""}
  </section>`;
 }
 function galleryExplanation(){
- if(chosenGroup==="massing"&&currentSite==="carhenge")return "The independent design includes coordinated 3D massing. The Town’s May submission includes a site plan, building-height diagram and site section; its older September views are explicitly labeled.";
+ if(chosenGroup==="massing"&&currentSite==="carhenge")return "Compare the size and layout of each design from above. The Town side includes its December 2026 aerial drawing, an independent massing model of that filing, and earlier Town views, each labeled with its date.";
  if(chosenGroup==="massing"&&currentSite==="shandoka")return "Compare roof form, building mass, river frontage and neighboring buildings through the current model and the Town’s six published aerial views.";
  if(chosenGroup==="public")return "Compare the public-facing spaces and landscape intent. Reference images are labeled separately from proposed project renderings.";
  if(chosenGroup==="plans")return "Click a drawing to enlarge it. These are excerpts from the original application packages; the full source documents are below.";
@@ -90,10 +90,10 @@ function galleryExplanation(){
  if(chosenGroup==="street")return "Explore the published eye-level views, including approaches along roads, pedestrian connections and the river.";
  return "Explore selected perspectives first, or select a topic to view the larger collections. Click any image to enlarge and comment on that specific view.";
 }
-function galleryBody(){return `<p class="gallery-explainer">${galleryExplanation()}</p><div class="gallery-compare">${gallerySide("our")}${gallerySide("town")}</div>`;}
+function galleryBody(){return viewGroups.filter(([id])=>id!=="featured").map(([id,label])=>{chosenGroup=id;if(!currentImages("our").length&&!currentImages("town").length)return "";return `<section class="gallery-group" id="gallery-${id}"><h3 class="gallery-group-title">${label}</h3><p class="gallery-explainer">${galleryExplanation()}</p><div class="gallery-compare">${gallerySide("our")}${gallerySide("town")}</div></section>`}).join("");}
 function gallerySection(){
- return `<section class="section visual-section" id="gallery"><div class="section-heading"><div><h2>Explore the designs</h2></div><p>Compare visual evidence from both proposals. Switch between viewpoints, design elements and drawings.</p></div>
- <div class="gallery-tabs" role="group" aria-label="Filter design images">${viewGroups.map(([id,label])=>`<button data-gallery-group="${id}" class="${id===chosenGroup?"active":""}" aria-pressed="${id===chosenGroup}">${label}</button>`).join("")}</div><div id="gallery-body">${galleryBody()}</div></section>`;
+ return `<section class="section visual-section" id="gallery"><div class="section-heading"><div><h2>Explore the designs</h2></div><p>Compare visual evidence from both proposals, group by group. Click any image to enlarge it.</p></div>
+ <div id="gallery-body">${galleryBody()}</div></section>`;
 }
 
 function contractSection(){
@@ -149,7 +149,6 @@ function compare(){
  ${commentsHtml()}${contractSection()}${projectSources()}`;
 }
 function renderGallery(){
- $$("#gallery .gallery-tabs button").forEach(b=>{const on=b.dataset.galleryGroup===chosenGroup;b.classList.toggle("active",on);b.setAttribute("aria-pressed",on)});
  $("#gallery-body").innerHTML=galleryBody();
 }
 function showGallery(kind,id){
@@ -187,9 +186,8 @@ document.addEventListener("click",e=>{
  if(b.dataset.detail){detail(b.dataset.project,b.dataset.detail);return}
  if(b.dataset.image){openLightbox(b);return}
  if(b.dataset.close){$("#"+b.dataset.close).close();return}
- if(b.dataset.galleryGroup){chosenGroup=b.dataset.galleryGroup;galleryExpanded={our:false,town:false};renderGallery();return}
- if(b.dataset.galleryMore){const k=b.dataset.galleryMore;galleryExpanded[k]=!galleryExpanded[k];renderGallery();return}
- if(b.dataset.galleryOpen){showGallery(b.dataset.kind,b.dataset.galleryOpen);return}
+  if(b.dataset.galleryMore){const k=b.dataset.galleryMore,y=b.closest(".gallery-group")?.id;galleryExpanded[k]=!galleryExpanded[k];renderGallery();return}
+ if(b.dataset.galleryOpen){if(b.dataset.group)chosenGroup=b.dataset.group;showGallery(b.dataset.kind,b.dataset.galleryOpen);return}
  if(b.dataset.galleryNav){moveGallery(Number(b.dataset.galleryNav));return}
  if(b.dataset.comment){if($("#lightbox").open)$("#lightbox").close();openComment(b.dataset.comment,b.dataset.site,b.dataset.proposal,b.dataset.feature);return}
  if(b.dataset.compare){currentSite=b.dataset.compare;$$("[data-compare]").forEach(x=>{const a=x.dataset.compare===currentSite;x.classList.toggle("active",a);x.setAttribute("aria-pressed",a)});$("#comparison-panel").innerHTML=comparisonPanel();history.replaceState(null,"",location.pathname+"?site="+currentSite);return}
