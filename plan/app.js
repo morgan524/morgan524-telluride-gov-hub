@@ -68,7 +68,7 @@ function heroCard(kind,file){
 }
 function currentImages(kind){
  const g=galleries[currentSite];
- return chosenGroup==="featured"?g.featured[kind].map(id=>catalogue(kind,id)).filter(Boolean):g[kind].filter(im=>im.category===chosenGroup);
+ return chosenGroup==="featured"?g.featured[kind].map(id=>catalogue(kind,id)).filter(Boolean):g[kind].filter(im=>im.category===chosenGroup||(im.also||[]).includes(chosenGroup));
 }
 function galleryTile(im,kind){
  return `<button class="render-tile ${im.sheet?"sheet-tile":""}" data-gallery-open="${im.file}" data-kind="${kind}" aria-label="Enlarge ${esc(im.title)}"><div class="render-image"><img src="assets/thumbs/${im.file}.jpg" loading="lazy" alt="${esc(im.title)}"><span class="render-expand" aria-hidden="true">⤢</span></div><div class="render-title"><b>${esc(im.title)}</b><small>${esc(im.credit)}</small></div></button>`;

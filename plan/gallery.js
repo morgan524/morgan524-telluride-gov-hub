@@ -48,7 +48,7 @@ const galleries={
    photo("town-carhenge-plaza","Community plaza and park","public",cTown+" · p. 17"),
    photo("town-carhenge-river","Across the San Miguel River","street",cTown+" · p. 18"),
    photo("town-carhenge-aerial-dec-2","Town aerial view · whole project, December 2026 design","massing",cTownDec+" · p. 39","housing",true),
-   photo("town-carhenge-bridge","View from Tomboy Bridge · May 2026 design","massing",cTown+" · p. 16","parking"),
+   Object.assign(photo("town-carhenge-bridge","View from Tomboy Bridge · May 2026 design","massing",cTown+" · p. 16","parking"),{also:["street"]}),
    photo("town-carhenge-model-above-v2","Whole site from above · independent massing model","massing",cTownModel),
    photo("town-carhenge-model-southwest-v2","Aerial from the south-west · independent massing model","massing",cTownModel),
    photo("town-carhenge-plan","Proposed site plan","massing",cTown+" · Exhibit C, p. 8","housing",true),
