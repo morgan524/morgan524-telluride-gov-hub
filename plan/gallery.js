@@ -20,6 +20,7 @@ const galleries={
   featured:{our:["carhenge-aerial","carhenge-promenade","carhenge-gables","carhenge-east-end"],town:["town-carhenge-aerial-dec-2","town-carhenge-model-above-v2","town-carhenge-model-southwest-v2","town-carhenge-bridge"]},
   our:[
    photo("carhenge-promenade","Main residential promenade","public",cOur+" · illustrative render"),
+   photo("carhenge-walkway","Garden walkway between the buildings · looking toward the South building","public",cOur+" · illustrative render"),
    photo("carhenge-aerial","Aerial neighborhood view","massing",cOur+" · illustrative render"),
    photo("carhenge-aerial-line","Aerial line drawing · whole site in its surroundings","massing",cOur+" · line drawing"),
    photo("carhenge-chair-real","Chair 7 pedestrian approach","street",cOur+" · illustrative render","parking"),
