@@ -156,42 +156,6 @@
     "imgHiRes": true
   },
   {
-    "title": "Medical transportation available for veterans",
-    "source": "Telluride Times",
-    "date": "December 17, 2026",
-    "firstSeen": "2026-12-17",
-    "newsTopic": "health",
-    "copy": "Veterans in Ouray and San Miguel Counties now have access to free non-emergency medical transportation to VA appointments in Montrose and Grand Junction, running on alternating Wednesdays. Pickup spots in Norwood, Placerville, and Ridgway — rides must be booked online 48 hours ahead with DD-214 or VA letter ready.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/news_release/article_ca1a3f61-5288-4117-aa6c-507367b0d3d2.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/a2/ba2d2b9e-970b-4e25-a84c-47d9d7572f3f/6b1fddac9749f.image.jpg",
-    "imgHiRes": true
-  },
-  {
-    "title": "‘Tis the season of giving, and generosity helps our animals and people",
-    "source": "Telluride Times",
-    "date": "December 17, 2026",
-    "firstSeen": "2026-12-17",
-    "newsTopic": "health",
-    "copy": "Second Chance Humane Society in Ridgway is an independent nonprofit — no government funding, no national org backing — relying on thrift sales (~65% of costs), grants, and donations to operate year-round. December is their critical fundraising window. They also support community pets through clinics, a pet pantry, and surrender intake.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/news_release/article_61490e28-7e24-492b-80bc-b8bb11ff7c8e.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/40/0401443d-8883-4334-b89f-9685f84af9b3/6b1fe2b2a2784.image.jpg",
-    "imgHiRes": true
-  },
-  {
-    "title": "Celebrating Chanukah",
-    "source": "Telluride Times",
-    "date": "December 17, 2026",
-    "firstSeen": "2026-12-17",
-    "newsTopic": "community",
-    "copy": "Over 45 people gathered at Heritage Plaza on Dec. 8 for the fifth annual Chanukah in the Rockies menorah lighting. Rabbi Mendy Hirsch spoke on adding light and meaning, quoting a rabbi lost in the Bondi attack. The crowd sang together and shared donuts, latkes, and kids' crafts.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/arts_and_entertainment/article_9c2b4f8f-4181-4a8a-a32e-cb9754d4020f.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/d2/5d28f9bc-c101-4af9-add5-9f936814da74/6b1fcb39cd309.image.jpg",
-    "imgHiRes": true
-  },
-  {
     "title": "Heart rocks: evidence of the love that surrounds us",
     "source": "Telluride Times",
     "date": "December 17, 2026",
@@ -253,6 +217,42 @@
     "href": "https://www.telluridenews.com/opinion/columnists/article_8112a7e0-a213-4072-af20-a2fdec5eb34b.html",
     "img": "",
     "isLetter": true,
+    "imgHiRes": true
+  },
+  {
+    "title": "Medical transportation available for veterans",
+    "source": "Telluride Times",
+    "date": "December 17, 2026",
+    "firstSeen": "2026-12-17",
+    "newsTopic": "health",
+    "copy": "Veterans in Ouray and San Miguel Counties now have access to free non-emergency medical transportation to VA appointments in Montrose and Grand Junction, running on alternating Wednesdays. Pickup spots in Norwood, Placerville, and Ridgway — rides must be booked online 48 hours ahead with DD-214 or VA letter ready.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news_release/article_ca1a3f61-5288-4117-aa6c-507367b0d3d2.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/a2/ba2d2b9e-970b-4e25-a84c-47d9d7572f3f/6b1fddac9749f.image.jpg",
+    "imgHiRes": true
+  },
+  {
+    "title": "‘Tis the season of giving, and generosity helps our animals and people",
+    "source": "Telluride Times",
+    "date": "December 17, 2026",
+    "firstSeen": "2026-12-17",
+    "newsTopic": "health",
+    "copy": "Second Chance Humane Society in Ridgway is an independent nonprofit — no government funding, no national org backing — relying on thrift sales (~65% of costs), grants, and donations to operate year-round. December is their critical fundraising window. They also support community pets through clinics, a pet pantry, and surrender intake.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news_release/article_61490e28-7e24-492b-80bc-b8bb11ff7c8e.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/40/0401443d-8883-4334-b89f-9685f84af9b3/6b1fe2b2a2784.image.jpg",
+    "imgHiRes": true
+  },
+  {
+    "title": "Celebrating Chanukah",
+    "source": "Telluride Times",
+    "date": "December 17, 2026",
+    "firstSeen": "2026-12-17",
+    "newsTopic": "community",
+    "copy": "Over 45 people gathered at Heritage Plaza on Dec. 8 for the fifth annual Chanukah in the Rockies menorah lighting. Rabbi Mendy Hirsch spoke on adding light and meaning, quoting a rabbi lost in the Bondi attack. The crowd sang together and shared donuts, latkes, and kids' crafts.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/arts_and_entertainment/article_9c2b4f8f-4181-4a8a-a32e-cb9754d4020f.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/d2/5d28f9bc-c101-4af9-add5-9f936814da74/6b1fcb39cd309.image.jpg",
     "imgHiRes": true
   },
   {

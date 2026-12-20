@@ -846,6 +846,16 @@ const REGIONAL_NEWS_ARTICLES = [
     img: ""
   },
   {
+    title: "TMtC Events Schedule",
+    source: "Telluride Mountain Club",
+    sourceKey: "tmc",
+    date: "December 7, 2026",
+    newsTopic: "community",
+    copy: "Telluride Mountain Club Events December Backcountry Chat: Shifting Snowpack Climate Change in the San Juans January 21st 6:00pm Wilkinson Public Library The event is free and will... The post TMtC Events Schedule appeared first on Telluride Mountain Club .",
+    href: "https://www.telluridemountainclub.org/events-schedule/",
+    img: ""
+  },
+  {
     title: "Solemnity Immaculate Conception-Mass/Hour of Grace",
     source: "St. Patrick's Catholic Church",
     sourceKey: "stpatricks",
@@ -2701,42 +2711,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "Medical transportation available for veterans",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "health",
-    copy: "Veterans in Ouray and San Miguel Counties now have access to free non-emergency medical transportation to VA appointments in Montrose and Grand Junction, running on alternating Wednesdays. Pickup spots in Norwood, Placerville, and Ridgway — rides must be booked online 48 hours ahead with DD-214 or VA letter ready.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news_release/article_ca1a3f61-5288-4117-aa6c-507367b0d3d2.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/a2/ba2d2b9e-970b-4e25-a84c-47d9d7572f3f/6b1fddac9749f.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "‘Tis the season of giving, and generosity helps our animals and people",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "health",
-    copy: "Second Chance Humane Society in Ridgway is an independent nonprofit — no government funding, no national org backing — relying on thrift sales (~65% of costs), grants, and donations to operate year-round. December is their critical fundraising window. They also support community pets through clinics, a pet pantry, and surrender intake.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news_release/article_61490e28-7e24-492b-80bc-b8bb11ff7c8e.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/40/0401443d-8883-4334-b89f-9685f84af9b3/6b1fe2b2a2784.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Celebrating Chanukah",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "community",
-    copy: "Over 45 people gathered at Heritage Plaza on Dec. 8 for the fifth annual Chanukah in the Rockies menorah lighting. Rabbi Mendy Hirsch spoke on adding light and meaning, quoting a rabbi lost in the Bondi attack. The crowd sang together and shared donuts, latkes, and kids' crafts.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/arts_and_entertainment/article_9c2b4f8f-4181-4a8a-a32e-cb9754d4020f.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/d2/5d28f9bc-c101-4af9-add5-9f936814da74/6b1fcb39cd309.image.jpg",
-    imgHiRes: true
-  },
-  {
     title: "Heart rocks: evidence of the love that surrounds us",
     source: "Telluride Times",
     date: "December 17, 2026",
@@ -2798,6 +2772,42 @@ const TELLURIDE_TIMES_ARTICLES = [
     href: "https://www.telluridenews.com/opinion/columnists/article_8112a7e0-a213-4072-af20-a2fdec5eb34b.html",
     img: "",
     isLetter: true,
+    imgHiRes: true
+  },
+  {
+    title: "Medical transportation available for veterans",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "health",
+    copy: "Veterans in Ouray and San Miguel Counties now have access to free non-emergency medical transportation to VA appointments in Montrose and Grand Junction, running on alternating Wednesdays. Pickup spots in Norwood, Placerville, and Ridgway — rides must be booked online 48 hours ahead with DD-214 or VA letter ready.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news_release/article_ca1a3f61-5288-4117-aa6c-507367b0d3d2.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/a2/ba2d2b9e-970b-4e25-a84c-47d9d7572f3f/6b1fddac9749f.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "‘Tis the season of giving, and generosity helps our animals and people",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "health",
+    copy: "Second Chance Humane Society in Ridgway is an independent nonprofit — no government funding, no national org backing — relying on thrift sales (~65% of costs), grants, and donations to operate year-round. December is their critical fundraising window. They also support community pets through clinics, a pet pantry, and surrender intake.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news_release/article_61490e28-7e24-492b-80bc-b8bb11ff7c8e.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/40/0401443d-8883-4334-b89f-9685f84af9b3/6b1fe2b2a2784.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Celebrating Chanukah",
+    source: "Telluride Times",
+    date: "December 17, 2026",
+    firstSeen: "2026-12-17",
+    newsTopic: "community",
+    copy: "Over 45 people gathered at Heritage Plaza on Dec. 8 for the fifth annual Chanukah in the Rockies menorah lighting. Rabbi Mendy Hirsch spoke on adding light and meaning, quoting a rabbi lost in the Bondi attack. The crowd sang together and shared donuts, latkes, and kids' crafts.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/arts_and_entertainment/article_9c2b4f8f-4181-4a8a-a32e-cb9754d4020f.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/d2/5d28f9bc-c101-4af9-add5-9f936814da74/6b1fcb39cd309.image.jpg",
     imgHiRes: true
   },
   {
@@ -6444,17 +6454,6 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     imageUrl: "https://townofmountainvillage.com/site/assets/files/49016/mountain_village_website.jpg"
   },
   {
-    title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
-    link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
-    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. The show runs most Friday and Saturday nights as an ongoing series.",
-    pubDate: "2026-12-19T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/50161/mind-blown-listing-2200x1100.jpg"
-  },
-  {
     title: "The Very Merry Market",
     link: "https://townofmountainvillage.com/explore/events/all-events/the-very-merry-market/",
     description: "A one-day holiday makers' market held inside the Telluride Conference Center in Mountain Village, offering locally made and one-of-a-kind goods in a festive seasonal setting. The event brings together the community to celebrate the holiday season.",
@@ -6475,6 +6474,17 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
+  },
+  {
+    title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
+    link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
+    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Gallenbeck performs most Friday and Saturday nights, delivering an intimate magic experience for audiences.",
+    pubDate: "2026-12-25T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50161/mind-blown-listing-2200x1100.jpg"
   },
   {
     title: "Christmas Day Buffet at Alloy Kitchen",
@@ -6543,6 +6553,17 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     imageUrl: "https://townofmountainvillage.com/site/assets/files/27572/torchlight_parade.jpg"
   },
   {
+    title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
+    link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
+    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Performances take place most Friday and Saturday nights.",
+    pubDate: "2027-01-01T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50161/mind-blown-listing-2200x1100.jpg"
+  },
+  {
     title: "Live Music at Mountain Lodge",
     link: "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
     description: "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 p.m.",
@@ -6598,6 +6619,17 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     imageUrl: "https://townofmountainvillage.com/site/assets/files/31709/drb-event-new.png"
   },
   {
+    title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
+    link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
+    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Performances run most Friday and Saturday nights.",
+    pubDate: "2027-01-08T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50161/mind-blown-listing-2200x1100.jpg"
+  },
+  {
     title: "Live Music at Mountain Lodge",
     link: "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
     description: "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 p.m.",
@@ -6642,6 +6674,17 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     imageUrl: "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
   },
   {
+    title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
+    link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
+    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Performances run most Friday and Saturday nights.",
+    pubDate: "2027-01-15T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50161/mind-blown-listing-2200x1100.jpg"
+  },
+  {
     title: "Live Music at Mountain Lodge",
     link: "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
     description: "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 p.m.",
@@ -6673,6 +6716,28 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/49016/mountain_village_website.jpg"
+  },
+  {
+    title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
+    link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
+    description: "A community workshop in Mountain Village exploring eco-grief — the emotional weight of environmental loss — alongside gratitude and love in the face of a changing world. Led by Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners, and the Wilkinson Public Library, the program offers a space for reflection and connection around these intertwined feelings.",
+    pubDate: "2027-01-19T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
+  },
+  {
+    title: "The Lone Bellow Live at Club Red",
+    link: "https://townofmountainvillage.com/explore/events/all-events/the-lone-bellow-live-at-club-red/",
+    description: "The Lone Bellow returns to Telluride on January 19, 2027, for their first performance at Club Red! Presented by Beyond the Groove Productions and TMVOA.",
+    pubDate: "2027-01-19T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50388/lone_bellow_1800_x_900_px.png"
   }
 ];
 
