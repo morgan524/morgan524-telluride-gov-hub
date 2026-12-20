@@ -275,7 +275,7 @@ if(QS.get('render')==='color'){
  const $=id=>document.getElementById(id);let curH=0,curV=40;const lens=()=>{cam.fov=curH?Math.min(84,2*Math.atan(Math.tan(curH*Math.PI/360)/cam.aspect)*180/Math.PI):curV;cam.updateProjectionMatrix()};
  const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;lens();window.__dirty=true};addEventListener('resize',fit);fit();
  const pins=[];
- LIST.forEach((v,i)=>{const m=v[4];if(!m)return;const cv=document.createElement('canvas');cv.width=cv.height=128;const g=cv.getContext('2d');
+ LIST.forEach((v,i)=>{const m=v[4];if(!m||m.o)return;const cv=document.createElement('canvas');cv.width=cv.height=128;const g=cv.getContext('2d');
   g.fillStyle='#1f5f9a';g.beginPath();g.arc(64,64,56,0,7);g.fill();g.lineWidth=8;g.strokeStyle='#fff';g.stroke();g.fillStyle='#fff';g.font='bold 76px Helvetica,Arial';g.textAlign='center';g.textBaseline='middle';g.fillText(m.n,64,69);
   const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),depthTest:false,sizeAttenuation:false}));sp.scale.set(.05,.05,1);sp.position.set(v[1][0],v[1][1]+10,v[1][2]);sp.renderOrder=21;sp.userData.i=i;
   const d=new THREE.Vector3(v[2][0]-v[1][0],0,v[2][2]-v[1][2]).normalize(),am=new THREE.MeshBasicMaterial({color:0x1f5f9a,depthTest:false,transparent:true,opacity:.95});
@@ -283,7 +283,7 @@ if(QS.get('render')==='color'){
   a.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d);a.position.copy(sp.position);const grp=new THREE.Group();grp.add(sp,a);scene.add(grp);pins.push(grp)});
  const light=()=>{const low=cam.position.y<70;scene.children.filter(o=>o.isHemisphereLight).forEach(l=>{l.intensity=low?1.6:1.25})};
  const show=v=>{const [label,p,t,fov,m]=v;curV=fov;curH=(m&&m.h)||0;lens();cam.position.set(...p);ctl.target.set(...t);ctl.update();light();
-  [...bar.querySelectorAll('button[data-v]')].forEach(b=>b.classList.toggle('on',b.dataset.v===label));$('side-t').textContent=m?'View '+m.n+' · '+m.t:'Choose a numbered view';$('side-s').textContent=m?m.d.charAt(0).toUpperCase()+m.d.slice(1)+'. '+m.w:'Pick a numbered button, or tap a marker in the model, to stand at that spot and see the render made from the same place.';
+  [...bar.querySelectorAll('button[data-v]')].forEach(b=>b.classList.toggle('on',b.dataset.v===label));$('side-t').textContent=m?(m.o?m.t:'View '+m.n+' · '+m.t):'Choose a numbered view';$('side-s').textContent=m?m.d.charAt(0).toUpperCase()+m.d.slice(1)+'. '+m.w:'Pick a numbered button, or tap a marker in the model, to stand at that spot and see the render made from the same place.';
   $('side-a').hidden=$('side-n').hidden=!(m&&m.img);if(m&&!m.img)$('side-s').textContent+=' A full render of this view has not been made yet.';if(m&&m.img){$('side-a').href=m.img;$('side-i').src=m.img;$('side-i').alt='Livable Telluride render of the Town design: '+m.t}document.getElementById('side').scrollTop=0;document.getElementById('side').classList.toggle('all',!m);window.__dirty=true};
  for(const v of LIST){const b=document.createElement('button');b.textContent=v[0];b.dataset.v=v[0];b.onclick=()=>show(v);bar.appendChild(b)}
  if(pins.length){const rc=new THREE.Raycaster();let d0=null;canvas.addEventListener('pointerdown',e=>{d0=[e.clientX,e.clientY]});
