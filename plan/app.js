@@ -55,7 +55,7 @@ function projectSources(){
 }
 function planDownloads(){const car=currentSite==="carhenge",name=car?"Carhenge":"Shandoka Lot L",ic='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>';
  const btn=(cls,href,label,size)=>`<a class="plan-download ${cls}" href="${href}" target="_blank" rel="noopener" download>${ic}<span><b>${label}</b><small>Full ${name} plans · PDF, ${size}</small></span></a>`;
- return `<div class="plan-downloads" aria-label="Download the full plans">${btn("our",car?links.car:links.sh,"Download the Livable Telluride plans",car?"70 MB":"23 MB")}${btn("town",car?links.tcHarc:links.ts,"Download the Town’s plans",car?"28 MB":"35 MB")}</div>`}
+ return `<div class="plan-downloads" aria-label="Download the full plans">${btn("our",car?links.car:links.sh,"Download the Livable Telluride plans",car?"15 MB":"23 MB")}${btn("town",car?links.tcHarc:links.ts,"Download the Town’s plans",car?"28 MB":"35 MB")}</div>`}
 function heroCard(kind,file){
  const p=projects[kind].find(x=>x.id===currentSite),im=catalogue(kind,file);
  return `<article class="hero-card proposal-${kind}">
