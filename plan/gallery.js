@@ -146,6 +146,9 @@ const galleries={
    ...[
     [188,"Bird’s-eye looking southwest"],[190,"Bird’s-eye · northwest corner"],[191,"Bird’s-eye · southeast corner"]
    ].map(([n,title])=>photo("town-lotl-"+n,title,"massing",sTown+" · p. "+n)),
+   photo("town-lotl-lt-detail-playground","Town Design Plan: Render by Livable Telluride · housing beside the play area, with ground-floor glazing and wood and dark siding","architecture","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
+   photo("town-lotl-lt-detail-river-trail","Town Design Plan: Render by Livable Telluride · river-side housing along the river trail","architecture","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
+   photo("town-lotl-lt-detail-river-housing","Town Design Plan: Render by Livable Telluride · river-side housing seen across the San Miguel River","architecture","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
    ...[
     [182,"Building 4 · looking northwest"],[183,"Buildings 3 and 4 · looking southeast"],[184,"Building 3 · looking west"],[185,"Building 3 · looking southwest"],[186,"Building 3 · looking southeast"]
    ].map(([n,title])=>photo("town-lotl-"+n,title,"architecture",sTown+" · p. "+n)),
