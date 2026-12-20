@@ -1,5 +1,17 @@
 [
   {
+    "title": "Mountain Village home burns; structure was unoccupied at the time",
+    "source": "Telluride Times",
+    "date": "December 20, 2026",
+    "firstSeen": "2026-12-20",
+    "newsTopic": "public-safety",
+    "copy": "A home at 135 Hood Park Rd. in Mountain Village caught fire just before 1 a.m. Sunday. The structure was vacant and under renovation — no one was hurt, and the fire was held to that one building. Eighteen firefighters and multiple engines responded; cause is still under investigation.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news/article_a0f8076d-8991-4771-b366-05e117389fc4.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/2/dd/2ddb5b4b-9115-49f7-bf89-6906571c66c3/6b281801cbc91.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "Activating Palmyra: a community art show in Mountain Village",
     "source": "Telluride Times",
     "date": "December 20, 2026",
@@ -17,8 +29,8 @@
     "date": "December 19, 2026",
     "firstSeen": "2026-12-20",
     "newsTopic": "government",
-    "copy": "After last year’s ski resort closure and the low snowfall, businesses and elected officials started discussing strategies to reduce local dependence on holiday visitation and snow conditions. This summer, nearby wildfires interrupted the tourist season. Climate change will continue to…",
-    "claudeSummary": false,
+    "copy": "After back-to-back rough seasons — a ski resort closure, low snow, and summer wildfires — local leaders and businesses are exploring a chamber of commerce to build economic resilience. Mountain Village and San Miguel County each pledged $50K, contingent on Telluride matching. Council expressed cautious openness but wants more structural detail before committing funds.",
+    "claudeSummary": true,
     "href": "https://www.telluridenews.com/news/article_fbdaad65-51b3-403e-9bfc-e0b12a742c08.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/8f/f8f0b752-6ca1-4b02-a036-ab8ca87da993/6b240db185826.image.jpg",
     "imgHiRes": true
@@ -792,6 +804,15 @@
     "href": "https://www.telluridenews.com/news_release/article_2ca9dbed-381b-474f-a93f-a5344b8a60e1.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/2/f8/2f827de9-ebba-4fc7-a2b3-fb754d53bc17/6b1680b162bc8.image.jpg",
     "imgHiRes": true
+  },
+  {
+    "title": "Town Council adopts 2027 fees and charges",
+    "source": "Town of Telluride",
+    "date": "November 24, 2026",
+    "newsTopic": "government",
+    "copy": "(November 24, 2026) - During last Tuesday's regular meeting, Town Council adopted the Town of Telluride's 2027 Fee Schedule, which sets the cost of utilities, permits, licenses and other Town services. Most fees will stay the same in 2027.",
+    "href": "https://www.telluride.gov/CivicAlerts.aspx?aid=409",
+    "img": ""
   },
   {
     "title": "Town Manager's Report",
