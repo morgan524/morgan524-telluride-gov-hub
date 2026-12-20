@@ -1,6 +1,7 @@
 {
+  "frozenAt": "2026-12-20T15:58:44Z",
   "until": "2026-12-22T18:00:00Z",
-  "editor": true,
   "weekStart": "2026-12-21",
-  "reason": "Week Ahead editor draft frozen for review (2026-12-21)"
+  "reason": "Editor's copy held (John's edits) + Sunday review. Sunday review (digest-sunday-review.yml): the bot will not re-render the digests until this time. Review Desk edits still save.",
+  "editor": true
 }
