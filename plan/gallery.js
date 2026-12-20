@@ -7,7 +7,8 @@ const viewGroups=[
 function photo(file,title,category,credit,topic="housing",sheet=false){return {file,title,category,credit,topic,sheet}}
 const cOur="Independent Carhenge concept · December 19, 2026";
 const cTown="Town applicant / Design Workshop · May 2026 HARC";
-const cTownModel="Independent massing model of the Town’s Dec. 16, 2026 HARC filing · not a Town exhibit · roofs simplified · colors and trees illustrative · house and 60 ft pole shown for scale";
+const cTownModel="Independent massing model of the Town’s Dec. 16, 2026 HARC filing · not a Town exhibit · roofs modeled as simplified blocks from the Town’s elevation sheets, heights approximate · colors and trees illustrative · house and 60 ft pole shown for scale";
+const cTownDec="Town applicant · Dec. 16, 2026 HARC preliminary review · supplemental aerial view";
 const sOur="Independent Lot L concept · December 19, 2026";
 const sTown="Town of Telluride / applicant · Dec. 17, 2026 preliminary PUD, Exhibit G";
 const galleries={
@@ -16,7 +17,7 @@ const galleries={
   kicker:"Lift 7 · Lots 34 & 34B",
   intro:"Two approaches to workforce housing, parking and a walkable neighborhood at the base of Chair 7.",
   hero:["carhenge-aerial","town-carhenge-plaza"],
-  featured:{our:["carhenge-aerial","carhenge-massing-west","carhenge-promenade","carhenge-gables"],town:["town-carhenge-model-above-color","town-carhenge-model-southwest-color","town-carhenge-bridge","town-carhenge-river"]},
+  featured:{our:["carhenge-aerial","carhenge-massing-west","carhenge-promenade","carhenge-gables"],town:["town-carhenge-aerial-dec-2","town-carhenge-model-above-v2","town-carhenge-model-southwest-v2","town-carhenge-bridge"]},
   our:[
    photo("carhenge-promenade","Main residential promenade","public",cOur+" · illustrative render"),
    photo("carhenge-aerial","Aerial neighborhood view","massing",cOur+" · illustrative render"),
@@ -47,8 +48,10 @@ const galleries={
    photo("town-carhenge-plaza","Community plaza and park","public",cTown+" · p. 17"),
    photo("town-carhenge-bridge","View from Tomboy Bridge","street",cTown+" · p. 16","parking"),
    photo("town-carhenge-river","Across the San Miguel River","street",cTown+" · p. 18"),
-   photo("town-carhenge-model-above-color","Whole site from above · independent massing model","massing",cTownModel),
-   photo("town-carhenge-model-southwest-color","Aerial from the south-west · independent massing model","massing",cTownModel),
+   photo("town-carhenge-aerial-dec-2","Town aerial view · whole project, December 2026 design","massing",cTownDec+" · p. 39","housing",true),
+   photo("town-carhenge-aerial-dec-1","Town aerial view · project in its surroundings, December 2026 design","massing",cTownDec+" · p. 38","housing",true),
+   photo("town-carhenge-model-above-v2","Whole site from above · independent massing model","massing",cTownModel),
+   photo("town-carhenge-model-southwest-v2","Aerial from the south-west · independent massing model","massing",cTownModel),
    photo("town-carhenge-plan","Proposed site plan","massing",cTown+" · Exhibit C, p. 8","housing",true),
    photo("town-carhenge-heights","Conceptual building height / massing study","massing",cTown+" · p. 11","housing",true),
    photo("town-carhenge-section","Site section · building heights","massing",cTown+" · p. 12","housing",true),
