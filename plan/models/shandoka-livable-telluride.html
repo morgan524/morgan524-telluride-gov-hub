@@ -36,23 +36,23 @@ const hemi=new THREE.HemisphereLight(0xffffff,0xb9b4a8,1.15);scene.add(hemi);
 const sun=new THREE.DirectionalLight(0xffffff,1.9);sun.position.set(110,150,120);sun.castShadow=true;sun.shadow.mapSize.set(4096,4096);Object.assign(sun.shadow.camera,{left:-190,right:190,top:190,bottom:-190,near:1,far:500});sun.shadow.bias=-.0004;sun.shadow.normalBias=.05;scene.add(sun);
 // file camera number -> page view; camera 1 is the overview
 const W='Pick a numbered button, or tap a marker in the model, to stand at that spot and see the render made from the same place.';
-const META={1:{o:1,n:0,l:'Overview',t:'Overview / whole site from above',d:'the parking structure and rooftop park between Black Bear Road and the San Miguel River',w:W,img:'shandoka-aerial'},
- 2:{n:2,l:'2 · Rooftop park',t:'Rooftop park and pavilion',d:'on the roof at +19 ft',w:'The natural grass playing field, native meadow beds, covered picnic pavilion and restrooms.',img:'shandoka-field'},
- 3:{n:3,l:'3 · Black Bear Road',t:'Black Bear Road frontage',d:'from Black Bear Road',w:'The south face: timber screens over a stone base, with the retained accessory structures and landscape strip.',img:'shandoka-black-bear'},
- 4:{n:4,l:'4 · Mahoney Drive',t:'Mahoney Drive frontage',d:'from Mahoney Drive',w:'The east face and the grade-level driveways.',img:'shandoka-mahoney'},
+const META={1:{P:[68,115,150],T:[8,0,-5],H:54,o:1,n:0,l:'Overview',t:'Overview / whole site from above',d:'the parking structure and rooftop park between Black Bear Road and the San Miguel River',w:W,img:'shandoka-aerial'},
+ 2:{P:[30,7.8,24],T:[-24,8.5,-23],H:45,n:2,l:'2 · Rooftop park',t:'Rooftop park and pavilion',d:'on the roof at +19 ft',w:'The natural grass playing field, native meadow beds, covered picnic pavilion and restrooms.',img:'shandoka-field'},
+ 3:{P:[-30,1.7,50.5],T:[50,3,46],H:80,n:3,l:'3 · Black Bear Road',t:'Black Bear Road frontage',d:'from Black Bear Road',w:'The south face: timber screens over a stone base, with the retained accessory structures and landscape strip.',img:'shandoka-black-bear'},
+ 4:{P:[85,1.8,10],T:[40,4,-5],H:70,n:4,l:'4 · Mahoney Drive',t:'Mahoney Drive frontage',d:'from Mahoney Drive',w:'The east face and the grade-level driveways.',img:'shandoka-mahoney'},
  5:{n:5,l:'5 · River frontage',t:'River frontage from the Mahoney bridge approach',d:'looking along the San Miguel River side',w:'The north face above the river, with the Hanging Flume deck.',img:'shandoka-river'},
- 6:{n:6,l:'6 · River trail',t:'Existing river trail and elevated brackets',d:'from the existing river trail',w:'The elevated deck and its bracket supports seen from the trail below.',img:'shandoka-under-flume'}};
+ 6:{P:[-48,1.7,-38.5],T:[40,4,-35],H:80,n:6,l:'6 · River trail',t:'Existing river trail and elevated brackets',d:'from the existing river trail',w:'The elevated deck and its bracket supports seen from the trail below.',img:'shandoka-under-flume'}};
 const RA=1617/972;let curH=0,curV=40;
 const lens=()=>{cam.fov=curH?Math.min(84,2*Math.atan(Math.tan(curH*Math.PI/360)/cam.aspect)*180/Math.PI):curV;cam.updateProjectionMatrix()};
 const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;lens();window.__dirty=true};addEventListener('resize',fit);fit();
 $('side-t').textContent='Loading the 3D model…';new GLTFLoader().load('shandoka-livable-telluride.glb',g=>{
- const root=g.scenes[0];scene.add(root);root.updateMatrixWorld(true);
+ const root=g.scenes[0];root.scale.z=-1; /* the file has north as +z, which mirrors the site; flip it to match the plans */ scene.add(root);root.updateMatrixWorld(true);
  let LIST=[];
  const nmOf=o=>(o.name||'').replace(/_/g,' ');root.traverse(o=>{
   if(o.isMesh){o.castShadow=!/Site \||Streets/.test(nmOf(o)+nmOf(o.parent));o.receiveShadow=true;for(const m of [].concat(o.material)){m.side=THREE.DoubleSide;if(m.map)m.map.anisotropy=8}}
   if(o.isCamera){const k=(nmOf(o)+' '+nmOf(o.parent)).match(/(\d\d) \|/),m=k&&META[parseInt(k[1])];if(!m)return;const p=new THREE.Vector3(),q=new THREE.Quaternion();o.getWorldPosition(p);o.getWorldQuaternion(q);
-   const f=new THREE.Vector3(0,0,-1).applyQuaternion(q),dist=f.y<-.2?p.y/-f.y:45,t=p.clone().addScaledVector(f,dist);
-   m.h=m.H||2*Math.atan(Math.tan(o.fov*Math.PI/360)*(o.aspect||1.75))*180/Math.PI*(m.z||1);if(m.img)m.img='../assets/'+m.img+'.jpg';LIST[m.n]=[m.l,p.toArray(),t.toArray(),o.fov,m]}});
+   const f=new THREE.Vector3(0,0,-1).transformDirection(o.matrixWorld),dist=f.y<-.2?p.y/-f.y:45,t=p.clone().addScaledVector(f,dist);
+   m.h=m.H||2*Math.atan(Math.tan(o.fov*Math.PI/360)*(o.aspect||1.75))*180/Math.PI*(m.z||1);if(m.P){p.fromArray(m.P);t.fromArray(m.T)}if(m.H)m.h=m.H;if(m.img)m.img='../assets/'+m.img+'.jpg';LIST[m.n]=[m.l,p.toArray(),t.toArray(),o.fov,m]}});
  LIST=LIST.filter(Boolean);
  const pins=[];
  LIST.forEach((v,i)=>{const m=v[4];if(!m||m.o)return;const cv=document.createElement('canvas');cv.width=cv.height=128;const c=cv.getContext('2d');
