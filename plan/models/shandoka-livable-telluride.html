@@ -50,7 +50,13 @@ const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize
 $('side-t').textContent='Loading the 3D model…';new GLTFLoader().load('shandoka-livable-telluride.glb',g=>{
  const root=g.scenes[0];root.scale.z=-1; /* the file has north as +z, which mirrors the site; flip it to match the plans */ scene.add(root);root.updateMatrixWorld(true);
  let LIST=[];
+ const CTX=new THREE.MeshStandardMaterial({color:0xffffff,roughness:1,transparent:true,opacity:.55,depthWrite:false,side:THREE.FrontSide});
  const nmOf=o=>(o.name||'').replace(/_/g,' ');root.traverse(o=>{
+  if(o.isMesh&&/^Context/.test(nmOf(o)+'|'+nmOf(o.parent))){
+   // surrounding buildings: plain white, see-through, no window detail; trees, trunks and ground pads keep their colours
+   const mn=(o.material.name||'').toLowerCase(),KEEP=['#597549','#69804f','#718854','#81955d','#9aa36a','#77715d','#97928a'],WIN=['#5c5850','#62717a'];
+   if(WIN.includes(mn)){o.visible=false;return}
+   if(!KEEP.includes(mn)){o.material=CTX;o.castShadow=false;o.receiveShadow=false;o.renderOrder=2;return}}
   if(o.isMesh){o.castShadow=!/Site \||Streets/.test(nmOf(o)+nmOf(o.parent));o.receiveShadow=true;for(const m of [].concat(o.material)){m.side=THREE.DoubleSide;if(m.map)m.map.anisotropy=8}}
   if(o.isCamera){const k=(nmOf(o)+' '+nmOf(o.parent)).match(/(\d\d) \|/),m=k&&META[parseInt(k[1])];if(!m)return;const p=new THREE.Vector3(),q=new THREE.Quaternion();o.getWorldPosition(p);o.getWorldQuaternion(q);
    const f=new THREE.Vector3(0,0,-1).transformDirection(o.matrixWorld),dist=f.y<-.2?p.y/-f.y:45,t=p.clone().addScaledVector(f,dist);

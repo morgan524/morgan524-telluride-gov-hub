@@ -77,6 +77,7 @@ const galleries={
   featured:{our:["shandoka-mahoney","shandoka-black-bear","shandoka-river","shandoka-field"],town:["town-lotl-lt-render-3","town-lotl-lt-render-5","town-lotl-lt-render-6","town-lotl-188"]},
   our:[
    photo("shandoka-aerial","Aerial · rooftop field and existing neighborhood","massing",sOur+" · photo-informed visualization"),
+   photo("shandoka-birdseye-river","Bird’s-eye from the river side · rooftop field, Hanging Flume and neighbors","massing","Independent Lot L concept · December 2026 · illustrative view"),
    photo("shandoka-massing-context","Neighborhood massing · coordinated model","massing",sOur+" · p. 23"),
    photo("shandoka-mahoney","Mahoney Drive · arrival and vehicle access","street",sOur+" · p. 26","parking"),
    photo("shandoka-black-bear","Black Bear Road · existing sheds","street",sOur+" · p. 27"),
