@@ -5,7 +5,7 @@
 <style>
 html,body{margin:0;height:100%;overflow:hidden;font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1d2a33;background:#d9e8f2}
 #c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
-#head{position:fixed;top:8px;left:8px;right:8px;display:flex;gap:8px;align-items:flex-start;justify-content:space-between;pointer-events:none}
+#head{position:fixed;top:8px;left:8px;right:8px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;justify-content:space-between;pointer-events:none}
 #head>div{background:rgba(255,255,255,.93);border:1px solid #c9d3da;border-radius:8px;padding:7px 11px;font-size:15.5px;max-width:560px;pointer-events:auto}
 #head b{display:block;font-size:16.5px}
 #bar{position:fixed;left:8px;right:8px;bottom:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:rgba(255,255,255,.93);border:1px solid #c9d3da;border-radius:8px;padding:7px 9px}
@@ -13,7 +13,7 @@ html,body{margin:0;height:100%;overflow:hidden;font:16px/1.4 -apple-system,Blink
 button{font:inherit;font-size:15.5px;padding:6px 10px;border:1px solid #9fb0bb;border-radius:6px;background:#fff;color:#1d2a33;cursor:pointer}
 button.on{background:#1f5f3a;color:#fff;border-color:#1f5f3a}
 #old{display:none!important}
-#see{position:fixed;left:50%;bottom:74px;transform:translateX(-50%);background:#1f5f9a;color:#fff;border-color:#1f5f9a;font-weight:700;font-size:16.5px;padding:10px 18px;box-shadow:0 3px 12px rgba(0,0,0,.3);white-space:nowrap}
+#see{pointer-events:auto;flex:0 0 auto;background:#1f5f9a;color:#fff;border-color:#1f5f9a;font-weight:700;font-size:16.5px;padding:10px 18px;box-shadow:0 3px 12px rgba(0,0,0,.3);white-space:nowrap}
 #shot{position:fixed;inset:0;background:#10181d;display:flex;flex-direction:column;z-index:5}#shot[hidden],#see[hidden]{display:none}
 #shot img{flex:1;min-height:0;width:100%;object-fit:contain}#shot header{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;padding:9px 11px;color:#fff;font-size:15.5px}#shot header b{display:block;font-size:16.5px}#shot p{margin:0;padding:7px 11px 10px;color:#c9d3da;font-size:15.5px}
 #head i{font-style:normal}@media(max-width:640px){#bar span,#head i{display:none}#bar{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}#bar button{flex:0 0 auto;white-space:nowrap}}
@@ -21,9 +21,8 @@ button.on{background:#1f5f3a;color:#fff;border-color:#1f5f3a}
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 </head><body>
 <canvas id="c"></canvas>
-<div id="head"><div><b>Town design, December 2026</b><i>Nine buildings, from the footprints and elevation heights in the Town’s Dec. 16, 2026 HARC filing. Roofs simplified. Schematic model for comparing size and layout, not an architect’s or Town drawing. Drawn to scale in feet; people are 6 ft.</i></div></div>
+<div id="head"><div><b>Town design, December 2026</b><i>Nine buildings, from the footprints and elevation heights in the Town’s Dec. 16, 2026 HARC filing. Roofs simplified. Schematic model for comparing size and layout, not an architect’s or Town drawing. Drawn to scale in feet; people are 6 ft.</i></div><button id="see" hidden>See the render of this view</button></div>
 <div id="bar"></div>
-<button id="see" hidden>See the render of this view</button>
 <div id="shot" hidden><header><div><b id="shot-t"></b><span id="shot-s"></span></div><button id="shot-x">Back to the 3D model</button></header><img id="shot-i" alt=""><p>Livable Telluride render: an independent illustration of the Town’s Dec. 16, 2026 design, based on the applicant’s elevations. Not a Town render and not a surveyed camera match.</p></div>
 <div id="old"><div id="views"></div><table><tbody id="tb"></tbody></table><div id="info"></div>
 <input type="checkbox" id="t_limit"><input type="checkbox" id="t_floors" checked><input type="checkbox" id="t_scale" checked><input type="checkbox" id="t_grid"><input type="checkbox" id="t_labels"><input type="checkbox" id="t_revc"></div>
@@ -286,7 +285,7 @@ if(QS.get('render')==='color'){
  const show=v=>{const [label,p,t,fov,m]=v;cur=m||null;cam.fov=fov;cam.updateProjectionMatrix();cam.position.set(...p);ctl.target.set(...t);ctl.update();light();
   [...bar.querySelectorAll('button[data-v]')].forEach(b=>b.classList.toggle('on',b.dataset.v===label));see.hidden=!m;sub.textContent=m?'View '+m.n+': '+m.t+' · '+m.d+'. '+m.w:sub0;window.__dirty=true};
  for(const v of LIST){const b=document.createElement('button');b.textContent=v[0];b.dataset.v=v[0];b.onclick=()=>show(v);bar.appendChild(b)}
- see.onclick=()=>{if(!cur)return;document.getElementById('shot-t').textContent='Livable Telluride render · View '+cur.n;document.getElementById('shot-s').textContent=cur.t+' · '+cur.d;const im=document.getElementById('shot-i');im.src=cur.img;im.alt='Livable Telluride render of the Town design: '+cur.t;shot.hidden=false};
+ see.onclick=()=>{if(!cur)return;document.getElementById('shot-t').textContent='Livable Telluride render · View '+cur.n;document.getElementById('shot-s').textContent=cur.t+' · '+cur.d;const im=document.getElementById('shot-i');im.src=cur.img;im.alt='Livable Telluride render: '+cur.t;shot.hidden=false};
  document.getElementById('shot-x').onclick=()=>{shot.hidden=true};
  if(pins.length){const rc=new THREE.Raycaster();let d0=null;canvas.addEventListener('pointerdown',e=>{d0=[e.clientX,e.clientY]});
   canvas.addEventListener('pointerup',e=>{if(!d0||Math.hypot(e.clientX-d0[0],e.clientY-d0[1])>5)return;const r=canvas.getBoundingClientRect();rc.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),cam);
