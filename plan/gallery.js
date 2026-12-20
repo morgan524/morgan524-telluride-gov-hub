@@ -22,6 +22,7 @@ const galleries={
    photo("carhenge-north-arrival","View 1 · North arrival from Tomboy Bridge, looking south","street",cOur+" · illustrative render","parking"),
    photo("carhenge-promenade","View 2 · Main promenade, looking south","public",cOur+" · illustrative render"),
    photo("carhenge-walkway","View 3 · Middle / East garden walk, looking south","public",cOur+" · illustrative render"),
+   photo("carhenge-walkway-ground","Middle / East garden walk at ground level, looking south","public",cOur+" · illustrative render"),
    photo("carhenge-aerial","Aerial neighborhood view","massing",cOur+" · illustrative render"),
    photo("carhenge-aerial-line","Aerial line drawing · whole site in its surroundings","massing",cOur+" · line drawing"),
    photo("carhenge-chair-real","View 5 · Chair 7 pedestrian connection, looking east","street",cOur+" · illustrative render","parking"),
