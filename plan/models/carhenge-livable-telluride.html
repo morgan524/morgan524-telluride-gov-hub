@@ -4,26 +4,25 @@
 <title>Carhenge 3D model · Livable Telluride concept</title>
 <style>
 html,body{margin:0;height:100%;overflow:hidden;font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1d2a33;background:#d9e8f2}
-#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
-#head{position:fixed;top:8px;left:8px;right:8px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;justify-content:space-between;pointer-events:none}
+#c{position:fixed;left:0;top:0;width:56%;height:100%;display:block;touch-action:none}
+#head{position:fixed;top:8px;left:8px;right:calc(44% + 8px);display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;justify-content:space-between;pointer-events:none}
 #head>div{background:rgba(255,255,255,.93);border:1px solid #c9d3da;border-radius:8px;padding:7px 11px;font-size:15.5px;max-width:560px;pointer-events:auto}
 #head b{display:block;font-size:16.5px}
-#bar{position:fixed;left:8px;right:8px;bottom:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:rgba(255,255,255,.93);border:1px solid #c9d3da;border-radius:8px;padding:7px 9px}
+#bar{position:fixed;left:8px;right:calc(44% + 8px);bottom:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:rgba(255,255,255,.93);border:1px solid #c9d3da;border-radius:8px;padding:7px 9px}
 #bar span{font-size:15.5px;color:#4a5a66;margin-left:auto}
 button{font:inherit;font-size:15.5px;padding:6px 10px;border:1px solid #9fb0bb;border-radius:6px;background:#fff;color:#1d2a33;cursor:pointer}
 button.on{background:#1f5f3a;color:#fff;border-color:#1f5f3a}
 #old{display:none!important}
-#see{pointer-events:auto;flex:0 0 auto;background:#1f5f9a;color:#fff;border-color:#1f5f9a;font-weight:700;font-size:16.5px;padding:10px 18px;box-shadow:0 3px 12px rgba(0,0,0,.3);white-space:nowrap}
-#shot{position:fixed;inset:0;background:#10181d;display:flex;flex-direction:column;z-index:5}#shot[hidden],#see[hidden]{display:none}
-#shot img{flex:1;min-height:0;width:100%;object-fit:contain}#shot header{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;padding:9px 11px;color:#fff;font-size:15.5px}#shot header b{display:block;font-size:16.5px}#shot p{margin:0;padding:7px 11px 10px;color:#c9d3da;font-size:15.5px}
-#head i{font-style:normal}@media(max-width:640px){#bar span,#head i{display:none}#bar{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}#bar button{flex:0 0 auto;white-space:nowrap}}
+#side{position:fixed;right:0;top:0;width:44%;height:100%;box-sizing:border-box;background:#fff;border-left:1px solid #c9d3da;overflow:auto;padding:11px 13px;font-size:15.5px}#side h2{font-size:17px;margin:0 0 2px}#side h3{font-size:15.5px;margin:12px 0 5px;color:#4a5a66;text-transform:uppercase;letter-spacing:.04em}#side p{margin:0 0 8px}#side img{display:block;width:100%;height:auto;border:1px solid #c9d3da;border-radius:6px}#side .note{color:#4a5a66;margin-top:7px}#side [hidden]{display:none}#side .key img{width:auto;max-width:100%;max-height:205px;margin:0 auto}#side.all .key img{width:100%;max-height:none}#head i{display:none}
+#head i{font-style:normal}@media(max-width:1000px){#bar span{display:none}}
+@media(max-width:700px){#head i{display:none}#c{width:100%;height:50%}#head{right:8px}#bar{right:8px;bottom:calc(50% + 8px);flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}#bar button{flex:0 0 auto;white-space:nowrap}#side{top:50%;width:100%;height:50%;border-left:0;border-top:1px solid #c9d3da}}
 </style>
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 </head><body>
 <canvas id="c"></canvas>
-<div id="head"><div><b>Livable Telluride concept</b><i>Six buildings (West, Middle, East and South A, B and C) on a plaza over parking, from the Dec. 19, 2026 landscape plan, sheet L-101. Schematic model for comparing size and layout, not an architect’s or Town drawing. Drawn to scale in feet; people are 6 ft.</i></div><button id="see" hidden>See the render of this view</button></div>
+<div id="head"><div><b>Livable Telluride concept</b><i>Six buildings (West, Middle, East and South A, B and C) on a plaza over parking, from the Dec. 19, 2026 landscape plan, sheet L-101. Schematic model for comparing size and layout, not an architect’s or Town drawing. Drawn to scale in feet; people are 6 ft.</i></div></div>
 <div id="bar"></div>
-<div id="shot" hidden><header><div><b id="shot-t"></b><span id="shot-s"></span></div><button id="shot-x">Back to the 3D model</button></header><img id="shot-i" alt=""><p>Livable Telluride concept render. Approximate and illustrative; the dimensional drawings govern. Not a surveyed camera match.</p></div>
+<div id="side"><h2 id="side-t"></h2><p id="side-s"></p><a id="side-a" target="_blank" rel="noopener" hidden><img id="side-i" alt=""></a><p class="note" id="side-n" hidden>Livable Telluride concept render. Approximate and illustrative; the dimensional drawings govern. Not a surveyed camera match.</p><h3>Where the views are taken from</h3><a class="key" href="../assets/carhenge-render-locations.jpg" target="_blank" rel="noopener"><img src="../assets/carhenge-render-locations.jpg" alt="Plan showing the six numbered camera positions"></a></div>
 <div id="old"><div id="views"></div><table><tbody id="tb"></tbody></table><div id="info"></div>
 <input type="checkbox" id="t_limit"><input type="checkbox" id="t_floors" checked><input type="checkbox" id="t_scale" checked><input type="checkbox" id="t_grid"><input type="checkbox" id="t_labels"><input type="checkbox" id="t_revc"></div>
 <script type="module">
@@ -327,7 +326,7 @@ if(QS.get('render')==='color'){
 // ===== web viewer: view buttons, camera markers, render pop-ups; draws only when something changes
 {const bar=document.getElementById('bar');const E=(x,y,h=5.5)=>[x,gz(x,y)+h,-y];const LIST=[['Overview',[-150,300,-600],[215,0,-170],40],['1 · North arrival',[106.6,gz(107,340)+7.5,-326.2],[105,12,-200],46,{n:1,t:'North arrival / Tomboy Bridge',d:'looking south into the site',w:'The raised pedestrian arrival leads to the main promenade, separate from the lower vehicle access.',img:'../assets/carhenge-north-arrival.jpg'}],['2 · Main promenade',[105.5,11.5,-199.7],[108,16,-30],46,{n:2,t:'Main promenade / interior approach',d:'looking south along the promenade',w:'The main pedestrian spine between West and Middle, toward the South buildings.',img:'../assets/carhenge-promenade.jpg'}],['3 · Garden walk',[258,11.5,-279.4],[222,15,-130],46,{n:3,t:'Middle-East / garden walk',d:'looking south between buildings',w:'The narrower planted walk between the facing porches of Middle and East.',img:'../assets/carhenge-walkway.jpg'}],['4 · South courtyard',[246,11.5,-109],[252,17,-28],46,{n:4,t:'South buildings / courtyard frontage',d:'looking south toward South B',w:'The landscaped courtyard opening onto the southern row of buildings, seen from the plaza.',img:'../assets/carhenge-gables.jpg'}],['5 · Chair 7 connection',E(-52,88),[60,12,-86],46,{n:5,t:'Chair 7 / pedestrian connection',d:'looking east from the western approach',w:'The approach spans the lower parking access and the upper public walk, framed by the housing.',img:'../assets/carhenge-chair-real.jpg'}],['6 · Chair 7 from above',[-14,30,-92],[80,8,-60],46,{n:6,t:'Chair 7 / elevated approach view',d:'looking east across the grade transition',w:'An elevated view showing the separate access levels and the three-story building frontage.',img:'../assets/carhenge-east-end.jpg'}]];
  cam.near=2;cam.far=4000;cam.updateProjectionMatrix();ctl.enabled=true;ctl.minDistance=12;ctl.maxDistance=1500;ctl.zoomSpeed=1.2;
- const see=document.getElementById('see'),shot=document.getElementById('shot'),sub=document.querySelector('#head i'),sub0=sub.textContent;let cur=null;
+ const $=id=>document.getElementById(id);const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();window.__dirty=true};addEventListener('resize',fit);fit();
  const pins=[];
  LIST.forEach((v,i)=>{const m=v[4];if(!m)return;const cv=document.createElement('canvas');cv.width=cv.height=128;const g=cv.getContext('2d');
   g.fillStyle='#1f5f9a';g.beginPath();g.arc(64,64,56,0,7);g.fill();g.lineWidth=8;g.strokeStyle='#fff';g.stroke();g.fillStyle='#fff';g.font='bold 76px Helvetica,Arial';g.textAlign='center';g.textBaseline='middle';g.fillText(m.n,64,69);
@@ -336,17 +335,16 @@ if(QS.get('render')==='color'){
   const a=new THREE.Group(),sh=new THREE.Mesh(new THREE.CylinderGeometry(1,1,20,8),am),hd=new THREE.Mesh(new THREE.ConeGeometry(3.2,8,12),am);sh.position.y=14;hd.position.y=28;sh.renderOrder=hd.renderOrder=20;a.add(sh,hd);
   a.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d);a.position.copy(sp.position);const grp=new THREE.Group();grp.add(sp,a);scene.add(grp);pins.push(grp)});
  const light=()=>{const low=cam.position.y<70;scene.children.filter(o=>o.isHemisphereLight).forEach(l=>{l.intensity=low?1.6:1.25})};
- const show=v=>{const [label,p,t,fov,m]=v;cur=m||null;cam.fov=fov;cam.updateProjectionMatrix();cam.position.set(...p);ctl.target.set(...t);ctl.update();light();
-  [...bar.querySelectorAll('button[data-v]')].forEach(b=>b.classList.toggle('on',b.dataset.v===label));see.hidden=!m;sub.textContent=m?'View '+m.n+': '+m.t+' · '+m.d+'. '+m.w:sub0;window.__dirty=true};
+ const show=v=>{const [label,p,t,fov,m]=v;cam.fov=fov;cam.updateProjectionMatrix();cam.position.set(...p);ctl.target.set(...t);ctl.update();light();
+  [...bar.querySelectorAll('button[data-v]')].forEach(b=>b.classList.toggle('on',b.dataset.v===label));$('side-t').textContent=m?'View '+m.n+' · '+m.t:'Choose a numbered view';$('side-s').textContent=m?m.d.charAt(0).toUpperCase()+m.d.slice(1)+'. '+m.w:'Pick a numbered button, or tap a marker in the model, to stand at that spot and see the render made from the same place.';
+  $('side-a').hidden=$('side-n').hidden=!m;if(m){$('side-a').href=m.img;$('side-i').src=m.img;$('side-i').alt='Livable Telluride render: '+m.t}document.getElementById('side').scrollTop=0;document.getElementById('side').classList.toggle('all',!m);window.__dirty=true};
  for(const v of LIST){const b=document.createElement('button');b.textContent=v[0];b.dataset.v=v[0];b.onclick=()=>show(v);bar.appendChild(b)}
- see.onclick=()=>{if(!cur)return;document.getElementById('shot-t').textContent='Livable Telluride render · View '+cur.n;document.getElementById('shot-s').textContent=cur.t+' · '+cur.d;const im=document.getElementById('shot-i');im.src=cur.img;im.alt='Livable Telluride render: '+cur.t;shot.hidden=false};
- document.getElementById('shot-x').onclick=()=>{shot.hidden=true};
  if(pins.length){const rc=new THREE.Raycaster();let d0=null;canvas.addEventListener('pointerdown',e=>{d0=[e.clientX,e.clientY]});
   canvas.addEventListener('pointerup',e=>{if(!d0||Math.hypot(e.clientX-d0[0],e.clientY-d0[1])>5)return;const r=canvas.getBoundingClientRect();rc.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),cam);
    const h=rc.intersectObjects(pins.filter(g=>g.visible).map(g=>g.children[0]))[0];if(h)show(LIST[h.object.userData.i])})}
  const lb=document.createElement('button');lb.textContent='Labels';lb.onclick=()=>{G.labels.visible=!G.labels.visible;lb.classList.toggle('on',G.labels.visible);window.__dirty=true};bar.appendChild(lb);
  const tip=document.createElement('span');tip.textContent=(pins.length?'Tap a numbered marker to stand there · ':'')+(matchMedia('(pointer:coarse)').matches?'drag to turn · pinch to zoom':'drag to turn · scroll to zoom · right-drag to move');bar.appendChild(tip);
- ctl.addEventListener('change',()=>{window.__dirty=true});addEventListener('resize',()=>{window.__dirty=true});
+ ctl.addEventListener('change',()=>{window.__dirty=true});
  show(LIST[0]);
  let n=0;(function loop(){requestAnimationFrame(loop);if(window.__dirty||n<10){window.__dirty=false;const up=cam.position.y>55;pins.forEach(g=>{g.visible=up});renderer.render(scene,cam);if(++n===10)window.__rendered=true}})();
  window.__ready=true;window.__show=i=>show(LIST[i])}
