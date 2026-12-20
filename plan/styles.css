@@ -182,3 +182,4 @@ dialog{border:0;padding:0;color:var(--ink);border-radius:15px;box-shadow:0 24px 
 
 .ttl-rest{font-weight:400}
 .model3d-name strong{font-weight:800}
+.model3d-note strong{font-weight:800;color:var(--ink)}
