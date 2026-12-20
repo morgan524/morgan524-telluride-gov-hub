@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T21:03:44.384Z",
+ "generated": "2026-12-20T04:24:27.739Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -110,20 +110,7 @@
   "gondola": {
    "label": "Gondola 3A",
    "lastUpdated": "2026-07-20",
-   "upcoming": [
-    {
-     "source": "smart",
-     "sourceLabel": "SMART Transit",
-     "title": "SMART Gondola Advisory Committee",
-     "date": "2026-12-21",
-     "time": "3:00 PM",
-     "location": "Virtual (Zoom link in the agenda)",
-     "agendaUrl": "",
-     "link": "https://smarttelluride.colorado.gov/board-meetings",
-     "zoomLink": "",
-     "livestream": ""
-    }
-   ],
+   "upcoming": [],
    "recent": [
     {
      "source": "telluride",

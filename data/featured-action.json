@@ -1,27 +1,3 @@
 {
- "generated": "2026-12-19T21:03:44.385Z",
- "pinned": false,
- "topic": "gondola",
- "topicLabel": "Gondola 3A",
- "headline": "Gondola 3A goes before SMART Gondola Advisory Committee on Monday, December 21",
- "blurb": "The December 21 SMART Gondola Advisory Committee agenda hasn't been posted yet.",
- "images": [],
- "deepDive": {
-  "label": "Gondola 3A",
-  "href": "/deep-dive-gondola.html"
- },
- "meeting": {
-  "title": "SMART Gondola Advisory Committee",
-  "sourceLabel": "SMART Transit",
-  "date": "2026-12-21",
-  "humanDate": "Monday, December 21",
-  "time": "3:00 PM",
-  "location": "Virtual (Zoom link in the agenda)",
-  "agendaUrl": "",
-  "hasAgenda": false,
-  "packetUrl": "",
-  "link": "https://smarttelluride.colorado.gov/board-meetings",
-  "zoomLink": "",
-  "livestream": ""
- }
+ "generated": "2026-12-20T04:24:27.741Z"
 }

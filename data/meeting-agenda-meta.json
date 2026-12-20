@@ -1,47 +1,4 @@
 {
-  "mv|2026-11-19|Town Council Meeting": {
-    "sv": 4,
-    "agendaUrl": "https://townofmountainvillage.com/site/assets/files/50275/november_19-_2026_town_council_meeting_agenda.pdf",
-    "zoomUrl": "https://us06web.zoom.us/webinar/register/WN_t5hWlTN2Qvy0rx0NxKKR6g",
-    "phone": "970-369-6429"
-  },
-  "airport|2026-11-19|TRAA Board of Commissioners Meeting": {
-    "sv": 4,
-    "ph": "b858cb282617fb09"
-  },
-  "tmvoa|2026-11-19|TMVOA Board of Directors Budget Meeting #2": {
-    "sv": 4,
-    "agendaUrl": "https://tmvoa.org/site/assets/files/4891/tmvoa_board_meeting_agenda_11_19_26-1.pdf",
-    "zoomUrl": "https://us02web.zoom.us/meeting/register/_hAMuenpTESyoldHUHB1WA",
-    "meetingId": "8 94 1215 6221",
-    "passcode": "812579"
-  },
-  "telluride|2026-11-19|Resident Advisory Committee - Nov 19 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8320",
-    "sv": 4,
-    "ph": "a1a1d79c5ae0155d"
-  },
-  "telluride|2026-11-19|Planning & Zoning Commission - Nov 19 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8108",
-    "sv": 4,
-    "zoomUrl": "https://us06web.zoom.us/meeting/register/OC4r5SGcR6S0q5DBnXPh8Q",
-    "meetingId": "893 9320 2174",
-    "passcode": "963785",
-    "phone": "301-715-8592"
-  },
-  "telluride|2026-11-19|Planning & Zoning Commission Chair - Nov 19 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8107",
-    "sv": 4,
-    "ph": "377b24ec8cc33675"
-  },
-  "telluride|2026-11-19|Liquor Licensing Authority - Nov 19 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8147",
-    "sv": 4,
-    "zoomUrl": "https://us06web.zoom.us/j/86169871704?pwd=oK56hZLiXIbBia4HLKYI9XqWcVl8Uz.1",
-    "meetingId": "861 6987 1704",
-    "passcode": "281002.",
-    "phone": "346-248-7799"
-  },
   "county|2026-11-23|Open Space Commission Meeting": {
     "sv": 4,
     "ph": "1ff606174e68cca5"
@@ -157,10 +114,6 @@
   "smart|2026-12-10|SMART Board of Directors": {
     "sv": 4,
     "agendaUrl": "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART_Board_Special_Meeting_Agenda_December_7th_2026.pdf"
-  },
-  "med|2026-11-19|Regular Board Meeting": {
-    "sv": 4,
-    "ph": "b858cb282617fb09"
   },
   "telluride|2026-12-03|Planning & Zoning Commission - Special Meeting - Dec 03 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8362",
@@ -514,6 +467,22 @@
     "sv": 4
   },
   "norwood|2027-01-18|Planning and Zoning Commission Meeting": {
+    "sv": 4,
+    "ph": "b858cb282617fb09"
+  },
+  "fire|2027-01-19|Board of Directors Meeting": {
+    "sv": 4,
+    "ph": "b858cb282617fb09"
+  },
+  "school|2027-01-19|Telluride Board of Education Work Session": {
+    "sv": 4,
+    "ph": "b858cb282617fb09"
+  },
+  "school|2027-01-19|Telluride Board of Education Monthly Meeting": {
+    "sv": 4,
+    "ph": "b858cb282617fb09"
+  },
+  "ophir|2027-01-19|General Assembly Meeting": {
     "sv": 4,
     "ph": "b858cb282617fb09"
   }
