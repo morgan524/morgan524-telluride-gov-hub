@@ -29,6 +29,8 @@ const galleries={
    photo("carhenge-line-bridge","Line drawing · whole site along the river from the bridge end","massing","Independent Carhenge concept · line view of the December 20, 2026 coordinated 3D model · neighboring buildings shown as plain blocks"),
    photo("carhenge-aerial-line","Aerial line drawing · whole site in its surroundings, same viewpoint as the Town’s aerial","massing","Independent Carhenge concept · line drawing · earlier study; building details since revised in the December 20, 2026 application"),
    photo("carhenge-model-from-town","3D model · whole site from the town side, in its surroundings","massing","Independent Carhenge concept · view of the December 20, 2026 coordinated 3D model · neighboring buildings shown in white"),
+   photo("carhenge-model-color-river","3D model · whole site from above the river","massing","Independent Carhenge concept · color view of the December 20, 2026 coordinated 3D model · neighboring buildings shown as plain blocks"),
+   photo("carhenge-model-color-hillside","3D model · whole site from above the hillside, looking toward town","massing","Independent Carhenge concept · color view of the December 20, 2026 coordinated 3D model · neighboring buildings shown as plain blocks"),
    photo("carhenge-chair-real","View 5 · Chair 7 pedestrian connection, looking east","public",cOur+" · illustrative render","parking"),
    photo("carhenge-site-materials","Site materials character · paving, stone, timber, railings, siding, roofing and planting","architecture",cOur+" · illustrative material palette, subject to final selection","housing",true),
    photo("carhenge-gables","View 4 · South B courtyard frontage, paired gables","public",cOur+" · illustrative render"),
