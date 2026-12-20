@@ -173,3 +173,5 @@ dialog{border:0;padding:0;color:var(--ink);border-radius:15px;box-shadow:0 24px 
 .plan-download b{display:block;font-size:16px;font-weight:650}
 .plan-download small{display:block;font-size:15.5px;opacity:.92}
 @media(max-width:700px){.plan-downloads{flex-direction:column;margin-bottom:16px}.plan-download{width:100%;box-sizing:border-box}}
+
+.circ-card{margin-top:20px}.circ-card p{max-width:none}.circ-wrap{overflow-x:auto;margin:16px 0}.circ-table{width:100%;border-collapse:collapse;font-size:1rem}.circ-table th,.circ-table td{text-align:left;padding:9px 12px;border-bottom:1px solid rgba(0,0,0,.12);vertical-align:top}.circ-table th{font-size:.97rem;font-weight:700}.circ-table td:nth-child(n+2){white-space:nowrap}.circ-costs td:nth-child(2){white-space:normal;min-width:240px}.circ-total td{font-weight:700;border-top:2px solid rgba(0,0,0,.35)}.circ-note{font-size:.97rem;opacity:.9}

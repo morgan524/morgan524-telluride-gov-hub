@@ -123,6 +123,15 @@ function contractSection(){
  </div></details>
  </section>`
 }
+function circulation(){
+ const rows=[["A","9,368",0,2],["B","5,210",0,1],["C","11,337",0,2],["D1","29,721",1,2],["D2","29,233",1,2],["E1","28,341",1,2],["E2","21,977",1,2],["E3","13,566",1,2],["E4","14,401",1,2]];
+ const costs=[["Six elevators","Cars and equipment at $200–350K each, plus $50–90K each for a waterproofed pit below the water table","$1.5–2.6M"],["Floor area taken by stairs and elevators","About 11,900–15,500 sq ft, roughly 7–10% of the 163,154 sq ft total, priced at this page’s $1,000 per sq ft Town assumption","$11.9–15.5M"],["Estimated total","Hard cost only; no land, design fees, financing or escalation","$13.4–18.1M"]];
+ return `<article class="chart-card circ-card" id="circulation"><h3>Elevators, stairs and lost housing space in the Town’s nine buildings</h3>
+ <p>The Town’s December 16, 2026 design splits Carhenge into nine separate buildings. Each one needs its own stairs, and six appear to have their own elevator. Space used for stairs, shafts and lobbies cannot be used for homes.</p>
+ <div class="circ-wrap"><table class="circ-table"><thead><tr><th>Building</th><th>Floor area (sq ft)</th><th>Elevators shown</th><th>Stairways (estimate)</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join("")}<tr class="circ-total"><td>Total</td><td>163,154</td><td>6</td><td>17</td></tr></tbody></table></div>
+ <div class="circ-wrap"><table class="circ-table circ-costs"><thead><tr><th>Item</th><th>Basis</th><th>Estimate</th></tr></thead><tbody>${costs.map((r,i)=>`<tr class="${i===2?"circ-total":""}"><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("")}</tbody></table></div>
+ <p>The lost floor area is about what 16 to 21 average homes occupy (the Town’s 163,154 sq ft divided by 220 homes is about 740 sq ft each). Six elevators also carry a yearly service cost, roughly $36,000–60,000 in total at $6,000–10,000 each.</p>
+ <p class="circ-note"><b>How to read this.</b> This is an independent planning estimate, not a Town figure or a contractor bid. Floor areas are from the Town staff memo. Elevator counts come from what look like shaft symbols on the preliminary floor plans, and stair counts are planning allowances, not a fire and life-safety review; garage exits could add more. Lost area assumes about 160–200 sq ft per stair per floor and 100–150 sq ft per elevator per floor, over 3.5 to 4 floors. Any apartment building needs some stairs, so this is the cost of circulation in this layout, not a saving another design would capture in full. The same count has not yet been done for the Livable Telluride design.</p></article>`}
 function compare(){
  const g=galleries[currentSite],c=comparison[currentSite];
  return `<section class="intro project-intro"><div><p class="eyebrow">${g.kicker}</p><h1>${g.headline}</h1></div><div class="intro-aside"><p>${g.intro}</p><p class="micro">Preliminary proposals · Independent study, not approved plans</p></div></section>
@@ -132,7 +141,7 @@ function compare(){
  <p class="visual-note">Independent renderings are illustrative; Town images are from the applicant’s published materials. Views may be from different camera positions.</p>
  ${gallerySection()}
  <section class="section" id="numbers"><div class="section-heading"><h2>Compare the numbers</h2><p>Same site, different program. See the overall trade-offs before looking at cost and engineering assumptions.</p></div>${metrics(c)}</section>
- <section class="section" id="cost-engineering"><div class="section-heading"><h2>Costs & buildability</h2><p>Independent planning scenarios, not Town contractor estimates or approved budgets.</p></div><div class="analysis-grid">${chart(c)}${engineering(c)}</div></section>
+ <section class="section" id="cost-engineering"><div class="section-heading"><h2>Costs & buildability</h2><p>Independent planning scenarios, not Town contractor estimates or approved budgets.</p></div><div class="analysis-grid">${chart(c)}${engineering(c)}</div>${currentSite==="carhenge"?circulation():""}</section>
  <section class="section" id="topics"><div class="section-heading"><h2>Explore the trade-offs</h2><p>Open any issue for an explanation of both proposals. Give feedback on the issues that matter to you.</p></div>${acc(c)}</section>
  ${commentsHtml()}${contractSection()}${projectSources()}`;
 }
