@@ -36,7 +36,7 @@ const hemi=new THREE.HemisphereLight(0xffffff,0xb9b4a8,1.15);scene.add(hemi);
 const sun=new THREE.DirectionalLight(0xffffff,1.9);sun.position.set(110,150,120);sun.castShadow=true;sun.shadow.mapSize.set(4096,4096);Object.assign(sun.shadow.camera,{left:-190,right:190,top:190,bottom:-190,near:1,far:500});sun.shadow.bias=-.0004;sun.shadow.normalBias=.05;scene.add(sun);
 // file camera number -> page view; camera 1 is the overview
 const W='Pick a numbered button, or tap a marker in the model, to stand at that spot and see the render made from the same place.';
-const META={1:{P:[68,115,150],T:[8,0,-5],H:54,o:1,n:0,l:'Overview',t:'Overview / whole site from above',d:'the parking structure and rooftop park between Black Bear Road and the San Miguel River',w:W,img:'shandoka-aerial'},
+const META={1:{P:[60,132,132],T:[14,0,4],H:54,o:1,n:0,l:'Overview',t:'Overview / whole site from above',d:'the parking structure and rooftop park between Black Bear Road and the San Miguel River',w:W,img:'shandoka-aerial'},
  2:{P:[30,7.8,24],T:[-24,8.5,-23],H:45,n:2,l:'2 · Rooftop park',t:'Rooftop park and pavilion',d:'on the roof at +19 ft',w:'The natural grass playing field, native meadow beds, covered picnic pavilion and restrooms.',img:'shandoka-field'},
  3:{P:[-30,1.7,50.5],T:[50,3,46],H:80,n:3,l:'3 · Black Bear Road',t:'Black Bear Road frontage',d:'from Black Bear Road',w:'The south face: timber screens over a stone base, with the retained accessory structures and landscape strip.',img:'shandoka-black-bear'},
  4:{P:[85,1.8,10],T:[40,4,-5],H:70,n:4,l:'4 · Mahoney Drive',t:'Mahoney Drive frontage',d:'from Mahoney Drive',w:'The east face and the grade-level driveways.',img:'shandoka-mahoney'},
