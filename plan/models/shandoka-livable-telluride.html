@@ -17,12 +17,13 @@ button.on{background:#1f5f3a;color:#fff;border-color:#1f5f3a}
 #head i{font-style:normal}@media(max-width:1000px){#bar span{display:none}}
 @media(max-width:700px){#head i{display:none}#c{width:100%;height:50%}#head{right:8px}#bar{right:8px;bottom:calc(50% + 8px);flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}#bar button{flex:0 0 auto;white-space:nowrap}#side{top:50%;width:100%;height:50%;border-left:0;border-top:1px solid #c9d3da}}
 #hint{background:#fff;border:1px solid #c9d3da;border-radius:8px;padding:6px 10px;font-size:15.5px;font-weight:600;color:#1f3a4d;box-shadow:0 1px 5px rgba(0,0,0,.12)}#hint .t{display:none}@media(pointer:coarse){#hint .m{display:none}#hint .t{display:inline}}
+#exit{pointer-events:auto;background:#1f3a4d;color:#fff;text-decoration:none;border-radius:8px;padding:7px 12px;font-size:15.5px;font-weight:700;box-shadow:0 1px 5px rgba(0,0,0,.2);white-space:nowrap}#exit:hover{filter:brightness(1.2)}#head{justify-content:flex-start}
 </style>
 <style>#head i{display:block;font-style:normal;color:#1f4d3a;font-weight:600}</style>
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 </head><body>
 <canvas id="c"></canvas>
-<div id="head"><div><b>Livable Telluride Design</b><i>Dec. 20, 2026 coordinated model</i></div><div id="hint"><span class="m">Click and drag with the mouse to turn around</span><span class="t">Drag with a finger to turn around</span></div></div>
+<div id="head"><a id="exit" href="../index.html#gallery-3d" onclick="window.close()">← Exit 3D view</a><div><b>Livable Telluride Design</b><i>Dec. 20, 2026 coordinated model</i></div><div id="hint"><span class="m">Click and drag with the mouse to turn around</span><span class="t">Drag with a finger to turn around</span></div></div>
 <div id="bar"></div>
 <div id="side"><h2 id="side-t"></h2><p id="side-s"></p><a id="side-a" target="_blank" rel="noopener" hidden><img id="side-i" alt=""></a><p class="note" id="side-n" hidden>Livable Telluride concept render. Approximate and illustrative; the dimensional drawings govern. Not a surveyed camera match.</p></div>
 <script type="module">
