@@ -281,17 +281,20 @@ if(QS.get('render')==='color'){
    // dark board band between the second floor and the roof, and a floor line at the porch deck
    put('dark',fw,fw.L/2,fw.W/2,P+19.4,fw.L+.3,1.2,fw.W+.3);put('dark',ft,ft.L/2,ft.W/2,P+29.5,ft.L+.3,1,ft.W+.3);
    rails(fp,P+10,'rail',false);rails(fp,P,'wood',true)}
-  // South building: two full-height gabled bays facing the courtyard
-  {const roofM=mk(0x4b5663,.9),wallM=mk(0x8f5846,.9);for(const nm of ['South A','South B','South C']){const b=B[nm],fw=frame(b.w),fp=frame(b.p);
-   for(const fr of [.2,.8]){const a0=fw.L*fr-14,a1=fw.L*fr+14,b0=fw.W-2,b1=fp.W-(fw.o[1]-fp.o[1])+0;
-    const q=[pt(fw,a0,b0),pt(fw,a1,b0),pt(fw,a1,b1),pt(fw,a0,b1)],xc=(q[0][0]+q[1][0])/2;
-    const m=solid(q,-Math.PI/2,P,v=>P+30+10*(1-Math.abs(v-xc)/14),[xc],wallM);scene.add(m);
-    const pos=[],y0=q[0][1]-1,y1=q[2][1]+1.6,t=(x,z,y)=>pos.push(x,z,-y);
-    for(const sgn of [-1,1]){const xe=xc+sgn*15.6,ze=P+40.5-15.6*10/14,zr=P+40.5;t(xe,ze,y0);t(xc,zr,y0);t(xc,zr,y1);t(xe,ze,y0);t(xc,zr,y1);t(xe,ze,y1)}
-    const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.computeVertexNormals();const r=new THREE.Mesh(g,roofM);r.castShadow=true;scene.add(r);
-    const gf={o:q[3],u:fw.u,v:fw.v,L:28,W:1};
-    for(let fl=0;fl<3;fl++)for(const c of [8,20]){win(gf,c,.16,P+fl*10+5.2,5.4,5.2,true)}
-    win(gf,14,.16,P+33.5,4,3.2,true);put('stone',gf,14,.14,P+5,28.3,10,.25)}}
+  // full-height gabled bays: both long sides of West, Middle and East; the courtyard side of South A, B and C
+  {const roofM=mk(0x4b5663,.9),wallM=mk(0x8f5846,.9);
+   for(const [nm,b] of Object.entries(B)){const fw=frame(b.w),fp=frame(b.p),S=nm.startsWith('South');
+    const bmin=(fp.o[0]-fw.o[0])*fw.v[0]+(fp.o[1]-fw.o[1])*fw.v[1],bmax=bmin+fp.W,ang=Math.atan2(-fw.u[0],fw.u[1]);
+    const frs=S?[.2,.8]:(fw.L>200?[.1,.37,.63,.9]:[.13,.5,.87]);
+    for(const side of S?[1]:[0,1])for(const fr of frs){const ac=fw.L*fr,a0=ac-14,a1=ac+14,b0=side?fw.W-2:bmin,b1=side?bmax:2,bf=side?b1:b0;
+     const q=[pt(fw,a0,b0),pt(fw,a1,b0),pt(fw,a1,b1),pt(fw,a0,b1)],c0=pt(fw,ac,0),uc=c0[0]*fw.u[0]+c0[1]*fw.u[1];
+     scene.add(solid(q,ang,P,v=>P+30+10*(1-Math.abs(v-uc)/14),[uc],wallM));
+     const pos=[],t=(a,bb,z)=>{const p=pt(fw,a,bb);pos.push(p[0],z,-p[1])},y0=b0-(side?1:1.6),y1=b1+(side?1.6:1);
+     for(const sg of [-1,1]){const ae=ac+sg*15.6,ze=P+40.5-15.6*10/14,zr=P+40.5;t(ae,y0,ze);t(ac,y0,zr);t(ac,y1,zr);t(ae,y0,ze);t(ac,y1,zr);t(ae,y1,ze)}
+     const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.computeVertexNormals();const r=new THREE.Mesh(g,roofM);r.castShadow=true;scene.add(r);
+     const gf={o:pt(fw,a0,bf),u:fw.u,v:fw.v,L:28,W:1},o=side?.16:-.16;
+     for(let fl=0;fl<3;fl++)for(const c of [8,20]){win(gf,c,o,P+fl*10+5.2,5.4,5.2,true)}
+     win(gf,14,o,P+33.5,4,3.2,true);put('stone',gf,14,o*.9,P+5,28.3,10,.25)}}
    // stair and elevator links between the South buildings
    for(const [x0,x1] of [[165.5,181],[326.5,341.5]]){const m=prism([[x0,10],[x1,10],[x1,26],[x0,26]],P,P+30,mk(0x3d3a37));m.castShadow=m.receiveShadow=true;scene.add(m)}
    // Chair 7: pedestrian ramp up 7 ft to the plaza, and the lower garage walk-out beside it
@@ -324,7 +327,7 @@ if(QS.get('render')==='color'){
 }
 
 // ===== web viewer: view buttons, camera markers, render pop-ups; draws only when something changes
-{const bar=document.getElementById('bar');const E=(x,y,h=5.5)=>[x,gz(x,y)+h,-y];const LIST=[['Overview',[-150,300,-600],[215,0,-170],40],['1 · North arrival',[106.6,gz(107,340)+7.5,-326.2],[105,12,-200],46,{n:1,t:'North arrival / Tomboy Bridge',d:'looking south into the site',w:'The raised pedestrian arrival leads to the main promenade, separate from the lower vehicle access.',img:'../assets/carhenge-north-arrival.jpg'}],['2 · Main promenade',[105.5,11.5,-199.7],[108,16,-30],46,{n:2,t:'Main promenade / interior approach',d:'looking south along the promenade',w:'The main pedestrian spine between West and Middle, toward the South buildings.',img:'../assets/carhenge-promenade.jpg'}],['3 · Garden walk',[258,11.5,-279.4],[222,15,-130],46,{n:3,t:'Middle-East / garden walk',d:'looking south between buildings',w:'The narrower planted walk between the facing porches of Middle and East.',img:'../assets/carhenge-walkway.jpg'}],['4 · South courtyard',[246,11.5,-109],[252,17,-28],46,{n:4,t:'South buildings / courtyard frontage',d:'looking south toward South B',w:'The landscaped courtyard opening onto the southern row of buildings, seen from the plaza.',img:'../assets/carhenge-gables.jpg'}],['5 · Chair 7 connection',E(-52,88),[60,12,-86],46,{n:5,t:'Chair 7 / pedestrian connection',d:'looking east from the western approach',w:'The approach spans the lower parking access and the upper public walk, framed by the housing.',img:'../assets/carhenge-chair-real.jpg'}],['6 · Chair 7 from above',[-14,30,-92],[80,8,-60],46,{n:6,t:'Chair 7 / elevated approach view',d:'looking east across the grade transition',w:'An elevated view showing the separate access levels and the three-story building frontage.',img:'../assets/carhenge-east-end.jpg'}]];
+{const bar=document.getElementById('bar');const E=(x,y,h=5.5)=>[x,gz(x,y)+h,-y];const LIST=[['Overview',[-330,420,-760],[185,0,-170],40],['1 · North arrival',[106.6,gz(107,340)+7.5,-326.2],[105,12,-200],46,{n:1,t:'North arrival / Tomboy Bridge',d:'looking south into the site',w:'The raised pedestrian arrival leads to the main promenade, separate from the lower vehicle access.',img:'../assets/carhenge-north-arrival.jpg'}],['2 · Main promenade',[105.5,11.5,-199.7],[108,16,-30],46,{n:2,t:'Main promenade / interior approach',d:'looking south along the promenade',w:'The main pedestrian spine between West and Middle, toward the South buildings.',img:'../assets/carhenge-promenade.jpg'}],['3 · Garden walk',[258,11.5,-279.4],[222,15,-130],46,{n:3,t:'Middle-East / garden walk',d:'looking south between buildings',w:'The narrower planted walk between the facing porches of Middle and East.',img:'../assets/carhenge-walkway.jpg'}],['4 · South courtyard',[246,11.5,-109],[252,17,-28],46,{n:4,t:'South buildings / courtyard frontage',d:'looking south toward South B',w:'The landscaped courtyard opening onto the southern row of buildings, seen from the plaza.',img:'../assets/carhenge-gables.jpg'}],['5 · Chair 7 connection',E(-52,88),[60,12,-86],46,{n:5,t:'Chair 7 / pedestrian connection',d:'looking east from the western approach',w:'The approach spans the lower parking access and the upper public walk, framed by the housing.',img:'../assets/carhenge-chair-real.jpg'}],['6 · Chair 7 from above',[-14,30,-92],[80,8,-60],46,{n:6,t:'Chair 7 / elevated approach view',d:'looking east across the grade transition',w:'An elevated view showing the separate access levels and the three-story building frontage.',img:'../assets/carhenge-east-end.jpg'}]];
  cam.near=2;cam.far=4000;cam.updateProjectionMatrix();ctl.enabled=true;ctl.minDistance=12;ctl.maxDistance=1500;ctl.zoomSpeed=1.2;
  const $=id=>document.getElementById(id);const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();window.__dirty=true};addEventListener('resize',fit);fit();
  const pins=[];
