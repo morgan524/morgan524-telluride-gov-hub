@@ -128,6 +128,7 @@ const galleries={
    photo("shandoka-upper","Upper parking plan · 186 marked positions","plans",sOur+" · p. 10","parking",true),
    photo("shandoka-lower-columns","Lower parking · aligned columns","plans",sOur+" · p. 11","engineering",true),
    photo("shandoka-upper-columns","Upper parking · aligned columns","plans",sOur+" · p. 12","engineering",true),
+   photo("shandoka-section-closeup","Close-up section · two parking floors and the rooftop park, with trucks, cars and people for scale","elevations",sOur+" · section from p. 14 · vehicles and people added for scale","engineering",true),
    photo("shandoka-section","South wall and retained utility strip section","elevations",sOur+" · p. 14","engineering",true),
    photo("shandoka-brace-section","Flume supports · inset nodes and paired posts","elevations",sOur+" · p. 17","engineering",true),
    photo("shandoka-river-elevation","River and Black Bear elevations","elevations",sOur+" · p. 19","housing",true),
