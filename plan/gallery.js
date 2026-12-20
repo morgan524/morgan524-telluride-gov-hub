@@ -26,7 +26,6 @@ const galleries={
    photo("carhenge-chair-real","View 5 · Chair 7 pedestrian connection, looking east","street",cOur+" · illustrative render","parking"),
    photo("carhenge-gables","View 4 · South B courtyard frontage, paired gables","architecture",cOur+" · illustrative render"),
    photo("carhenge-east-end","View 6 · Chair 7 elevated approach, looking east","street",cOur+" · illustrative render","parking"),
-   photo("carhenge-north-arrival","View 1 · North arrival from Tomboy Bridge, looking south","street",cOur+" · architectural model render","parking"),
    photo("carhenge-render-locations","Where each numbered view is taken from","street",cOur+" · view-location key on landscape plan L-101 · approximate positions","parking",true),
    photo("carhenge-plan","Current site and access plan","plans",cOur+" · plan drawing","parking",true),
    photo("carhenge-parking","Lower parking layout","plans",cOur+" · parking test fit","parking",true),
