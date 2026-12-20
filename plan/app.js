@@ -85,7 +85,8 @@ function galleryExplanation(){
  if(chosenGroup==="massing"&&currentSite==="carhenge")return "Compare the size and layout of each design from above. The Town side includes its December 2026 aerial drawing, an independent massing model of that filing, and earlier Town views, each labeled with its date.";
  if(chosenGroup==="massing"&&currentSite==="shandoka")return "Compare roof form, building mass, river frontage and neighboring buildings through the current model and the Town’s six published aerial views.";
  if(chosenGroup==="public")return "Compare the public-facing spaces and landscape intent. Reference images are labeled separately from proposed project renderings.";
- if(chosenGroup==="plans")return "Click a drawing to enlarge it. These are excerpts from the original application packages; the full source documents are below.";
+ if(chosenGroup==="plans")return "Drawings seen from directly above: site, floor and parking plans. Click a drawing to enlarge it. The full source documents are below.";
+ if(chosenGroup==="elevations")return "Drawings seen from the side: building elevations and cross-sections. Click a drawing to enlarge it.";
  if(chosenGroup==="architecture")return "Compare building façades, rooflines, materials and architecturally distinct design elements.";
  if(chosenGroup==="street")return "Explore the published eye-level views, including approaches along roads, pedestrian connections and the river.";
  return "Explore selected perspectives first, or select a topic to view the larger collections. Click any image to enlarge and comment on that specific view.";

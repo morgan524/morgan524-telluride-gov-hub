@@ -2,7 +2,7 @@
 // Independent photographs are concept visualizations; Town imagery is reproduced
 // from the applicant's published May HARC and December Preliminary PUD exhibits.
 const viewGroups=[
- ["featured","Featured views"],["massing","Massing & scale"],["street","Street & river"],["public","Public spaces"],["architecture","Design details"],["plans","Plans & sections"]
+ ["featured","Featured views"],["massing","Massing & scale"],["street","Street & river"],["public","Public spaces"],["architecture","Design details"],["plans","Site & floor plans"],["elevations","Elevations & sections"]
 ];
 function photo(file,title,category,credit,topic="housing",sheet=false){return {file,title,category,credit,topic,sheet}}
 const cOur="Independent Carhenge concept · December 19, 2026";
@@ -38,9 +38,9 @@ const galleries={
    photo("carhenge-podium","Podium perimeter and building scale","massing",cOur+" · V-08G"),
    photo("carhenge-plan","Current site and access plan","plans",cOur+" · plan drawing","parking",true),
    photo("carhenge-parking","Lower parking layout","plans",cOur+" · parking test fit","parking",true),
-   photo("carhenge-gable-section","South hillside and gable sections","plans",cOur+" · A-109A","housing",true),
-   photo("carhenge-south-elevations","South courtyard elevations","architecture",cOur+" · A-311","housing",true),
-   photo("carhenge-hillside-elevations","South uphill and end elevations","architecture",cOur+" · A-312","housing",true),
+   photo("carhenge-gable-section","South hillside and gable sections","elevations",cOur+" · A-109A","housing",true),
+   photo("carhenge-south-elevations","South courtyard elevations","elevations",cOur+" · A-311","housing",true),
+   photo("carhenge-hillside-elevations","South uphill and end elevations","elevations",cOur+" · A-312","housing",true),
    photo("carhenge-materials","Mountain-town exterior materials","architecture",cOur+" · A-316","housing",true),
    photo("carhenge-railing","Exterior rails and porch privacy","architecture",cOur+" · A-315","housing",true)
   ],
@@ -51,9 +51,9 @@ const galleries={
    Object.assign(photo("town-carhenge-bridge","View from Tomboy Bridge · May 2026 design","massing",cTown+" · p. 16","parking"),{also:["street"]}),
    photo("town-carhenge-model-above-v2","Whole site from above · independent massing model","massing",cTownModel),
    photo("town-carhenge-model-southwest-v2","Aerial from the south-west · independent massing model","massing",cTownModel),
-   photo("town-carhenge-plan","Proposed site plan","massing",cTown+" · Exhibit C, p. 8","housing",true),
+   Object.assign(photo("town-carhenge-plan","Proposed site plan · May 2026 design","plans",cTown+" · Exhibit C, p. 8","housing",true),{also:["massing"]}),
    photo("town-carhenge-heights","Conceptual building height / massing study","massing",cTown+" · p. 11","housing",true),
-   photo("town-carhenge-section","Site section · building heights","massing",cTown+" · p. 12","housing",true),
+   Object.assign(photo("town-carhenge-section","Site section · building heights","elevations",cTown+" · p. 12","housing",true),{also:["massing"]}),
    photo("town-carhenge-evolution","Town design evolution · Sep. 2025 vs. May 2026","massing",cTown+" · p. 19; earlier views shown for historical context","housing",true),
    photo("town-carhenge-public-space","Site character and public space inspiration","public",cTown+" · p. 9; precedent imagery","housing",true),
    photo("town-carhenge-site-materials","Site material references","public",cTown+" · p. 10; precedent imagery","housing",true),
@@ -85,11 +85,11 @@ const galleries={
    photo("shandoka-upper","Upper parking plan · 186 marked positions","plans",sOur+" · p. 10","parking",true),
    photo("shandoka-lower-columns","Lower parking · aligned columns","plans",sOur+" · p. 11","engineering",true),
    photo("shandoka-upper-columns","Upper parking · aligned columns","plans",sOur+" · p. 12","engineering",true),
-   photo("shandoka-section","South wall and retained utility strip section","plans",sOur+" · p. 14","engineering",true),
-   photo("shandoka-brace-section","Flume supports · inset nodes and paired posts","architecture",sOur+" · p. 17","engineering",true),
-   photo("shandoka-river-elevation","River and Black Bear elevations","massing",sOur+" · p. 19","housing",true),
-   photo("shandoka-street-elevation","Mahoney Drive and Shandoka elevations","massing",sOur+" · p. 20","housing",true),
-   photo("shandoka-ramp-profiles","East access · vehicle ramp profiles","plans",sOur+" · p. 21","parking",true),
+   photo("shandoka-section","South wall and retained utility strip section","elevations",sOur+" · p. 14","engineering",true),
+   photo("shandoka-brace-section","Flume supports · inset nodes and paired posts","elevations",sOur+" · p. 17","engineering",true),
+   photo("shandoka-river-elevation","River and Black Bear elevations","elevations",sOur+" · p. 19","housing",true),
+   photo("shandoka-street-elevation","Mahoney Drive and Shandoka elevations","elevations",sOur+" · p. 20","housing",true),
+   photo("shandoka-ramp-profiles","East access · vehicle ramp profiles","elevations",sOur+" · p. 21","parking",true),
    photo("shandoka-landscape-edge","Black Bear Road · foundation-sensitive landscape","architecture",sOur+" · p. 8","housing",true)
   ],
   town:[
@@ -106,7 +106,10 @@ const galleries={
    photo("town-lotl-187","Roof and surrounding public-facing spaces","public",sTown+" · p. 187"),
    ...[
     [167,"Building 1 · east and west elevations"],[168,"Building 1 · north and south elevations"],[169,"Building 2 · elevations"],[170,"Building 3 · elevations"],[171,"Building 4 · elevations"],[172,"Site and building height plan"]
-   ].map(([n,title])=>photo("town-lotl-"+n,title,"plans",sTown+" · p. "+n,"housing",true))
+   ].map(([n,title])=>photo("town-lotl-"+n,title,n===172?"plans":"elevations",sTown+" · p. "+n,"housing",true)),
+   photo("town-lotl-site-plan","Illustrative site plan","plans",sTown+" · Exhibit D, sheet L0-02","housing",true),
+   photo("town-lotl-plan-above","Above-grade plan · buildings and site coverage","plans",sTown+" · Exhibit D, sheet PZ-01","parking",true),
+   photo("town-lotl-plan-below","Below-grade garage plan · site coverage","plans",sTown+" · Exhibit D, sheet PZ-02","parking",true)
   ]
  }
 };
