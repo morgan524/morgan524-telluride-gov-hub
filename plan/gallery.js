@@ -78,6 +78,8 @@ const galleries={
   our:[
    photo("shandoka-aerial","Aerial · rooftop field and existing neighborhood","massing",sOur+" · photo-informed visualization"),
    photo("shandoka-birdseye-river","Bird’s-eye from the river side · rooftop field, Hanging Flume and neighbors","massing","Independent Lot L concept · December 2026 · illustrative view"),
+   photo("shandoka-birdseye-east","Bird’s-eye along the river · pavilion, Hanging Flume and upper parking","massing","Independent Lot L concept · December 2026 · illustrative view"),
+   photo("shandoka-birdseye-turnaround","Bird’s-eye from the turnaround side · sheds, field and river beyond","massing","Independent Lot L concept · December 2026 · illustrative view"),
    photo("shandoka-massing-context","Neighborhood massing · coordinated model","massing",sOur+" · p. 23"),
    photo("shandoka-mahoney","Mahoney Drive · arrival and vehicle access","street",sOur+" · p. 26","parking"),
    photo("shandoka-black-bear","Black Bear Road · existing sheds","street",sOur+" · p. 27"),
