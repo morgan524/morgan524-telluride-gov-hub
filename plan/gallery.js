@@ -2,7 +2,7 @@
 // Independent photographs are concept visualizations; Town imagery is reproduced
 // from the applicant's published May HARC and December Preliminary PUD exhibits.
 const viewGroups=[
- ["featured","Featured views"],["massing","Massing & scale"],["street","Street & river"],["public","Public spaces"],["architecture","Design details"],["plans","Site & floor plans"],["elevations","Elevations & sections"]
+ ["featured","Featured views"],["massing","Massing & scale"],["public","Public spaces"],["architecture","Design details"],["plans","Site & floor plans"],["elevations","Elevations & sections"]
 ];
 function photo(file,title,category,credit,topic="housing",sheet=false){return {file,title,category,credit,topic,sheet}}
 const cOur="Independent Carhenge concept · December 20, 2026";
@@ -20,7 +20,7 @@ const galleries={
   hero:["carhenge-aerial-v2","town-carhenge-plaza"],
   featured:{our:["carhenge-aerial-v2","carhenge-promenade","carhenge-gables","carhenge-east-end"],town:["town-carhenge-aerial-dec-2","town-carhenge-model-above-v3","town-carhenge-model-river-v3","town-carhenge-bridge"]},
   our:[
-   photo("carhenge-north-arrival","View 1 · North arrival from Tomboy Bridge, looking south","street",cOur+" · illustrative render","parking"),
+   photo("carhenge-north-arrival","View 1 · North arrival from Tomboy Bridge, looking south","public",cOur+" · illustrative render","parking"),
    photo("carhenge-promenade","View 2 · Main promenade, looking south","public",cOur+" · illustrative render"),
    photo("carhenge-walkway","View 3 · Middle / East garden walk, looking south","public",cOur+" · illustrative render"),
    photo("carhenge-aerial-v2","Aerial neighborhood view","massing",cOur+" · illustrative render"),
@@ -28,10 +28,10 @@ const galleries={
    photo("carhenge-model-above-river","3D model · whole site from above the river","massing","Independent Carhenge concept · view of the December 20, 2026 coordinated 3D model · neighboring buildings shown in white"),
    photo("carhenge-model-from-town","3D model · whole site from the town side, in its surroundings","massing","Independent Carhenge concept · view of the December 20, 2026 coordinated 3D model · neighboring buildings shown in white"),
    photo("carhenge-model-from-hillside","3D model · whole site from above the hillside","massing","Independent Carhenge concept · view of the December 20, 2026 coordinated 3D model · neighboring buildings shown in white"),
-   photo("carhenge-chair-real","View 5 · Chair 7 pedestrian connection, looking east","street",cOur+" · illustrative render","parking"),
+   photo("carhenge-chair-real","View 5 · Chair 7 pedestrian connection, looking east","public",cOur+" · illustrative render","parking"),
    photo("carhenge-gables","View 4 · South B courtyard frontage, paired gables","architecture",cOur+" · illustrative render"),
-   photo("carhenge-east-end","View 6 · Chair 7 elevated approach, looking east","street",cOur+" · illustrative render","parking"),
-   photo("carhenge-render-locations","Where each numbered view is taken from","street",cOur+" · view-location key on landscape plan L-101 · approximate positions","parking",true),
+   photo("carhenge-east-end","View 6 · Chair 7 elevated approach, looking east","public",cOur+" · illustrative render","parking"),
+   photo("carhenge-render-locations","Where each numbered view is taken from","public",cOur+" · view-location key on landscape plan L-101 · approximate positions","parking",true),
    photo("carhenge-plan","Proposed site · six residential buildings","plans",cOur+" · C-03.1","parking",true),
    photo("carhenge-landscape","Landscape and raised entrances","plans",cOur+" · L-101R","parking",true),
    photo("carhenge-parking","Lower parking layout","plans",cOur+" · P-62.4B · parking test fit","parking",true),
@@ -51,15 +51,15 @@ const galleries={
   ],
   town:[
    photo("town-carhenge-plaza","Community plaza and park","public",cTown+" · p. 17"),
-   photo("town-lt-render-1","Town Design Plan: Render by Livable Telluride · View 1 · D2 interior residential court, looking east","street","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
-   photo("town-lt-render-2","Town Design Plan: Render by Livable Telluride · View 2 · E3 / E4 hillside passage, looking south, uphill","street","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
-   photo("town-lt-render-3","Town Design Plan: Render by Livable Telluride · View 3 · D1 / D2 central green corridor, looking south","street","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
-   photo("town-lt-render-4","Town Design Plan: Render by Livable Telluride · View 4 · E2 interior residential court, looking west-southwest","street","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
-   photo("town-lt-render-5","Town Design Plan: Render by Livable Telluride · View 5 · E2 / E3 hillside access gap, looking north","street","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
-   photo("town-lt-render-6","Town Design Plan: Render by Livable Telluride · View 6 · B / C and D1 / D2 access drive, looking east","street","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
-   photo("town-carhenge-river","Across the San Miguel River","street",cTown+" · p. 18"),
+   photo("town-lt-render-1","Town Design Plan: Render by Livable Telluride · View 1 · D2 interior residential court, looking east","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
+   photo("town-lt-render-2","Town Design Plan: Render by Livable Telluride · View 2 · E3 / E4 hillside passage, looking south, uphill","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
+   photo("town-lt-render-3","Town Design Plan: Render by Livable Telluride · View 3 · D1 / D2 central green corridor, looking south","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
+   photo("town-lt-render-4","Town Design Plan: Render by Livable Telluride · View 4 · E2 interior residential court, looking west-southwest","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
+   photo("town-lt-render-5","Town Design Plan: Render by Livable Telluride · View 5 · E2 / E3 hillside access gap, looking north","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
+   photo("town-lt-render-6","Town Design Plan: Render by Livable Telluride · View 6 · B / C and D1 / D2 access drive, looking east","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
+   photo("town-carhenge-river","Across the San Miguel River","public",cTown+" · p. 18"),
    photo("town-carhenge-aerial-dec-2","Town aerial view · whole project, December 2026 design","massing",cTownDec+" · p. 39","housing",true),
-   Object.assign(photo("town-carhenge-bridge","View from Tomboy Bridge · May 2026 design","massing",cTown+" · p. 16","parking"),{also:["street"]}),
+   Object.assign(photo("town-carhenge-bridge","View from Tomboy Bridge · May 2026 design","massing",cTown+" · p. 16","parking"),{also:["public"]}),
    photo("town-carhenge-model-above-v3","Town Design Plan: Render by Livable Telluride · whole site from above the hillside, independent massing model","massing","Created by Livable Telluride · independent massing model of the Town’s Dec. 16, 2026 HARC filing, built from its footprints and elevation heights · not a Town exhibit · roofs and windows simplified, heights approximate · neighboring buildings shown in white"),
    photo("town-carhenge-model-river-v3","Town Design Plan: Render by Livable Telluride · aerial along the river from the bridge end, independent massing model","massing","Created by Livable Telluride · independent massing model of the Town’s Dec. 16, 2026 HARC filing, built from its footprints and elevation heights · not a Town exhibit · roofs and windows simplified, heights approximate · neighboring buildings shown in white"),
    photo("town-carhenge-dec-102","Site plan · December 2026 design","plans",cTownPkt+" · packet p. 102","housing",true),
@@ -112,9 +112,9 @@ const galleries={
    photo("shandoka-birdseye-east","Bird’s-eye along the river · pavilion, Hanging Flume and upper parking","massing","Independent Lot L concept · December 2026 · illustrative view"),
    photo("shandoka-birdseye-turnaround","Bird’s-eye from the turnaround side · sheds, field and river beyond","massing","Independent Lot L concept · December 2026 · illustrative view"),
    photo("shandoka-massing-context","Neighborhood massing · coordinated model","massing",sOur+" · p. 23"),
-   photo("shandoka-mahoney","Mahoney Drive · arrival and vehicle access","street",sOur+" · p. 26","parking"),
-   photo("shandoka-black-bear","Black Bear Road · existing sheds","street",sOur+" · p. 27"),
-   photo("shandoka-river","River frontage · Hanging Flume and existing trail","street",sOur+" · p. 28"),
+   photo("shandoka-mahoney","Mahoney Drive · arrival and vehicle access","public",sOur+" · p. 26","parking"),
+   photo("shandoka-black-bear","Black Bear Road · existing sheds","public",sOur+" · p. 27"),
+   photo("shandoka-river","River frontage · Hanging Flume and existing trail","public",sOur+" · p. 28"),
    photo("shandoka-under-flume","River trail · inset upper brace connections","architecture",sOur+" · p. 29","engineering"),
    photo("shandoka-brackets","Hanging Flume · timber and steel brackets","architecture",sOur+" · p. 31","engineering"),
    photo("shandoka-pavilion","Rooftop pavilion and two restrooms","public",sOur+" · p. 32"),
@@ -135,17 +135,17 @@ const galleries={
   town:[
    photo("town-lotl-lt-render-1","Town Design Plan: Render by Livable Telluride · View 1 · aerial from Black Bear / Mahoney, looking northwest","massing","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
    photo("town-lotl-lt-render-2","Town Design Plan: Render by Livable Telluride · View 2 · aerial from the turnaround side, looking northeast","massing","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
-   photo("town-lotl-lt-render-3","Town Design Plan: Render by Livable Telluride · View 3 · Mahoney Drive frontage, looking west","street","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
-   photo("town-lotl-lt-render-4","Town Design Plan: Render by Livable Telluride · View 4 · Black Bear Road / Mahoney corner, looking northwest","street","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
-   photo("town-lotl-lt-render-5","Town Design Plan: Render by Livable Telluride · View 5 · Black Bear Road frontage, looking northeast","street","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
-   photo("town-lotl-lt-render-6","Town Design Plan: Render by Livable Telluride · View 6 · Mahoney Drive bridge approach, looking southwest","street","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
-   photo("town-lotl-lt-render-locations","Town Design Plan: Render by Livable Telluride · where each view is taken from","street","Created by Livable Telluride · inferred camera positions on the Town’s illustrative site plan, Exhibit D, sheet L0-02","housing",true),
+   photo("town-lotl-lt-render-3","Town Design Plan: Render by Livable Telluride · View 3 · Mahoney Drive frontage, looking west","public","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
+   photo("town-lotl-lt-render-4","Town Design Plan: Render by Livable Telluride · View 4 · Black Bear Road / Mahoney corner, looking northwest","public","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
+   photo("town-lotl-lt-render-5","Town Design Plan: Render by Livable Telluride · View 5 · Black Bear Road frontage, looking northeast","public","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
+   photo("town-lotl-lt-render-6","Town Design Plan: Render by Livable Telluride · View 6 · Mahoney Drive bridge approach, looking southwest","public","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
+   photo("town-lotl-lt-render-locations","Town Design Plan: Render by Livable Telluride · where each view is taken from","public","Created by Livable Telluride · inferred camera positions on the Town’s illustrative site plan, Exhibit D, sheet L0-02","housing",true),
    ...[
     [188,"Bird’s-eye looking southwest"],[190,"Bird’s-eye · northwest corner"],[191,"Bird’s-eye · southeast corner"]
    ].map(([n,title])=>photo("town-lotl-"+n,title,"massing",sTown+" · p. "+n)),
    ...[
     [177,"River-side housing · southeast"]
-   ].map(([n,title])=>photo("town-lotl-"+n,title,"street",sTown+" · p. "+n)),
+   ].map(([n,title])=>photo("town-lotl-"+n,title,"public",sTown+" · p. "+n)),
    ...[
     [182,"Building 4 · looking northwest"],[183,"Buildings 3 and 4 · looking southeast"],[184,"Building 3 · looking west"],[185,"Building 3 · looking southwest"],[186,"Building 3 · looking southeast"]
    ].map(([n,title])=>photo("town-lotl-"+n,title,"architecture",sTown+" · p. "+n)),
