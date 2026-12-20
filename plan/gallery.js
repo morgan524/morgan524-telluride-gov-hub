@@ -107,7 +107,13 @@ const galleries={
    ].map(([n,title])=>photo("town-lotl-"+n,title,n===172?"plans":"elevations",sTown+" · p. "+n,"housing",true)),
    photo("town-lotl-site-plan","Illustrative site plan","plans",sTown+" · Exhibit D, sheet L0-02","housing",true),
    photo("town-lotl-plan-above","Above-grade plan · buildings and site coverage","plans",sTown+" · Exhibit D, sheet PZ-01","parking",true),
-   photo("town-lotl-plan-below","Below-grade garage plan · site coverage","plans",sTown+" · Exhibit D, sheet PZ-02","parking",true)
+   photo("town-lotl-plan-below","Below-grade garage plan · site coverage","plans",sTown+" · Exhibit D, sheet PZ-02","parking",true),
+   photo("shandoka-line-aerial-1","Livable Telluride drawing · whole block from above, garage roof and solar array","massing","Created by Livable Telluride · line drawing of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town drawing"),
+   photo("shandoka-line-aerial-2","Livable Telluride drawing · whole block from above, opposite corner","massing","Created by Livable Telluride · line drawing of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town drawing"),
+   photo("shandoka-line-frontage","Livable Telluride drawing · street frontage and garage entry","street","Created by Livable Telluride · line drawing of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town drawing"),
+   photo("shandoka-line-corner-1","Livable Telluride drawing · street corner","street","Created by Livable Telluride · line drawing of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town drawing"),
+   photo("shandoka-line-corner-2","Livable Telluride drawing · along the street, stair tower at left","street","Created by Livable Telluride · line drawing of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town drawing"),
+   photo("shandoka-line-river","Livable Telluride drawing · river side, seen over the trail railing","street","Created by Livable Telluride · line drawing of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town drawing")
   ]
  }
 };
