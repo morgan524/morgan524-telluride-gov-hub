@@ -35,6 +35,13 @@ const galleries={
   ],
   town:[
    photo("town-carhenge-plaza","Community plaza and park","public",cTown+" · p. 17"),
+   photo("town-lt-render-1","Livable Telluride render 1 · D2 interior residential court, looking east","street","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
+   photo("town-lt-render-2","Livable Telluride render 2 · E3 / E4 hillside passage, looking south, uphill","street","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
+   photo("town-lt-render-3","Livable Telluride render 3 · D1 / D2 central green corridor, looking south","street","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
+   photo("town-lt-render-4","Livable Telluride render 4 · E2 interior residential court, looking west-southwest","street","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
+   photo("town-lt-render-5","Livable Telluride render 5 · E2 / E3 hillside access gap, looking north","street","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
+   photo("town-lt-render-6","Livable Telluride render 6 · B / C and D1 / D2 access drive, looking east","street","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
+   photo("town-lt-render-locations","Livable Telluride renders · where each view is taken from","street","Livable Telluride view-location key · base plan: Town HARC agenda, Dec. 16, 2026, Exhibit F, p. 176 · approximate positions","housing",true),
    photo("town-carhenge-river","Across the San Miguel River","street",cTown+" · p. 18"),
    photo("town-carhenge-aerial-dec-2","Town aerial view · whole project, December 2026 design","massing",cTownDec+" · p. 39","housing",true),
    Object.assign(photo("town-carhenge-bridge","View from Tomboy Bridge · May 2026 design","massing",cTown+" · p. 16","parking"),{also:["street"]}),
