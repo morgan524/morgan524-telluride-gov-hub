@@ -142,7 +142,7 @@ const galleries={
    photo("town-lotl-lt-render-6","Town Design Plan: Render by Livable Telluride · View 6 · Mahoney Drive bridge approach, looking southwest","public","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
    photo("town-lotl-lt-render-locations","Town Design Plan: Render by Livable Telluride · where each view is taken from","public","Created by Livable Telluride · camera positions shown on a top-down view of our independent 3D model of the Town’s Dec. 17, 2026 design · not a Town drawing","housing",true),
    ...[
-    [188,"Bird’s-eye looking southwest"],[190,"Bird’s-eye · northwest corner"],[191,"Bird’s-eye · southeast corner"]
+    [188,"Bird’s-eye looking southwest"],[191,"Bird’s-eye · southeast corner"]
    ].map(([n,title])=>photo("town-lotl-"+n,title,"massing",sTown+" · p. "+n)),
    photo("town-lotl-lt-detail-playground","Town Design Plan: Render by Livable Telluride · housing beside the play area, with ground-floor glazing and wood and dark siding","architecture","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
    photo("town-lotl-lt-detail-river-trail","Town Design Plan: Render by Livable Telluride · river-side housing along the river trail","architecture","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),

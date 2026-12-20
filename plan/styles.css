@@ -197,3 +197,18 @@ dialog{border:0;padding:0;color:var(--ink);border-radius:15px;box-shadow:0 24px 
 .analysis-grid.even{grid-template-columns:1fr 1fr}.engineering-card.wide{grid-column:1/-1}.engineering-card.wide .depth-fig{height:340px}@media(max-width:900px){.analysis-grid.even{grid-template-columns:1fr}.engineering-card.wide .depth-fig{height:260px}}
 .engineering-card.wide .depth-cut.town{height:65%}.engineering-card.wide .depth-cut.our{height:10%}@media(max-width:720px){.engineering-card.wide .depth-cut.our,.engineering-card.wide .cut-label.a{left:41%}.engineering-card.wide .depth-cut.our{width:25%}.engineering-card.wide .depth-cut.town,.engineering-card.wide .cut-label.b{left:71%}.engineering-card.wide .depth-cut.town{width:26%}}
 @media(max-width:720px){.engineering-card.wide .cut-label.a{left:39.5%}.engineering-card.wide .cut-label.b{left:73%}.engineering-card.wide .depth-cut.town{left:72%}}
+
+/* Maximum Parking Alternative (Shandoka) */
+.maxpark-card{background:#fff;border:1px solid var(--line);border-left:6px solid #2d5f45;border-radius:12px;padding:22px 24px}
+.maxpark-lead{font-size:1.05rem;line-height:1.55;margin:0 0 18px;max-width:900px}
+.maxpark-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 6px}
+.maxpark-stat{background:var(--pine-soft);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.maxpark-stat b{font-size:34px;font-weight:800;line-height:1.05;color:var(--ink)}
+.maxpark-stat span{font-size:16px;font-weight:700;color:var(--ink)}
+.maxpark-stat small{font-size:15.5px;color:#4a5751;line-height:1.35}
+.maxpark-sheets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:8px 0 20px}
+.maxpark-h{font-size:1.15rem;margin:0 0 8px}
+.maxpark-list{margin:0 0 16px;padding-left:22px;line-height:1.55;max-width:900px}
+.maxpark-list li{margin-bottom:7px}
+@media(max-width:900px){.maxpark-stats,.maxpark-sheets{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.maxpark-stats,.maxpark-sheets{grid-template-columns:1fr}.maxpark-card{padding:16px}}
