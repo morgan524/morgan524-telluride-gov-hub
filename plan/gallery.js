@@ -107,7 +107,7 @@ const galleries={
    photo("town-lotl-lt-render-6","Livable Telluride render · View 6 · Mahoney Drive bridge approach, looking southwest","street","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
    photo("town-lotl-lt-render-locations","Livable Telluride renders · where each view is taken from","street","Created by Livable Telluride · inferred camera positions on the Town’s illustrative site plan, Exhibit D, sheet L0-02","housing",true),
    ...[
-    [188,"Bird’s-eye looking southwest"],[189,"Bird’s-eye context looking southwest"],[190,"Bird’s-eye · northwest corner"],[191,"Bird’s-eye · southeast corner"],[192,"Bird’s-eye · southwest corner"]
+    [188,"Bird’s-eye looking southwest"],[190,"Bird’s-eye · northwest corner"],[191,"Bird’s-eye · southeast corner"],[192,"Bird’s-eye · southwest corner"]
    ].map(([n,title])=>photo("town-lotl-"+n,title,"massing",sTown+" · p. "+n)),
    ...[
     [177,"River-side housing · southeast"],[178,"River-side housing · southwest"],[179,"River trail · southeast"],[180,"View from the river corridor"],[181,"Street perspective · northeast"]
