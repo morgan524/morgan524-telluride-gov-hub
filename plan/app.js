@@ -53,6 +53,9 @@ function projectSources(){
  const rows=currentSite==="carhenge"?[[links.car,"Our current full application"],[links.cost,"Independent cost and schedule study"],["https://telluride-co.civicweb.net/document/438742/Historic%20_%20Architectural%20Review%20Commission%20-%20Ma.pdf?handle=0EC49BA9817A4FA5B6574D017299285C","Town May 20 HARC packet"],[links.tc,"Town May 28 P&Z packet"],[links.engage,"Engage Telluride · Carhenge"]]:[[links.sh,"Our current full application and cost exhibits"],[links.ts,"Town December 17 PUD packet / engineering"],["https://engagetelluride.org/shandoka-lot-redevelopment-project","Engage Telluride · Lot L"]];
  return `<aside class="source-section" id="sources"><h3>Source documents & methodology</h3><p>Independent concept drawings are dated December 19, 2026; Town graphics are from ${currentSite==="carhenge"?"the May 2026 HARC application":"the December 17, 2026 preliminary PUD, Exhibit G"}. Renderings illustrate concepts; dimensioned plans govern. Some supporting links open the owner’s saved Library PDF and need public URLs before launch.</p>${rows.map(([url,label])=>link(url,label)).join("")}</aside>`;
 }
+function planDownloads(){const car=currentSite==="carhenge",name=car?"Carhenge":"Shandoka Lot L",ic='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>';
+ const btn=(cls,href,label,size)=>`<a class="plan-download ${cls}" href="${href}" target="_blank" rel="noopener" download>${ic}<span><b>${label}</b><small>Full ${name} plans · PDF, ${size}</small></span></a>`;
+ return `<div class="plan-downloads" aria-label="Download the full plans">${btn("our",car?links.car:links.sh,"Download the Livable Telluride plans",car?"70 MB":"23 MB")}${btn("town",car?links.tcHarc:links.ts,"Download the Town’s plans",car?"28 MB":"35 MB")}</div>`}
 function heroCard(kind,file){
  const p=projects[kind].find(x=>x.id===currentSite),im=catalogue(kind,file);
  return `<article class="hero-card proposal-${kind}">
@@ -123,6 +126,7 @@ function contractSection(){
 function compare(){
  const g=galleries[currentSite],c=comparison[currentSite];
  return `<section class="intro project-intro"><div><p class="eyebrow">${g.kicker}</p><h1>${g.headline}</h1></div><div class="intro-aside"><p>${g.intro}</p><p class="micro">Preliminary proposals · Independent study, not approved plans</p></div></section>
+ ${planDownloads()}
  <nav class="jump-nav" aria-label="On this page"><a href="#overview">Overview</a><a href="#gallery">Renderings & drawings</a><a href="#numbers">Compare the numbers</a><a href="#topics">Construction & trade-offs</a><a href="#feedback">Community feedback</a><a href="#contract">Backman Village agreement</a></nav>
  <div class="hero-compare" id="overview">${heroCard("our",g.hero[0])}${heroCard("town",g.hero[1])}</div>
  <p class="visual-note">Independent renderings are illustrative; Town images are from the applicant’s published materials. Views may be from different camera positions.</p>
