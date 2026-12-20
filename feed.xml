@@ -6,14 +6,14 @@
     <atom:link href="https://livabletelluride.org/feed.xml" rel="self" type="application/rss+xml" />
     <description>This week&apos;s upcoming Gov-Hub meetings and community events across the Telluride region (Town of Telluride, Mountain Village, San Miguel County, the Sheridan Opera House, The Alibi, Wilkinson Library, KOTO, telluride.com, and more).</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 04:24:35 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:54:04 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>📅 The Week Ahead — Dec 20–26</title>
       <link>https://livabletelluride.org/events.html</link>
       <guid isPermaLink="false">https://livabletelluride.org/week-ahead/2026-50</guid>
-      <pubDate>Sun, 20 Dec 2026 04:24:35 GMT</pubDate>
-      <description><![CDATA[The most consequential thing on the government calendar this week is Monday's San Miguel County BOCC special meeting, where commissioners vote to certify mill levies and revenue figures for every taxing entity in the county — locking in the numbers that determine what property owners actually pay in 2027. The rest of the week is quieter on the civic front, with Norwood's P&Z cancelled and most other agendas still unposted, while the valley itself is full — the Christmas Eve Torchlight Parade, Elf the Musical running through the holiday, and the Sheridan Arts Foundation's Holiday Rewind rounding out a busy stretch between now and Christmas.]]></description>
+      <pubDate>Sun, 20 Dec 2026 11:54:04 GMT</pubDate>
+      <description><![CDATA[The most consequential government action this week happens Monday in San Miguel County, where the Board of County Commissioners holds a special meeting to certify the mill levies and revenue figures for every taxing entity in the county for 2027 — the step that locks in what you'll pay. Meanwhile, Ouray City Council takes up two ordinances at second reading and a first-reading measure that would regulate natural medicine facilities locally. The rest of the week leans into the season: Elf – The Musical runs through Christmas Eve, the Torchlight Parade lights up Thursday night, and the Very Merry Market lands Tuesday.]]></description>
       <category>The Week Ahead</category>
     </item>
     <item>
@@ -30,30 +30,56 @@ A piano and violin recital featuring works by Mozart, Piazzolla, Villa-Lobos, El
       <category>Telluride.com</category>
     </item>
     <item>
-      <title>[Sun, Dec 20] Coffee Cupping w/Luke The Pour Over Peddler</title>
-      <link>https://koto.org/event/coffee-cupping-w-luke-the-pour-over-peddler/</link>
+      <title>[Sun, Dec 20] Coffee Cupping w/Luke the Pour Over Peddler</title>
+      <link>https://telluridelibrary.libcal.com/event/17875737?hs=a</link>
       <guid isPermaLink="false">https://livabletelluride.org/event/coffee%20cupping%20w%20luke%7C2026-12-20</guid>
       <pubDate>Sun, 20 Dec 2026 17:30:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/pour-over.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
-📍 Wilkinson Public Library, Telluride
+      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_29_16_41_12.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
+📍 Magazine Room
 
-A coffee cupping and pour-over demonstration at Wilkinson Public Library, led by Luke, known locally as the Pour Over Peddler. The session explores the technique behind pour-over brewing, including variables like grind size, water temperature, and ratios, with coffee from Corvus Coffee roasters in Denver.]]></description>
-      <media:content url="https://koto.org/wp-content/uploads/2026/12/pour-over.png" medium="image" />
+A coffee cupping and pour-over demonstration hosted by Luke the Pour Over Peddler, held in the Magazine Room at Wilkinson Public Library. Participants can expect a hands-on exploration of pour-over brewing techniques, including variables like grind size, water temperature, and ratios.]]></description>
+      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_29_16_41_12.jpg" medium="image" />
       <category>Community Event</category>
-      <category>KOTO</category>
+      <category>Wilkinson Public Library</category>
+    </item>
+    <item>
+      <title>[Sun, Dec 20] Gentle Yoga with Kristen Milord</title>
+      <link>https://telluridelibrary.libcal.com/event/16536476?hs=a</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/gentle%20yoga%20with%20kristen%7C2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 18:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_03_03_14_50_39.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
+📍 Program Room
+
+11:00 AM – 12:00 PM · Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also has mats, bolsters, blocks and blankets available to use. This class if free, but donations to support the instructor are welcome.]]></description>
+      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_03_03_14_50_39.jpg" medium="image" />
+      <category>Community Event</category>
+      <category>Wilkinson Public Library</category>
+    </item>
+    <item>
+      <title>[Sun, Dec 20] Drop-In Tech Time with Oliver</title>
+      <link>https://telluridelibrary.libcal.com/event/15970405?hs=a</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/drop%20in%20tech%20time%7C2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 20:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714410099.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
+📍 2nd Floor Desk
+
+1:00 PM – 3:00 PM · Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! P&aacute;sate por el 2&ordm; piso para Tech Time con Oliver (habla espa&ntilde;ol) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnolog&iacute;a (tel&eacute;fonos, tabletas, computadoras port&aacute;tiles, correo electr&oacute;nico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras port&aacute;tiles que nuestros usuarios pueden rentar, as&iacute; como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electr&oacute;nicos, audiolibros, pel&iacute;culas, m&uacute;sica, revistas y m&aacute;s.]]></description>
+      <media:content url="https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714410099.jpg" medium="image" />
+      <category>Community Event</category>
+      <category>Wilkinson Public Library</category>
     </item>
     <item>
       <title>[Sun, Dec 20] Tea and Tarot</title>
-      <link>https://koto.org/event/tea-and-tarot/2026-12-20/</link>
+      <link>https://telluridelibrary.libcal.com/event/17347293?hs=a</link>
       <guid isPermaLink="false">https://livabletelluride.org/event/tea%20and%20tarot%7C2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 20:30:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2025/04/tea-1.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
-📍 Wilkinson Public Library, Telluride
+      <pubDate>Sun, 20 Dec 2026 21:30:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_15_13_40_00.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
+📍 Telluride Room
 
-Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective in the Telluride Room. Seating is limited; please sign up at telluridelibrary.org in advance.]]></description>
-      <media:content url="https://koto.org/wp-content/uploads/2025/04/tea-1.jpg" medium="image" />
+2:30 PM – 4:30 PM · Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective Seating is limited; please sign up here in advance. Tea Ceremony is a perfect elemental art. Silently, we drink tea from ancient trees grown in reverence. In this special space we give the water, fire and tea leaves a chance to communicate with us in their subtle and silent tongue. Old growth trees have been taking in sunlight, rainwater and starlight for hundreds of years. Drinking tea from their leaves in a ceremonial space allows us access parts of our heart which we usually cannot reach.]]></description>
+      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_15_13_40_00.jpg" medium="image" />
       <category>Community Event</category>
-      <category>KOTO</category>
+      <category>Wilkinson Public Library</category>
     </item>
     <item>
       <title>[Meeting] Planning and Zoning Commission Meeting — 2026-12-21</title>
@@ -110,7 +136,7 @@ A short, focused session — just one substantive item on the table. Finance Dir
 
 Two ordinances reach second reading and public hearing: one amending the municipal code's fire department provisions, the other adjusting membership of the Main Street Committee. A third ordinance — first reading — would impose time, place and manner restrictions on natural medicine facilities, the kind of local regulation Colorado municipalities have been working through since voters legalized psychedelic-assisted therapy. On the resolution side, Council takes up a second amendment to the Mineral Farms water use agreement (extending service outside city limits), a memorandum of understanding (MOU) with Ouray County, a commercial lease for city office space at 320 Sixth Avenue, a vision statement for the Ouray Ice Park, and a master service agreement with Circular Action Alliance for participation in the state's producer responsibility recycling program. The consent agenda covers routine liquor and event permits for the Friends of the Wright Opera House and Cie Gallery.
 
-⚡ Why it matters: Two ordinances reach public hearing; first-read rules proposed for natural medicine facilities.]]></description>
+⚡ Why it matters: Two ordinances at public hearing; first-reading vote on natural medicine facility restrictions.]]></description>
       <category>Meeting</category>
       <category>ouraycity</category>
     </item>
@@ -385,32 +411,6 @@ Join the Sheridan Arts Foundation for five nights of world-class entertainment a
       <media:content url="https://www.telluride.com/site/assets/files/49719/sheridan-opera-house.800x533.webp" medium="image" />
       <category>Community Event</category>
       <category>Telluride.com</category>
-    </item>
-    <item>
-      <title>[Sat, Dec 26] Tease the Season: A Holiday Burlesque</title>
-      <link>https://www.telluride.com/event/tease-the-season-a-holiday-burlesque/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/tease%20the%20season%20a%7C2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/55819/holidayburlesque2025_hero_1920x1080-min.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
-📍 Telluride, CO
-
-Join the Telluride Theatre at the Sheridan Opera House for Tease the Season, a Holiday Burlesque. It's a special night …]]></description>
-      <media:content url="https://www.telluride.com/site/assets/files/55819/holidayburlesque2025_hero_1920x1080-min.800x533.webp" medium="image" />
-      <category>Community Event</category>
-      <category>Telluride.com</category>
-    </item>
-    <item>
-      <title>[Sat, Dec 26] Mind Blown Telluride</title>
-      <link>https://koto.org/event/mind-blown-telluride/2026-12-25/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/mind%20blown%20telluride%7C2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 02:30:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
-📍 Mountain Lodge Telluride, Mountain Village
-
-Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a "Must See!" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.]]></description>
-      <media:content url="https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg" medium="image" />
-      <category>Community Event</category>
-      <category>KOTO</category>
     </item>
   </channel>
 </rss>
