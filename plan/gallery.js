@@ -107,11 +107,11 @@ const galleries={
   headline:"Shandoka Lot L comparison",
   kicker:"Mahoney Drive · Black Bear Road",
   intro:"Compare a shallow parking structure topped by a neighborhood park with the Town’s larger parking and housing complex.",
-  hero:["shandoka-aerial","town-lotl-188"],
+  hero:["shandoka-birdseye-river","town-lotl-188"],
   featured:{our:["shandoka-mahoney","shandoka-black-bear","shandoka-river","shandoka-field"],town:["town-lotl-lt-render-3","town-lotl-lt-render-5","town-lotl-lt-render-6","town-lotl-188"]},
   our:[
-   photo("shandoka-aerial","Aerial · rooftop field and existing neighborhood","massing",sOur+" · photo-informed visualization"),
    photo("shandoka-birdseye-river","Bird’s-eye from the river side · rooftop field, Hanging Flume and neighbors","massing","Independent Lot L concept · December 2026 · illustrative view"),
+   photo("shandoka-aerial","Aerial · rooftop field and existing neighborhood","massing",sOur+" · photo-informed visualization"),
    photo("shandoka-birdseye-east","Bird’s-eye along the river · pavilion, Hanging Flume and upper parking","massing","Independent Lot L concept · December 2026 · illustrative view"),
    photo("shandoka-birdseye-turnaround","Bird’s-eye from the turnaround side · sheds, field and river beyond","massing","Independent Lot L concept · December 2026 · illustrative view"),
    photo("shandoka-massing-context","Neighborhood massing · coordinated model","massing",sOur+" · p. 23"),
@@ -146,9 +146,6 @@ const galleries={
    ...[
     [188,"Bird’s-eye looking southwest"],[190,"Bird’s-eye · northwest corner"],[191,"Bird’s-eye · southeast corner"]
    ].map(([n,title])=>photo("town-lotl-"+n,title,"massing",sTown+" · p. "+n)),
-   ...[
-    [177,"River-side housing · southeast"]
-   ].map(([n,title])=>photo("town-lotl-"+n,title,"public",sTown+" · p. "+n)),
    ...[
     [182,"Building 4 · looking northwest"],[183,"Buildings 3 and 4 · looking southeast"],[184,"Building 3 · looking west"],[185,"Building 3 · looking southwest"],[186,"Building 3 · looking southeast"]
    ].map(([n,title])=>photo("town-lotl-"+n,title,"architecture",sTown+" · p. "+n)),

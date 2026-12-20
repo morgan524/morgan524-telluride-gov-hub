@@ -44,11 +44,11 @@ const sun=new THREE.DirectionalLight(0xffffff,1.9);sun.position.set(110,150,120)
 // file camera number -> page view; camera 1 is the overview
 const W='Pick a numbered button, or tap a marker in the model, to stand at that spot and see the render made from the same place.';
 const META={1:{P:[60,132,132],T:[14,0,4],H:54,o:1,n:0,l:'Overview',t:'Overview / whole site from above',d:'the parking structure and rooftop park between Black Bear Road and the San Miguel River',w:W,img:'shandoka-aerial'},
- 2:{P:[30,7.8,24],T:[-24,8.5,-23],H:45,n:2,l:'2 · Rooftop park',t:'Rooftop park and pavilion',d:'on the roof at +19 ft',w:'The natural grass playing field, native meadow beds, covered picnic pavilion and restrooms.',img:'shandoka-field'},
- 3:{P:[-30,1.7,50.5],T:[50,3,46],H:80,n:3,l:'3 · Black Bear Road',t:'Black Bear Road frontage',d:'from Black Bear Road',w:'The south face: timber screens over a stone base, with the retained accessory structures and landscape strip.',img:'shandoka-black-bear'},
- 4:{P:[85,1.8,10],T:[40,4,-5],H:70,n:4,l:'4 · Mahoney Drive',t:'Mahoney Drive frontage',d:'from Mahoney Drive',w:'The east face and the grade-level driveways.',img:'shandoka-mahoney'},
- 5:{n:5,l:'5 · River frontage',t:'River frontage from the Mahoney bridge approach',d:'looking along the San Miguel River side',w:'The north face above the river, with the Hanging Flume deck.',img:'shandoka-river'},
- 6:{P:[-48,1.7,-38.5],T:[40,4,-35],H:80,n:6,l:'6 · River trail',t:'Existing river trail and elevated brackets',d:'from the existing river trail',w:'The elevated deck and its bracket supports seen from the trail below.',img:'shandoka-under-flume'}};
+ 2:{P:[30,7.8,24],T:[-24,8.5,-23],H:45,n:1,l:'1 · Rooftop park',t:'Rooftop park and pavilion',d:'on the roof at +19 ft',w:'The natural grass playing field, native meadow beds, covered picnic pavilion and restrooms.',img:'shandoka-field'},
+ 3:{P:[-30,1.7,50.5],T:[50,3,46],H:80,n:2,l:'2 · Black Bear Road',t:'Black Bear Road frontage',d:'from Black Bear Road',w:'The south face: timber screens over a stone base, with the retained accessory structures and landscape strip.',img:'shandoka-black-bear'},
+ 4:{P:[85,1.8,10],T:[40,4,-5],H:70,n:3,l:'3 · Mahoney Drive',t:'Mahoney Drive frontage',d:'from Mahoney Drive',w:'The east face and the grade-level driveways.',img:'shandoka-mahoney'},
+ 5:{n:4,l:'4 · River frontage',t:'River frontage from the Mahoney bridge approach',d:'looking along the San Miguel River side',w:'The north face above the river, with the Hanging Flume deck.',img:'shandoka-river'},
+ 6:{P:[-48,1.7,-38.5],T:[40,4,-35],H:80,n:5,l:'5 · River trail',t:'Existing river trail and elevated brackets',d:'from the existing river trail',w:'The elevated deck and its bracket supports seen from the trail below.',img:'shandoka-under-flume'}};
 const RA=1617/972;let curH=0,curV=40;
 const lens=()=>{cam.fov=curH?Math.min(84,2*Math.atan(Math.tan(curH*Math.PI/360)/cam.aspect)*180/Math.PI):curV;cam.updateProjectionMatrix()};
 const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;lens();window.__dirty=true};addEventListener('resize',fit);fit();
