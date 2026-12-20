@@ -281,25 +281,33 @@ if(QS.get('render')==='color'){
    // dark board band between the second floor and the roof, and a floor line at the porch deck
    put('dark',fw,fw.L/2,fw.W/2,P+19.4,fw.L+.3,1.2,fw.W+.3);put('dark',ft,ft.L/2,ft.W/2,P+29.5,ft.L+.3,1,ft.W+.3);
    rails(fp,P+10,'rail',false);rails(fp,P,'wood',true)}
-  // gabled bays. South A, B and C: full-height bays on the courtyard side. West, Middle and East (sheet A-203B):
-  // two two-story masonry bays on each long side, 30 ft wide, set 9 ft inside each end of the centred third floor,
-  // carried over the open ground-floor porch, with the gable roof running back into the main roof.
-  {const roofM=mk(0x4b5663,.9),wallM=mk(0x8f5846,.9),buffM=mk(0xc9b79c,.95);
+  // solid projecting gabled bays, from the Dec. 20, 2026 elevations (A-301R, A-304WR, A-203R, A-204R, A-311R):
+  // long sides of West, Middle and East: two-story bays 28 ft wide near each end of the centred third floor
+  // (West: two-story bays on the wings plus three-story bays at the third-floor ends); ends: two 14 ft bays;
+  // South A, B and C: two three-story bays, 26 ft wide, on the courtyard side. Bays reach the porch edge.
+  {const roofM=mk(0x4b5663,.9),wallM=mk(0x8f5846,.9);
+   // G: frame with u across the bay and v along its depth; ac centre, hw half width, d0..d1 depth, front = d0 or d1
+   const gable=(G,ac,hw,d0,d1,front,eave,rise,floors)=>{const u=G.u,ang=Math.atan2(-u[0],u[1]),c0=pt(G,ac,0),uc=c0[0]*u[0]+c0[1]*u[1],f0=front===d0;
+    const q=[pt(G,ac-hw,d0),pt(G,ac+hw,d0),pt(G,ac+hw,d1),pt(G,ac-hw,d1)];
+    scene.add(solid(q,ang,P,v=>eave+rise*(1-Math.abs(v-uc)/hw),[uc],wallM));
+    const pos=[],t=(a,d,z)=>{const p=pt(G,a,d);pos.push(p[0],z,-p[1])},y0=d0-(f0?1.6:0),y1=d1+(f0?0:1.6);
+    for(const sg of [-1,1]){const ae=ac+sg*(hw+1.6),zr=eave+rise+.5,ze=zr-(hw+1.6)*rise/hw;t(ae,y0,ze);t(ac,y0,zr);t(ac,y1,zr);t(ae,y0,ze);t(ac,y1,zr);t(ae,y1,ze)}
+    const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.computeVertexNormals();const r=new THREE.Mesh(g,roofM);r.castShadow=true;scene.add(r);
+    const gf={o:pt(G,ac-hw,front),u:G.u,v:G.v,L:2*hw,W:1},o=f0?-.16:.16,wc=hw>10?[hw*.55,hw*1.45]:[hw*.55,hw*1.45],ww=hw>10?5.4:3.6;
+    for(let fl=0;fl<floors;fl++)for(const c of wc)win(gf,c,o,P+fl*10+5.6,ww,5.2,true);
+    put('stone',gf,hw,o*.9,P+1.6,2*hw+.3,3.2,.25)};
    for(const [nm,b] of Object.entries(B)){const fw=frame(b.w),fp=frame(b.p),S=nm.startsWith('South');
-    const bmin=(fp.o[0]-fw.o[0])*fw.v[0]+(fp.o[1]-fw.o[1])*fw.v[1],bmax=bmin+fp.W,ang=Math.atan2(-fw.u[0],fw.u[1]);
+    const bmin=(fp.o[0]-fw.o[0])*fw.v[0]+(fp.o[1]-fw.o[1])*fw.v[1],bmax=bmin+fp.W;
+    const amin=(fp.o[0]-fw.o[0])*fw.u[0]+(fp.o[1]-fw.o[1])*fw.u[1],amax=amin+fp.L;
     const ta=b.t.map(X).map(p=>(p[0]-fw.o[0])*fw.u[0]+(p[1]-fw.o[1])*fw.u[1]),t0=Math.min(...ta),t1=Math.max(...ta);
-    const hw=S?14:15,rise=S?10:6.4,eave=S?P+30:P+20,z0=S?P:P+10;
-    const acs=S?[fw.L*.2,fw.L*.8]:[t0+9,t1-9];
-    for(const side of S?[1]:[0,1])for(const ac of acs){const a0=ac-hw,a1=ac+hw,b0=side?fw.W/2:bmin,b1=side?bmax:fw.W/2,bf=side?b1:b0;
-     const q=[pt(fw,a0,b0),pt(fw,a1,b0),pt(fw,a1,b1),pt(fw,a0,b1)],c0=pt(fw,ac,0),uc=c0[0]*fw.u[0]+c0[1]*fw.u[1];
-     scene.add(solid(q,ang,z0,v=>eave+rise*(1-Math.abs(v-uc)/hw),[uc],S?wallM:buffM));
-     const pos=[],t=(a,bb,z)=>{const p=pt(fw,a,bb);pos.push(p[0],z,-p[1])},y0=b0-(side?0:1.6),y1=b1+(side?1.6:0);
-     for(const sg of [-1,1]){const ae=ac+sg*(hw+1.6),zr=eave+rise+.5,ze=zr-(hw+1.6)*rise/hw;t(ae,y0,ze);t(ac,y0,zr);t(ac,y1,zr);t(ae,y0,ze);t(ac,y1,zr);t(ae,y1,ze)}
-     const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.computeVertexNormals();const r=new THREE.Mesh(g,roofM);r.castShadow=true;scene.add(r);
-     const gf={o:pt(fw,a0,bf),u:fw.u,v:fw.v,L:2*hw,W:1},o=side?.16:-.16;
-     if(S){for(let fl=0;fl<3;fl++)for(const c of [8,20]){win(gf,c,o,P+fl*10+5.2,5.4,5.2,true)}
-      put('stone',gf,14,o*.9,P+5,28.3,10,.25)}
-     else{for(const c of [8,22]){win(gf,c,o,P+15.2,5.4,5.2,true)}put('trim',gf,hw,o*.5,P+10.2,2*hw+.4,.9,.5)}}}
+    if(S){for(const fr of [.228,.772])gable(fw,fw.L*fr,13,fw.W/2,bmax,bmax,P+30,7.4,3);continue}
+    const W=nm==='West',two=W?[29.4,fw.L-29.4]:[t0+9,t1-9],three=W?[t0+16.3,t1-16.3]:[];
+    for(const side of [0,1]){const d0=side?fw.W/2:bmin,d1=side?bmax:fw.W/2,fr=side?d1:d0;
+     for(const ac of two)gable(fw,ac,14,d0,d1,fr,P+20,6.4,2);
+     for(const ac of three)gable(fw,ac,14,d0,d1,fr,P+30,7.2,3)}
+    // end bays: across the 60 ft width, running back into the wing roof
+    const E0={o:fw.o,u:fw.v,v:fw.u},E1={o:pt(fw,fw.L,0),u:fw.v,v:[-fw.u[0],-fw.u[1]]},e1=-(amax-fw.L);
+    for(const ac of [fw.W*.25,fw.W*.75]){gable(E0,ac,7,amin,amin+26,amin,P+20,4.6,2);gable(E1,ac,7,e1,e1+26,e1,P+20,4.6,2)}}
    // stair and elevator links between the South buildings
    for(const [x0,x1] of [[165.5,181],[326.5,341.5]]){const m=prism([[x0,10],[x1,10],[x1,26],[x0,26]],P,P+30,mk(0x3d3a37));m.castShadow=m.receiveShadow=true;scene.add(m)}
    // Chair 7: pedestrian ramp up 7 ft to the plaza, and the lower garage walk-out beside it

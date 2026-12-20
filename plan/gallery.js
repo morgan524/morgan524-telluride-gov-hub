@@ -5,7 +5,7 @@ const viewGroups=[
  ["featured","Featured views"],["massing","Massing & scale"],["street","Street & river"],["public","Public spaces"],["architecture","Design details"],["plans","Site & floor plans"],["elevations","Elevations & sections"]
 ];
 function photo(file,title,category,credit,topic="housing",sheet=false){return {file,title,category,credit,topic,sheet}}
-const cOur="Independent Carhenge concept · December 19, 2026";
+const cOur="Independent Carhenge concept · December 20, 2026";
 const cTown="Town applicant / Design Workshop · May 2026 HARC";
 const cTownModel="Independent massing model of the Town’s Dec. 16, 2026 HARC filing · not a Town exhibit · roofs modeled as simplified blocks from the Town’s elevation sheets, heights approximate · colors and trees illustrative · house and 60 ft pole shown for scale";
 const cTownDec="Town applicant · Dec. 16, 2026 HARC preliminary review · supplemental aerial view";
@@ -27,13 +27,22 @@ const galleries={
    photo("carhenge-gables","View 4 · South B courtyard frontage, paired gables","architecture",cOur+" · illustrative render"),
    photo("carhenge-east-end","View 6 · Chair 7 elevated approach, looking east","street",cOur+" · illustrative render","parking"),
    photo("carhenge-render-locations","Where each numbered view is taken from","street",cOur+" · view-location key on landscape plan L-101 · approximate positions","parking",true),
-   photo("carhenge-plan","Current site and access plan","plans",cOur+" · plan drawing","parking",true),
-   photo("carhenge-parking","Lower parking layout","plans",cOur+" · parking test fit","parking",true),
-   photo("carhenge-gable-section","South hillside and gable sections","elevations",cOur+" · A-109A","housing",true),
-   photo("carhenge-south-elevations","South courtyard elevations","elevations",cOur+" · A-311","housing",true),
-   photo("carhenge-hillside-elevations","South uphill and end elevations","elevations",cOur+" · A-312","housing",true),
-   photo("carhenge-materials","Mountain-town exterior materials","architecture",cOur+" · A-316","housing",true),
-   photo("carhenge-railing","Exterior rails and porch privacy","architecture",cOur+" · A-315","housing",true)
+   photo("carhenge-plan","Proposed site · six residential buildings","plans",cOur+" · C-03.1","parking",true),
+   photo("carhenge-landscape","Landscape and raised entrances","plans",cOur+" · L-101R","parking",true),
+   photo("carhenge-parking","Lower parking layout","plans",cOur+" · P-62.4B · parking test fit","parking",true),
+   photo("carhenge-plan-west","West · raised dwelling level","plans",cOur+" · A-101R","housing",true),
+   photo("carhenge-plan-middle","Middle · raised dwelling level, stairs and exits","plans",cOur+" · LS-03","housing",true),
+   photo("carhenge-plan-east","East · raised dwelling level, stairs and exits","plans",cOur+" · LS-04","housing",true),
+   photo("carhenge-plan-south","South wings · coordinated floor plans","plans",cOur+" · A-108AR","housing",true),
+   photo("carhenge-elev-west","West · long elevations","elevations",cOur+" · A-301R","housing",true),
+   photo("carhenge-elev-west-ends","West · end elevations","elevations",cOur+" · A-304WR","housing",true),
+   photo("carhenge-elev-middle","Middle · exterior elevations","elevations",cOur+" · A-203R","housing",true),
+   photo("carhenge-elev-east","East · exterior elevations","elevations",cOur+" · A-204R","housing",true),
+   photo("carhenge-south-elevations","South · courtyard elevations","elevations",cOur+" · A-311R","housing",true),
+   photo("carhenge-hillside-elevations","South · uphill and end elevations","elevations",cOur+" · A-312R","housing",true),
+   photo("carhenge-gable-section","South hillside · gabled bay sections","elevations",cOur+" · A-109AR","housing",true),
+   photo("carhenge-section","Building section · landscaped garage edge","elevations",cOur+" · P-63.1R","parking",true),
+   photo("carhenge-gable-detail","Typical gable and private porch","architecture",cOur+" · A-313R","housing",true)
   ],
   town:[
    photo("town-carhenge-plaza","Community plaza and park","public",cTown+" · p. 17"),
