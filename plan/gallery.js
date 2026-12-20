@@ -21,7 +21,7 @@ const galleries={
   our:[
    photo("carhenge-promenade","Main residential promenade","public",cOur+" · illustrative render"),
    photo("carhenge-aerial","Aerial neighborhood view","massing",cOur+" · illustrative render"),
-   photo("carhenge-model","Coordinated model · whole site from above the river","massing",cOur+" · massing model"),
+   photo("carhenge-aerial-line","Aerial line drawing · whole site in its surroundings","massing",cOur+" · line drawing"),
    photo("carhenge-chair-real","Chair 7 pedestrian approach","street",cOur+" · illustrative render","parking"),
    photo("carhenge-gables","South B · paired full-height gables","architecture",cOur+" · illustrative render"),
    photo("carhenge-massing-river","Coordinated model · river approach","massing",cOur+" · V-01G"),
