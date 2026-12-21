@@ -1,5 +1,17 @@
 [
   {
+    "title": "Local livability: Some say they're 'not being heard'",
+    "source": "Telluride Times",
+    "date": "December 21, 2026",
+    "firstSeen": "2026-12-21",
+    "newsTopic": "housing",
+    "copy": "Telluride is updating its comprehensive plan — a guiding document for the next 10-20 years covering housing, economy, infrastructure, and environment. Some residents who attended a December input meeting felt the process was too structured and their concerns weren't being heard, citing the pace of development and questions about town debt.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news/article_d7e496d1-63e1-4444-90c9-9dff391f1423.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/ac/fac060cb-7412-4af3-95d6-e1a4d8fee144/6b25963829caa.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "Montrose to house hundreds of Four Seasons workers",
     "source": "Telluride Times",
     "date": "December 20, 2026",
@@ -60,18 +72,6 @@
     "imgHiRes": true
   },
   {
-    "title": "Telluride Rewind",
-    "source": "Telluride Times",
-    "date": "December 19, 2026",
-    "firstSeen": "2026-12-19",
-    "newsTopic": "community",
-    "copy": "The Roma Bar & Café marked its 100th year of operation in 1997, then home to an 1860 Brunswick bar and fireside dining — that bar still anchors the downstairs at Wood Ear today. And in December 2001, Prospect Bowl finally opened after 30-plus years in the making, drawing nearly the whole mountain to its fresh runs on day one.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/news/article_81e0caef-b250-4bef-9b96-e7345905f15e.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/47/547a9efb-c471-4519-9c94-d67cb59093ac/6b256bec1b1f9.image.jpg",
-    "imgHiRes": true
-  },
-  {
     "title": "THD board votes unanimously to end partnership talks with CommonSpirit",
     "source": "Telluride Times",
     "date": "December 18, 2026",
@@ -117,6 +117,18 @@
     "claudeSummary": true,
     "href": "https://www.telluridenews.com/sports/article_af1cbe6b-0c8a-4f85-a748-23e413a02234.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/3c/93c5cdce-6397-4d32-bde6-0b8b66abe132/6b205a690f197.image.jpg",
+    "imgHiRes": true
+  },
+  {
+    "title": "Telluride Rewind",
+    "source": "Telluride Times",
+    "date": "December 19, 2026",
+    "firstSeen": "2026-12-19",
+    "newsTopic": "community",
+    "copy": "The Roma Bar & Café marked its 100th year of operation in 1997, then home to an 1860 Brunswick bar and fireside dining — that bar still anchors the downstairs at Wood Ear today. And in December 2001, Prospect Bowl finally opened after 30-plus years in the making, drawing nearly the whole mountain to its fresh runs on day one.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news/article_81e0caef-b250-4bef-9b96-e7345905f15e.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/47/547a9efb-c471-4519-9c94-d67cb59093ac/6b256bec1b1f9.image.jpg",
     "imgHiRes": true
   },
   {

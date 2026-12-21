@@ -381,7 +381,7 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://www.tellmed.org/files/6375d1326/THD+Special+Bd+Mtg+Agenda+12.18.26.pdf","zoomUrl":"https://us02web.zoom.us/j/2225137277?omn=84786813935&from=addon","meetingId":"222 513 7277","phone":"222 513 7277","sv":4},
 
   "telluride|2027-01-12|Telluride Housing Authority - Jan 12 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8451","sv":4,"ph":"5f91e2820cb1d1ac"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8451","sv":4,"ph":"15b6e4c26bb1862a"},
 
   "norwood|2026-12-21|Planning and Zoning Commission 12.21.2026 P&amp;Z BOA Metting Cancelled Meeting":
     {"agendaUrl":"https://www.norwoodtown.com/files/bfe769a7e/12.17.2026+P%26Z+BOA+Agenda+-+Cancel.docx","sv":4},
@@ -411,7 +411,16 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "rico|2027-01-20|Rico Board of Trustees Regular Meeting":
-    {"sv":4,"ph":"b858cb282617fb09"}
+    {"sv":4,"ph":"b858cb282617fb09"},
+
+  "telluride|2027-01-20|Parks & Recreation Commission - Jan 20 2027":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8439","sv":4,"ph":"d76efecd71d0d9bc"},
+
+  "telluride|2027-01-20|Historic & Architectural Review Commission - Jan 20 2027":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8436","sv":4,"ph":"68883fc2ae2d2472"},
+
+  "telluride|2027-01-20|Historic & Architectural Review Commission Chair - Jan 20 2027":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8437","sv":4,"ph":"ca50956a2469180f"}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -425,6 +434,14 @@ const DEEP_DIVE_UPDATES = [];
 //   sourceUrl, topics: [] }. Rendered by hub-bub.html from the JSON mirror
 // (data/daily-questions.json); votes live in Firestore daily_questions/{date}.
 const DAILY_QUESTIONS = [
+  {
+    date: "2026-12-21",
+    title: "Carhenge wants to become something else — HARC has opinions",
+    body: "The Carhenge Redevelopment Project at 700 W Pacific Ave has been in front of the Historic & Architectural Review Commission since July — Buildings E1/E2/E3, D1/D2, and C/B/A, all three sets carried forward through separate preliminary hearings. Also on the December 16 docket: a Town-owned Historic Commercial site at 335 W Colorado where large-scale new construction is proposed alongside demolition of a non-rated structure and relocation of two historic sheds.\n\nSome residents will say historic review exists precisely for moments like this — to slow down and ask hard questions about scale and character. Others will argue that prolonged HARC review delays housing and development the community actually needs. Neither position is unreasonable.\n\nSo where do you land: is a long, careful review process a feature or a problem?",
+    choices: ["It's a necessary safeguard", "It slows things down too much", "Depends on the project", "It's complicated"],
+    sourceUrl: "/gov-hub.html",
+    topics: ["meeting"]
+  },
   {
     date: "2026-12-20",
     title: "The school board is staffing up for possible layoffs",
@@ -656,14 +673,6 @@ const DAILY_QUESTIONS = [
     choices: ["Confident in the process", "Want more community input", "Depends on the ballot results", "It's complicated"],
     sourceUrl: "/gov-hub.html",
     topics: ["meeting"]
-  },
-  {
-    date: "2026-11-21",
-    title: "Pause the open space fund — again?",
-    body: "Council is voting on second reading of an ordinance that would suspend the 5% Open Space Fund dedication from Real Estate Transfer Tax revenue for the 2027 budget year. The argument for: fiscal pressure is real, and a one-year suspension keeps the lights on without permanently touching the program. The argument against: voters backed that land-conservation commitment, and a suspension that keeps recurring starts to look like a policy shift dressed up as a budget fix.\n\nSo — is a temporary suspension a reasonable response to a tight year, or does skipping it again cross a line?",
-    choices: ["Reasonable budget call", "Erodes a voter commitment", "Depends on what else gets cut", "It's complicated"],
-    sourceUrl: "/gov-hub.html",
-    topics: ["meeting"]
   }
 ];
 
@@ -698,8 +707,20 @@ const MEETING_PREVIEWS = {
   "telluride|2027-01-12|Telluride Housing Authority - Jan 12 2027":
     "The Telluride Housing Authority is expected to meet on January 12, 2027. Specific agenda items have not been detailed, but the board may address ongoing housing authority matters. Related ordinances recently passed include updates to the Energy Mitigation Program and a suspension of the Open Space Fund dedication for 2027.",
 
+  "telluride|2027-01-20|Parks & Recreation Commission - Jan 20 2027":
+    "The Parks & Recreation Commission is expected to discuss updates related to the Telluride Energy Mitigation Program's outdoor energy use caps and the suspension of the Open Space Fund's 5% dedication from real estate transfer tax revenues for the 2027 budget year, both enacted by Town Council in November 2026.",
+
+  "telluride|2027-01-20|Historic & Architectural Review Commission - Jan 20 2027":
+    "The Historic and Architectural Review Commission is expected to review applications for Certificates of Appropriateness related to proposed changes to structures or signs within Telluride. The commission may also address matters concerning historic designation, preservation standards, and inventories of architecturally or historically significant properties.",
+
+  "telluride|2027-01-20|Historic & Architectural Review Commission Chair - Jan 20 2027":
+    "The Historic & Architectural Review Commission is expected to convene its regular January 2027 session. Specific agenda items have not been detailed in available materials, though the commission typically reviews proposed construction, renovation, and design projects within Telluride's historic district for compliance with architectural and preservation standards.",
+
+  "county|2027-01-20|Board of County Commissioners Meeting":
+    "Board will consider procurement matters including bids for material hauling, a connector trail project, fuel island canopy construction, and jail painting. Related notices include a certificate of substantial completion for a Telluride road project and a quiet title civil action filed in San Miguel County District Court.",
+
   "ouraycity|2026-12-21|Ouray City Council Regular Meeting":
-    "Council is expected to consider remote participation by Councilor Hart, approve consent items including liquor license renewals and permits for the Wright Opera House, and hold public hearings on ordinances amending municipal code sections related to the city's fire department and Main Street Committee membership."
+    "Council is expected to consider remote participation by Councilor Hart, approve routine consent items including liquor license renewals and permits for the Wright Opera House, and hold public hearings on second readings of ordinances amending city code regarding the Fire Department and Main Street Committee membership."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -1145,7 +1166,16 @@ const MANUAL_SUMMARIES = {
     "The January 20 TMVOA Investment Committee Meeting agenda hasn't been posted yet.",
 
   "rico|2027-01-20|Rico Board of Trustees Regular Meeting":
-    "The January 20 Rico Board of Trustees Regular Meeting agenda hasn't been posted yet."
+    "The January 20 Rico Board of Trustees Regular Meeting agenda hasn't been posted yet.",
+
+  "telluride|2027-01-20|Parks & Recreation Commission - Jan 20 2027":
+    "The January 20 Parks & Recreation Commission agenda hasn't been posted yet.",
+
+  "telluride|2027-01-20|Historic & Architectural Review Commission - Jan 20 2027":
+    "The January 20 Historic and Architectural Review Commission (HARC) agenda hasn't been posted yet.",
+
+  "telluride|2027-01-20|Historic & Architectural Review Commission Chair - Jan 20 2027":
+    "The January 20 Historic and Architectural Review Commission Chair agenda hasn't been posted yet."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -2545,6 +2575,18 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "Local livability: Some say they're 'not being heard'",
+    source: "Telluride Times",
+    date: "December 21, 2026",
+    firstSeen: "2026-12-21",
+    newsTopic: "housing",
+    copy: "Telluride is updating its comprehensive plan — a guiding document for the next 10-20 years covering housing, economy, infrastructure, and environment. Some residents who attended a December input meeting felt the process was too structured and their concerns weren't being heard, citing the pace of development and questions about town debt.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_d7e496d1-63e1-4444-90c9-9dff391f1423.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/ac/fac060cb-7412-4af3-95d6-e1a4d8fee144/6b25963829caa.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "Montrose to house hundreds of Four Seasons workers",
     source: "Telluride Times",
     date: "December 20, 2026",
@@ -2605,18 +2647,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "Telluride Rewind",
-    source: "Telluride Times",
-    date: "December 19, 2026",
-    firstSeen: "2026-12-19",
-    newsTopic: "community",
-    copy: "The Roma Bar & Café marked its 100th year of operation in 1997, then home to an 1860 Brunswick bar and fireside dining — that bar still anchors the downstairs at Wood Ear today. And in December 2001, Prospect Bowl finally opened after 30-plus years in the making, drawing nearly the whole mountain to its fresh runs on day one.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_81e0caef-b250-4bef-9b96-e7345905f15e.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/47/547a9efb-c471-4519-9c94-d67cb59093ac/6b256bec1b1f9.image.jpg",
-    imgHiRes: true
-  },
-  {
     title: "THD board votes unanimously to end partnership talks with CommonSpirit",
     source: "Telluride Times",
     date: "December 18, 2026",
@@ -2662,6 +2692,18 @@ const TELLURIDE_TIMES_ARTICLES = [
     claudeSummary: true,
     href: "https://www.telluridenews.com/sports/article_af1cbe6b-0c8a-4f85-a748-23e413a02234.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/3c/93c5cdce-6397-4d32-bde6-0b8b66abe132/6b205a690f197.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Telluride Rewind",
+    source: "Telluride Times",
+    date: "December 19, 2026",
+    firstSeen: "2026-12-19",
+    newsTopic: "community",
+    copy: "The Roma Bar & Café marked its 100th year of operation in 1997, then home to an 1860 Brunswick bar and fireside dining — that bar still anchors the downstairs at Wood Ear today. And in December 2001, Prospect Bowl finally opened after 30-plus years in the making, drawing nearly the whole mountain to its fresh runs on day one.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_81e0caef-b250-4bef-9b96-e7345905f15e.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/47/547a9efb-c471-4519-9c94-d67cb59093ac/6b256bec1b1f9.image.jpg",
     imgHiRes: true
   },
   {
@@ -4668,48 +4710,70 @@ const KOTO_COMMUNITY_EVENTS = [
 
 const WILKINSON_EVENTS = [
   {
-    title: "Coffee Cupping w/Luke the Pour Over Peddler",
-    link: "https://telluridelibrary.libcal.com/event/17875737?hs=a",
-    description: "A coffee cupping and pour-over demonstration hosted by Luke the Pour Over Peddler, held in the Magazine Room at Wilkinson Public Library. Participants can expect a hands-on exploration of pour-over brewing techniques, including variables like grind size, water temperature, and ratios.",
-    pubDate: "2026-12-20T17:30:00.000Z",
+    title: "Gingerbread House Take and Make Activity Kits",
+    link: "https://telluridelibrary.libcal.com/event/17918528?hs=a",
+    description: "Wilkinson Public Library is offering free take-home gingerbread house activity kits for children in grades K–6, available for pickup at the youth services desk starting December 21st. Families can grab a kit and build their gingerbread house at home at their own pace.",
+    pubDate: "2026-12-21T16:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
-    location: "Magazine Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_29_16_41_12.jpg"
+    location: "Wilkinson Public Library",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_06_16_19_32.png"
   },
   {
-    title: "Gentle Yoga with Kristen Milord",
-    link: "https://telluridelibrary.libcal.com/event/16536476?hs=a",
-    description: "11:00 AM – 12:00 PM · Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also has mats, bolsters, blocks and blankets available to use. This class if free, but donations to support the instructor are welcome.",
-    pubDate: "2026-12-20T18:00:00.000Z",
+    title: "Musik 4 Kinders",
+    link: "https://telluridelibrary.libcal.com/event/17874569?hs=a",
+    description: "10:30 AM – 11:30 AM · Music, Movement, and Joyful Learning for Kids! This program will be in the program room. &iexcl;M&uacute;sica, Movimiento, y Aprendizaje Alegre para ni&ntilde;os! Este programa ser&aacute; en la sala de programas.",
+    pubDate: "2026-12-21T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755632545.png"
+  },
+  {
+    title: "DIY Ornaments / DIY Decoraciónes Festivos",
+    link: "https://telluridelibrary.libcal.com/event/18061151?hs=a",
+    description: "1:00 PM – 3:00 PM · Craft a keepsake! Decorate your own ornament at the library to hang at home or give to someone special. All supplies provided. &iexcl;Crea un recuerdo especial! Decora tu proprio adorno en la biblioteca para colgarlo en casa o regal&aacute;rselo a alguien especial. Todos los materiales est&aacute;n incluidos.",
+    pubDate: "2026-12-21T20:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_14_33_08.png"
+  },
+  {
+    title: "Savvy Seniors-Solstice Beeswax Candles",
+    link: "https://telluridelibrary.libcal.com/event/17857303?hs=a",
+    description: "1:30 PM – 2:30 PM · Join us as we welcome the Winter Solstice by making simple beeswax candles.  Join us every Monday for \"Savvy Seniors,\" an exciting and interactive class designed for senior citizens who are curious about the world around them! This unique program goes beyond basic tech lessons to explore a wide range of engaging topics, including science, technology, environmental awareness, art, and music. Each session features a guest expert who will guide participants through fun, hands-on activities—from planting your own herbs to creating art, experimenting with science, and even exploring the therapeutic power of music. Whether you're looking to enhance your tech skills, discover new hobbies, or simply enjoy stimulating conversations with peers, this class has something for everyone.",
+    pubDate: "2026-12-21T20:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Meeting Room #6 - large",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_17_16_03_43.png"
+  },
+  {
+    title: "Crafts & Cocoa / Manualidades Y Chocolate Caliente",
+    link: "https://telluridelibrary.libcal.com/event/18068248?hs=a",
+    description: "A weekly afternoon program at Wilkinson Public Library inviting teens to gather for crafts and hot cocoa, with all supplies and cocoa provided. The program is offered in both English and Spanish.",
+    pubDate: "2026-12-21T23:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Wilkinson Public Library",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_12_37_54.png"
+  },
+  {
+    title: "Hive Mind: Solstice Beeswax Candles",
+    link: "https://telluridelibrary.libcal.com/event/17585359?hs=a",
+    description: "5:30 PM – 6:30 PM · Join us in bringing back the light on this solstice evening!  Supplies are limited, so please sign up below.",
+    pubDate: "2026-12-22T00:30:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_03_03_14_50_39.jpg"
-  },
-  {
-    title: "Drop-In Tech Time with Oliver",
-    link: "https://telluridelibrary.libcal.com/event/15970405?hs=a",
-    description: "1:00 PM – 3:00 PM · Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! P&aacute;sate por el 2&ordm; piso para Tech Time con Oliver (habla espa&ntilde;ol) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnolog&iacute;a (tel&eacute;fonos, tabletas, computadoras port&aacute;tiles, correo electr&oacute;nico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras port&aacute;tiles que nuestros usuarios pueden rentar, as&iacute; como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electr&oacute;nicos, audiolibros, pel&iacute;culas, m&uacute;sica, revistas y m&aacute;s.",
-    pubDate: "2026-12-20T20:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "2nd Floor Desk",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714410099.jpg"
-  },
-  {
-    title: "Tea and Tarot",
-    link: "https://telluridelibrary.libcal.com/event/17347293?hs=a",
-    description: "2:30 PM – 4:30 PM · Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective Seating is limited; please sign up here in advance.   Tea Ceremony is a perfect elemental art. Silently, we drink tea from ancient trees grown in reverence. In this special space we give the water, fire and tea leaves a chance to communicate with us in their subtle and silent tongue. Old growth trees have been taking in sunlight, rainwater and starlight for hundreds of years. Drinking tea from their leaves in a ceremonial space allows us access parts of our heart which we usually cannot reach.",
-    pubDate: "2026-12-20T21:30:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Telluride Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_15_13_40_00.jpg"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_03_15_08_14.jpg"
   }
 ];
 
@@ -6366,17 +6430,6 @@ const OURAY_RIDGWAY_EVENTS = [
 
 const NORWOOD_EVENTS = [
   {
-    title: "Norwood Sanitation District Meeting",
-    link: "https://www.norwoodtown.com/2026-12-14-norwood-sanitation-district-meeting-meeting",
-    description: "A scheduled meeting of the Norwood Sanitation District, hosted by the Town of Norwood. Community members with interest in local sanitation and waste management services are welcome to attend this public government meeting.",
-    pubDate: "2026-12-14T12:00:00.000Z",
-    source: "norwood",
-    sourceLabel: "Town of Norwood",
-    category: "Government Meeting",
-    location: "Norwood, CO",
-    imageUrl: ""
-  },
-  {
     title: "Board Of Trustees Work Session",
     link: "https://www.norwoodtown.com/2026-12-16-board-of-trustees-work-session",
     description: "A work session of the Town of Norwood Board of Trustees, held in Norwood. These sessions allow board members to discuss town business and policy matters in an informal setting outside of regular public meetings.",
@@ -6686,6 +6739,17 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/50388/lone_bellow_1800_x_900_px.png"
+  },
+  {
+    title: "Let’s Make It Snow: Can We Engineer a Better Water Future?",
+    link: "https://townofmountainvillage.com/explore/events/all-events/lets-make-it-snow-can-we-engineer-a-better-water-future/",
+    description: "A community event in Mountain Village exploring the future of water in the West, with a focus on snowpack, cloud seeding, and climate-adaptive strategies as winters become increasingly unpredictable. The discussion centers on how emerging technologies and approaches might help sustain the rivers, ranches, ski economy, and downstream communities that depend on reliable winter precipitation.",
+    pubDate: "2027-01-20T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50375/rainmaker_tomv.jpg"
   }
 ];
 

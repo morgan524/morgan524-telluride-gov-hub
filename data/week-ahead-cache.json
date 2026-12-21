@@ -1,14 +1,14 @@
 {
-  "hash": "1e9a0ac2f3086580655ed661e215b6983103ceed",
-  "lede": "The most consequential thing on the government calendar this week is Monday's San Miguel County BOCC special meeting, where commissioners vote to certify mill levies and revenue figures for every taxing entity in the county — locking in the 2027 tax numbers. Ouray City Council also meets Monday with two ordinances at second reading and a first-reading measure on regulating natural medicine facilities. On the community side, it's peak holiday week — the Christmas Eve Torchlight Parade, Elf the Musical, and a run of markets, music, and gatherings carry the valley through Christmas.",
+  "hash": "bcdf1916112d6bafe69f4bcec966ddb674f6ff96",
+  "lede": "The most consequential government action this week is Monday's San Miguel County BOCC special meeting, where commissioners vote to certify mill levies and revenue figures for every taxing entity in the county — a required step that locks in what residents and property owners will owe across all districts in 2027. Beyond that, it's a quieter week on the civic calendar, with several meetings cancelled or agendas still unposted, while the valley itself shifts into full holiday mode — the Christmas Eve Torchlight Parade, Elf the Musical, and a run of library events fill out the week.",
   "notable": [
     {
       "id": 3,
-      "stake": "Commissioners vote to certify 2027 mill levies for all county taxing entities."
+      "stake": "BOCC votes to certify 2027 mill levies for all county taxing entities."
     },
     {
       "id": 4,
-      "stake": "Two ordinances at public hearing; first reading on natural medicine facility restrictions."
+      "stake": "Two ordinances get public hearings; a third would regulate natural medicine facilities."
     }
   ]
 }

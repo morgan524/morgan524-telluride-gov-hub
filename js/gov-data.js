@@ -56,7 +56,7 @@ const COUNTY_CIVICCLERK_AGENDA_FILES = {
   919:  1705,  // Planning Commission May 14 2026
 };
 
-const COUNTY_CACHE_DATE = '2026-12-20';
+const COUNTY_CACHE_DATE = '2026-12-21';
 
 const COUNTY_CACHED_DATA = [
   {
@@ -1257,6 +1257,14 @@ const TELLURIDE_CACHED_DATA = [
     board: "harc",
     location: "Rebekah Hall, 113 W Columbia Ave",
     civicWebId: 8407,
+    time: "5:30 PM"
+  },
+  {
+    date: "August 18, 2027",
+    title: "HARC Meeting",
+    board: "harc",
+    location: "Rebekah Hall, 113 W Columbia Ave",
+    civicWebId: 8409,
     time: "5:30 PM"
   }
 ];

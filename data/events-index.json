@@ -1,82 +1,42 @@
 [
   {
-    "title": "Drop-In Tech Time with Oliver",
-    "href": "https://telluridelibrary.libcal.com/event/15970405?hs=a",
-    "date": "2026-12-20",
+    "title": "DIY Ornaments / DIY Decoraciónes Festivos",
+    "href": "https://telluridelibrary.libcal.com/event/18061151?hs=a",
+    "date": "2026-12-21",
     "time": "1:00 PM",
-    "location": "2nd Floor Desk",
+    "location": "Kids Area",
     "town": "Telluride",
-    "img": "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714410099.jpg",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_14_33_08.png",
     "category": "Library Event",
     "source": "Wilkinson Public Library",
-    "desc": "1:00 PM – 3:00 PM · Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as…",
+    "desc": "1:00 PM – 3:00 PM · Craft a keepsake! Decorate your own ornament at the library to hang at home or give to someone special. All supplies provided. Crea un recuerdo especial! Decora tu proprio adorno en la biblioteca para colgarlo en casa o…",
     "type": "Community"
   },
   {
-    "title": "Coffee Cupping w/Luke the Pour Over Peddler",
-    "href": "https://telluridelibrary.libcal.com/event/17875737?hs=a",
-    "date": "2026-12-20",
+    "title": "Savvy Seniors-Solstice Beeswax Candles",
+    "href": "https://telluridelibrary.libcal.com/event/17857303?hs=a",
+    "date": "2026-12-21",
+    "time": "1:30 PM",
+    "location": "Meeting Room #6 - large",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_17_16_03_43.png",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "1:30 PM – 2:30 PM · Join us as we welcome the Winter Solstice by making simple beeswax candles. Join us every Monday for \"Savvy Seniors,\" an exciting and interactive class designed for senior citizens who are curious about the world around…",
+    "type": "Talks & Classes"
+  },
+  {
+    "title": "Musik 4 Kinders",
+    "href": "https://telluridelibrary.libcal.com/event/17874569?hs=a",
+    "date": "2026-12-21",
     "time": "10:30 AM",
-    "location": "Magazine Room",
+    "location": "Kids Area",
     "town": "Telluride",
-    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_29_16_41_12.jpg",
+    "img": "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755632545.png",
     "category": "Library Event",
     "source": "Wilkinson Public Library",
-    "desc": "A coffee cupping and pour-over demonstration hosted by Luke the Pour Over Peddler, held in the Magazine Room at Wilkinson Public Library. Participants can expect a hands-on exploration of pour-over brewing techniques, including variables…",
-    "type": "Community"
-  },
-  {
-    "title": "Gentle Yoga with Kristen Milord",
-    "href": "https://telluridelibrary.libcal.com/event/16536476?hs=a",
-    "date": "2026-12-20",
-    "time": "11:00 AM",
-    "location": "Program Room",
-    "town": "Telluride",
-    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_03_03_14_50_39.jpg",
-    "category": "Library Event",
-    "source": "Wilkinson Public Library",
-    "desc": "11:00 AM – 12:00 PM · Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat,…",
-    "type": "Wellness"
-  },
-  {
-    "title": "Tea and Tarot",
-    "href": "https://telluridelibrary.libcal.com/event/17347293?hs=a",
-    "date": "2026-12-20",
-    "time": "2:30 PM",
-    "location": "Telluride Room",
-    "town": "Telluride",
-    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_15_13_40_00.jpg",
-    "category": "Library Event",
-    "source": "Wilkinson Public Library",
-    "desc": "2:30 PM – 4:30 PM · Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective Seating is limited; please sign up here in advance. Tea Ceremony is a perfect elemental art. Silently, we drink tea from ancient trees grown in…",
-    "type": "Community"
-  },
-  {
-    "title": "Live Jazz at Chloe's: Standard Alchemy Jazz",
-    "href": "https://events.ourayridgwayevents.com/event/live-music-in-the-garden-zan-waller-stefan-davenport-1540",
-    "date": "2026-12-20",
-    "time": "4:00 PM",
-    "location": "Chloe's Charcuterie & Wine",
-    "town": "Ridgway",
-    "img": "https://localist-images.azureedge.net/photos/53950055817938/huge/4924d3606a12c233af2b47a380c304869dfaf267.jpg",
-    "category": "Community Event",
-    "source": "Ouray Ridgway Calendar",
-    "desc": "Standard Alchemy, featuring Zan Waller on trumpet and Stefan Davenport on guitar, performs swing, cocktail jazz, and Great American Songbook standards at Chloe's Charcuterie & Wine on Sunday afternoons from 4:00 to 7:00 p.m. The recurring…",
-    "type": "Music",
-    "endDate": "2027-02-07"
-  },
-  {
-    "title": "From Mozart to Piazzolla",
-    "href": "https://www.telluride.com/event/from-mozart-to-piazzolla-an-evening-of-piano-and-violin/",
-    "date": "2026-12-20",
-    "time": "5:00 PM",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/64568/a8a275ec-7da3-426d-a800-9182ae3a0005.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "A piano and violin recital featuring works by Mozart, Piazzolla, Villa-Lobos, Elgar, and other composers, spanning classical and tango traditions. The program traces a musical journey from the elegance of the classical era to the…",
-    "type": "Arts & Film"
+    "desc": "10:30 AM – 11:30 AM · Music, Movement, and Joyful Learning for Kids! This program will be in the program room. M sica, Movimiento, y Aprendizaje Alegre para ni os! Este programa ser en la sala de programas.",
+    "type": "Family & Kids"
   },
   {
     "title": "Senior Lunch by Neighbor to Neighbor",
@@ -93,6 +53,19 @@
     "endDate": "2027-02-15"
   },
   {
+    "title": "Crafts & Cocoa / Manualidades Y Chocolate Caliente",
+    "href": "https://telluridelibrary.libcal.com/event/18068248?hs=a",
+    "date": "2026-12-21",
+    "time": "4:00 PM",
+    "location": "Wilkinson Public Library",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_12_37_54.png",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "A weekly afternoon program at Wilkinson Public Library inviting teens to gather for crafts and hot cocoa, with all supplies and cocoa provided. The program is offered in both English and Spanish.",
+    "type": "Community"
+  },
+  {
     "title": "Undercurrents - Carmella Wilson and Ron Hoeksama",
     "href": "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
     "date": "2026-12-21",
@@ -105,6 +78,32 @@
     "desc": "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an…",
     "type": "Arts & Film",
     "endDate": "2027-01-21"
+  },
+  {
+    "title": "Hive Mind: Solstice Beeswax Candles",
+    "href": "https://telluridelibrary.libcal.com/event/17585359?hs=a",
+    "date": "2026-12-21",
+    "time": "5:30 PM",
+    "location": "Program Room",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_03_15_08_14.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "5:30 PM – 6:30 PM · Join us in bringing back the light on this solstice evening! Supplies are limited, so please sign up below.",
+    "type": "Community"
+  },
+  {
+    "title": "Gingerbread House Take and Make Activity Kits",
+    "href": "https://telluridelibrary.libcal.com/event/17918528?hs=a",
+    "date": "2026-12-21",
+    "time": "9:00 AM",
+    "location": "Wilkinson Public Library",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_06_16_19_32.png",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "Wilkinson Public Library is offering free take-home gingerbread house activity kits for children in grades K–6, available for pickup at the youth services desk starting December 21st. Families can grab a kit and build their gingerbread…",
+    "type": "Family & Kids"
   },
   {
     "title": "Winter Break - Ridgway Schools",
@@ -2201,19 +2200,6 @@
     "type": "Community"
   },
   {
-    "title": "Let’s Make It Snow: Can We Engineer a Better Water Future?",
-    "href": "https://www.telluride.com/event/lets-make-it-snow-can-we-engineer-a-better-water-future/",
-    "date": "2027-01-20",
-    "time": "5:00 PM",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/64626/rainmaker_telluride_com.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "Snowpack is the West’s water bank, feeding our rivers, ranches, ski economy and communities downstream. As winters …",
-    "type": "Community"
-  },
-  {
     "title": "Telluride Rotary Club Meeting",
     "href": "https://portal.clubrunner.ca/3291",
     "date": "2027-01-20",
@@ -2251,6 +2237,19 @@
     "source": "Beacon",
     "desc": "Uphill skin to the top of lift 10; no experience necessary. $10 equipment rentals available.",
     "type": "Community"
+  },
+  {
+    "title": "Let’s Make It Snow: Can We Engineer a Better Water Future?",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/lets-make-it-snow-can-we-engineer-a-better-water-future/",
+    "date": "2027-01-20",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/50375/rainmaker_tomv.jpg",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "A community event in Mountain Village exploring the future of water in the West, with a focus on snowpack, cloud seeding, and climate-adaptive strategies as winters become increasingly unpredictable. The discussion centers on how emerging…",
+    "type": "Talks & Classes"
   },
   {
     "title": "OPL After School Story Time",
