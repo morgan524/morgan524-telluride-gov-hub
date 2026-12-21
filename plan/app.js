@@ -111,6 +111,8 @@ function gallerySection(){
  <div id="gallery-body">${galleryBody()}</div></section>`;
 }
 
+// Maximum Parking Alternative (601-space study): hidden 2026-12-21 at Morgan's request ("we do not need that much parking"). Kept intact; set to true to restore the section and its jump link.
+const SHOW_MAX_PARKING=false;
 function maxParkingSection(){
  if(currentSite!=="shandoka")return "";
  const credit="Livable Telluride · independent concept study, Dec. 20, 2026 · test fit of marked stalls, not engineered or certified";
@@ -170,7 +172,7 @@ function compare(){
  const g=galleries[currentSite],c=comparison[currentSite];
  return `<section class="intro project-intro"><div><p class="eyebrow">${g.kicker}</p><h1>${g.headline}</h1></div><div class="intro-aside"><p>${g.intro}</p><p class="micro">Preliminary proposals · Independent study, not approved plans</p></div></section>
  ${planDownloads()}
- <nav class="jump-nav" aria-label="On this page"><a href="#overview">Overview</a><a href="#gallery">Renderings & drawings</a><a href="#numbers">Compare the numbers</a><a href="#topics">Construction & trade-offs</a><a href="${discussionForumUrl(currentSite,"all")}">Community discussion</a>${currentSite==="shandoka"?`<a href="#max-parking">Maximum parking alternative</a>`:`<a href="#contract">Backman Village agreement</a>`}</nav>
+ <nav class="jump-nav" aria-label="On this page"><a href="#overview">Overview</a><a href="#gallery">Renderings & drawings</a><a href="#numbers">Compare the numbers</a><a href="#topics">Construction & trade-offs</a><a href="${discussionForumUrl(currentSite,"all")}">Community discussion</a>${currentSite==="shandoka"?(SHOW_MAX_PARKING?`<a href="#max-parking">Maximum parking alternative</a>`:""):`<a href="#contract">Backman Village agreement</a>`}</nav>
  ${costStrip()}
  <div class="hero-compare" id="overview">${heroCard("our",g.hero[0])}${heroCard("town",g.hero[1])}</div>
  <p class="visual-note">${currentSite==="carhenge"?"Both images are illustrative renders by Livable Telluride. The Town image shows the Town’s Dec. 16, 2026 design and is not a Town exhibit.":"Independent renderings are illustrative; Town images are from the applicant’s published materials."} Views may be from different camera positions.</p>
@@ -178,7 +180,7 @@ function compare(){
  <section class="section" id="numbers"><div class="section-heading"><h2>Compare the numbers</h2><p>Same site, different program. See the overall trade-offs before looking at cost and engineering assumptions.</p></div>${metrics(c)}</section>
  <section class="section" id="cost-engineering"><div class="section-heading"><h2>Costs & buildability</h2><p>Independent planning scenarios, not Town contractor estimates or approved budgets.</p></div><div class="analysis-grid${currentSite==="shandoka"?" even":""}">${chart(c)}${currentSite==="shandoka"?parkCost():""}${engineering(c)}</div>${currentSite==="carhenge"?circulation():""}</section>
  <section class="section" id="topics"><div class="section-heading"><h2>Explore the trade-offs</h2><p>Open any issue for an explanation of both proposals. Give feedback on the issues that matter to you.</p></div>${acc(c)}</section>
- ${currentSite==="shandoka"?"":contractSection()}${maxParkingSection()}${projectSources()}`;
+ ${currentSite==="shandoka"?"":contractSection()}${SHOW_MAX_PARKING?maxParkingSection():""}${projectSources()}`;
 }
 function renderGallery(){
  $("#gallery-body").innerHTML=galleryBody();
