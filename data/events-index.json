@@ -209,7 +209,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
+    "desc": "Gathering downstairs at The Well for food, conversation, and bible study.",
     "type": "Food & Drink"
   },
   {
@@ -520,7 +520,7 @@
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2026-12-25",
     "time": "",
-    "location": "Beacon, Telluride",
+    "location": "Lift 10, Telluride",
     "town": "Telluride",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
@@ -763,7 +763,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
+    "desc": "Gathering downstairs at The Well for food, conversation, and bible study.",
     "type": "Food & Drink"
   },
   {
@@ -1312,7 +1312,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
+    "desc": "Gathering downstairs at The Well for food, conversation, and bible study.",
     "type": "Food & Drink"
   },
   {
@@ -1458,7 +1458,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts at varying evening times.",
+    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts; times vary by session (5-8 pm, 6-8 pm, or 5:30-8:30 pm).",
     "type": "Community"
   },
   {
@@ -1827,7 +1827,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
+    "desc": "Gathering downstairs at The Well for food, conversation, and bible study.",
     "type": "Food & Drink"
   },
   {
@@ -1999,7 +1999,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Good coffee, games, and local community gathering hosted at rotating venues.",
+    "desc": "Good coffee, games, and local community gathering; locations rotate between The Coffee Cowboy and The Well.",
     "type": "Community"
   },
   {
@@ -2157,7 +2157,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
+    "desc": "Gathering downstairs at The Well for food, conversation, and bible study.",
     "type": "Food & Drink"
   },
   {
@@ -2230,7 +2230,7 @@
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-20",
     "time": "",
-    "location": "Beacon, Telluride",
+    "location": "Lift 10, Telluride",
     "town": "Telluride",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
@@ -2431,7 +2431,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts at varying evening times.",
+    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts; times vary by session (5-8 pm, 6-8 pm, or 5:30-8:30 pm).",
     "type": "Community"
   },
   {
@@ -2487,6 +2487,19 @@
     "type": "Community"
   },
   {
+    "title": "Weekly Young Adult Gathering",
+    "href": "https://www.beacontelluride.com/upcoming-events",
+    "date": "2027-01-26",
+    "time": "6:00 PM",
+    "location": "The Well, 122 S Aspen",
+    "town": "",
+    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
+    "category": "Community Event",
+    "source": "Beacon",
+    "desc": "Gathering downstairs at The Well for food, conversation, and bible study.",
+    "type": "Food & Drink"
+  },
+  {
     "title": "Augment Music Series - Winnin' Ugly",
     "href": "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-5",
     "date": "2027-01-27",
@@ -2527,6 +2540,19 @@
     "endDate": "2027-01-31"
   },
   {
+    "title": "Ski and Board Days",
+    "href": "https://www.beacontelluride.com/upcoming-events",
+    "date": "2027-01-29",
+    "time": "11:00 AM-1:00 PM",
+    "location": "Beacon, Telluride",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
+    "category": "Community Event",
+    "source": "Beacon",
+    "desc": "Once a week young adults gather over lunch to ski and board together.",
+    "type": "Community"
+  },
+  {
     "title": "Coffeehouse Nights",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-29",
@@ -2536,7 +2562,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Good coffee, games, and local community gathering hosted at rotating venues.",
+    "desc": "Good coffee, games, and local community gathering; locations rotate between The Coffee Cowboy and The Well.",
     "type": "Community"
   },
   {
@@ -2679,7 +2705,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts at varying evening times.",
+    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts; times vary by session (5-8 pm, 6-8 pm, or 5:30-8:30 pm).",
     "type": "Community"
   },
   {
@@ -2771,7 +2797,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "A community dodgeball tournament.",
+    "desc": "A dodgeball tournament open to the community.",
     "type": "Community"
   },
   {
@@ -2968,7 +2994,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts at varying evening times.",
+    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts; times vary by session (5-8 pm, 6-8 pm, or 5:30-8:30 pm).",
     "type": "Community"
   },
   {
@@ -3002,7 +3028,7 @@
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-02-17",
     "time": "",
-    "location": "Beacon, Telluride",
+    "location": "Lift 10, Telluride",
     "town": "Telluride",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
