@@ -84,7 +84,7 @@ function galleryTile(im,kind){
  return `<button class="render-tile ${im.sheet?"sheet-tile":""}" data-gallery-open="${im.file}" data-kind="${kind}" data-group="${chosenGroup}" aria-label="Enlarge ${esc(im.title)}"><div class="render-image"><img src="assets/thumbs/${im.file}.jpg" loading="lazy" alt="${esc(im.title)}"><span class="render-expand" aria-hidden="true">⤢</span></div><div class="render-title"><b>${ttl(im.title,kind)}</b><small>${esc(im.credit)}</small></div></button>`;
 }
 function gallerySide(kind){
- const images=currentImages(kind), key=chosenGroup+"|"+kind, expanded=galleryExpanded[key],limit=currentSite==="carhenge"&&chosenGroup==="massing"?999:currentSite==="shandoka"&&chosenGroup==="public"&&kind==="town"?9:6;
+ const images=currentImages(kind), key=chosenGroup+"|"+kind, expanded=galleryExpanded[key],limit=currentSite==="carhenge"&&chosenGroup==="massing"?999:chosenGroup==="public"&&currentSite==="carhenge"?16:chosenGroup==="public"&&kind==="town"?9:6;
  const displayed=expanded?images:images.slice(0,limit);
  return `<section class="gallery-side proposal-${kind}" aria-label="${proposalLabel(kind)} gallery"><div class="gallery-side-head"><b><span class="proposal-key"></span>${proposalLabel(kind)}</b><span>${images.length} ${images.length===1?"view":"views"}</span></div>
  <div class="render-grid">${displayed.length?displayed.map(im=>galleryTile(im,kind)).join(""):`<p class="gallery-empty">No published views in this group.</p>`}</div>
