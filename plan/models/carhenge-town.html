@@ -29,7 +29,7 @@ button.on{background:#1f5f3a;color:#fff;border-color:#1f5f3a}
 <script>(function(){var t=setInterval(function(){var s=document.getElementById("side-t");if(window.__rendered||(s&&/could not/.test(s.textContent))){document.getElementById("load").hidden=true;clearInterval(t)}},150)})()</script>
 <div id="head"><a id="exit" href="../carhenge.html#gallery-3d" onclick="window.close()">← Exit 3D view</a><div><b>Town Design (3D model by Livable Telluride)</b><i>Independent massing of the Town’s Dec. 16, 2026 HARC filing</i></div><div id="hint"><span class="m">Click and drag with the mouse to turn around</span><span class="t">Drag with a finger to turn around</span></div></div>
 <div id="bar"></div>
-<div id="side"><h2 id="side-t"></h2><p id="side-s"></p><a id="side-a" target="_blank" rel="noopener" hidden><img id="side-i" alt=""></a><p class="note" id="side-n" hidden>Livable Telluride render: an independent illustration of the Town’s Dec. 16, 2026 design, based on the applicant’s elevations. Not a Town render and not a surveyed camera match.</p><h3>Where the views are taken from</h3><a class="key" href="../assets/town-lt-render-locations.jpg" target="_blank" rel="noopener"><img src="../assets/town-lt-render-locations.jpg" alt="Plan showing the six numbered camera positions"></a></div>
+<div id="side"><h2 id="side-t"></h2><p id="side-s"></p><a id="side-a" target="_blank" rel="noopener" hidden><img id="side-i" alt=""></a><p class="note" id="side-n" hidden>Livable Telluride render: an independent illustration of the Town’s Dec. 16, 2026 design, based on the applicant’s elevations. Not a Town render and not a surveyed camera match.</p><h3>Where the views are taken from</h3><a class="key" href="../assets/town-lt-render-locations.jpg?k=2" target="_blank" rel="noopener"><img src="../assets/town-lt-render-locations.jpg?k=2" alt="Plan showing the seven numbered camera positions"></a></div>
 <script type="module">
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -48,7 +48,8 @@ const META={1:{o:1,z:.56,n:0,l:'Overview',t:'Overview / whole site from the sout
  3:{H:70,n:3,l:'3 · D1/D2 corridor',t:'D1 / D2 central green corridor',d:'looking south',w:'From the north entrance of the passage between D1 and D2.',img:'town-lt-render-3'},
  4:{P:[-16.2,-0.37,37.47],T:[-61.1,1.05,36.61],H:72,n:4,l:'4 · E2 court',t:'E2 interior residential court',d:'looking west-southwest',w:'From the east end of E2 toward the E1 residential court.',img:'town-lt-render-4'},
  5:{H:70,n:5,l:'5 · E2/E3 gap',t:'E2 / E3 hillside access gap',d:'looking north',w:'From the narrow southern approach between E2 and E3.',img:'town-lt-render-5'},
- 6:{H:66,n:6,l:'6 · Access drive',t:'B / C and D1 / D2 access drive',d:'looking east',w:'From the western end of the shared lane between the riverfront and central buildings.',img:'town-lt-render-6'}};
+ 6:{H:66,n:6,l:'6 · Access drive',t:'B / C and D1 / D2 access drive',d:'looking east',w:'From the western end of the shared lane between the riverfront and central buildings.',img:'town-lt-render-6'},
+ 8:{P:[-96.9,-0.4,38.3],T:[-68,4,-15],H:46,n:7,l:'7 · Southwest approach',t:'Southwest approach from the ski-area side',d:'looking northeast',w:'From the open ground west of Building E1, toward the west plaza and the ends of the central and riverfront buildings.',img:'town-lt-render-7'}};
 const RA=1617/972;let curH=0,curV=40;
 const lens=()=>{cam.fov=curH?Math.min(84,2*Math.atan(Math.tan(curH*Math.PI/360)/cam.aspect)*180/Math.PI):curV;cam.updateProjectionMatrix()};
 const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;lens();window.__dirty=true};addEventListener('resize',fit);fit();
@@ -60,6 +61,7 @@ $('side-t').textContent='Loading the 3D model…';new GLTFLoader().setMeshoptDec
   if(o.isCamera){const k=(nmOf(o)+' '+nmOf(o.parent)).match(/(\d\d) \|/),m=k&&META[parseInt(k[1])];if(!m)return;const p=new THREE.Vector3(),q=new THREE.Quaternion();o.getWorldPosition(p);o.getWorldQuaternion(q);
    const f=new THREE.Vector3(0,0,-1).applyQuaternion(q),dist=f.y<-.2?p.y/-f.y:45,t=p.clone().addScaledVector(f,dist);
    m.h=m.H||2*Math.atan(Math.tan(o.fov*Math.PI/360)*(o.aspect||1.75))*180/Math.PI*(m.z||1);if(m.P){p.fromArray(m.P);t.fromArray(m.T)}if(m.img)m.img='../assets/'+m.img+'.jpg';LIST[m.n]=[m.l,p.toArray(),t.toArray(),o.fov,m]}});
+ for(const m of Object.values(META))if(m.P&&!LIST[m.n]){m.h=m.H;if(m.img)m.img='../assets/'+m.img+'.jpg';LIST[m.n]=[m.l,m.P,m.T,40,m]}
  const pins=[];
  LIST.forEach((v,i)=>{const m=v[4];if(!m||m.o)return;const cv=document.createElement('canvas');cv.width=cv.height=128;const c=cv.getContext('2d');
   c.fillStyle='#b8322a';c.beginPath();c.arc(64,64,56,0,7);c.fill();c.lineWidth=8;c.strokeStyle='#fff';c.stroke();c.fillStyle='#fff';c.font='bold 76px Helvetica,Arial';c.textAlign='center';c.textBaseline='middle';c.fillText(m.n,64,69);
