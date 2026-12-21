@@ -30,6 +30,7 @@ const galleries={
    photo("carhenge-model-color-hillside","3D model · whole site from above the hillside, looking toward town","massing","Independent Carhenge concept · color view of the December 20, 2026 coordinated 3D model · neighboring buildings shown as plain blocks"),
    photo("carhenge-chair-real","View 5 · Chair 7 pedestrian connection, looking east","public",cOur+" · illustrative render","parking"),
    photo("carhenge-modular-pair","Modular concept · two mirrored studio modules in one 26 ft gabled bay","architecture","Livable Telluride · modular study, December 21, 2026 · illustrative unit layouts, not for construction","housing",true),
+   photo("carhenge-modular-hybrid","Hybrid modular construction · factory-built 13 × 27 ft modules with a panelized 6 ft field bay at the gables","architecture","Livable Telluride · hybrid modular study, December 21, 2026 · nominal areas; feasibility, transport, rated joints and support require engineering","housing",true),
    photo("carhenge-site-materials","Site materials character · paving, stone, timber, railings, siding, roofing and planting","architecture",cOur+" · illustrative material palette, subject to final selection","housing",true),
    photo("carhenge-gables","View 4 · South B courtyard frontage, paired gables","public",cOur+" · illustrative render"),
    photo("carhenge-east-end","View 6 · Chair 7 elevated approach, looking east","public",cOur+" · illustrative render","parking"),
@@ -104,6 +105,7 @@ const galleries={
    photo("town-carhenge-dec-095","Building E4 · north and south elevations","elevations",cTownPkt+" · packet p. 95","housing",true),
    photo("town-carhenge-public-space","Site character and public space inspiration","public",cTown+" · p. 9; precedent imagery","housing",true),
    photo("town-carhenge-character","Architectural character references","architecture",cTown+" · p. 13; precedent imagery","housing",true),
+   photo("town-carhenge-modular-plan","Building D unit plans, Levels 1 and 3 · what the filed layouts mean for modular construction","architecture","Town of Telluride, Dec. 16, 2026 HARC agenda packet, Exhibit C, Building D, p. 171 (plan excerpts) · markers and notes added by Livable Telluride · conceptual comparison; modular feasibility requires verification","housing",true),
    photo("town-carhenge-site-materials","Site material references","architecture",cTown+" · p. 10; precedent imagery","housing",true),
    photo("town-carhenge-floors","Architectural floor plans · five levels and roof","plans",cTown+" · p. 15","parking",true)
   ]
