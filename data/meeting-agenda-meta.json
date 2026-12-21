@@ -242,13 +242,6 @@
     "passcode": "899403",
     "phone": "719-359-4580"
   },
-  "school|2026-11-20|Telluride Board of Education Special Meeting": {
-    "agendaUrl": "https://files.smartsites.parentsquare.com/3403/112026_sm_packet.pdf",
-    "zoomUrl": "https://telluridek12.zoom.us/j/86585124120?pwd=TGd6c3A3WFMvRTI2blBnUStwdVI5Zz09",
-    "meetingId": "865 8512 4120",
-    "passcode": "468668",
-    "sv": 4
-  },
   "telluride|2026-12-15|Special Joint Town Council - Dec 15 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8366",
     "sv": 4
@@ -483,6 +476,14 @@
     "ph": "b858cb282617fb09"
   },
   "ophir|2027-01-19|General Assembly Meeting": {
+    "sv": 4,
+    "ph": "b858cb282617fb09"
+  },
+  "tmvoa|2027-01-20|TMVOA Investment Committee Meeting": {
+    "sv": 4,
+    "ph": "b858cb282617fb09"
+  },
+  "rico|2027-01-20|Rico Board of Trustees Regular Meeting": {
     "sv": 4,
     "ph": "b858cb282617fb09"
   }

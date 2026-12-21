@@ -1,34 +1,5 @@
 [
   {
-    "title": "Mountainfilm on Tour – Ridgway",
-    "href": "https://sherbino.org/event/mountainfilm-on-tour-ridgway-2026/",
-    "date": "2026-12-15 18:30:00",
-    "endDate": "2026-12-15 20:30:00",
-    "location": "The Sherbino, Ridgway",
-    "copy": "Mountainfilm on Tour brings a curated selection of short films from the acclaimed Telluride-based Mountainfilm festival to The Sherbino in Ridgway. The touring program typically features documentary and adventure films celebrating outdoor culture, environmental issues, and human achievement.",
-    "imageUrl": "https://sherbino.org/wp-content/uploads/2026/10/sherb-and-wca-EVENT-BANNERS-1920-x-1080-2.png",
-    "description": "Mountainfilm on Tour brings a curated selection of short films from the acclaimed Telluride-based Mountainfilm festival to The Sherbino in Ridgway. The touring program typically features documentary and adventure films celebrating outdoor culture, environmental issues, and human achievement."
-  },
-  {
-    "title": "Gin & Gingerbread",
-    "href": "https://sherbino.org/event/gin-and-gingerbread-adult-holiday-workshop/",
-    "date": "2026-12-18 18:00:00",
-    "endDate": "2026-12-18 20:00:00",
-    "location": "The Sherbino, Ridgway",
-    "copy": "An adults-only holiday event at The Sherbino in Ridgway hosted by Weehawken Creative Arts, featuring gingerbread house decorating with a festive gin component. It's a creative, seasonal evening for grown-ups who want to get into the holiday spirit with frosting, candy, and cocktails.",
-    "imageUrl": "https://sherbino.org/wp-content/uploads/2026/10/Gin-Gingerbread-Holiday-Workshop-1.png",
-    "description": "An adults-only holiday event at The Sherbino in Ridgway hosted by Weehawken Creative Arts, featuring gingerbread house decorating with a festive gin component. It's a creative, seasonal evening for grown-ups who want to get into the holiday spirit with frosting, candy, and cocktails."
-  },
-  {
-    "title": "SOLD OUT – Craig Childs' Dark Night 2026: ON FIRE, A Night of Storytelling, Visual Media and Poetry, with Musician Emily Scott Robinson",
-    "href": "https://sherbino.org/event/craig-childs-dark-night-on-fire/",
-    "date": "2026-12-19 19:00:00",
-    "endDate": "2026-12-19 21:00:00",
-    "location": "The Sherbino, Ridgway",
-    "copy": "Craig Childs brings his 2026 Dark Night program, ON FIRE, to The Sherbino on Saturday, December 19. @ Doors at 6:30 PM || Event Starts at 7 PM || Seated Event || This Event is Sold Out Reserved Section — $29 advanceReserved seats may be selected from the seating chart and will be assigned to you after purchase. Your name will be placed on the chair(s) you purchase. General Admission — $22 advanceGA seating is located behind the reserved section and is not assigned. Author and storyteller Craig Childs brings his 2026 Dark Night show, ON FIRE, to The Sherbino this December. …",
-    "imageUrl": "https://sherbino.org/wp-content/uploads/2026/09/childs-dark-night-26.png"
-  },
-  {
     "title": "Monthly Welcome Home Alliance Veteran's Coffee at the Sherbino",
     "href": "https://sherbino.org/event/monthly-welcome-home-alliance-veterans-coffee-at-the-sherbino/2027-01-12/",
     "date": "2027-01-12 10:00:00",
@@ -47,5 +18,25 @@
     "copy": "The 2026 Sundance Film Festival Short Film Tour brings a curated selection of short films from the renowned Sundance Film Festival to The Sherbino in Ridgway. The program contains adult language and mature subject matter that may not be suitable for all audiences.",
     "imageUrl": "https://sherbino.org/wp-content/uploads/2026/12/Sundance-Shorts-Films-banner-1.png",
     "description": "The 2026 Sundance Film Festival Short Film Tour brings a curated selection of short films from the renowned Sundance Film Festival to The Sherbino in Ridgway. The program contains adult language and mature subject matter that may not be suitable for all audiences."
+  },
+  {
+    "title": "An Evening with Emotional Rescue – A Rolling Stones Tribute Band",
+    "href": "https://sherbino.org/event/emotional-rescue-rolling-stones-tribute-band/",
+    "date": "2027-01-15 19:30:00",
+    "endDate": "2027-01-15 21:15:00",
+    "location": "The Sherbino, Ridgway",
+    "copy": "Emotional Rescue brings their Rolling Stones tribute show to The Sherbino in Ridgway for a dancehall-style evening with limited seating. Doors open at 7:00 PM and the show begins at 7:30 PM, with advance tickets available at a lower price than day-of-show entry and a limited number of reserved tables alongside general admission options.",
+    "imageUrl": "https://sherbino.org/wp-content/uploads/2026/12/sherb-and-wca-EVENT-BANNERS-2027-1920-x-1080.png",
+    "description": "Emotional Rescue brings their Rolling Stones tribute show to The Sherbino in Ridgway for a dancehall-style evening with limited seating. Doors open at 7:00 PM and the show begins at 7:30 PM, with advance tickets available at a lower price than day-of-show entry and a limited number of reserved tables alongside general admission options."
+  },
+  {
+    "title": "The Sherbino Presents: \"Roots So Deep (You Can See the Devil Down There)\" Documentary Film",
+    "href": "https://sherbino.org/event/the-sherbino-presents-roots-so-deep-you-can-see-the-devil-down-there-documentary-film/",
+    "date": "2027-01-19 18:00:00",
+    "endDate": "2027-01-19 20:00:00",
+    "location": "The Sherbino, Ridgway",
+    "copy": "A documentary film screening at The Sherbino in Ridgway, featuring \"Roots So Deep (You Can See the Devil Down There),\" a four-part series directed by Peter Byck that explores adaptive cattle farming and its relationship to the natural world. The film examines the work of farmers and scientists engaged with regenerative land practices.",
+    "imageUrl": "https://sherbino.org/wp-content/uploads/2026/12/Roots-So-Deep-banner-Jan-19-1.png",
+    "description": "A documentary film screening at The Sherbino in Ridgway, featuring \"Roots So Deep (You Can See the Devil Down There),\" a four-part series directed by Peter Byck that explores adaptive cattle farming and its relationship to the natural world. The film examines the work of farmers and scientists engaged with regenerative land practices."
   }
 ]

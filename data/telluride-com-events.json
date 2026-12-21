@@ -144,20 +144,9 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/62862/download_9.800x533.webp"
   },
   {
-    "title": "Joint Point",
-    "link": "https://www.telluride.com/event/joint-point/",
-    "description": "Joint Point is an original jam band from Colorado. They blend adventurous rock, select covers, and an extensive catalog …",
-    "pubDate": "2026-12-19",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/58856/screenshot_2026-12-16_at_4_18_16_pm.800x533.webp"
-  },
-  {
     "title": "From Mozart to Piazzolla",
     "link": "https://www.telluride.com/event/from-mozart-to-piazzolla-an-evening-of-piano-and-violin/",
-    "description": "Piano and violin recital with works by Mozart, Villa-Lobos, Elgar and more.",
+    "description": "A piano and violin recital featuring works by Mozart, Piazzolla, Villa-Lobos, Elgar, and other composers, spanning classical and tango traditions. The program traces a musical journey from the elegance of the classical era to the passionate rhythms of 20th-century Latin American composition.",
     "pubDate": "2026-12-20",
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
@@ -179,7 +168,7 @@
   {
     "title": "Christmas Eve Worship Service",
     "link": "https://www.telluride.com/event/christmas-eve-worship-service/",
-    "description": "All are welcome for a Christmas Eve Worship Service with the Alpine Chapel.",
+    "description": "A Christmas Eve worship service hosted by Alpine Chapel, open to all members of the community. The service takes place in Telluride on December 24, 2026.",
     "pubDate": "2026-12-24",
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
@@ -550,7 +539,7 @@
   {
     "title": "Vandelux On the Plaza",
     "link": "https://www.telluride.com/event/vandelux-on-the-plaza-presented-by-skitech/",
-    "description": "Vandelux On the Plaza (DJ Set) with support from systrom (DJ Set).",
+    "description": "Vandelux takes the plaza for a DJ set, with support from systrom also performing a DJ set. The event brings live electronic music to an outdoor Telluride venue in the heart of winter.",
     "pubDate": "2027-02-04",
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
@@ -603,5 +592,28 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/64753/robert-earl-keen-2200px-1237px.800x533.webp"
+  },
+  {
+    "title": "TAB Student Fashion Show",
+    "link": "https://www.telluride.com/event/tab-student-fashion-show/",
+    "description": "Prepare to be amazed by the heart of TAB's impact: the annual TAB Student Fashion Show! This dynamic event, powered by …",
+    "pubDate": "2027-02-19",
+    "endDate": "2027-02-21",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/43951/download.800x533.webp"
+  },
+  {
+    "title": "Pete Muller & Friends",
+    "link": "https://www.telluride.com/event/pete-muller-friends/",
+    "description": "Pianist, songwriter and storyteller Pete Muller brings a soulful blend of rock, Americana and roots music to the stage …",
+    "pubDate": "2027-02-19",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/63776/pete_muller_ks_trio_shervin_lainez.800x533.webp"
   }
 ]

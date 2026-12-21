@@ -13,23 +13,6 @@
     "url": "https://townofridgway.colorado.gov/resources/requests-for-proposals/bids"
   },
   {
-    "title": "Request for Proposal -- Consulting Services for a Comprehensive Review of the Telluride Employee Rental Housing Policies",
-    "entity": "Town of Telluride",
-    "entityClass": "ent-county",
-    "entityLogo": "telluride",
-    "icon": "🏛️",
-    "iconClass": "type-rfp",
-    "type": "Request for Proposal",
-    "filterTag": "public-entity",
-    "summary": "Town of Telluride is seeking qualified respondents for: Consulting Services for a Comprehensive Review of the Telluride Employee Rental Housing Policies.",
-    "deadline": "Closes 0/14/2026",
-    "expires": "2026-12-20",
-    "dates": "9/21",
-    "url": "https://www.telluride.gov/bids.aspx?bidID=132",
-    "address": "",
-    "totBidID": "132"
-  },
-  {
     "title": "Request for Proposal -- San Miguel County Housing Action Plan",
     "entity": "San Miguel County",
     "entityClass": "ent-county",
@@ -357,22 +340,5 @@
     "address": "305 West Colorado Avenue, Telluride, Colorado 81435 (San Miguel County District Court)",
     "noticeKey": "2026CV30052-summons-koll",
     "caseNumber": "2026CV30052"
-  },
-  {
-    "title": "Request for Proposal -- County Jail Medical Provider",
-    "entity": "San Miguel County",
-    "entityClass": "ent-county",
-    "entityLogo": "county",
-    "icon": "🏛️",
-    "iconClass": "type-rfp",
-    "type": "Request for Proposal",
-    "filterTag": "public-entity",
-    "summary": "San Miguel County is seeking qualified respondents for: County Jail Medical Provider.",
-    "deadline": "Closes 2/20/2026",
-    "expires": "2026-02-20",
-    "dates": "12/20",
-    "url": "https://www.sanmiguelcountyco.gov/bids.aspx?bidID=212",
-    "address": "",
-    "smcBidID": "212"
   }
 ]
