@@ -71,7 +71,7 @@ function heroCard(kind,file){
  return `<article class="hero-card proposal-${kind}">
   <div class="hero-label"><span class="proposal-key"></span><b>${proposalLabel(kind)}</b><span>${kind==="our"?"December 2026":currentSite==="carhenge"?"May 2026":"December 2026"}</span></div>
   <button class="hero-visual" data-gallery-open="${file}" data-kind="${kind}" aria-label="Enlarge ${esc(im.title)}"><img src="${asset(file)}" alt="${esc(im.title)}"><span class="enlarge-tag">View full image</span></button>
-  <div class="hero-caption"><span>${ttl(im.title,kind)}</span><small>${esc(im.credit)}</small></div>
+  <div class="hero-caption"><span>${ttl(im.title,kind)}</span>${im.credit?`<small>${esc(im.credit)}</small>`:""}</div>
   <div class="hero-body"><h2>${p.title}</h2><p>${p.intro}</p><div class="stats hero-stats">${p.stats.map(stat).join("")}</div>
    <div class="hero-actions"><a href="#gallery">Explore drawings and renders</a><button class="plain-button" data-comment="general" data-site="${currentSite}" data-proposal="${esc(proposalLabel(kind))}">${talk} Give feedback</button></div>
   </div></article>`;
@@ -81,11 +81,11 @@ function currentImages(kind){
  return chosenGroup==="featured"?g.featured[kind].map(id=>catalogue(kind,id)).filter(Boolean):g[kind].filter(im=>im.category===chosenGroup||(im.also||[]).includes(chosenGroup));
 }
 function galleryTile(im,kind){
- return `<button class="render-tile ${im.sheet?"sheet-tile":""}" data-gallery-open="${im.file}" data-kind="${kind}" data-group="${chosenGroup}" aria-label="Enlarge ${esc(im.title)}"><div class="render-image"><img src="assets/thumbs/${im.file}.jpg" loading="lazy" alt="${esc(im.title)}"><span class="render-expand" aria-hidden="true">⤢</span></div><div class="render-title"><b>${ttl(im.title,kind)}</b><small>${esc(im.credit)}</small></div></button>`;
+ return `<button class="render-tile ${im.sheet?"sheet-tile":""}" data-gallery-open="${im.file}" data-kind="${kind}" data-group="${chosenGroup}" aria-label="Enlarge ${esc(im.title)}"><div class="render-image"><img src="assets/thumbs/${im.file}.jpg" loading="lazy" alt="${esc(im.title)}"><span class="render-expand" aria-hidden="true">⤢</span></div><div class="render-title"><b>${ttl(im.title,kind)}</b>${im.credit?`<small>${esc(im.credit)}</small>`:""}</div></button>`;
 }
 function pairUp(list){
  const out=list.slice(),base=f=>f.replace(/-(sept|dec|sun)$/,""),pair=(a,b)=>a&&b&&a.file!==b.file&&/-(dec|sun)$/.test(b.file)&&base(a.file)===base(b.file);
- for(let i=1;i<out.length-1;i+=2){if(pair(out[i],out[i+1])){let j=i+2;while(j<out.length-1&&pair(out[j],out[j+1]))j+=2;if(j<out.length)out.splice(i,0,out.splice(j,1)[0])}}
+ for(let i=1;i<out.length-1;i+=2){if(pair(out[i],out[i+1]))out.splice(i+1,0,out.splice(i-1,1)[0])}
  return out;
 }
 function gallerySide(kind){

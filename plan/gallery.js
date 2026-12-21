@@ -4,7 +4,7 @@
 const viewGroups=[
  ["featured","Featured views"],["massing","Massing & scale"],["public","Public spaces"],["architecture","Design details"],["plans","Site & floor plans"],["elevations","Elevations & sections"]
 ];
-function photo(file,title,category,credit,topic="housing",sheet=false){return {file,title,category,credit,topic,sheet}}
+function photo(file,title,category,credit,topic="housing",sheet=false){if(/^Town Design – Render by Livable Telluride/.test(title))credit="";return {file,title,category,credit,topic,sheet}}
 const cOur="Independent Carhenge concept · December 20, 2026";
 const cTown="Town applicant / Design Workshop · May 2026 HARC";
 const cTownModel="Independent massing model of the Town’s Dec. 16, 2026 HARC filing · not a Town exhibit · roofs modeled as simplified blocks from the Town’s elevation sheets, heights approximate · colors and trees illustrative · house and 60 ft pole shown for scale";
@@ -157,10 +157,6 @@ const galleries={
    photo("town-lotl-lt-detail-playground","Town Design – Render by Livable Telluride · housing beside the play area, with ground-floor glazing and wood and dark siding","architecture","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
    photo("town-lotl-lt-detail-river-trail","Town Design – Render by Livable Telluride · river-side housing along the river trail","architecture","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
    photo("town-lotl-lt-detail-river-housing","Town Design – Render by Livable Telluride · river-side housing seen across the San Miguel River","architecture","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
-   ...[
-    [182,"Building 4 · looking northwest"]
-   ].map(([n,title])=>photo("town-lotl-"+n,title,"architecture",sTown+" · p. "+n)),
-   photo("town-lotl-lt-render-green","Town Design – Render by Livable Telluride · interior green and pedestrian walk between the buildings","public","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
    ...[
     [167,"Building 1 · east and west elevations"],[168,"Building 1 · north and south elevations"],[169,"Building 2 · elevations"],[170,"Building 3 · elevations"],[171,"Building 4 · elevations"],[172,"Site and building height plan"]
    ].map(([n,title])=>photo("town-lotl-"+n,title,n===172?"plans":"elevations",sTown+" · p. "+n,"housing",true)),
