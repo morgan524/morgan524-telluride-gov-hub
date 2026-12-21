@@ -2,7 +2,7 @@
 const page=document.body.dataset.page||"our";
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
-const ttl=(t,kind)=>{const e=esc(t),T="Town Design Plan",O="Livable Telluride Design";if(e.startsWith(T))return `<strong>${T}</strong><span class="ttl-rest">${e.slice(T.length)}</span>`;const L=kind==="our"?O:kind==="town"?T:"";return L?`<strong>${L}</strong><span class="ttl-rest">: ${e}</span>`:e};
+const ttl=(t,kind)=>{const e=esc(t),T="Town Design Plan",O="Livable Telluride Design",R="Town Design – rendered by Livable Telluride";if(e.startsWith(R))return `<strong>Town Design</strong><span class="ttl-rest">${e.slice(11)}</span>`;if(e.startsWith(T))return `<strong>${T}</strong><span class="ttl-rest">${e.slice(T.length)}</span>`;const L=kind==="our"?O:kind==="town"?T:"";return L?`<strong>${L}</strong><span class="ttl-rest">: ${e}</span>`:e};
 const asset=name=>"assets/"+name+".jpg";
 const link=(url,label,cls="doc-link")=>`<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
 const talk='<span class="talk-icon" aria-hidden="true"></span>';
