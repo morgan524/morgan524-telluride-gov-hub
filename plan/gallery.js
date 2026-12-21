@@ -4,7 +4,7 @@
 const viewGroups=[
  ["featured","Featured views"],["massing","Massing & scale"],["public","Public spaces"],["architecture","Design details"],["plans","Site & floor plans"],["elevations","Elevations & sections"]
 ];
-function photo(file,title,category,credit,topic="housing",sheet=false){if(/^Town Design – Render by Livable Telluride/.test(title))credit="";return {file,title,category,credit,topic,sheet}}
+function photo(file,title,category,credit,topic="housing",sheet=false){if(/^Town Design – Render by Livable Telluride/.test(title)||/illustrative render/.test(credit||""))credit="";return {file,title,category,credit,topic,sheet}}
 const cOur="Independent Carhenge concept · December 20, 2026";
 const cTown="Town applicant / Design Workshop · May 2026 HARC";
 const cTownModel="Independent massing model of the Town’s Dec. 16, 2026 HARC filing · not a Town exhibit · roofs modeled as simplified blocks from the Town’s elevation sheets, heights approximate · colors and trees illustrative · house and 60 ft pole shown for scale";
@@ -64,15 +64,16 @@ const galleries={
    photo("town-lt-render-2","Town Design – Render by Livable Telluride · View 2 · E3 / E4 hillside passage, looking south, uphill","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
    photo("town-lt-render-3","Town Design – Render by Livable Telluride · View 3 · D1 / D2 central green corridor, looking south","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
    photo("town-lt-render-4","Town Design – Render by Livable Telluride · View 4 · E2 interior residential court, looking west-southwest","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
-   photo("town-carhenge-evolution","Town design evolution · Sep. 2025 vs. May 2026","public",cTown+" · p. 19; earlier views shown for historical context","housing",true),
+   photo("town-carhenge-bridge","View from Tomboy Bridge · May 2026 design","public",cTown+" · p. 16","parking"),
    photo("town-lt-render-6","Town Design – Render by Livable Telluride · View 6 · September sun at 1 pm · B / C and D1 / D2 access drive, looking east","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · Sept. 30 at 1 pm, solar elevation about 49.6°; building shadows are illustrative · camera location approximate · not a Town render or a surveyed camera match"),
    photo("town-lt-render-6-dec","Town Design – Render by Livable Telluride · View 6 · December sun at 1 pm · B / C and D1 / D2 access drive, looking east","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · Dec. 20 at 1 pm, solar elevation about 27.5°; building shadows are illustrative · camera location approximate · not a Town render or a surveyed camera match"),
-   photo("town-lt-render-8","Town Design – Render by Livable Telluride · View 8 · D2 courtyard, December sun at 1 pm, looking east","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s HARC drawings · Dec. 20 at 1 pm, solar elevation 27.5°; building shadows are illustrative · camera location approximate · not a Town render or a surveyed camera match"),
+   photo("town-lt-render-8","Town Design – Render by Livable Telluride · View 8 · September sun at 1 pm · D2 courtyard, looking east","public",""),
+   photo("town-lt-render-8-dec","Town Design – Render by Livable Telluride · View 8 · December sun at 1 pm · D2 courtyard, looking east","public",""),
    photo("town-lt-render-9","Town Design – Render by Livable Telluride · View 9 · September sun at 1 pm · E1 court, looking toward E2","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s HARC drawings · Sept. 30 at 1 pm, solar elevation about 49.6°; building shadows are illustrative · camera location approximate · not a Town render or a surveyed camera match"),
    photo("town-lt-render-9-dec","Town Design – Render by Livable Telluride · View 9 · December sun at 1 pm · E1 court, looking toward E2","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s HARC drawings · Dec. 20 at 1 pm, solar elevation about 27.5°; building shadows are illustrative · camera location approximate · not a Town render or a surveyed camera match"),
    photo("town-carhenge-river","Across the San Miguel River","public",cTown+" · p. 18"),
    photo("town-carhenge-aerial-dec-2","Town aerial view · whole project, December 2026 design","massing",cTownDec+" · p. 39","housing",true),
-   photo("town-carhenge-bridge","View from Tomboy Bridge · May 2026 design","public",cTown+" · p. 16","parking"),
+   photo("town-carhenge-evolution","Town design evolution · Sep. 2025 vs. May 2026","public",cTown+" · p. 19; earlier views shown for historical context","housing",true),
    photo("town-carhenge-dec-102","Site plan · December 2026 design","plans",cTownPkt+" · packet p. 102","housing",true),
    photo("town-carhenge-dec-240","Floor plans · Buildings A, B and C","plans",cTownPkt+" · packet p. 240","housing",true),
    photo("town-carhenge-dec-171","Floor plans · Buildings D1 and D2","plans",cTownPkt+" · packet p. 171","housing",true),
