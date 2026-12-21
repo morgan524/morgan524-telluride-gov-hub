@@ -18,7 +18,7 @@ const galleries={
   kicker:"Lift 7 · Lots 34 & 34B",
   intro:"Two approaches to workforce housing, parking and a walkable neighborhood at the base of Chair 7.",
   hero:["carhenge-aerial-v2","town-lt-render-aerial"],
-  featured:{our:["carhenge-aerial-v2","carhenge-promenade","carhenge-gables","carhenge-east-end"],town:["town-carhenge-aerial-dec-2","town-carhenge-bridge"]},
+  featured:{our:["carhenge-aerial-v2","carhenge-promenade","carhenge-south-court-sept","carhenge-east-end"],town:["town-carhenge-aerial-dec-2","town-carhenge-bridge"]},
   our:[
    photo("carhenge-north-arrival","View 1 · North arrival from Tomboy Bridge, looking south","public",cOur+" · illustrative render","parking"),
    photo("carhenge-promenade","View 2 · Main promenade, looking south","public",cOur+" · illustrative render"),
@@ -32,7 +32,6 @@ const galleries={
    photo("carhenge-modular-pair","Modular concept · two mirrored studio modules in one 26 ft gabled bay","architecture","Livable Telluride · modular study, December 21, 2026 · illustrative unit layouts, not for construction","housing",true),
    photo("carhenge-modular-hybrid","Hybrid modular construction · factory-built 13 × 27 ft modules with a panelized 6 ft field bay at the gables","architecture","Livable Telluride · hybrid modular study, December 21, 2026 · nominal areas; feasibility, transport, rated joints and support require engineering","housing",true),
    photo("carhenge-site-materials","Site materials character · paving, stone, timber, railings, siding, roofing and planting","architecture",cOur+" · illustrative material palette, subject to final selection","housing",true),
-   photo("carhenge-gables","View 4 · South B courtyard frontage, paired gables","public",cOur+" · illustrative render"),
    photo("carhenge-east-end","View 6 · Chair 7 elevated approach, looking east","public",cOur+" · illustrative render","parking"),
    photo("carhenge-south-court-sept","View 7 · September sun at 1 pm · South courtyard, looking east","public",cOur+" · illustrative render · Sept. 30 at 1 pm, solar elevation about 49.6°; building shadows are illustrative · camera location approximate"),
    photo("carhenge-south-court-dec","View 7 · December sun at 1 pm · South courtyard, looking east","public",cOur+" · illustrative render · Dec. 20 at 1 pm, solar elevation about 27.5°; building shadows are illustrative · camera location approximate"),
