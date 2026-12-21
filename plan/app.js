@@ -83,8 +83,13 @@ function currentImages(kind){
 function galleryTile(im,kind){
  return `<button class="render-tile ${im.sheet?"sheet-tile":""}" data-gallery-open="${im.file}" data-kind="${kind}" data-group="${chosenGroup}" aria-label="Enlarge ${esc(im.title)}"><div class="render-image"><img src="assets/thumbs/${im.file}.jpg" loading="lazy" alt="${esc(im.title)}"><span class="render-expand" aria-hidden="true">⤢</span></div><div class="render-title"><b>${ttl(im.title,kind)}</b><small>${esc(im.credit)}</small></div></button>`;
 }
+function pairUp(list){
+ const out=list.slice(),base=f=>f.replace(/-(sept|dec|sun)$/,""),pair=(a,b)=>a&&b&&a.file!==b.file&&/-(dec|sun)$/.test(b.file)&&base(a.file)===base(b.file);
+ for(let i=1;i<out.length-1;i+=2){if(pair(out[i],out[i+1])){let j=i+2;while(j<out.length-1&&pair(out[j],out[j+1]))j+=2;if(j<out.length)out.splice(i,0,out.splice(j,1)[0])}}
+ return out;
+}
 function gallerySide(kind){
- const images=currentImages(kind), key=chosenGroup+"|"+kind, expanded=galleryExpanded[key],limit=currentSite==="carhenge"&&chosenGroup==="massing"?999:chosenGroup==="public"&&currentSite==="carhenge"?16:chosenGroup==="public"&&kind==="town"?9:6;
+ const images=pairUp(currentImages(kind)), key=chosenGroup+"|"+kind, expanded=galleryExpanded[key],limit=currentSite==="carhenge"&&chosenGroup==="massing"?999:chosenGroup==="public"&&currentSite==="carhenge"?16:chosenGroup==="public"&&kind==="town"?9:6;
  const displayed=expanded?images:images.slice(0,limit);
  return `<section class="gallery-side proposal-${kind}" aria-label="${proposalLabel(kind)} gallery"><div class="gallery-side-head"><b><span class="proposal-key"></span>${proposalLabel(kind)}</b><span>${images.length} ${images.length===1?"view":"views"}</span></div>
  <div class="render-grid">${displayed.length?displayed.map(im=>galleryTile(im,kind)).join(""):`<p class="gallery-empty">No published views in this group.</p>`}</div>
