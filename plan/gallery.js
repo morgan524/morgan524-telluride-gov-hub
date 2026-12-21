@@ -29,6 +29,7 @@ const galleries={
    photo("carhenge-model-color-river","3D model · whole site from above the river","massing","Independent Carhenge concept · color view of the December 20, 2026 coordinated 3D model · neighboring buildings shown as plain blocks"),
    photo("carhenge-model-color-hillside","3D model · whole site from above the hillside, looking toward town","massing","Independent Carhenge concept · color view of the December 20, 2026 coordinated 3D model · neighboring buildings shown as plain blocks"),
    photo("carhenge-chair-real","View 5 · Chair 7 pedestrian connection, looking east","public",cOur+" · illustrative render","parking"),
+   photo("carhenge-modular-pair","Modular concept · two mirrored studio modules in one 26 ft gabled bay","architecture","Livable Telluride · modular study, December 21, 2026 · illustrative unit layouts, not for construction","housing",true),
    photo("carhenge-site-materials","Site materials character · paving, stone, timber, railings, siding, roofing and planting","architecture",cOur+" · illustrative material palette, subject to final selection","housing",true),
    photo("carhenge-gables","View 4 · South B courtyard frontage, paired gables","public",cOur+" · illustrative render"),
    photo("carhenge-east-end","View 6 · Chair 7 elevated approach, looking east","public",cOur+" · illustrative render","parking"),
