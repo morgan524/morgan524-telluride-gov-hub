@@ -49,7 +49,7 @@ const forumDescriptions={housing:"Housing design, neighborhood scale, parks and 
 function allDiscussionPosts(){return [...remotePosts,...illustrative.map((c,i)=>({...c,id:"example-"+i,createdAt:0}))]}
 function discussionReplies(id){return remoteReplies[id]||[]}
 function discussionForumUrl(site,topic,id){let q=new URLSearchParams;if(site&&site!=="all")q.set("site",site);if(topic&&topic!=="all")q.set("topic",topic);return "discussion.html"+(q.size?"?"+q:"")+(id?"#thread-"+encodeURIComponent(id):"")}
-function sourceForPost(c){if(c.site==="both")return null;return (c.site==="shandoka"?"index.html":"carhenge.html")+(c.feature?"#gallery":({housing:"#overview",parking:"#numbers",cost:"#cost-engineering",schedule:"#topics",engineering:"#cost-engineering",contract:"#contract",general:"#overview"}[c.topic]||"#overview"))}
+function sourceForPost(c){if(c.site==="both")return null;return (c.site==="shandoka"?"index.html":"carhenge.html")+(c.feature?"#gallery":({housing:"#overview",parking:"#numbers",cost:"#cost-engineering",schedule:"#topics",engineering:"#cost-engineering",contract:"#overview",general:"#overview"}[c.topic]||"#overview"))}
 function dateLabel(t){if(!t)return "";try{return new Intl.DateTimeFormat(undefined,{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}).format(new Date(t))}catch{return ""}}
 function agreementHtml(c){
  const q=c.stance==="Question",active=!!discussionDb.agreements[c.id],n=Math.max(c.agrees||0,active?1:0),dis=!!discussionDb.disagreements[c.id],dn=Math.max(c.disagrees||0,dis?1:0),id=esc(c.id);
