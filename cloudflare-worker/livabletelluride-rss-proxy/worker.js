@@ -1007,7 +1007,8 @@ async function handleModerationAction(request, env) {
 //                                scanners follow links in incoming mail.
 //   POST /plan-comment-confirm  the button: publishes (or discards) it.
 //   GET  /plan-comments         published comments, for the page.
-//   POST /plan-comment-agree    {id, on} bumps the shared "Agree" count.
+//   POST /plan-comment-agree    {id, on, kind} bumps the shared "Agree" (or
+//                                "Same question") count, or "Disagree".
 //
 // A comment that reads as mean, or as aimed at a person rather than at a plan
 // or a decision, is never posted as written. The email offers a reworded
@@ -1308,7 +1309,7 @@ async function handlePlanComments(request, env) {
     const posts = (rows || []).filter(r => r.document).map(r => {
       const c = pcDecode(r.document);
       return { id: r.document.name.split("/").pop(), name: c.name || "", body: c.body || "", site: c.site, proposal: c.proposal, topic: c.topic,
-        stance: c.stance || "", feature: c.feature || "", parentId: c.parentId || "", createdAt: c.publishedAt || c.createdAt || 0, agrees: c.agrees || 0 };
+        stance: c.stance || "", feature: c.feature || "", parentId: c.parentId || "", createdAt: c.publishedAt || c.createdAt || 0, agrees: c.agrees || 0, disagrees: c.disagrees || 0 };
     });
     return new Response(JSON.stringify({ ok: true, posts }), { headers: { ...cors, "Cache-Control": "public, max-age=20" } });
   } catch (e) {
@@ -1331,12 +1332,14 @@ async function handlePlanCommentAgree(request, env) {
     const c = await pcGet(env, id);
     if (!c || c.status !== "published") return json({ ok: false }, 404);
     const on = d.on !== false;
-    if (!on && !(c.agrees > 0)) return json({ ok: true, agrees: 0 });
+    // "agrees" also counts "Same question" on question comments; "disagrees" is its own tally.
+    const field = d.kind === "disagree" ? "disagrees" : "agrees";
+    if (!on && !(c[field] > 0)) return json({ ok: true, [field]: 0 });
     const sa = getServiceAccount(env);
     const name = "projects/" + (sa.project_id || MOD_PROJECT) + "/databases/(default)/documents/" + PC_COLLECTION + "/" + id;
     await pcFs(env, ":commit", { method: "POST", body: JSON.stringify({ writes: [{ transform: { document: name,
-      fieldTransforms: [{ fieldPath: "agrees", increment: { integerValue: on ? "1" : "-1" } }] } }] }) });
-    return json({ ok: true, agrees: Math.max(0, (c.agrees || 0) + (on ? 1 : -1)) });
+      fieldTransforms: [{ fieldPath: field, increment: { integerValue: on ? "1" : "-1" } }] } }] }) });
+    return json({ ok: true, [field]: Math.max(0, (c[field] || 0) + (on ? 1 : -1)) });
   } catch (e) { return json({ ok: false }, 502); }
 }
 
