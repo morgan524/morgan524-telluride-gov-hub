@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-22T06:06:27.528Z",
+ "generated": "2026-12-22T16:36:25.947Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
-   "lastUpdated": "2026-10-26",
+   "lastUpdated": "2026-12-22",
    "upcoming": [],
    "recent": [
     {
@@ -20,13 +20,7 @@
     }
    ],
    "developments": [],
-   "stale": [
-    "Carhenge / Shandoka: telluride discussed it on 2026-12-17 (\"Planning & Zoning Commission - Dec 17 2026\") but the deep dive was last edited 2026-10-26.",
-    "Carhenge / Shandoka: telluride discussed it on 2026-12-16 (\"Historic & Architectural Review Commission - Dec 16 2026\") but the deep dive was last edited 2026-10-26.",
-    "Carhenge / Shandoka: timeline entry \"Council resolution puts the Carhenge consolidation decision…\" (Oct 27, 2026) is still marked upcoming but the date has passed.",
-    "Carhenge / Shandoka: timeline entry \"HARC takes up Shandoka's four buildings\" (Nov 18, 2026) is still marked upcoming but the date has passed.",
-    "Carhenge / Shandoka: timeline entry \"Shandoka Preliminary PUD returns to P&Z\" (Dec 17, 2026) is still marked upcoming but the date has passed."
-   ]
+   "stale": []
   },
   "medcenter": {
    "label": "Telluride Medical Center",
@@ -113,6 +107,12 @@
    "upcoming": [],
    "recent": [
     {
+     "source": "smart",
+     "date": "2026-12-21",
+     "title": "SMART Gondola Advisory Committee",
+     "snippet": "The December 21 SMART Gondola Advisory Committee agenda hasn't been posted yet."
+    },
+    {
      "source": "telluride",
      "date": "2026-12-17",
      "title": "San Miguel Authority for Regional Transportation - Dec 17 2026",
@@ -121,6 +121,7 @@
    ],
    "developments": [],
    "stale": [
+    "Gondola 3A: smart discussed it on 2026-12-21 (\"SMART Gondola Advisory Committee\") but the deep dive was last edited 2026-07-20.",
     "Gondola 3A: telluride discussed it on 2026-12-17 (\"San Miguel Authority for Regional Transportation - Dec 17…\") but the deep dive was last edited 2026-07-20."
    ]
   },

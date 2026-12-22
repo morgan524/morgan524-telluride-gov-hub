@@ -307,6 +307,15 @@ const COUNTY_CACHED_DATA = [
     location: "333 West Colorado Ave, 2nd Floor, Telluride, CO 81435",
     civicClerkId: 1148,
     note: null
+  },
+  {
+    date: "March 22, 2027",
+    time: "4:00 PM",
+    title: "Open Space Commission Meeting",
+    type: "other",
+    location: "333 West Colorado Ave, 2nd floor, Telluride, CO 81435",
+    civicClerkId: 1063,
+    note: null
   }
 ];
 
