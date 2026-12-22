@@ -992,6 +992,349 @@ async function handleModerationAction(request, env) {
 // (The EDITORIAL and PULSE sections that lived here were retired 2026-07-22
 //  per Morgan — never activated; see git history for the full implementation.)
 
+// ════════════════════ PLAN PAGE COMMENTS ════════════════════
+// Shared comments for /plan/ (Community Discussion). No accounts and no names:
+// a visitor gives an email address, and EVERY comment or reply is confirmed
+// from an email that quotes it back (Morgan, 2026-12-21). An address alone
+// proves nothing, so there is no "already verified" shortcut.
+//
+//   POST /plan-comment          {email, body, site, proposal, topic, stance,
+//                                feature, parentId} → Claude checks the tone,
+//                                the comment is stored as status:"pending" and
+//                                the confirmation email goes out.
+//   GET  /plan-comment-confirm  the emailed link. Shows the text and one button;
+//                                nothing is published on GET, because mail
+//                                scanners follow links in incoming mail.
+//   POST /plan-comment-confirm  the button: publishes (or discards) it.
+//   GET  /plan-comments         published comments, for the page.
+//   POST /plan-comment-agree    {id, on} bumps the shared "Agree" count.
+//
+// A comment that reads as mean, or as aimed at a person rather than at a plan
+// or a decision, is never posted as written. The email offers a reworded
+// version instead; the writer posts that one or posts nothing.
+//
+// Storage is Firestore `plan_comments/{id}`, written only by this Worker's
+// service account (the rules' catch-all denies browsers). Email addresses are
+// kept on the record for the administrator and are never returned by
+// /plan-comments.
+const PC_COLLECTION = "plan_comments";
+const PC_SITE = "https://livabletelluride.org/plan/discussion.html";
+const PC_FROM = "Livable Telluride <news@news.livabletelluride.org>";
+const PC_MAX = 900;
+const PC_TTL_MS = 7 * 86400000;
+const PC_SITES = ["shandoka", "carhenge", "both"];
+const PC_PROPOSALS = ["Livable Telluride", "Town’s plans", "Both proposals"];
+const PC_TOPICS = ["housing", "parking", "cost", "schedule", "engineering", "contract", "general"];
+const PC_STANCES = ["Like", "Concern", "Suggestion", "Question"];
+const PC_MODEL = "claude-opus-4-8";
+
+const pcEsc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const pcPick = (v, list, dflt) => (list.includes(v) ? v : dflt);
+
+// ── Firestore REST (service account) ──
+function pcFsBase(env) {
+  const sa = getServiceAccount(env);
+  return "https://firestore.googleapis.com/v1/projects/" + (sa.project_id || MOD_PROJECT) + "/databases/(default)/documents";
+}
+async function pcFs(env, path, init) {
+  const token = await googleAccessToken(env, "https://www.googleapis.com/auth/datastore");
+  const r = await fetch(pcFsBase(env) + path, {
+    ...(init || {}),
+    headers: { Authorization: "Bearer " + token, "Content-Type": "application/json", ...((init && init.headers) || {}) },
+  });
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error("firestore " + r.status + " " + (await r.text().catch(() => "")).slice(0, 160));
+  return r.json();
+}
+function pcEncode(o) {
+  const f = {};
+  for (const [k, v] of Object.entries(o)) {
+    if (v === null || v === undefined) continue;
+    if (typeof v === "boolean") f[k] = { booleanValue: v };
+    else if (typeof v === "number") f[k] = { integerValue: String(Math.round(v)) };
+    else f[k] = { stringValue: String(v) };
+  }
+  return f;
+}
+function pcDecode(doc) {
+  const o = {};
+  for (const [k, v] of Object.entries((doc && doc.fields) || {})) {
+    if ("stringValue" in v) o[k] = v.stringValue;
+    else if ("integerValue" in v) o[k] = Number(v.integerValue);
+    else if ("doubleValue" in v) o[k] = Number(v.doubleValue);
+    else if ("booleanValue" in v) o[k] = v.booleanValue;
+  }
+  return o;
+}
+const pcGet = async (env, id) => { const d = await pcFs(env, "/" + PC_COLLECTION + "/" + id); return d ? pcDecode(d) : null; };
+const pcCreate = (env, id, data) => pcFs(env, "/" + PC_COLLECTION + "/" + id, { method: "PATCH", body: JSON.stringify({ fields: pcEncode(data) }) });
+const pcUpdate = (env, id, data) => pcFs(env,
+  "/" + PC_COLLECTION + "/" + id + "?" + Object.keys(data).map(k => "updateMask.fieldPaths=" + encodeURIComponent(k)).join("&"),
+  { method: "PATCH", body: JSON.stringify({ fields: pcEncode(data) }) });
+
+// ── Daily caps (KV; skipped when the binding is absent) ──
+async function pcOverLimit(env, bucket, max) {
+  if (!env.AI_USAGE) return false;
+  const key = "pc:" + new Date().toISOString().slice(0, 10) + ":" + bucket;
+  try {
+    const n = parseInt((await env.AI_USAGE.get(key)) || "0", 10) || 0;
+    if (n >= max) return true;
+    await env.AI_USAGE.put(key, String(n + 1), { expirationTtl: 2 * 86400 });
+  } catch (e) { /* a counter problem never blocks a comment */ }
+  return false;
+}
+async function pcHash(s) {
+  const d = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)));
+  return b64url(d).slice(0, 22);
+}
+
+// ── Tone check. Returns {flag, reason, alternative} or null if it couldn't run. ──
+async function pcReview(env, ctx, body) {
+  if (!env.ANTHROPIC_API_KEY) return null;
+  const sys = "You review comments for a small-town public discussion page in Telluride, Colorado, about two housing and "
+    + "parking proposals (Shandoka Lot L and Carhenge). Blunt disagreement with a plan, a design, a cost, a decision, the Town "
+    + "as an institution, or a board acting as a body is welcome and must NOT be flagged, however strongly worded. "
+    + "Flag a comment when it is mean (insults, name-calling, contempt, sarcasm meant to wound, threats, slurs), or when it is "
+    + "aimed at a person: it criticises, blames, mocks or speculates about the motives or character of an identifiable "
+    + "individual, whether named or pointed to by role (a council member, a staff member, a developer, an architect, a "
+    + "neighbor, another commenter). Naming a person neutrally, for example to cite what they said or to ask them a question, "
+    + "is fine. When you flag, write an alternative that keeps the writer's whole point, facts, requests and plain voice, at "
+    + "about the same length, with the meanness removed and the criticism redirected from the person to the plan, decision or "
+    + "action. Do not add opinions, facts or politeness padding the writer did not express, and do not use dashes as "
+    + "punctuation. Reply with ONLY a JSON object: {\"flag\": true|false, \"reason\": \"one plain sentence addressed to the "
+    + "writer, 20 words or fewer, empty when not flagged\", \"alternative\": \"the reworded comment, empty when not flagged\"}.";
+  try {
+    const r = await fetch("https://api.anthropic.com/v1/messages", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
+      body: JSON.stringify({ model: PC_MODEL, max_tokens: 900, system: sys,
+        messages: [{ role: "user", content: "COMMENT:\n" + body }] }),
+    });
+    if (!r.ok) return null;
+    const out = await r.json();
+    if (ctx) ctx.waitUntil(recordAiUsage(env, "plan-comment", PC_MODEL, out));
+    const txt = (out.content || []).filter(b => b && b.type === "text").map(b => b.text).join("");
+    const v = parseFirstJson(txt);
+    if (!v || typeof v.flag !== "boolean") return null;
+    const alt = String(v.alternative || "").trim().slice(0, PC_MAX);
+    if (v.flag && !alt) return null;
+    return { flag: v.flag, reason: String(v.reason || "").trim().slice(0, 240), alternative: v.flag ? alt : "" };
+  } catch (e) { return null; }
+}
+
+// ── Signed links ──
+async function pcSign(env, id, exp) { return modSign(env, "plan-comment|" + id + "|" + exp); }
+async function pcLink(env, request, id, exp) {
+  return new URL(request.url).origin + "/plan-comment-confirm?id=" + encodeURIComponent(id) + "&exp=" + exp + "&sig=" + (await pcSign(env, id, exp));
+}
+
+// ── Email ──
+function pcEmailHtml(o) {
+  const quote = (t) => `<div style="border-left:4px solid #2f7a5f;background:#f4f7f4;padding:14px 18px;margin:12px 0 20px;font-size:17px;line-height:1.55;color:#1a2e29;white-space:pre-wrap">${pcEsc(t)}</div>`;
+  const btn = (label) => `<a href="${pcEsc(o.link)}" style="display:inline-block;background:#21443c;color:#ffffff;text-decoration:none;font-weight:700;font-size:17px;padding:14px 26px;border-radius:8px">${label}</a>`;
+  const where = pcEsc(o.where);
+  const head = `<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:580px;margin:0 auto;color:#1a2e29;font-size:16px;line-height:1.55">
+  <div style="background:#21443c;color:#ffffff;padding:20px 24px;border-radius:8px 8px 0 0">
+    <div style="font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:#e7b24a">Livable Telluride Plan</div>
+    <div style="font-size:21px;font-weight:700;margin-top:4px">${o.flagged ? "A suggested rewording of your " + o.kind : "Confirm your " + o.kind}</div></div>
+  <div style="border:1px solid #e6e9e6;border-top:0;border-radius:0 0 8px 8px;padding:22px 24px">`;
+  const foot = `<p style="font-size:16px;color:#41514b;margin:22px 0 0">Nothing is posted until you choose. Your email address is never shown on the site. If you did not write this, ignore this message and nothing will be posted. The link works for seven days.</p></div></div>`;
+  if (!o.flagged) {
+    return head + `<p style="margin:0 0 4px">You wrote this ${o.kind} in Community Discussion (${where}):</p>${quote(o.body)}
+    <p style="margin:0 0 18px">${btn("Review and post")}</p>` + foot;
+  }
+  return head + `<p style="margin:0 0 4px">You wrote this ${o.kind} in Community Discussion (${where}):</p>${quote(o.body)}
+    <p style="margin:0 0 4px">We do not post comments that are harsh in tone or aimed at a person. ${pcEsc(o.reason)}</p>
+    <p style="margin:14px 0 4px"><b>Here is a version that keeps your point:</b></p>${quote(o.alt)}
+    <p style="margin:0 0 18px">${btn("Accept or reject this version")}</p>
+    <p style="margin:0">Accept it and it is posted. Reject it and nothing is posted; you are welcome to write a new comment.</p>` + foot;
+}
+async function pcSendEmail(env, to, subject, html) {
+  const appKey = (env.CUSTOMERIO_APP_API_KEY || "").trim();
+  if (!appKey) throw new Error("email not configured");
+  const H = { Authorization: "Bearer " + appKey, "Content-Type": "application/json" };
+  // A transactional send creates a Customer.io person for an address it has
+  // never seen. Commenting is not a newsletter sign-up, so a NEW address is
+  // created unsubscribed first; an existing person is left exactly as they are.
+  try {
+    const s = await fetch("https://api.customer.io/v1/customers?email=" + encodeURIComponent(to), { headers: H });
+    const hits = s.ok ? ((await s.json()).results || []) : null;
+    if (hits && !hits.length) await cioIdentify(env, to, { unsubscribed: true, source: "plan-comment" });
+  } catch (e) { /* lookup is best-effort */ }
+  const r = await fetch("https://api.customer.io/v1/send/email", {
+    method: "POST", headers: H,
+    body: JSON.stringify({ to, identifiers: { email: to }, from: PC_FROM, subject, body: html, send_to_unsubscribed: true, tracked: false }),
+  });
+  if (!r.ok) throw new Error("customer.io " + r.status + " " + (await r.text().catch(() => "")).slice(0, 160));
+}
+
+// ── POST /plan-comment ──
+async function handlePlanComment(request, env, ctx) {
+  const cors = profileCorsHeaders(request.headers.get("Origin") || "");
+  const json = (obj, status) => new Response(JSON.stringify(obj), { status: status || 200, headers: cors });
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+  if (request.method !== "POST") return json({ ok: false }, 405);
+  if (!env.FIREBASE_SERVICE_ACCOUNT) return json({ ok: false, msg: "Comments are not set up yet." }, 503);
+
+  let d; try { d = await request.json(); } catch { return json({ ok: false, msg: "We couldn't read that." }, 400); }
+  const email = String((d && d.email) || "").trim().toLowerCase();
+  const body = String((d && d.body) || "").replace(/\r\n/g, "\n").trim();
+  if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email) || email.length > 200) return json({ ok: false, msg: "Enter a valid email address." }, 400);
+  if (!body) return json({ ok: false, msg: "Write a comment first." }, 400);
+  if (body.length > PC_MAX) return json({ ok: false, msg: "Comments are limited to " + PC_MAX + " characters." }, 400);
+  if (d.website) return json({ ok: true }); // honeypot field: bots fill it, people never see it
+
+  const parentId = /^[A-Za-z0-9_-]{8,40}$/.test(String(d.parentId || "")) ? String(d.parentId) : "";
+  let parent = null;
+  if (d.parentId) {
+    parent = parentId ? await pcGet(env, parentId).catch(() => null) : null;
+    if (!parent || parent.status !== "published" || parent.parentId) return json({ ok: false, msg: "That comment is no longer available to reply to." }, 400);
+  }
+
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  if (await pcOverLimit(env, "e:" + (await pcHash(email)), 12) || await pcOverLimit(env, "i:" + (await pcHash(ip)), 30)) {
+    return json({ ok: false, msg: "That's a lot of comments for one day. Please try again tomorrow." }, 429);
+  }
+
+  const verdict = await pcReview(env, ctx, body);
+  if (!verdict) return json({ ok: false, msg: "We couldn't process your comment just now. Please try again in a few minutes." }, 503);
+
+  const id = b64url(crypto.getRandomValues(new Uint8Array(15)));
+  const now = Date.now(), exp = now + PC_TTL_MS;
+  const rec = {
+    status: "pending", email, body, flagged: verdict.flag, alt: verdict.alternative, reason: verdict.reason,
+    site: parent ? parent.site : pcPick(d.site, PC_SITES, "both"),
+    proposal: parent ? parent.proposal : pcPick(d.proposal, PC_PROPOSALS, "Both proposals"),
+    topic: parent ? parent.topic : pcPick(d.topic, PC_TOPICS, "general"),
+    stance: parent ? "" : pcPick(d.stance, PC_STANCES, "Like"),
+    feature: parent ? "" : String(d.feature || "").slice(0, 160),
+    parentId, createdAt: now, expiresAt: exp, agrees: 0,
+  };
+  const kind = parent ? "reply" : "comment";
+  const where = (rec.site === "shandoka" ? "Shandoka Lot L" : rec.site === "carhenge" ? "Carhenge" : "Both sites");
+  try {
+    await pcCreate(env, id, rec);
+    await pcSendEmail(env, email,
+      verdict.flag ? "A suggested rewording of your " + kind : "Confirm your " + kind + " on the Livable Telluride Plan",
+      pcEmailHtml({ kind, where, body, flagged: verdict.flag, alt: verdict.alternative, reason: verdict.reason, link: await pcLink(env, request, id, exp) }));
+  } catch (e) {
+    return json({ ok: false, msg: "We couldn't send the confirmation email. Please check the address and try again." }, 502);
+  }
+  return json({ ok: true, flagged: verdict.flag });
+}
+
+// ── GET/POST /plan-comment-confirm ──
+function pcPage(title, inner) {
+  return new Response(
+    "<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>" +
+    "<meta name=robots content=noindex><title>" + pcEsc(title) + " | Livable Telluride Plan</title>" +
+    "<body style='font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:600px;margin:48px auto;padding:0 22px;color:#1a2e29;font-size:17px;line-height:1.6'>" +
+    "<p style='font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:#2f7a5f;font-weight:700;margin:0'>Livable Telluride Plan</p>" +
+    "<h1 style='color:#21443c;font-size:28px;line-height:1.2;margin:6px 0 18px'>" + pcEsc(title) + "</h1>" + inner +
+    "<p style='margin-top:30px'><a href='" + PC_SITE + "' style='color:#2f7a5f;font-size:17px'>Open Community Discussion &rarr;</a></p></body></html>",
+    { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "Referrer-Policy": "no-referrer" } });
+}
+async function handlePlanCommentConfirm(request, env) {
+  const url = new URL(request.url);
+  const quote = (t) => "<div style='border-left:4px solid #2f7a5f;background:#f4f7f4;padding:14px 18px;margin:10px 0 20px;white-space:pre-wrap'>" + pcEsc(t) + "</div>";
+  const btn = (a, label, primary) => "<button name=a value=" + a + " style='font:inherit;font-weight:700;cursor:pointer;padding:13px 24px;border-radius:8px;margin:0 10px 10px 0;" +
+    (primary ? "background:#21443c;color:#fff;border:2px solid #21443c" : "background:#fff;color:#21443c;border:2px solid #9fb3ab") + "'>" + label + "</button>";
+  let id = url.searchParams.get("id") || "", exp = url.searchParams.get("exp") || "", sig = url.searchParams.get("sig") || "", action = "";
+  if (request.method === "POST") {
+    const f = await request.formData().catch(() => null);
+    if (f) { id = String(f.get("id") || ""); exp = String(f.get("exp") || ""); sig = String(f.get("sig") || ""); action = String(f.get("a") || ""); }
+  } else if (request.method !== "GET") return new Response("Method Not Allowed", { status: 405 });
+
+  if (!/^[A-Za-z0-9_-]{8,40}$/.test(id) || !exp || !sig || (await pcSign(env, id, exp)) !== sig) {
+    return pcPage("This link didn't work", "<p>The link is incomplete or has been changed. Open the confirmation email again and use its button.</p>");
+  }
+  let c;
+  try { c = await pcGet(env, id); }
+  catch (e) { return pcPage("Something went wrong", "<p>We couldn't load your comment. Please try the link again in a few minutes.</p>"); }
+  if (!c) return pcPage("Comment not found", "<p>This comment is no longer waiting to be posted.</p>");
+  const kind = c.parentId ? "reply" : "comment";
+  const threadUrl = PC_SITE + "?site=" + encodeURIComponent(c.site || "both") + "&topic=" + encodeURIComponent(c.topic || "general") + "#thread-" + encodeURIComponent(c.parentId || id);
+  if (c.status === "published") return pcPage("Already posted", "<p>Your " + kind + " is on the page.</p><p><a href='" + pcEsc(threadUrl) + "' style='color:#2f7a5f'>See it in the discussion &rarr;</a></p>");
+  if (c.status !== "pending") return pcPage("Not posted", "<p>This " + kind + " was withdrawn, so nothing was posted. You are welcome to write a new one.</p>");
+  if (Date.now() > Number(exp)) return pcPage("This link has expired", "<p>Confirmation links work for seven days. Please write your " + kind + " again.</p>");
+
+  const hidden = "<input type=hidden name=id value='" + pcEsc(id) + "'><input type=hidden name=exp value='" + pcEsc(exp) + "'><input type=hidden name=sig value='" + pcEsc(sig) + "'>";
+  if (request.method === "GET") {
+    if (!c.flagged) {
+      return pcPage("Post this " + kind + "?", "<p style='margin:0'>You wrote:</p>" + quote(c.body) +
+        "<form method=post>" + hidden + btn("post", "Post my " + kind, true) + btn("cancel", "Don't post it", false) + "</form>" +
+        "<p style='color:#41514b'>Your email address is never shown.</p>");
+    }
+    return pcPage("Post the suggested version?", "<p style='margin:0'>You wrote:</p>" + quote(c.body) +
+      "<p style='margin:0'>We do not post comments that are harsh in tone or aimed at a person. " + pcEsc(c.reason || "") + "</p>" +
+      "<p style='margin:16px 0 0'><b>Suggested version:</b></p>" + quote(c.alt) +
+      "<form method=post>" + hidden + btn("alt", "Accept and post this version", true) + btn("cancel", "Reject, post nothing", false) + "</form>" +
+      "<p style='color:#41514b'>Your email address is never shown.</p>");
+  }
+
+  // POST: the person pressed a button.
+  try {
+    if (action === "cancel") {
+      await pcUpdate(env, id, { status: "withdrawn", decidedAt: Date.now() });
+      return pcPage("Nothing was posted", "<p>Your " + kind + " was discarded. You are welcome to write a new one.</p>");
+    }
+    // A flagged comment can only ever be posted as the suggested version.
+    if ((c.flagged && action === "alt") || (!c.flagged && action === "post")) {
+      await pcUpdate(env, id, { status: "published", body: c.flagged ? c.alt : c.body, original: c.flagged ? c.body : "", publishedAt: Date.now() });
+      return pcPage("Posted", "<p>Thank you. Your " + kind + " is now on the page.</p><p><a href='" + pcEsc(threadUrl) + "' style='color:#2f7a5f'>See it in the discussion &rarr;</a></p>");
+    }
+  } catch (e) {
+    return pcPage("Something went wrong", "<p>We couldn't save that. Please use the link in your email again in a few minutes.</p>");
+  }
+  return pcPage("This link didn't work", "<p>Open the confirmation email again and use its button.</p>");
+}
+
+// ── GET /plan-comments ──
+async function handlePlanComments(request, env) {
+  const cors = { ...profileCorsHeaders(request.headers.get("Origin") || ""), "Access-Control-Allow-Methods": "GET, OPTIONS" };
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+  if (!env.FIREBASE_SERVICE_ACCOUNT) return new Response(JSON.stringify({ ok: true, posts: [] }), { headers: cors });
+  try {
+    const rows = await pcFs(env, ":runQuery", { method: "POST", body: JSON.stringify({ structuredQuery: {
+      from: [{ collectionId: PC_COLLECTION }],
+      where: { fieldFilter: { field: { fieldPath: "status" }, op: "EQUAL", value: { stringValue: "published" } } },
+      limit: 1000,
+    } }) });
+    const posts = (rows || []).filter(r => r.document).map(r => {
+      const c = pcDecode(r.document);
+      return { id: r.document.name.split("/").pop(), body: c.body || "", site: c.site, proposal: c.proposal, topic: c.topic,
+        stance: c.stance || "", feature: c.feature || "", parentId: c.parentId || "", createdAt: c.publishedAt || c.createdAt || 0, agrees: c.agrees || 0 };
+    });
+    return new Response(JSON.stringify({ ok: true, posts }), { headers: { ...cors, "Cache-Control": "public, max-age=20" } });
+  } catch (e) {
+    return new Response(JSON.stringify({ ok: false, posts: [] }), { status: 502, headers: cors });
+  }
+}
+
+// ── POST /plan-comment-agree ──
+async function handlePlanCommentAgree(request, env) {
+  const cors = profileCorsHeaders(request.headers.get("Origin") || "");
+  const json = (obj, status) => new Response(JSON.stringify(obj), { status: status || 200, headers: cors });
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+  if (request.method !== "POST") return json({ ok: false }, 405);
+  let d; try { d = await request.json(); } catch { return json({ ok: false }, 400); }
+  const id = String((d && d.id) || "");
+  if (!/^[A-Za-z0-9_-]{8,40}$/.test(id) || !env.FIREBASE_SERVICE_ACCOUNT) return json({ ok: false }, 400);
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  if (await pcOverLimit(env, "a:" + (await pcHash(ip)), 200)) return json({ ok: false }, 429);
+  try {
+    const c = await pcGet(env, id);
+    if (!c || c.status !== "published") return json({ ok: false }, 404);
+    const on = d.on !== false;
+    if (!on && !(c.agrees > 0)) return json({ ok: true, agrees: 0 });
+    const sa = getServiceAccount(env);
+    const name = "projects/" + (sa.project_id || MOD_PROJECT) + "/databases/(default)/documents/" + PC_COLLECTION + "/" + id;
+    await pcFs(env, ":commit", { method: "POST", body: JSON.stringify({ writes: [{ transform: { document: name,
+      fieldTransforms: [{ fieldPath: "agrees", increment: { integerValue: on ? "1" : "-1" } }] } }] }) });
+    return json({ ok: true, agrees: Math.max(0, (c.agrees || 0) + (on ? 1 : -1)) });
+  } catch (e) { return json({ ok: false }, 502); }
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -1018,6 +1361,18 @@ export default {
     }
     if (url.pathname === "/moderation-action") {
       return handleModerationAction(request, env);
+    }
+    if (url.pathname === "/plan-comment") {
+      return handlePlanComment(request, env, ctx);
+    }
+    if (url.pathname === "/plan-comment-confirm") {
+      return handlePlanCommentConfirm(request, env);
+    }
+    if (url.pathname === "/plan-comments") {
+      return handlePlanComments(request, env);
+    }
+    if (url.pathname === "/plan-comment-agree") {
+      return handlePlanCommentAgree(request, env);
     }
     if (request.method !== "GET" && request.method !== "HEAD") {
       return new Response("Method Not Allowed", { status: 405 });

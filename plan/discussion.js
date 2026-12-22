@@ -1,32 +1,53 @@
 "use strict";
 const discussionKey="livable-telluride-discussion-v1";
-const blankDiscussion=()=>({posts:[],replies:{},agreements:{}});
-function readDiscussion(){try{const d=JSON.parse(localStorage.getItem(discussionKey)||"null");return d&&Array.isArray(d.posts)&&d.replies&&d.agreements?d:blankDiscussion()}catch{return blankDiscussion()}}
+const blankDiscussion=()=>({agreements:{}});
+function readDiscussion(){try{const d=JSON.parse(localStorage.getItem(discussionKey)||"null");return d&&d.agreements?{agreements:d.agreements}:blankDiscussion()}catch{return blankDiscussion()}}
 let discussionDb=readDiscussion(),discussionSaved=true,openReply=null;
 function saveDiscussion(){try{localStorage.setItem(discussionKey,JSON.stringify(discussionDb));discussionSaved=true}catch{discussionSaved=false}}
-function newDiscussionId(){return globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+"-"+Math.random().toString(36).slice(2)}
+// Shared comments live behind the site Worker. Every comment and reply is
+// confirmed from an email that quotes it; nothing posts from this page directly.
+const PC_API="https://livabletelluride-rss-proxy.morgan-8f0.workers.dev";
+const emailKey="livable-telluride-comment-email";
+let remotePosts=[],remoteReplies={},remoteLoaded=false,remoteFailed=false;
+function rememberedEmail(){try{return localStorage.getItem(emailKey)||""}catch{return ""}}
+function rememberEmail(v){try{localStorage.setItem(emailKey,v)}catch{}}
+async function loadRemoteComments(){
+ try{const r=await fetch(PC_API+"/plan-comments",{cache:"no-store"}),j=await r.json();if(!j.ok)throw 0;
+  const tops=[],reps={};for(const c of j.posts||[]){if(c.parentId)(reps[c.parentId]=reps[c.parentId]||[]).push(c);else tops.push({...c,example:false})}
+  Object.values(reps).forEach(a=>a.sort((x,y)=>(x.createdAt||0)-(y.createdAt||0)));remotePosts=tops;remoteReplies=reps;remoteFailed=false}
+ catch{remoteFailed=true}
+ remoteLoaded=true;syncDiscussion();
+ if(location.hash.startsWith("#thread-"))document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({block:"center"});
+}
+async function sendComment(obj){
+ try{const r=await fetch(PC_API+"/plan-comment",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(obj)}),j=await r.json().catch(()=>({}));
+  if(j.ok){rememberEmail(obj.email);return {ok:true,flagged:!!j.flagged}}
+  return {ok:false,msg:j.msg||"We couldn't send that. Please try again."}}
+ catch{return {ok:false,msg:"We couldn't reach the server. Check your connection and try again."}}
+}
+const sentMessage=kind=>`Check your email. We sent your ${kind} to you to confirm, and it posts once you approve it.`;
 const siteNames={shandoka:"Shandoka Lot L",carhenge:"Carhenge",both:"Both sites"};
 const fp=new URLSearchParams(location.search);
 const forumState={site:["shandoka","carhenge","both"].includes(fp.get("site"))?fp.get("site"):"all",topic:fp.get("topic")||"all",proposal:"all",stance:"all",source:"all",sort:"recent",query:""};
 const forumDescriptions={housing:"Housing design, neighborhood scale, parks and public space.",parking:"Capacity, traffic, ramps and pedestrian access.",cost:"Costs, funding, affordability and financial trade-offs.",schedule:"Construction duration, phasing and disruption.",engineering:"Groundwater, excavation, foundations and feasibility.",contract:"Recorded restrictions, permitted uses and Backman Village agreements.",general:"Overall priorities, ideas and questions."};
-function allDiscussionPosts(){return [...discussionDb.posts,...illustrative.map((c,i)=>({...c,id:"example-"+i,createdAt:0}))]}
-function discussionReplies(id){return Array.isArray(discussionDb.replies[id])?discussionDb.replies[id]:[]}
+function allDiscussionPosts(){return [...remotePosts,...illustrative.map((c,i)=>({...c,id:"example-"+i,createdAt:0}))]}
+function discussionReplies(id){return remoteReplies[id]||[]}
 function discussionForumUrl(site,topic,id){let q=new URLSearchParams;if(site&&site!=="all")q.set("site",site);if(topic&&topic!=="all")q.set("topic",topic);return "discussion.html"+(q.size?"?"+q:"")+(id?"#thread-"+encodeURIComponent(id):"")}
 function sourceForPost(c){if(c.site==="both")return null;return (c.site==="shandoka"?"index.html":"carhenge.html")+(c.feature?"#gallery":({housing:"#overview",parking:"#numbers",cost:"#cost-engineering",schedule:"#topics",engineering:"#cost-engineering",contract:"#contract",general:"#overview"}[c.topic]||"#overview"))}
 function dateLabel(t){if(!t)return "";try{return new Intl.DateTimeFormat(undefined,{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}).format(new Date(t))}catch{return ""}}
-function agreementHtml(c){let active=!!discussionDb.agreements[c.id];return `<button class="thread-action agree-action" data-disc-agree="${esc(c.id)}" aria-pressed="${active}"><span aria-hidden="true">${active?"♥":"♡"}</span> ${active?"Agreed":"Agree"}</button>`}
+function agreementHtml(c){let active=!!discussionDb.agreements[c.id],n=Math.max(c.agrees||0,active?1:0);return `<button class="thread-action agree-action" data-disc-agree="${esc(c.id)}" aria-pressed="${active}"><span aria-hidden="true">${active?"♥":"♡"}</span> ${active?"Agreed":"Agree"}${n?" · "+n:""}</button>`}
 function discussionPost(c,compact=false){
  const replies=discussionReplies(c.id),src=sourceForPost(c),id=esc(c.id),hasReply=openReply===c.id;
- if(compact)return `<article class="comment"><div class="avatar" aria-hidden="true">${c.example?"EX":"YOU"}</div><div><div class="comment-head"><span>${c.example?"Example comment":"Your comment · local"}</span><span class="stance ${esc(c.stance.toLowerCase())}">${esc(c.stance)}</span><span class="meta">${esc(c.proposal)}${c.feature?" · "+esc(c.feature):""}</span></div><p class="discussion-body">${esc(c.body)}</p><div class="preview-actions">${agreementHtml(c)}<a class="thread-action" href="${discussionForumUrl(c.site,c.topic,c.id)}">${replies.length?replies.length+" "+(replies.length===1?"reply":"replies"):"Open discussion"}</a></div></div></article>`;
+ if(compact)return `<article class="comment"><div class="avatar" aria-hidden="true">${c.example?"EX":"CM"}</div><div><div class="comment-head"><span>${c.example?"Example comment":"Community member"}</span><span class="stance ${esc(c.stance.toLowerCase())}">${esc(c.stance)}</span><span class="meta">${esc(c.proposal)}${c.feature?" · "+esc(c.feature):""}</span></div><p class="discussion-body">${esc(c.body)}</p><div class="preview-actions">${agreementHtml(c)}<a class="thread-action" href="${discussionForumUrl(c.site,c.topic,c.id)}">${replies.length?replies.length+" "+(replies.length===1?"reply":"replies"):"Open discussion"}</a></div></div></article>`;
  return `<article class="thread-card" id="thread-${id}">
- <div class="thread-person"><div class="thread-avatar ${c.example?"example":""}" aria-hidden="true">${c.example?"EX":"Y"}</div><div class="thread-person-info"><b>${c.example?"Example comment":"Your comment"}</b><small>${c.example?"Illustrative prompt · not a real submission":esc(dateLabel(c.createdAt))+" · saved in this browser"}</small></div><span class="stance ${esc(c.stance.toLowerCase())}">${esc(c.stance)}</span></div>
+ <div class="thread-person"><div class="thread-avatar ${c.example?"example":""}" aria-hidden="true">${c.example?"EX":"CM"}</div><div class="thread-person-info"><b>${c.example?"Example comment":"Community member"}</b><small>${c.example?"Illustrative prompt · not a real submission":esc(dateLabel(c.createdAt))}</small></div><span class="stance ${esc(c.stance.toLowerCase())}">${esc(c.stance)}</span></div>
  <div class="thread-tags"><span class="thread-site ${esc(c.site)}">${esc(siteNames[c.site]||"Both sites")}</span><span class="thread-proposal">${esc(c.proposal)}</span></div>
  ${c.feature?`<div class="thread-feature">Regarding: <b>${esc(c.feature)}</b></div>`:""}
  <p class="thread-body">${esc(c.body)}</p>
  ${src?`<a class="thread-source" href="${src}">View ${c.site==="carhenge"?"Carhenge":"Shandoka"} comparison</a>`:""}
- <div class="thread-actions">${agreementHtml(c)}<button class="thread-action" data-disc-reply="${id}" aria-expanded="${hasReply}">${talk} Reply${replies.length?" ("+replies.length+")":""}</button></div>
- ${replies.length?`<div class="thread-replies">${replies.map(r=>`<div class="thread-reply"><span class="reply-avatar" aria-hidden="true">Y</span><div><div class="reply-by"><b>You</b><small>${esc(dateLabel(r.createdAt))} · local preview</small></div><p>${esc(r.body)}</p></div></div>`).join("")}</div>`:""}
- ${hasReply?`<form class="reply-form" data-reply-form="${id}"><label class="sr-only" for="reply-${id}">Your reply</label><textarea id="reply-${id}" name="body" rows="2" maxlength="900" placeholder="Write a reply…" required></textarea><div><button type="button" class="secondary" data-disc-cancel>Cancel</button><button class="primary" type="submit">Add reply</button></div></form>`:""}
+ <div class="thread-actions">${agreementHtml(c)}${c.example?"":`<button class="thread-action" data-disc-reply="${id}" aria-expanded="${hasReply}">${talk} Reply${replies.length?" ("+replies.length+")":""}</button>`}</div>
+ ${replies.length?`<div class="thread-replies">${replies.map(r=>`<div class="thread-reply"><span class="reply-avatar" aria-hidden="true">CM</span><div><div class="reply-by"><b>Community member</b><small>${esc(dateLabel(r.createdAt))}</small></div><p>${esc(r.body)}</p></div></div>`).join("")}</div>`:""}
+ ${hasReply?`<form class="reply-form" data-reply-form="${id}"><label class="sr-only" for="reply-${id}">Your reply</label><textarea id="reply-${id}" name="body" rows="2" maxlength="900" placeholder="Write a reply…" required></textarea><label class="reply-email">Your email<input type="email" name="email" autocomplete="email" placeholder="you@example.com" value="${esc(rememberedEmail())}" required></label><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="reply-note">We email your reply back to you. It posts once you confirm, and your address is never shown.</p><div><button type="button" class="secondary" data-disc-cancel>Cancel</button><button class="primary" type="submit">Send confirmation email</button></div></form>`:""}
  </article>`
 }
 function forumFiltered(ignoreTopic=false){
@@ -37,11 +58,11 @@ function forumSelectedSite(){return forumState.site==="all"?"both":forumState.si
 function topicButton(key,label,count){return `<button class="forum-topic ${forumState.topic===key?"active":""}" data-forum-topic="${key}" aria-pressed="${forumState.topic===key}"><span>${esc(label)}</span><span class="forum-count">${count}</span></button>`}
 function options(items,value){return items.map(([v,label])=>`<option value="${esc(v)}" ${v===value?"selected":""}>${esc(label)}</option>`).join("")}
 function discussionPage(){return `<section class="forum-intro"><div><h1>Community Discussion</h1><p>Share your thoughts on the Shandoka and Carhenge proposals, ask questions and respond to others by topic.</p></div><button class="primary forum-start" data-comment="general">${talk} Start a discussion</button></section>
- <div class="forum-demo"><b>Design preview</b><span>Example comments are illustrative. Your comments, replies and agreements are saved only in this browser; nothing is sent or shared.</span></div>
+ <div class="forum-demo"><b>How commenting works</b><span>Enter your email with your comment. We email the comment back to you, and it posts once you confirm. No name or account is needed, and your address is never shown.</span></div>
  <div class="forum-layout"><aside class="forum-sidebar"><h2>Topics</h2><div class="forum-topic-list" id="forum-topics"></div><div class="forum-project-links"><h3>Explore the proposals</h3><a href="index.html">Shandoka comparison</a><a href="carhenge.html">Carhenge comparison</a></div></aside>
  <section class="forum-main" aria-label="Discussion feed"><div class="forum-controls"><div class="forum-site-chips" role="group" aria-label="Filter by project">${[["all","All projects"],["shandoka","Shandoka"],["carhenge","Carhenge"],["both","Both sites"]].map(([id,label])=>`<button data-forum-site="${id}" aria-pressed="${forumState.site===id}" class="${forumState.site===id?"active":""}">${label}</button>`).join("")}</div>
  <label class="forum-search"><span class="sr-only">Search discussions</span><span class="search-icon" aria-hidden="true"></span><input id="forum-query" placeholder="Search comments and replies…" type="search"></label>
- <div class="forum-filter-grid"><label>Proposal<select data-forum-filter="proposal">${options([["all","All proposals"],["Livable Telluride","Livable Telluride"],["Town’s plans","Town’s plans"],["Both proposals","Both proposals"]],forumState.proposal)}</select></label><label>Perspective<select data-forum-filter="stance">${options([["all","All perspectives"],["Like","Likes"],["Concern","Concerns"],["Suggestion","Suggestions"],["Question","Questions"]],forumState.stance)}</select></label><label>Comments<select data-forum-filter="source">${options([["all","All comments"],["mine","My local comments"],["examples","Examples"]],forumState.source)}</select></label><label>Sort<select data-forum-filter="sort">${options([["recent","Newest first"],["activity","Most replies"]],forumState.sort)}</select></label></div>
+ <div class="forum-filter-grid"><label>Proposal<select data-forum-filter="proposal">${options([["all","All proposals"],["Livable Telluride","Livable Telluride"],["Town’s plans","Town’s plans"],["Both proposals","Both proposals"]],forumState.proposal)}</select></label><label>Perspective<select data-forum-filter="stance">${options([["all","All perspectives"],["Like","Likes"],["Concern","Concerns"],["Suggestion","Suggestions"],["Question","Questions"]],forumState.stance)}</select></label><label>Comments<select data-forum-filter="source">${options([["all","All comments"],["mine","Community comments"],["examples","Examples"]],forumState.source)}</select></label><label>Sort<select data-forum-filter="sort">${options([["recent","Newest first"],["activity","Most replies"]],forumState.sort)}</select></label></div>
  </div><div class="forum-results" id="forum-summary" aria-live="polite"></div><div id="forum-feed"></div></section></div>`}
 function forumRender(){
  if(page!=="discussion")return;
@@ -58,10 +79,8 @@ function forumRender(){
 }
 function updateForumUrl(){const q=new URLSearchParams;if(forumState.site!=="all")q.set("site",forumState.site);if(forumState.topic!=="all")q.set("topic",forumState.topic);history.replaceState(null,"",location.pathname+(q.size?"?"+q:""))}
 function syncDiscussion(){if(page==="discussion")forumRender();else renderComments()}
-function addDiscussionPost(obj){const post={...obj,id:newDiscussionId(),createdAt:Date.now(),example:false,origin:page==="discussion"?"discussion":currentSite};discussionDb.posts.unshift(post);saveDiscussion();return post}
-function revealForumPost(post){Object.assign(forumState,{site:post.site,topic:post.topic,proposal:"all",stance:"all",source:"all",query:"",sort:"recent"});$("#forum-query").value="";$$("[data-forum-filter]").forEach(s=>s.value=forumState[s.dataset.forumFilter]);updateForumUrl();forumRender();document.getElementById("thread-"+post.id)?.scrollIntoView({block:"center"})}
 document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
- if(b.dataset.discAgree){const id=b.dataset.discAgree;discussionDb.agreements[id]=!discussionDb.agreements[id];saveDiscussion();syncDiscussion();$$("[data-disc-agree]").find(x=>x.dataset.discAgree===id)?.focus({preventScroll:true});return}
+ if(b.dataset.discAgree){const id=b.dataset.discAgree;const on=!discussionDb.agreements[id];discussionDb.agreements[id]=on;saveDiscussion();const hit=remotePosts.find(c=>c.id===id);if(hit){hit.agrees=Math.max(0,(hit.agrees||0)+(on?1:-1));fetch(PC_API+"/plan-comment-agree",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id,on})}).catch(()=>{})}syncDiscussion();$$("[data-disc-agree]").find(x=>x.dataset.discAgree===id)?.focus({preventScroll:true});return}
  if(b.dataset.forumTopic){forumState.topic=b.dataset.forumTopic;openReply=null;updateForumUrl();forumRender();return}
  if(b.dataset.forumSite){forumState.site=b.dataset.forumSite;openReply=null;updateForumUrl();forumRender();return}
  if(b.dataset.forumReset!==undefined){Object.assign(forumState,{site:"all",topic:"all",proposal:"all",stance:"all",source:"all",sort:"recent",query:""});$("#forum-query").value="";$$("[data-forum-filter]").forEach(s=>s.value=forumState[s.dataset.forumFilter]);updateForumUrl();forumRender();return}
@@ -70,6 +89,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)r
 });
 document.addEventListener("input",e=>{if(e.target.id==="forum-query"){forumState.query=e.target.value;forumRender()}});
 document.addEventListener("change",e=>{if(e.target.dataset.forumFilter){forumState[e.target.dataset.forumFilter]=e.target.value;forumRender()}});
-document.addEventListener("submit",e=>{const f=e.target;if(!f.dataset.replyForm)return;e.preventDefault();const id=f.dataset.replyForm,body=new FormData(f).get("body").trim();if(!body)return;discussionDb.replies[id]=[...discussionReplies(id),{id:newDiscussionId(),body,createdAt:Date.now()}];saveDiscussion();openReply=null;forumRender();document.getElementById("thread-"+id)?.scrollIntoView({block:"center"});showToast(discussionSaved?"Reply saved in this browser.":"Reply added for this visit; browser storage is unavailable.")});
+document.addEventListener("submit",async e=>{const f=e.target;if(!f.dataset.replyForm)return;e.preventDefault();const id=f.dataset.replyForm,d=new FormData(f),body=String(d.get("body")||"").trim(),email=String(d.get("email")||"").trim();if(!body||!email)return;const btn=f.querySelector("[type=submit]");btn.disabled=true;btn.textContent="Sending…";const r=await sendComment({email,body,parentId:id,website:d.get("website")||""});if(r.ok){openReply=null;forumRender();showToast(sentMessage("reply"))}else{btn.disabled=false;btn.textContent="Send confirmation email";showToast(r.msg)}});
 window.addEventListener("storage",e=>{if(e.key===discussionKey){discussionDb=readDiscussion();syncDiscussion()}});
+loadRemoteComments();
 
