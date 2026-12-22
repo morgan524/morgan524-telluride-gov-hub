@@ -1,17 +1,5 @@
 [
   {
-    "title": "Live Jazz at Chloe's: Standard Alchemy Jazz",
-    "link": "https://events.ourayridgwayevents.com/event/live-music-in-the-garden-zan-waller-stefan-davenport-1540",
-    "description": "Standard Alchemy, featuring Zan Waller on trumpet and Stefan Davenport on guitar, performs swing, cocktail jazz, and Great American Songbook standards at Chloe's Charcuterie & Wine on Sunday afternoons from 4:00 to 7:00 p.m. The recurring weekly event occasionally features special guest vocalists, with the music complemented by wine and charcuterie.",
-    "pubDate": "2026-12-20T23:00:00.000Z",
-    "endDate": "2027-02-07",
-    "source": "oray",
-    "sourceLabel": "Ouray Ridgway Calendar",
-    "category": "Community Event",
-    "location": "Chloe's Charcuterie & Wine",
-    "imageUrl": "https://localist-images.azureedge.net/photos/53950055817938/huge/4924d3606a12c233af2b47a380c304869dfaf267.jpg"
-  },
-  {
     "title": "Winter Break - Ridgway Schools",
     "link": "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
     "description": "Winter break for Ridgway Schools begins on this date, giving students and families time off during the holiday season. The break is a scheduled pause in the academic calendar for the Ridgway school district.",
@@ -76,7 +64,7 @@
     "link": "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
     "description": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
     "pubDate": "2026-12-22T20:30:00.000Z",
-    "endDate": "2027-02-18",
+    "endDate": "2027-02-19",
     "source": "oray",
     "sourceLabel": "Ouray Ridgway Calendar",
     "category": "Community Event",
@@ -98,7 +86,7 @@
     "title": "Singer Songwriter Night",
     "link": "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
     "description": "A recurring singer-songwriter showcase at The Adobe Inn, bringing together local and traveling musicians for an evening of original music. The event is part of an ongoing winter series celebrating acoustic and folk-style performance.",
-    "pubDate": "2026-12-23T00:00:00.000Z",
+    "pubDate": "2026-12-23T00:30:00.000Z",
     "endDate": "2027-02-17",
     "source": "oray",
     "sourceLabel": "Ouray Ridgway Calendar",
@@ -152,6 +140,18 @@
     "category": "Community Event",
     "location": "Orvis Hot Springs",
     "imageUrl": "https://localist-images.azureedge.net/photos/54329446861527/huge/5ff492866a14a5e49ce0e515c6d714c1010eeea6.jpg"
+  },
+  {
+    "title": "Live Jazz at Chloe's: Standard Alchemy Jazz",
+    "link": "https://events.ourayridgwayevents.com/event/live-music-in-the-garden-zan-waller-stefan-davenport-1540",
+    "description": "Standard Alchemy, featuring Zan Waller on trumpet and Stefan Davenport on guitar, performs swing, cocktail jazz, and Great American Songbook standards at Chloe's Charcuterie & Wine. The duo occasionally welcomes special guest vocalists, making for a relaxed Sunday evening of live music paired with wine and charcuterie.",
+    "pubDate": "2026-12-27T23:00:00.000Z",
+    "endDate": "2027-02-07",
+    "source": "oray",
+    "sourceLabel": "Ouray Ridgway Calendar",
+    "category": "Community Event",
+    "location": "Chloe's Charcuterie & Wine",
+    "imageUrl": "https://localist-images.azureedge.net/photos/53950055817938/huge/4924d3606a12c233af2b47a380c304869dfaf267.jpg"
   },
   {
     "title": "Community Conversation",
@@ -421,7 +421,7 @@
   {
     "title": "Community Meditation",
     "link": "https://events.ourayridgwayevents.com/event/community-meditation-1981",
-    "description": "Join us for a peer-led meditation series at the Decker Community Room. We will focus on practices for navigating Ridgway's quiet winter solitude! Free and open to the public!",
+    "description": "Join us for a peer-led meditation series at the Decker Community Room. We will focus on practices for navigating Ridgway's quiet winter solitude! Free and open to the public! NOTE: The February 11, 2026 meditation will take place in the Space to Create gallery.",
     "pubDate": "2027-01-15T01:30:00.000Z",
     "endDate": "2027-02-12",
     "source": "oray",
@@ -658,7 +658,7 @@
     "link": "https://events.ourayridgwayevents.com/event/mid-winter-break-ridgway-schools",
     "description": "Mid-winter break for Ridgway Schools, with students out of class for the holiday period. This community calendar listing marks the break dates for families in the Ridgway school district.",
     "pubDate": "2027-02-15T07:00:00.000Z",
-    "endDate": "2027-02-18",
+    "endDate": "2027-02-19",
     "source": "oray",
     "sourceLabel": "Ouray Ridgway Calendar",
     "category": "Community Event",

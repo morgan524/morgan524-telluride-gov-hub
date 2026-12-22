@@ -6,67 +6,8 @@
     <atom:link href="https://livabletelluride.org/feed-outdoors.xml" rel="self" type="application/rss+xml" />
     <description>Hikes, races, ski events, and stewardship days — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:30:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:06:32 GMT</lastBuildDate>
     <ttl>360</ttl>
-    <item>
-      <title>[Meeting] Planning and Zoning Commission Meeting — 2026-12-21</title>
-      <link>https://livabletelluride.org/gov-hub.html</link>
-      <guid isPermaLink="false">https://livabletelluride.org/meeting/norwood%7C2026-12-21%7CPlanning%20and%20Zoning%20Commission%20Meeting</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Town of Norwood • 2026-12-21
-
-The December 21, 2026 Norwood Planning and Zoning Commission Meeting agenda hasn't been posted yet.]]></description>
-      <category>Meeting</category>
-      <category>Town of Norwood</category>
-    </item>
-    <item>
-      <title>[Meeting] SMART Gondola Advisory Committee — 2026-12-21</title>
-      <link>https://livabletelluride.org/gov-hub.html</link>
-      <guid isPermaLink="false">https://livabletelluride.org/meeting/smart%7C2026-12-21%7CSMART%20Gondola%20Advisory%20Committee</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[SMART Transit • 2026-12-21
-
-The December 21 SMART Gondola Advisory Committee agenda hasn't been posted yet.]]></description>
-      <category>Meeting</category>
-      <category>SMART Transit</category>
-    </item>
-    <item>
-      <title>[Meeting] Planning and Zoning Commission 12.21.2026 P&amp;amp;Z BOA Metting Cancelled Meeting — 2026-12-21</title>
-      <link>https://livabletelluride.org/gov-hub.html</link>
-      <guid isPermaLink="false">https://livabletelluride.org/meeting/norwood%7C2026-12-21%7CPlanning%20and%20Zoning%20Commission%2012.21.2026%20P%26amp%3BZ%20BOA%20Metting%20Cancelled%20Meeting</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Town of Norwood • 2026-12-21
-
-The December 21 Norwood Planning and Zoning Commission / Board of Adjustment meeting has been cancelled.]]></description>
-      <category>Meeting</category>
-      <category>Town of Norwood</category>
-    </item>
-    <item>
-      <title>⚡ [Meeting] Board of County Commissioner Special Meeting — 2026-12-21</title>
-      <link>https://livabletelluride.org/gov-hub.html</link>
-      <guid isPermaLink="false">https://livabletelluride.org/meeting/county%7C2026-12-21%7CBoard%20of%20County%20Commissioner%20Special%20Meeting</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[San Miguel County • 2026-12-21
-
-A short, focused session — just one substantive item on the table. Finance Director Ramona Rummel brings the annual levy certification: the Board of County Commissioners (BOCC) votes to certify the mill levies and revenue figures for all taxing entities operating in San Miguel County for 2027. It's a required step in the budget calendar, not a discretionary one, and the meeting is set to adjourn by 9:45 AM.
-
-⚡ Why it matters: BOCC votes to certify 2027 mill levies for all county taxing entities.]]></description>
-      <category>Meeting</category>
-      <category>San Miguel County</category>
-    </item>
-    <item>
-      <title>⚡ [Meeting] Ouray City Council Regular Meeting — 2026-12-21</title>
-      <link>https://livabletelluride.org/gov-hub.html</link>
-      <guid isPermaLink="false">https://livabletelluride.org/meeting/ouraycity%7C2026-12-21%7COuray%20City%20Council%20Regular%20Meeting</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[ouraycity • 2026-12-21
-
-Two ordinances reach second reading and public hearing: one amending the municipal code's fire department provisions, the other adjusting membership of the Main Street Committee. A third ordinance — first reading — would impose time, place and manner restrictions on natural medicine facilities, the kind of local regulation Colorado municipalities have been working through since voters legalized psychedelic-assisted therapy. On the resolution side, Council takes up a second amendment to the Mineral Farms water use agreement (extending service outside city limits), a memorandum of understanding (MOU) with Ouray County, a commercial lease for city office space at 320 Sixth Avenue, a vision statement for the Ouray Ice Park, and a master service agreement with Circular Action Alliance for participation in the state's producer responsibility recycling program. The consent agenda covers routine liquor and event permits for the Friends of the Wright Opera House and Cie Gallery.
-
-⚡ Why it matters: Two ordinances get public hearings; a third would regulate natural medicine facilities.]]></description>
-      <category>Meeting</category>
-      <category>ouraycity</category>
-    </item>
     <item>
       <title>[Meeting] Regular Board Meeting — 2026-12-24</title>
       <link>https://livabletelluride.org/gov-hub.html</link>
@@ -77,6 +18,17 @@ Two ordinances reach second reading and public hearing: one amending the municip
 The December 24, 2026 Regular Board Meeting agenda hasn't been posted yet.]]></description>
       <category>Meeting</category>
       <category>Telluride Medical Center</category>
+    </item>
+    <item>
+      <title>[Meeting] Open Space Commission Meeting — 2026-12-28</title>
+      <link>https://sanmiguelcoco.portal.civicclerk.com/event/1060/files</link>
+      <guid isPermaLink="false">https://livabletelluride.org/meeting/county%7C2026-12-28%7COpen%20Space%20Commission%20Meeting</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[San Miguel County • 2026-12-28
+
+Upcoming San Miguel County meeting. The agenda hasn’t been posted yet — details will follow closer to the meeting.]]></description>
+      <category>Meeting</category>
+      <category>San Miguel County</category>
     </item>
   </channel>
 </rss>

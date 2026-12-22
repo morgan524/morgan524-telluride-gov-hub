@@ -1,5 +1,13 @@
 [
   {
+    "title": "Newscast 12-21-26",
+    "source": "KOTO Community Radio",
+    "date": "December 22, 2026",
+    "newsTopic": "public-safety",
+    "copy": "Telluride Fire Investigates Mountain Village House Fire; Solstice Invites to Standstill; A Look Back: Skijoring Takes Main Street by Storm",
+    "href": "https://koto.org/news/newscast-12-21-26/"
+  },
+  {
     "title": "Newscast 12-18-26",
     "source": "KOTO Community Radio",
     "date": "December 19, 2026",
@@ -54,13 +62,5 @@
     "newsTopic": "community",
     "copy": "Telski Announces Terrain for Opening Day; Menorah Lighting Illuminates the Darkness; Local Poets Bring Words and Birds",
     "href": "https://koto.org/news/newscast-12-9-26/"
-  },
-  {
-    "title": "Newscast 12-7-26",
-    "source": "KOTO Community Radio",
-    "date": "December 8, 2026",
-    "newsTopic": "housing",
-    "copy": "Montrose Helps County Meet Housing Goals; Backcountry Chats are Back",
-    "href": "https://koto.org/news/newscast-12-7-26/"
   }
 ]

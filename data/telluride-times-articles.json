@@ -84,6 +84,18 @@
     "imgHiRes": true
   },
   {
+    "title": "Telluride Rewind",
+    "source": "Telluride Times",
+    "date": "December 19, 2026",
+    "firstSeen": "2026-12-19",
+    "newsTopic": "community",
+    "copy": "The Roma Bar & Café marked its 100th year of operation in 1997, then home to an 1860 Brunswick bar and fireside dining — that bar still anchors the downstairs at Wood Ear today. And in December 2001, Prospect Bowl finally opened after 30-plus years in the making, drawing nearly the whole mountain to its fresh runs on day one.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news/article_81e0caef-b250-4bef-9b96-e7345905f15e.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/47/547a9efb-c471-4519-9c94-d67cb59093ac/6b256bec1b1f9.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "THD board votes unanimously to end partnership talks with CommonSpirit",
     "source": "Telluride Times",
     "date": "December 18, 2026",
@@ -129,18 +141,6 @@
     "claudeSummary": true,
     "href": "https://www.telluridenews.com/sports/article_af1cbe6b-0c8a-4f85-a748-23e413a02234.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/3c/93c5cdce-6397-4d32-bde6-0b8b66abe132/6b205a690f197.image.jpg",
-    "imgHiRes": true
-  },
-  {
-    "title": "Telluride Rewind",
-    "source": "Telluride Times",
-    "date": "December 19, 2026",
-    "firstSeen": "2026-12-19",
-    "newsTopic": "community",
-    "copy": "The Roma Bar & Café marked its 100th year of operation in 1997, then home to an 1860 Brunswick bar and fireside dining — that bar still anchors the downstairs at Wood Ear today. And in December 2001, Prospect Bowl finally opened after 30-plus years in the making, drawing nearly the whole mountain to its fresh runs on day one.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/news/article_81e0caef-b250-4bef-9b96-e7345905f15e.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/47/547a9efb-c471-4519-9c94-d67cb59093ac/6b256bec1b1f9.image.jpg",
     "imgHiRes": true
   },
   {
@@ -769,55 +769,6 @@
     "imgHiRes": true
   },
   {
-    "title": "What’s a wet-bulb temperature? And why does it matter?",
-    "source": "Telluride Times",
-    "date": "December 8, 2026",
-    "firstSeen": "2026-12-09",
-    "newsTopic": "community",
-    "copy": "Snowmaking doesn't depend on the air temperature you see on your phone — it relies on \"wet-bulb\" temperature, which factors in humidity. In November, only about 20–27% of nights met usable snowmaking conditions, with the best days clustered in the final week. A Grand Junction NWS meteorologist confirmed the month ran warmer and wetter than the historical norm this region is used to.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/news/article_52ca4ba0-3844-42c8-912d-c9f80533b4e3.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/7/b4/7b481e2c-0092-452c-ba36-385dab30c19e/6b17eeadbd625.image.jpg",
-    "imgHiRes": true
-  },
-  {
-    "title": "Ski resort provides terrain info for opening day",
-    "source": "Telluride Times",
-    "date": "December 8, 2026",
-    "firstSeen": "2026-12-08",
-    "newsTopic": "recreation",
-    "copy": "Snowbird is opening limited terrain for the weekend, with Gad Pocket Park likely Friday and Big Billie's area Saturday–Sunday Dec. 12–13 as hike-to only via the 4-to-6 Road from Lift 4 top. Groomed runs limited to Woozleys down to Phir Loop. Meadows, Lift 5, Lift 10 uphill access, and most lifts remain closed.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/news/article_f5e8b203-e426-474a-841e-bc3669aa2894.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
-    "imgHiRes": true
-  },
-  {
-    "title": "Ski ev'ry mountain, delve ev'ry dungeon: 'Don't be shy' at Gay Ski Week",
-    "source": "Telluride Times",
-    "date": "December 8, 2026",
-    "firstSeen": "2026-12-08",
-    "newsTopic": "recreation",
-    "copy": "Telluride Gay Ski Week returns Feb. 27–March 6, 2027, with Gus Kenworthy — THS grad and Olympic slopestyle silver medalist — back as host. New events include a Dungeon Party, Tea Dance, and Drag Brunch with bottomless mimosas at the Elks Lodge. Tickets for party nights go on sale Dec. 8.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/news/article_5dfd1321-4da1-4d8a-ad61-5f85d6e680a3.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/74/07467e7f-0354-4d71-84c8-28921405126d/6b1752e7c2a27.image.jpg",
-    "imgHiRes": true
-  },
-  {
-    "title": "What to know about San Miguel County’s 2027 budget",
-    "source": "Telluride Times",
-    "date": "December 8, 2026",
-    "firstSeen": "2026-12-08",
-    "newsTopic": "government",
-    "copy": "San Miguel County's 2027 draft budget projects $40.2 million in revenue against $40.7 million in expenses — a small gap of about $477,000. Road and Bridge, Public Health, and Human Services funds face deficits, while the General Fund stays in the black. Property tax collections will come in lower due to state-mandated levy limits.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/opinion/columnists/article_7a1150af-7bec-42e7-b815-6e44c14d3834.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/7a/97a3729b-0dfa-44d5-a395-9a00983944b6/6b16d826353b1.image.jpg",
-    "isLetter": true,
-    "imgHiRes": true
-  },
-  {
     "title": "Town Council adopts 2027 fees and charges",
     "source": "Town of Telluride",
     "date": "November 24, 2026",
@@ -840,7 +791,7 @@
   {
     "title": "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     "source": "Town of Ridgway",
-    "date": "December 21, 2026",
+    "date": "December 22, 2026",
     "firstSeen": "2026-12-09",
     "newsTopic": "housing",
     "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",

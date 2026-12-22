@@ -5,8 +5,9 @@
     "date": "2027-01-12 10:00:00",
     "endDate": "2027-01-12 12:00:00",
     "location": "Ridgway, CO",
-    "copy": "",
-    "imageUrl": "https://sherbino.org/wp-content/uploads/2023/01/Vet-Coffee.png"
+    "copy": "A recurring monthly gathering hosted by the Welcome Home Alliance brings veterans together for coffee at the Sherbino in Ridgway. The event offers a casual space for veterans to connect with one another and with community support resources.",
+    "imageUrl": "https://sherbino.org/wp-content/uploads/2023/01/Vet-Coffee.png",
+    "description": "A recurring monthly gathering hosted by the Welcome Home Alliance brings veterans together for coffee at the Sherbino in Ridgway. The event offers a casual space for veterans to connect with one another and with community support resources."
   },
   {
     "title": "2026 Sundance Short Film Tour",
@@ -14,8 +15,9 @@
     "date": "2027-01-12 18:00:00",
     "endDate": "2027-01-12 19:30:00",
     "location": "The Sherbino, Ridgway",
-    "copy": "@ Doors: 5:30 PM || Films: 6:00 PM || $15 General Admission / $9 Senior ***AUDIENCE ADVISORY: This production contains adult language and mature subject matter that may not be suitable for all audiences. ** The 2026 Sundance Film Festival Short Film Tour, presented by Ketel One Vodka, is a curated collection of six standout short films from this year’s Festival, including three Festival Award–winning titles. This 99-minute program offers a mix of stories that highlight bold perspectives and next-gen storytellers.  The 2026 Sundance Film Festival Short Film Tour provides a curated glimpse into the Festival’s selections, highlighting the depth of narrative possibilities explored in the short film format. …",
-    "imageUrl": "https://sherbino.org/wp-content/uploads/2026/12/Sundance-Shorts-Films-banner-1.png"
+    "copy": "The 2026 Sundance Film Festival Short Film Tour brings a curated selection of short films from the renowned Sundance Film Festival to The Sherbino in Ridgway. The program contains adult language and mature subject matter that may not be suitable for all audiences.",
+    "imageUrl": "https://sherbino.org/wp-content/uploads/2026/12/Sundance-Shorts-Films-banner-1.png",
+    "description": "The 2026 Sundance Film Festival Short Film Tour brings a curated selection of short films from the renowned Sundance Film Festival to The Sherbino in Ridgway. The program contains adult language and mature subject matter that may not be suitable for all audiences."
   },
   {
     "title": "An Evening with Emotional Rescue – A Rolling Stones Tribute Band",
@@ -23,8 +25,9 @@
     "date": "2027-01-15 19:30:00",
     "endDate": "2027-01-15 21:15:00",
     "location": "The Sherbino, Ridgway",
-    "copy": "@ Doors at 7:00 PM || Show at 7:30 PM || Dancehall-style show with limited seating || Tickets: $28 advance / $32 day of show A limited number of reserved tables are available. General Admission tickets can be found below the venue diagram, while reserved tables can be selected by hovering over the diagram. Limited GA seating is available in the bar area. Let's Get 2027 Rolling! We're kicking off 2027 with a PARTY at the Sherbino! Join us on Friday, January 15, for Emotional Rescue, a high-energy Rolling Stones tribute band that brings the legendary music, swagger and spirit of the Stones to Ridgway, Colorado. Grab your friends, dust off your dancing shoes and get ready for an unforgettable night of rock 'n' roll! …",
-    "imageUrl": "https://sherbino.org/wp-content/uploads/2026/12/sherb-and-wca-EVENT-BANNERS-2027-1920-x-1080.png"
+    "copy": "Emotional Rescue brings their Rolling Stones tribute show to The Sherbino in Ridgway for a dancehall-style evening with limited seating. Doors open at 7:00 PM and the show begins at 7:30 PM, with advance tickets available at a lower price than day-of-show entry and a limited number of reserved tables alongside general admission options.",
+    "imageUrl": "https://sherbino.org/wp-content/uploads/2026/12/sherb-and-wca-EVENT-BANNERS-2027-1920-x-1080.png",
+    "description": "Emotional Rescue brings their Rolling Stones tribute show to The Sherbino in Ridgway for a dancehall-style evening with limited seating. Doors open at 7:00 PM and the show begins at 7:30 PM, with advance tickets available at a lower price than day-of-show entry and a limited number of reserved tables alongside general admission options."
   },
   {
     "title": "The Sherbino Presents: \"Roots So Deep (You Can See the Devil Down There)\" Documentary Film",
@@ -32,7 +35,8 @@
     "date": "2027-01-19 18:00:00",
     "endDate": "2027-01-19 20:00:00",
     "location": "The Sherbino, Ridgway",
-    "copy": "@ Doors at 5:30 pm || Film at 6:00 pm || $15 General Admission || $9 Student & Seniors (18-\\65+) Guided by director and wrangler of scientists Peter Byck, Roots So Deep (you can see the devil down there) is a four-part documentary series that explores the world of adaptive cattle farmers and their conventional farming neighbors. We'll screen Episode 1 \"Mavericks & Meadowlarks\" and Episode 4 \"One Lane Road Ahead\" Run time is 1 hour per episode. There will be an intermission. Alongside this journey, a team of pioneering scientists conduct groundbreaking research, investigating the costs and benefits of grazing practices in harmony with nature versus those in conflict with it. Can an underutilized way to graze cattle, that mimics the way bison once roamed the land, help get farmers out of debt, restore our depleted soils, rebuild wildlife habitat and draw down huge amounts of carbon? …",
-    "imageUrl": "https://sherbino.org/wp-content/uploads/2026/12/Roots-So-Deep-banner-Jan-19-1.png"
+    "copy": "A documentary film screening at The Sherbino in Ridgway, featuring \"Roots So Deep (You Can See the Devil Down There),\" a four-part series directed by Peter Byck that explores adaptive cattle farming and its relationship to the natural world. The film examines the work of farmers and scientists engaged with regenerative land practices.",
+    "imageUrl": "https://sherbino.org/wp-content/uploads/2026/12/Roots-So-Deep-banner-Jan-19-1.png",
+    "description": "A documentary film screening at The Sherbino in Ridgway, featuring \"Roots So Deep (You Can See the Devil Down There),\" a four-part series directed by Peter Byck that explores adaptive cattle farming and its relationship to the natural world. The film examines the work of farmers and scientists engaged with regenerative land practices."
   }
 ]
