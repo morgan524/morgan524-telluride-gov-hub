@@ -1030,6 +1030,8 @@ const PC_SITES = ["shandoka", "carhenge", "both"];
 const PC_PROPOSALS = ["Livable Telluride", "Town’s plans", "Both proposals"];
 const PC_TOPICS = ["housing", "parking", "cost", "schedule", "engineering", "contract", "general"];
 const PC_STANCES = ["Like", "Concern", "Suggestion", "Question"];
+// Where the commenter lives: required on every comment and reply (Morgan, 2026-12-22).
+const PC_LIVES = ["Telluride", "Mountain Village", "Lawson Hill", "Deep Creek and Down Valley", "San Miguel County", "Other"];
 const PC_MODEL = "claude-opus-4-8";
 
 const pcEsc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -1191,6 +1193,8 @@ async function handlePlanComment(request, env, ctx) {
   // Display name: required, but it need not be a real name (Morgan, 2026-12-21).
   const name = String((d && d.name) || "").replace(/[\u0000-\u001f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 60);
   if (!name) return json({ ok: false, msg: "Add a name to show with your comment. It does not have to be your real name." }, 400);
+  const lives = PC_LIVES.includes(String((d && d.lives) || "")) ? String(d.lives) : "";
+  if (!lives) return json({ ok: false, msg: "Choose where you live. If the choices are missing, reload the page." }, 400);
   if (d.website) return json({ ok: true }); // honeypot field: bots fill it, people never see it
 
   const parentId = /^[A-Za-z0-9_-]{8,40}$/.test(String(d.parentId || "")) ? String(d.parentId) : "";
@@ -1211,7 +1215,7 @@ async function handlePlanComment(request, env, ctx) {
   const id = b64url(crypto.getRandomValues(new Uint8Array(15)));
   const now = Date.now(), exp = now + PC_TTL_MS;
   const rec = {
-    status: "pending", email, name, body, flagged: verdict.flag, alt: verdict.alternative, reason: verdict.reason,
+    status: "pending", email, name, lives, body, flagged: verdict.flag, alt: verdict.alternative, reason: verdict.reason,
     site: parent ? parent.site : pcPick(d.site, PC_SITES, "both"),
     proposal: parent ? parent.proposal : pcPick(d.proposal, PC_PROPOSALS, "Both proposals"),
     topic: parent ? parent.topic : pcPick(d.topic, PC_TOPICS, "general"),
@@ -1312,7 +1316,7 @@ async function handlePlanComments(request, env) {
     } }) });
     const posts = (rows || []).filter(r => r.document).map(r => {
       const c = pcDecode(r.document);
-      return { id: r.document.name.split("/").pop(), name: c.name || "", body: c.body || "", site: c.site, proposal: c.proposal, topic: c.topic,
+      return { id: r.document.name.split("/").pop(), name: c.name || "", lives: c.lives || "", body: c.body || "", site: c.site, proposal: c.proposal, topic: c.topic,
         stance: c.stance || "", feature: c.feature || "", parentId: c.parentId || "", createdAt: c.publishedAt || c.createdAt || 0, agrees: c.agrees || 0, disagrees: c.disagrees || 0 };
     });
     return new Response(JSON.stringify({ ok: true, posts }), { headers: { ...cors, "Cache-Control": "public, max-age=20" } });

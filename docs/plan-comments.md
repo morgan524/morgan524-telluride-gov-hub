@@ -47,3 +47,14 @@ email offers a reworded version, and the writer posts that version or nothing.
   in the Firebase console (or delete the document).
 - The Worker needs `FIREBASE_SERVICE_ACCOUNT`, `ANTHROPIC_API_KEY`,
   `CUSTOMERIO_APP_API_KEY`, and the Customer.io track credentials.
+
+## Where the commenter lives (required, 2026-12-22)
+
+Every comment and reply must carry `lives`, one of: Telluride, Mountain
+Village, Lawson Hill, Deep Creek and Down Valley, San Miguel County, Other.
+The list is duplicated in `PC_LIVES` (Worker) and `LIVES`
+(`plan/discussion.js`); change both together. The Worker rejects a submission
+without a valid value. It is stored on the `plan_comments` record, returned by
+`/plan-comments`, and shown beside the name ("Lives in Telluride"; "Other"
+shows as "Lives elsewhere"). Comments posted before this date have none and
+show nothing.
