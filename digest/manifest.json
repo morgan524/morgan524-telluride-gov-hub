@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-19 04:37 UTC",
+  "generated": "2026-12-22 19:42 UTC",
   "digests": {
     "weekly": {
       "name": "The Week Ahead Outlook",
-      "subject": "The Week Ahead Outlook - December 21 - December 27, 2026",
-      "covers": "Mon Dec 21 to Sun Dec 27, 2026",
-      "weekStart": "2026-12-21",
+      "subject": "The Week Ahead Outlook - December 28 - January 3, 2027",
+      "covers": "Mon Dec 28 to Sun Jan 3, 2027",
+      "weekStart": "2026-12-28",
       "audience": "Weekly Update",
       "file": "digest/week.html"
     },
