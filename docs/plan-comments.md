@@ -3,8 +3,9 @@
 Shared comments for `/plan/` (`plan/discussion.html`, plus the preview block on
 the two comparison pages). Built 2026-12-21.
 
-**Rule (Morgan, 2026-12-21):** no names and no accounts. A visitor gives an
-email address, and **every** comment or reply is confirmed from an email that
+**Rule (Morgan, 2026-12-21):** no accounts. A visitor gives an email address
+and, optionally, a name; a blank name posts as "Community member". The name is
+not verified. The visitor gives the address, and **every** comment or reply is confirmed from an email that
 quotes it back. There is no "this address already verified" shortcut, because
 an address typed into a form proves nothing. A comment that is mean, or aimed
 at a person rather than at a plan or decision, is never posted as written: the

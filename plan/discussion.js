@@ -11,6 +11,11 @@ const emailKey="livable-telluride-comment-email";
 let remotePosts=[],remoteReplies={},remoteLoaded=false,remoteFailed=false;
 function rememberedEmail(){try{return localStorage.getItem(emailKey)||""}catch{return ""}}
 function rememberEmail(v){try{localStorage.setItem(emailKey,v)}catch{}}
+const nameKey="livable-telluride-comment-name";
+function rememberedName(){try{return localStorage.getItem(nameKey)||""}catch{return ""}}
+function rememberName(v){try{localStorage.setItem(nameKey,v)}catch{}}
+const whoName=c=>c.example?"Example comment":(c.name||"Community member");
+const whoInitials=c=>c.example?"EX":c.name?c.name.split(/\s+/).slice(0,2).map(w=>w[0]).join("").toUpperCase():"CM";
 async function loadRemoteComments(){
  try{const r=await fetch(PC_API+"/plan-comments",{cache:"no-store"}),j=await r.json();if(!j.ok)throw 0;
   const tops=[],reps={};for(const c of j.posts||[]){if(c.parentId)(reps[c.parentId]=reps[c.parentId]||[]).push(c);else tops.push({...c,example:false})}
@@ -21,7 +26,7 @@ async function loadRemoteComments(){
 }
 async function sendComment(obj){
  try{const r=await fetch(PC_API+"/plan-comment",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(obj)}),j=await r.json().catch(()=>({}));
-  if(j.ok){rememberEmail(obj.email);return {ok:true,flagged:!!j.flagged}}
+  if(j.ok){rememberEmail(obj.email);rememberName(obj.name||"");return {ok:true,flagged:!!j.flagged}}
   return {ok:false,msg:j.msg||"We couldn't send that. Please try again."}}
  catch{return {ok:false,msg:"We couldn't reach the server. Check your connection and try again."}}
 }
@@ -38,16 +43,16 @@ function dateLabel(t){if(!t)return "";try{return new Intl.DateTimeFormat(undefin
 function agreementHtml(c){let active=!!discussionDb.agreements[c.id],n=Math.max(c.agrees||0,active?1:0);return `<button class="thread-action agree-action" data-disc-agree="${esc(c.id)}" aria-pressed="${active}"><span aria-hidden="true">${active?"♥":"♡"}</span> ${active?"Agreed":"Agree"}${n?" · "+n:""}</button>`}
 function discussionPost(c,compact=false){
  const replies=discussionReplies(c.id),src=sourceForPost(c),id=esc(c.id),hasReply=openReply===c.id;
- if(compact)return `<article class="comment"><div class="avatar" aria-hidden="true">${c.example?"EX":"CM"}</div><div><div class="comment-head"><span>${c.example?"Example comment":"Community member"}</span><span class="stance ${esc(c.stance.toLowerCase())}">${esc(c.stance)}</span><span class="meta">${esc(c.proposal)}${c.feature?" · "+esc(c.feature):""}</span></div><p class="discussion-body">${esc(c.body)}</p><div class="preview-actions">${agreementHtml(c)}<a class="thread-action" href="${discussionForumUrl(c.site,c.topic,c.id)}">${replies.length?replies.length+" "+(replies.length===1?"reply":"replies"):"Open discussion"}</a></div></div></article>`;
+ if(compact)return `<article class="comment"><div class="avatar" aria-hidden="true">${esc(whoInitials(c))}</div><div><div class="comment-head"><span>${esc(whoName(c))}</span><span class="stance ${esc(c.stance.toLowerCase())}">${esc(c.stance)}</span><span class="meta">${esc(c.proposal)}${c.feature?" · "+esc(c.feature):""}</span></div><p class="discussion-body">${esc(c.body)}</p><div class="preview-actions">${agreementHtml(c)}<a class="thread-action" href="${discussionForumUrl(c.site,c.topic,c.id)}">${replies.length?replies.length+" "+(replies.length===1?"reply":"replies"):"Open discussion"}</a></div></div></article>`;
  return `<article class="thread-card" id="thread-${id}">
- <div class="thread-person"><div class="thread-avatar ${c.example?"example":""}" aria-hidden="true">${c.example?"EX":"CM"}</div><div class="thread-person-info"><b>${c.example?"Example comment":"Community member"}</b><small>${c.example?"Illustrative prompt · not a real submission":esc(dateLabel(c.createdAt))}</small></div><span class="stance ${esc(c.stance.toLowerCase())}">${esc(c.stance)}</span></div>
+ <div class="thread-person"><div class="thread-avatar ${c.example?"example":""}" aria-hidden="true">${esc(whoInitials(c))}</div><div class="thread-person-info"><b>${esc(whoName(c))}</b><small>${c.example?"Illustrative prompt · not a real submission":esc(dateLabel(c.createdAt))}</small></div><span class="stance ${esc(c.stance.toLowerCase())}">${esc(c.stance)}</span></div>
  <div class="thread-tags"><span class="thread-site ${esc(c.site)}">${esc(siteNames[c.site]||"Both sites")}</span><span class="thread-proposal">${esc(c.proposal)}</span></div>
  ${c.feature?`<div class="thread-feature">Regarding: <b>${esc(c.feature)}</b></div>`:""}
  <p class="thread-body">${esc(c.body)}</p>
  ${src?`<a class="thread-source" href="${src}">View ${c.site==="carhenge"?"Carhenge":"Shandoka"} comparison</a>`:""}
  <div class="thread-actions">${agreementHtml(c)}${c.example?"":`<button class="thread-action" data-disc-reply="${id}" aria-expanded="${hasReply}">${talk} Reply${replies.length?" ("+replies.length+")":""}</button>`}</div>
- ${replies.length?`<div class="thread-replies">${replies.map(r=>`<div class="thread-reply"><span class="reply-avatar" aria-hidden="true">CM</span><div><div class="reply-by"><b>Community member</b><small>${esc(dateLabel(r.createdAt))}</small></div><p>${esc(r.body)}</p></div></div>`).join("")}</div>`:""}
- ${hasReply?`<form class="reply-form" data-reply-form="${id}"><label class="sr-only" for="reply-${id}">Your reply</label><textarea id="reply-${id}" name="body" rows="2" maxlength="900" placeholder="Write a reply…" required></textarea><label class="reply-email">Your email<input type="email" name="email" autocomplete="email" placeholder="you@example.com" value="${esc(rememberedEmail())}" required></label><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="reply-note">We email your reply back to you. It posts once you confirm, and your address is never shown.</p><div><button type="button" class="secondary" data-disc-cancel>Cancel</button><button class="primary" type="submit">Send confirmation email</button></div></form>`:""}
+ ${replies.length?`<div class="thread-replies">${replies.map(r=>`<div class="thread-reply"><span class="reply-avatar" aria-hidden="true">${esc(whoInitials(r))}</span><div><div class="reply-by"><b>${esc(whoName(r))}</b><small>${esc(dateLabel(r.createdAt))}</small></div><p>${esc(r.body)}</p></div></div>`).join("")}</div>`:""}
+ ${hasReply?`<form class="reply-form" data-reply-form="${id}"><label class="sr-only" for="reply-${id}">Your reply</label><textarea id="reply-${id}" name="body" rows="2" maxlength="900" placeholder="Write a reply…" required></textarea><label class="reply-email">Your name (optional)<input type="text" name="name" autocomplete="name" maxlength="60" placeholder="Leave blank to post anonymously" value="${esc(rememberedName())}"></label><label class="reply-email">Your email<input type="email" name="email" autocomplete="email" placeholder="you@example.com" value="${esc(rememberedEmail())}" required></label><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="reply-note">We email your reply back to you. It posts once you confirm. Your email address is never shown.</p><div><button type="button" class="secondary" data-disc-cancel>Cancel</button><button class="primary" type="submit">Send confirmation email</button></div></form>`:""}
  </article>`
 }
 function forumFiltered(ignoreTopic=false){
@@ -58,7 +63,7 @@ function forumSelectedSite(){return forumState.site==="all"?"both":forumState.si
 function topicButton(key,label,count){return `<button class="forum-topic ${forumState.topic===key?"active":""}" data-forum-topic="${key}" aria-pressed="${forumState.topic===key}"><span>${esc(label)}</span><span class="forum-count">${count}</span></button>`}
 function options(items,value){return items.map(([v,label])=>`<option value="${esc(v)}" ${v===value?"selected":""}>${esc(label)}</option>`).join("")}
 function discussionPage(){return `<section class="forum-intro"><div><h1>Community Discussion</h1><p>Share your thoughts on the Shandoka and Carhenge proposals, ask questions and respond to others by topic.</p></div><button class="primary forum-start" data-comment="general">${talk} Start a discussion</button></section>
- <div class="forum-demo"><b>How commenting works</b><span>Enter your email with your comment. We email the comment back to you, and it posts once you confirm. No name or account is needed, and your address is never shown.</span></div>
+ <div class="forum-demo"><b>How commenting works</b><span>Enter your email with your comment. We email the comment back to you, and it posts once you confirm. Add your name or leave it blank to post anonymously. No account is needed, and your email address is never shown.</span></div>
  <div class="forum-layout"><aside class="forum-sidebar"><h2>Topics</h2><div class="forum-topic-list" id="forum-topics"></div><div class="forum-project-links"><h3>Explore the proposals</h3><a href="index.html">Shandoka comparison</a><a href="carhenge.html">Carhenge comparison</a></div></aside>
  <section class="forum-main" aria-label="Discussion feed"><div class="forum-controls"><div class="forum-site-chips" role="group" aria-label="Filter by project">${[["all","All projects"],["shandoka","Shandoka"],["carhenge","Carhenge"],["both","Both sites"]].map(([id,label])=>`<button data-forum-site="${id}" aria-pressed="${forumState.site===id}" class="${forumState.site===id?"active":""}">${label}</button>`).join("")}</div>
  <label class="forum-search"><span class="sr-only">Search discussions</span><span class="search-icon" aria-hidden="true"></span><input id="forum-query" placeholder="Search comments and replies…" type="search"></label>
@@ -89,7 +94,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)r
 });
 document.addEventListener("input",e=>{if(e.target.id==="forum-query"){forumState.query=e.target.value;forumRender()}});
 document.addEventListener("change",e=>{if(e.target.dataset.forumFilter){forumState[e.target.dataset.forumFilter]=e.target.value;forumRender()}});
-document.addEventListener("submit",async e=>{const f=e.target;if(!f.dataset.replyForm)return;e.preventDefault();const id=f.dataset.replyForm,d=new FormData(f),body=String(d.get("body")||"").trim(),email=String(d.get("email")||"").trim();if(!body||!email)return;const btn=f.querySelector("[type=submit]");btn.disabled=true;btn.textContent="Sending…";const r=await sendComment({email,body,parentId:id,website:d.get("website")||""});if(r.ok){openReply=null;forumRender();showToast(sentMessage("reply"))}else{btn.disabled=false;btn.textContent="Send confirmation email";showToast(r.msg)}});
+document.addEventListener("submit",async e=>{const f=e.target;if(!f.dataset.replyForm)return;e.preventDefault();const id=f.dataset.replyForm,d=new FormData(f),body=String(d.get("body")||"").trim(),email=String(d.get("email")||"").trim();if(!body||!email)return;const btn=f.querySelector("[type=submit]");btn.disabled=true;btn.textContent="Sending…";const r=await sendComment({email,body,name:String(d.get("name")||"").trim(),parentId:id,website:d.get("website")||""});if(r.ok){openReply=null;forumRender();showToast(sentMessage("reply"))}else{btn.disabled=false;btn.textContent="Send confirmation email";showToast(r.msg)}});
 window.addEventListener("storage",e=>{if(e.key===discussionKey){discussionDb=readDiscussion();syncDiscussion()}});
 loadRemoteComments();
 

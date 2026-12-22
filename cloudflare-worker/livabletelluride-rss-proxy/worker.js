@@ -1089,7 +1089,7 @@ async function pcHash(s) {
 }
 
 // ── Tone check. Returns {flag, reason, alternative} or null if it couldn't run. ──
-async function pcReview(env, ctx, body) {
+async function pcReview(env, ctx, body, name) {
   if (!env.ANTHROPIC_API_KEY) return null;
   const sys = "You review comments for a small-town public discussion page in Telluride, Colorado, about two housing and "
     + "parking proposals (Shandoka Lot L and Carhenge). Blunt disagreement with a plan, a design, a cost, a decision, the Town "
@@ -1100,7 +1100,8 @@ async function pcReview(env, ctx, body) {
     + "neighbor, another commenter). Naming a person neutrally, for example to cite what they said or to ask them a question, "
     + "is fine. When you flag, write an alternative that keeps the writer's whole point, facts, requests and plain voice, at "
     + "about the same length, with the meanness removed and the criticism redirected from the person to the plan, decision or "
-    + "action. Do not add opinions, facts or politeness padding the writer did not express, and do not use dashes as "
+    + "action. If a display name is given and it is itself an insult, a slur or obscene, flag the comment and say so in the reason. "
+    + "Do not add opinions, facts or politeness padding the writer did not express, and do not use dashes as "
     + "punctuation. Reply with ONLY a JSON object: {\"flag\": true|false, \"reason\": \"one plain sentence addressed to the "
     + "writer, 20 words or fewer, empty when not flagged\", \"alternative\": \"the reworded comment, empty when not flagged\"}.";
   try {
@@ -1108,7 +1109,7 @@ async function pcReview(env, ctx, body) {
       method: "POST",
       headers: { "Content-Type": "application/json", "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
       body: JSON.stringify({ model: PC_MODEL, max_tokens: 900, system: sys,
-        messages: [{ role: "user", content: "COMMENT:\n" + body }] }),
+        messages: [{ role: "user", content: (name ? "NAME THE WRITER WANTS SHOWN: " + name + "\n\n" : "") + "COMMENT:\n" + body }] }),
     });
     if (!r.ok) return null;
     const out = await r.json();
@@ -1138,14 +1139,15 @@ function pcEmailHtml(o) {
     <div style="font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:#e7b24a">Livable Telluride Plan</div>
     <div style="font-size:21px;font-weight:700;margin-top:4px">${o.flagged ? "A suggested rewording of your " + o.kind : "Confirm your " + o.kind}</div></div>
   <div style="border:1px solid #e6e9e6;border-top:0;border-radius:0 0 8px 8px;padding:22px 24px">`;
+  const as = `<p style="margin:0 0 18px">It will be shown as: <b>${o.name ? pcEsc(o.name) : "Community member (anonymous)"}</b></p>`;
   const foot = `<p style="font-size:16px;color:#41514b;margin:22px 0 0">Nothing is posted until you choose. Your email address is never shown on the site. If you did not write this, ignore this message and nothing will be posted. The link works for seven days.</p></div></div>`;
   if (!o.flagged) {
-    return head + `<p style="margin:0 0 4px">You wrote this ${o.kind} in Community Discussion (${where}):</p>${quote(o.body)}
+    return head + `<p style="margin:0 0 4px">You wrote this ${o.kind} in Community Discussion (${where}):</p>${quote(o.body)}${as}
     <p style="margin:0 0 18px">${btn("Review and post")}</p>` + foot;
   }
   return head + `<p style="margin:0 0 4px">You wrote this ${o.kind} in Community Discussion (${where}):</p>${quote(o.body)}
     <p style="margin:0 0 4px">We do not post comments that are harsh in tone or aimed at a person. ${pcEsc(o.reason)}</p>
-    <p style="margin:14px 0 4px"><b>Here is a version that keeps your point:</b></p>${quote(o.alt)}
+    <p style="margin:14px 0 4px"><b>Here is a version that keeps your point:</b></p>${quote(o.alt)}${as}
     <p style="margin:0 0 18px">${btn("Accept or reject this version")}</p>
     <p style="margin:0">Accept it and it is posted. Reject it and nothing is posted; you are welcome to write a new comment.</p>` + foot;
 }
@@ -1182,6 +1184,8 @@ async function handlePlanComment(request, env, ctx) {
   if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email) || email.length > 200) return json({ ok: false, msg: "Enter a valid email address." }, 400);
   if (!body) return json({ ok: false, msg: "Write a comment first." }, 400);
   if (body.length > PC_MAX) return json({ ok: false, msg: "Comments are limited to " + PC_MAX + " characters." }, 400);
+  // Optional display name. Blank means the comment shows as "Community member".
+  const name = String((d && d.name) || "").replace(/[\u0000-\u001f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 60);
   if (d.website) return json({ ok: true }); // honeypot field: bots fill it, people never see it
 
   const parentId = /^[A-Za-z0-9_-]{8,40}$/.test(String(d.parentId || "")) ? String(d.parentId) : "";
@@ -1196,13 +1200,13 @@ async function handlePlanComment(request, env, ctx) {
     return json({ ok: false, msg: "That's a lot of comments for one day. Please try again tomorrow." }, 429);
   }
 
-  const verdict = await pcReview(env, ctx, body);
+  const verdict = await pcReview(env, ctx, body, name);
   if (!verdict) return json({ ok: false, msg: "We couldn't process your comment just now. Please try again in a few minutes." }, 503);
 
   const id = b64url(crypto.getRandomValues(new Uint8Array(15)));
   const now = Date.now(), exp = now + PC_TTL_MS;
   const rec = {
-    status: "pending", email, body, flagged: verdict.flag, alt: verdict.alternative, reason: verdict.reason,
+    status: "pending", email, name, body, flagged: verdict.flag, alt: verdict.alternative, reason: verdict.reason,
     site: parent ? parent.site : pcPick(d.site, PC_SITES, "both"),
     proposal: parent ? parent.proposal : pcPick(d.proposal, PC_PROPOSALS, "Both proposals"),
     topic: parent ? parent.topic : pcPick(d.topic, PC_TOPICS, "general"),
@@ -1216,7 +1220,7 @@ async function handlePlanComment(request, env, ctx) {
     await pcCreate(env, id, rec);
     await pcSendEmail(env, email,
       verdict.flag ? "A suggested rewording of your " + kind : "Confirm your " + kind + " on the Livable Telluride Plan",
-      pcEmailHtml({ kind, where, body, flagged: verdict.flag, alt: verdict.alternative, reason: verdict.reason, link: await pcLink(env, request, id, exp) }));
+      pcEmailHtml({ kind, where, name, body, flagged: verdict.flag, alt: verdict.alternative, reason: verdict.reason, link: await pcLink(env, request, id, exp) }));
   } catch (e) {
     return json({ ok: false, msg: "We couldn't send the confirmation email. Please check the address and try again." }, 502);
   }
@@ -1258,16 +1262,17 @@ async function handlePlanCommentConfirm(request, env) {
   if (c.status !== "pending") return pcPage("Not posted", "<p>This " + kind + " was withdrawn, so nothing was posted. You are welcome to write a new one.</p>");
   if (Date.now() > Number(exp)) return pcPage("This link has expired", "<p>Confirmation links work for seven days. Please write your " + kind + " again.</p>");
 
+  const shownAs = "<p style='margin:0 0 18px'>It will be shown as: <b>" + (c.name ? pcEsc(c.name) : "Community member (anonymous)") + "</b></p>";
   const hidden = "<input type=hidden name=id value='" + pcEsc(id) + "'><input type=hidden name=exp value='" + pcEsc(exp) + "'><input type=hidden name=sig value='" + pcEsc(sig) + "'>";
   if (request.method === "GET") {
     if (!c.flagged) {
-      return pcPage("Post this " + kind + "?", "<p style='margin:0'>You wrote:</p>" + quote(c.body) +
+      return pcPage("Post this " + kind + "?", "<p style='margin:0'>You wrote:</p>" + quote(c.body) + shownAs +
         "<form method=post>" + hidden + btn("post", "Post my " + kind, true) + btn("cancel", "Don't post it", false) + "</form>" +
         "<p style='color:#41514b'>Your email address is never shown.</p>");
     }
     return pcPage("Post the suggested version?", "<p style='margin:0'>You wrote:</p>" + quote(c.body) +
       "<p style='margin:0'>We do not post comments that are harsh in tone or aimed at a person. " + pcEsc(c.reason || "") + "</p>" +
-      "<p style='margin:16px 0 0'><b>Suggested version:</b></p>" + quote(c.alt) +
+      "<p style='margin:16px 0 0'><b>Suggested version:</b></p>" + quote(c.alt) + shownAs +
       "<form method=post>" + hidden + btn("alt", "Accept and post this version", true) + btn("cancel", "Reject, post nothing", false) + "</form>" +
       "<p style='color:#41514b'>Your email address is never shown.</p>");
   }
@@ -1302,7 +1307,7 @@ async function handlePlanComments(request, env) {
     } }) });
     const posts = (rows || []).filter(r => r.document).map(r => {
       const c = pcDecode(r.document);
-      return { id: r.document.name.split("/").pop(), body: c.body || "", site: c.site, proposal: c.proposal, topic: c.topic,
+      return { id: r.document.name.split("/").pop(), name: c.name || "", body: c.body || "", site: c.site, proposal: c.proposal, topic: c.topic,
         stance: c.stance || "", feature: c.feature || "", parentId: c.parentId || "", createdAt: c.publishedAt || c.createdAt || 0, agrees: c.agrees || 0 };
     });
     return new Response(JSON.stringify({ ok: true, posts }), { headers: { ...cors, "Cache-Control": "public, max-age=20" } });
