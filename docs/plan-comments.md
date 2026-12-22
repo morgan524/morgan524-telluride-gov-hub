@@ -4,8 +4,8 @@ Shared comments for `/plan/` (`plan/discussion.html`, plus the preview block on
 the two comparison pages). Built 2026-12-21.
 
 **Rule (Morgan, 2026-12-21):** no accounts. A visitor gives an email address
-and, optionally, a name; a blank name posts as "Community member". The name is
-not verified. The visitor gives the address, and **every** comment or reply is confirmed from an email that
+and a name to show. The name is required but need not be real (a nickname is
+fine), and it is not verified. The visitor gives the address, and **every** comment or reply is confirmed from an email that
 quotes it back. There is no "this address already verified" shortcut, because
 an address typed into a form proves nothing. A comment that is mean, or aimed
 at a person rather than at a plan or decision, is never posted as written: the
@@ -39,7 +39,11 @@ email offers a reworded version, and the writer posts that version or nothing.
   per IP, 200 Agree clicks per IP.
 - Links are HMAC-signed with the same seed as Hub-Bub moderation
   (`MODERATION_SECRET`) and work for seven days.
-- To remove a published comment: set its `status` to anything but `published`
+- **Moderator delete:** the "Moderator" link in the Community Discussion footer
+  signs in as info@livabletelluride.org (Firebase email and password, kept for
+  the tab only). A trash icon then shows on every comment and reply.
+  `POST /plan-comment-delete` re-checks the sign-in and sets `status: "removed"`.
+- To remove (or restore) a comment by hand: set its `status` to anything but `published`
   in the Firebase console (or delete the document).
 - The Worker needs `FIREBASE_SERVICE_ACCOUNT`, `ANTHROPIC_API_KEY`,
   `CUSTOMERIO_APP_API_KEY`, and the Customer.io track credentials.

@@ -1007,6 +1007,9 @@ async function handleModerationAction(request, env) {
 //                                scanners follow links in incoming mail.
 //   POST /plan-comment-confirm  the button: publishes (or discards) it.
 //   GET  /plan-comments         published comments, for the page.
+//   POST /plan-comment-delete   {id, idToken} moderator removal. Only a Firebase
+//                                sign-in as info@livabletelluride.org (verified)
+//                                is accepted; the comment becomes status:"removed".
 //   POST /plan-comment-agree    {id, on, kind} bumps the shared "Agree" (or
 //                                "Same question") count, or "Disagree".
 //
@@ -1185,8 +1188,9 @@ async function handlePlanComment(request, env, ctx) {
   if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email) || email.length > 200) return json({ ok: false, msg: "Enter a valid email address." }, 400);
   if (!body) return json({ ok: false, msg: "Write a comment first." }, 400);
   if (body.length > PC_MAX) return json({ ok: false, msg: "Comments are limited to " + PC_MAX + " characters." }, 400);
-  // Optional display name. Blank means the comment shows as "Community member".
+  // Display name: required, but it need not be a real name (Morgan, 2026-12-21).
   const name = String((d && d.name) || "").replace(/[\u0000-\u001f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 60);
+  if (!name) return json({ ok: false, msg: "Add a name to show with your comment. It does not have to be your real name." }, 400);
   if (d.website) return json({ ok: true }); // honeypot field: bots fill it, people never see it
 
   const parentId = /^[A-Za-z0-9_-]{8,40}$/.test(String(d.parentId || "")) ? String(d.parentId) : "";
@@ -1317,6 +1321,36 @@ async function handlePlanComments(request, env) {
   }
 }
 
+// ── POST /plan-comment-delete ──
+// The page only SHOWS the trash icon to a signed-in moderator; this is the check
+// that counts. The email comes from the verified token, never from the request.
+const PC_MODERATOR = "info@livabletelluride.org";
+async function pcModeratorEmail(idToken) {
+  try {
+    const r = await fetch("https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=" + FIREBASE_API_KEY,
+      { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ idToken }) });
+    if (!r.ok) return null;
+    const u = ((await r.json()).users || [])[0];
+    return u && u.email && u.emailVerified === true ? String(u.email).toLowerCase() : null;
+  } catch (_) { return null; }
+}
+async function handlePlanCommentDelete(request, env) {
+  const cors = profileCorsHeaders(request.headers.get("Origin") || "");
+  const json = (obj, status) => new Response(JSON.stringify(obj), { status: status || 200, headers: cors });
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+  if (request.method !== "POST") return json({ ok: false }, 405);
+  let d; try { d = await request.json(); } catch { return json({ ok: false }, 400); }
+  const id = String((d && d.id) || "");
+  if (!/^[A-Za-z0-9_-]{8,40}$/.test(id)) return json({ ok: false, msg: "Unknown comment." }, 400);
+  if (!d.idToken || (await pcModeratorEmail(String(d.idToken))) !== PC_MODERATOR) return json({ ok: false, msg: "Moderator sign-in required." }, 403);
+  try {
+    const c = await pcGet(env, id);
+    if (!c) return json({ ok: false, msg: "Unknown comment." }, 404);
+    await pcUpdate(env, id, { status: "removed", removedAt: Date.now() });
+    return json({ ok: true });
+  } catch (e) { return json({ ok: false, msg: "Couldn't remove it. Try again." }, 502); }
+}
+
 // ── POST /plan-comment-agree ──
 async function handlePlanCommentAgree(request, env) {
   const cors = profileCorsHeaders(request.headers.get("Origin") || "");
@@ -1378,6 +1412,9 @@ export default {
     }
     if (url.pathname === "/plan-comments") {
       return handlePlanComments(request, env);
+    }
+    if (url.pathname === "/plan-comment-delete") {
+      return handlePlanCommentDelete(request, env);
     }
     if (url.pathname === "/plan-comment-agree") {
       return handlePlanCommentAgree(request, env);
