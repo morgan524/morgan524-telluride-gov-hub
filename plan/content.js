@@ -4,6 +4,8 @@ const links={
  cost:"https://firebasestorage.googleapis.com/v0/b/telluride-gov-hub.firebasestorage.app/o/deep-dive-docs%2Fplan%2Fcarhenge-independent-cost-comparison.pdf?alt=media&token=c5b44f8a-4cfe-4a5d-9165-f5830f9f29bc",
  tc:"https://telluride-co.civicweb.net/document/439489/Planning%20_%20Zoning%20Commission%20-%20May%2028%202026.pdf?handle=814A6AA96BE948E0AFC6E059614ABE36#page=39",
  tcHarc:"https://firebasestorage.googleapis.com/v0/b/telluride-gov-hub.firebasestorage.app/o/deep-dive-docs%2Fplan%2Ftown-carhenge-harc-packet.pdf?alt=media&token=ad588d9a-efca-46ac-b1c8-47073381a5ba",
+ tcSet:"https://firebasestorage.googleapis.com/v0/b/telluride-gov-hub.firebasestorage.app/o/deep-dive-docs%2Fplan%2Ftown-carhenge-complete-set-2026-12-21.pdf?alt=media&token=566a7898-fafb-45f1-a784-59c23ead131e",
+ tsSet:"https://firebasestorage.googleapis.com/v0/b/telluride-gov-hub.firebasestorage.app/o/deep-dive-docs%2Fplan%2Ftown-shandoka-complete-set-2026-12-21.pdf?alt=media&token=d2740b0a-3db5-4fc4-856a-ce6a06e56702",
  ts:"https://firebasestorage.googleapis.com/v0/b/telluride-gov-hub.firebasestorage.app/o/deep-dive-docs%2Fplan%2Ftown-shandoka-pz-packet-2026-12-17.pdf?alt=media&token=98e10d98-4e51-4dbf-8643-07cfe66d5bcd",
  engage:"https://engagetelluride.org/carhenge-lot-redevelopment-project"
 };
