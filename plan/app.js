@@ -69,7 +69,7 @@ function costStrip(){
 function heroCard(kind,file){
  const p=projects[kind].find(x=>x.id===currentSite),im=catalogue(kind,file);
  return `<article class="hero-card proposal-${kind}">
-  <div class="hero-label"><span class="proposal-key"></span><b>${proposalLabel(kind)}</b><span>${kind==="our"?"December 2026":currentSite==="carhenge"?"May 2026":"December 2026"}</span></div>
+  <div class="hero-label"><span class="proposal-key"></span><b>${proposalLabel(kind)}</b><span>December 2026</span></div>
   <button class="hero-visual" data-gallery-open="${file}" data-kind="${kind}" aria-label="Enlarge ${esc(im.title)}"><img src="${asset(file)}" alt="${esc(im.title)}"><span class="enlarge-tag">View full image</span></button>
   <div class="hero-caption"><span>${ttl(im.title,kind)}</span>${im.credit?`<small>${esc(im.credit)}</small>`:""}</div>
   <div class="hero-body"><h2>${p.title}</h2><p>${p.intro}</p><div class="stats hero-stats">${p.stats.map(stat).join("")}</div>
@@ -201,7 +201,7 @@ function compare(){
  const g=galleries[currentSite],c=comparison[currentSite];
  return `<section class="intro project-intro"><div><p class="eyebrow">${g.kicker}</p><h1>${g.headline}</h1></div><div class="intro-aside"><p>${g.intro}</p><p class="micro">Preliminary proposals · Independent study, not approved plans</p></div></section>
  ${planDownloads()}
- <nav class="jump-nav" aria-label="On this page"><a href="#overview">Overview</a><a href="#gallery">Renderings & drawings</a><a href="#numbers">Compare the numbers</a><a href="#topics">Construction & trade-offs</a><a href="${discussionForumUrl(currentSite,"all")}">Community discussion</a>${currentSite==="shandoka"?(SHOW_MAX_PARKING?`<a href="#max-parking">Maximum parking alternative</a>`:"")+`<a href="#level-down">One level down option</a>`:""}</nav>
+ <nav class="jump-nav" aria-label="On this page"><a href="#overview">Overview</a><a href="#gallery">Renderings & drawings</a><a href="#numbers">Compare the numbers</a><a href="#topics">Construction & trade-offs</a><a href="#review-status">Town review status</a><a href="${discussionForumUrl(currentSite,"all")}">Community discussion</a>${currentSite==="shandoka"?(SHOW_MAX_PARKING?`<a href="#max-parking">Maximum parking alternative</a>`:"")+`<a href="#level-down">One level down option</a>`:""}</nav>
  ${costStrip()}
  <div class="hero-compare" id="overview">${heroCard("our",g.hero[0])}${heroCard("town",g.hero[1])}</div>
  <p class="visual-note">${currentSite==="carhenge"?"Both images are illustrative renders by Livable Telluride. The Town image shows the Town’s Dec. 16, 2026 design and is not a Town exhibit.":"Independent renderings are illustrative; Town images are from the applicant’s published materials."} Views may be from different camera positions.</p>
@@ -209,7 +209,31 @@ function compare(){
  <section class="section" id="numbers"><div class="section-heading"><h2>Compare the numbers</h2><p>Same site, different program. See the overall trade-offs before looking at cost and engineering assumptions.</p></div>${metrics(c)}</section>
  <section class="section" id="cost-engineering"><div class="section-heading"><h2>Costs & buildability</h2><p>Independent planning scenarios, not Town contractor estimates or approved budgets.</p></div><div class="analysis-grid${currentSite==="shandoka"?" even":""}">${chart(c)}${currentSite==="shandoka"?parkCost():""}${engineering(c)}</div>${currentSite==="carhenge"?circulation():""}</section>
  <section class="section" id="topics"><div class="section-heading"><h2>Explore the trade-offs</h2><p>Open any issue for an explanation of both proposals. Give feedback on the issues that matter to you.</p></div>${acc(c)}</section>
- ${SHOW_MAX_PARKING?maxParkingSection():""}${levelDownSection()}${projectSources()}`;
+ ${SHOW_MAX_PARKING?maxParkingSection():""}${levelDownSection()}${reviewStatus()}${projectSources()}`;
+}
+function reviewStatus(){
+ const car=currentSite==="carhenge";
+ const next=car?"HARC takes up all three Carhenge design applications again on February 17, 2027.":"HARC takes up the four Lot L buildings again on January 20, 2027.";
+ const lead=car?"The Historic and Architectural Review Commission (HARC) has not approved the Town’s Carhenge buildings. On December 16, 2026 it continued all three applications to February 17, 2027 and tied them together, so none can be approved unless the other two are.":"The Planning and Zoning Commission (P&Z) approved the Town’s preliminary planned unit development (PUD) for Lot L on December 17, 2026, by a 5–0 vote. HARC has not approved the buildings; on November 18 it continued both applications to January 20, 2027.";
+ const rows=car?[
+  ["May 28, 2026","P&Z","Continued the conceptual PUD to July 23 and asked the applicant to consider less height, floor area and site coverage, and to provide flood-plain and traffic studies."],
+  ["July 15, 2026","HARC","First public hearing on the buildings. Continued."],
+  ["July 23, 2026","P&Z","Approved combining Lots 34 and 34B into one lot, 3–0, with two members recused."],
+  ["Sept. 30, 2026","Town Council","On appeal, affirmed P&Z’s lot consolidation, 3–1, with three members recused."],
+  ["Sept. 30, 2026","HARC","Approved none of the three design applications. Continued all three to December, 6–0, asking for less mass and scale."],
+  ["Dec. 16, 2026","HARC","Continued all three applications to February 17, 2027, 5–0. New conditions include retaining walls under 30 inches, stepping back the fourth floor of E3 and E4, one-story corners on E1, D1 and D2, and a wider bridge or a separate pedestrian route."],
+ ]:[
+  ["June 25, 2026","P&Z","Work session. No vote."],
+  ["July 15, 2026","HARC","Work session. No action."],
+  ["July 23, 2026","P&Z","Approved the conceptual PUD, 4–0, with five conditions."],
+  ["Aug. 19, 2026","HARC","First hearings on the four buildings. Continued both applications, asking for substantial reductions in mass and scale."],
+  ["Sept. 24, 2026","P&Z","Preliminary PUD hearing continued to October 22 at staff’s request."],
+  ["Oct. 22, 2026","P&Z","Continued the preliminary PUD to December 17 and asked for more information first."],
+  ["Nov. 18, 2026","HARC","Continued both applications to January 20, 2027, 4–1. Conditions include shortening Building 1 to 200 feet at most, 30 feet more setback from Mahoney Drive, and two-story facades for Building 2 along the river trail."],
+  ["Dec. 17, 2026","P&Z","Approved the preliminary PUD, 5–0."],
+ ];
+ const after=car?"":`<p>What comes after P&Z: the Town’s December 17 staff memo says the final PUD is reviewed by Town staff and, if it conforms to the preliminary approval, is approved by the Planning Director and the P&Z Chair. The memo also says P&Z does not approve specific structures, building design or the specific site layout.</p>`;
+ return `<section class="section" id="review-status"><div class="section-heading"><h2>Where the Town’s review stands</h2><p>Hearings on the Town’s proposal through December 22, 2026.</p></div><p>${lead}</p><p><b>Next:</b> ${next}</p><div class="circ-wrap"><table class="review-table"><thead><tr><th>Date</th><th>Body</th><th>What happened</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("")}</tbody></table></div>${after}<p class="micro">Source: Town of Telluride meeting recordings and agenda packets, summarized in the <a href="/gov-hub-past.html">Livable Telluride meeting recaps</a>.</p></section>`;
 }
 function renderGallery(){
  $("#gallery-body").innerHTML=galleryBody();
