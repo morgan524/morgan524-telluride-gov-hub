@@ -1190,9 +1190,9 @@ async function handlePlanComment(request, env, ctx) {
   if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email) || email.length > 200) return json({ ok: false, msg: "Enter a valid email address." }, 400);
   if (!body) return json({ ok: false, msg: "Write a comment first." }, 400);
   if (body.length > PC_MAX) return json({ ok: false, msg: "Comments are limited to " + PC_MAX + " characters." }, 400);
-  // Display name: required, but it need not be a real name (Morgan, 2026-12-21).
+  // Display name: required. Do not tell people it can be a made-up name (Morgan, 2026-12-22).
   const name = String((d && d.name) || "").replace(/[\u0000-\u001f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 60);
-  if (!name) return json({ ok: false, msg: "Add a name to show with your comment. It does not have to be your real name." }, 400);
+  if (!name) return json({ ok: false, msg: "Add a name to show with your comment." }, 400);
   const lives = PC_LIVES.includes(String((d && d.lives) || "")) ? String(d.lives) : "";
   if (!lives) return json({ ok: false, msg: "Choose where you live. If the choices are missing, reload the page." }, 400);
   if (d.website) return json({ ok: true }); // honeypot field: bots fill it, people never see it

@@ -219,3 +219,4 @@ dialog{border:0;padding:0;color:var(--ink);border-radius:15px;box-shadow:0 24px 
 /* Where the commenter lives (required) */
 .reply-email select{display:block;margin-top:5px;width:100%;background:white;border:1px solid #cbd7cf;border-radius:6px;padding:9px 10px;font:inherit;font-weight:400}
 .form-label small{font-size:15.5px;font-weight:400;color:var(--muted)}
+small.req{font-size:15.5px;font-weight:400;color:var(--muted)}
