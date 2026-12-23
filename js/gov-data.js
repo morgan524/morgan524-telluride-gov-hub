@@ -402,6 +402,14 @@ const TMVOA_CACHED_DATA = [
     location: "Mountain Village, CO (see agenda for Zoom link)"
   },
   {
+    date: "January 28, 2027",
+    title: "TMVOA Board of Directors Meeting",
+    board: "board",
+    agendaUrl: null,
+    packetUrl: null,
+    location: "Mountain Village, CO (see agenda for Zoom link)"
+  },
+  {
     date: "February 9, 2027",
     title: "Mountain Village Merchant Meeting",
     board: "merchant",
@@ -890,15 +898,6 @@ const OURAY_COUNTY_CACHED_DATA = [
     title: "Board of County Commissioners",
     location: "BOCC Room, Ouray County Courthouse, 541 4th Street, Ouray, CO 81427",
     civicClerkId: 2152,
-    note: null,
-    board: "bocc"
-  },
-  {
-    date: "January 12, 2027",
-    time: "1:30 PM",
-    title: "Board of County Commissioners Work Session",
-    location: "BOCC Room, Ouray County Courthouse, 541 4th Street, Ouray, CO 81427",
-    civicClerkId: 2176,
     note: null,
     board: "bocc"
   },

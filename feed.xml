@@ -6,14 +6,14 @@
     <atom:link href="https://livabletelluride.org/feed.xml" rel="self" type="application/rss+xml" />
     <description>This week&apos;s upcoming Gov-Hub meetings and community events across the Telluride region (Town of Telluride, Mountain Village, San Miguel County, the Sheridan Opera House, The Alibi, Wilkinson Library, KOTO, telluride.com, and more).</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:27:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:32:53 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>📅 The Week Ahead — Dec 23–29</title>
       <link>https://livabletelluride.org/events.html</link>
       <guid isPermaLink="false">https://livabletelluride.org/week-ahead/2026-50</guid>
-      <pubDate>Wed, 23 Dec 2026 13:27:29 GMT</pubDate>
-      <description><![CDATA[Christmas Eve's torchlight parade down the mountain is the centerpiece of this week, with the valley deep in holiday mode — services, buffets, tribute concerts, burlesque, and Karl Denson's Afro Sonic rounding out a full stretch from now through New Year's week. On the government side, both the Telluride Medical Center board and the San Miguel County Open Space Commission have meetings scheduled but no agendas posted yet, so there's nothing to act on there this week.]]></description>
+      <pubDate>Wed, 23 Dec 2026 20:32:53 GMT</pubDate>
+      <description><![CDATA[The Christmas Eve Torchlight Parade down the mountain is the centerpiece of a full holiday stretch in the valley this week, with Christmas Eve and Christmas Day services, buffets, and music filling out the 24th and 25th. The back half of the week keeps rolling — a Sheridan Arts Foundation tribute concert and holiday burlesque on the 26th, Roy Rivers doing John Denver on the 28th, and Karl Denson's Afro Sonic closing out the stretch on the 29th. On the government side, both scheduled meetings — Telluride Medical Center's board and the San Miguel County Open Space Commission — have no agendas posted yet.]]></description>
       <category>The Week Ahead</category>
     </item>
     <item>
@@ -25,10 +25,23 @@
 📍 The Alibi • Telluride, CO
 🕒 7:00 PM
 
-Robin Lemmerz takes the stage at The Alibi as part of the Augment Music Series, a recurring local showcase presented by Augment and The Alibi. The Wednesday evening performance is free to attend.]]></description>
+Augment X The Alibi present - Local Wednesdays, Free Show]]></description>
       <media:content url="https://1v09t9hszk.ucarecd.net/c7746a4b-4a9c-487b-b2db-a7aa6336aee7/" medium="image" />
       <category>Community Event</category>
       <category>The Alibi</category>
+    </item>
+    <item>
+      <title>[Wed, Dec 23] Children’s Book Reading of Scout’s Snout</title>
+      <link>https://www.telluride.com/event/childrens-book-reading-of-scouts-snout/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/children%20s%20book%20reading%7C2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/65060/img_0883.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
+📍 Telluride, CO
+
+Join author Michael McAuliffe for a book reading of Scout’s Snout. Scout’s Snout is a children’s book for …]]></description>
+      <media:content url="https://www.telluride.com/site/assets/files/65060/img_0883.800x533.webp" medium="image" />
+      <category>Community Event</category>
+      <category>Telluride.com</category>
     </item>
     <item>
       <title>[Wed, Dec 23] Drop-In Ping Pong</title>
@@ -51,7 +64,7 @@ Robin Lemmerz takes the stage at The Alibi as part of the Augment Music Series, 
       <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_18_17_28_12.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
 📍 KOTO Radio Station
 
-A bilingual library program broadcast on KOTO 91.7 FM, Radio Biblioteca shares local news and upcoming community events in both Spanish and English. The program is a collaboration between Wilkinson Public Library and KOTO community radio.]]></description>
+12:00 PM – 1:00 PM · Escucha a KOTO Miercoles por Medio y conoce las noticias y eventos que tendremos en nuestra comunidad &bull; Tune in to Koto 91.7 FM every other Wednesday and learn about the news and events we will have in our community]]></description>
       <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_18_17_28_12.png" medium="image" />
       <category>Community Event</category>
       <category>Wilkinson Public Library</category>
@@ -89,7 +102,7 @@ The December 24, 2026 Regular Board Meeting agenda hasn't been posted yet.]]></d
 📍 The Alibi • Telluride, CO
 🕒 9:00 PM
 
-DJ BRX takes the stage at The Alibi on Christmas Eve for a late-night set. Cover is $5 at the door.]]></description>
+$5 at door]]></description>
       <media:content url="https://1v09t9hszk.ucarecd.net/efa9a498-c8c1-4451-810f-b1140f112962/-/crop/1294x1295/0,0/-/preview/" medium="image" />
       <category>Community Event</category>
       <category>The Alibi</category>
@@ -102,7 +115,7 @@ DJ BRX takes the stage at The Alibi on Christmas Eve for a late-night set. Cover
       <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/64741/img_2367.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
 📍 Telluride, CO
 
-A Christmas Eve worship service hosted by Alpine Chapel, open to all members of the community. The service takes place in Telluride on December 24, 2026.]]></description>
+All are welcome for a Christmas Eve Worship Service with the Alpine Chapel.]]></description>
       <media:content url="https://www.telluride.com/site/assets/files/64741/img_2367.800x533.webp" medium="image" />
       <category>Community Event</category>
       <category>Telluride.com</category>
@@ -237,23 +250,10 @@ Join the Telluride Theatre at the Sheridan Opera House for Tease the Season, a H
       <category>Telluride.com</category>
     </item>
     <item>
-      <title>[Sat, Dec 26] Mind Blown Telluride</title>
-      <link>https://koto.org/event/mind-blown-telluride/2026-12-25/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/mind%20blown%20telluride%7C2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 02:30:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
-📍 Mountain Lodge Telluride, Mountain Village
-
-Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a "Must See!" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.]]></description>
-      <media:content url="https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg" medium="image" />
-      <category>Community Event</category>
-      <category>KOTO</category>
-    </item>
-    <item>
       <title>[Sun, Dec 27] Mind Blown Telluride</title>
-      <link>https://koto.org/event/mind-blown-telluride/2026-12-26/</link>
+      <link>https://koto.org/event/mind-blown-telluride-3/2026-12-26/1/</link>
       <guid isPermaLink="false">https://livabletelluride.org/event/mind%20blown%20telluride%7C2026-12-27</guid>
-      <pubDate>Sun, 27 Dec 2026 02:30:00 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 00:30:00 GMT</pubDate>
       <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
 📍 Mountain Lodge Telluride, Mountain Village
 
@@ -298,6 +298,19 @@ Roy Rivers has spent a lifetime following the thread that first drew him to musi
       <media:content url="https://www.telluride.com/site/assets/files/63690/screenshot_2026-10-01_at_12_48_31_pm.800x533.webp" medium="image" />
       <category>Community Event</category>
       <category>Telluride.com</category>
+    </item>
+    <item>
+      <title>[Mon, Dec 28] Mind Blown Telluride</title>
+      <link>https://koto.org/event/mind-blown-telluride-2/2026-12-27/1/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/mind%20blown%20telluride%7C2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:30:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
+📍 Mountain Lodge Telluride, Mountain Village
+
+Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a "Must See!" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.]]></description>
+      <media:content url="https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg" medium="image" />
+      <category>Community Event</category>
+      <category>KOTO</category>
     </item>
     <item>
       <title>[Mon, Dec 28] Monday Movie Matinee: Dial M For Murder</title>
@@ -346,7 +359,7 @@ Drop by the library for casual table tennis matches. Our ping pong table will be
       <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/brain.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
 📍 Wilkinson Public Library, Telluride
 
-A brain and body fitness program at Wilkinson Public Library, Ageless Grace® uses 21 chair-based exercises drawn from the science of neuroplasticity to support cognitive and physical wellbeing at any age. The program is designed to be playful and accessible, combining movement, mental engagement, and community connection.]]></description>
+Move your body. Ignite your brain. Connect. Have fun! Ageless Grace® is a playful brain and body fitness program based on the science of neuroplasticity: the brain’s ability to change and grow at any age. Using 21 simple and fun exercises, performed seated in a chair, participants activate all five brain functions through lively, everyday movements. Perfect for all ages and abilities, Ageless Grace helps improve: Joint mobility & flexibility Balance & coordination Memory, focus & cognitive agility You’ll learn to respond, react, and recover with ease, while having a great time! We will also enjoy some refreshments and connecting after the class. Registration is recommended, walk-ins are accepted if there is space]]></description>
       <media:content url="https://koto.org/wp-content/uploads/2026/12/brain.png" medium="image" />
       <category>Community Event</category>
       <category>KOTO</category>

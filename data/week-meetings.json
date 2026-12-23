@@ -180,26 +180,6 @@
     "hook": ""
   },
   {
-    "source": "ouray",
-    "sourceLabel": "Ouray County",
-    "title": "Board of County Commissioners Work Session",
-    "date": "2027-01-12",
-    "time": "1:30 PM",
-    "location": "BOCC Room, Ouray County Courthouse, 541 4th Street, Ouray, CO 81427",
-    "agendaUrl": "",
-    "packetUrl": "",
-    "link": "https://ouraycoco.portal.civicclerk.com/event/2176/files",
-    "hasAgenda": false,
-    "summary": "",
-    "zoomLink": "",
-    "zoomMeetingId": "",
-    "zoomPasscode": "",
-    "zoomPhone": "",
-    "livestream": "",
-    "commentEmail": "",
-    "hook": ""
-  },
-  {
     "source": "telluride",
     "sourceLabel": "Town of Telluride",
     "title": "Telluride Housing Authority",

@@ -143,9 +143,20 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/60167/website_event_header_image_2000x1000.800x533.webp"
   },
   {
+    "title": "Children’s Book Reading of Scout’s Snout",
+    "link": "https://www.telluride.com/event/childrens-book-reading-of-scouts-snout/",
+    "description": "Join author Michael McAuliffe for a book reading of Scout’s Snout. Scout’s Snout is a children’s book for …",
+    "pubDate": "2026-12-23",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65060/img_0883.800x533.webp"
+  },
+  {
     "title": "Christmas Eve Worship Service",
     "link": "https://www.telluride.com/event/christmas-eve-worship-service/",
-    "description": "A Christmas Eve worship service hosted by Alpine Chapel, open to all members of the community. The service takes place in Telluride on December 24, 2026.",
+    "description": "All are welcome for a Christmas Eve Worship Service with the Alpine Chapel.",
     "pubDate": "2026-12-24",
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
@@ -503,6 +514,17 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/64430/screenshot_2026-11-19_at_3_05_08_pm.800x533.webp"
   },
   {
+    "title": "The Science of Resilience",
+    "link": "https://www.telluride.com/event/the-science-of-resilience/",
+    "description": "Life rarely goes according to plan. Whether it’s a setback, a surprise, or a change we didn’t see coming, we’re …",
+    "pubDate": "2027-02-03",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65047/resilience0203_2200x1237.800x533.webp"
+  },
+  {
     "title": "Stewart Goodyear",
     "link": "https://www.telluride.com/event/stewart-goodyear/",
     "description": "One of the acclaimed pianists of this generation will perform a beautiful program of Beethoven, Ravel and Gershwin’s …",
@@ -516,7 +538,7 @@
   {
     "title": "Vandelux On the Plaza",
     "link": "https://www.telluride.com/event/vandelux-on-the-plaza-presented-by-skitech/",
-    "description": "Vandelux takes the plaza for a DJ set, with support from systrom also performing a DJ set. The event brings live electronic music to an outdoor Telluride venue in the heart of winter.",
+    "description": "Vandelux On the Plaza (DJ Set) with support from systrom (DJ Set).",
     "pubDate": "2027-02-04",
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
