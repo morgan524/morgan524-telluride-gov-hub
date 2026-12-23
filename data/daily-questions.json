@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "Whose comp plan is it, anyway?",
+    "body": "Telluride is updating its comprehensive plan — the document that's supposed to guide the town's direction on housing, economy, infrastructure, and environment for the next 10 to 20 years. Some residents who showed up to a December input meeting left feeling the process was too structured and that concerns about development pace and town debt weren't really landing.\n\nThat's the split. The town needs a plan, and structured processes exist for a reason. But a comp plan that doesn't reflect what residents actually think isn't much of a guide. So: is the process working, or is something getting lost in the format?",
+    "choices": [
+      "Process is fine — keep going",
+      "Real concerns are being filtered out",
+      "Open it up more",
+      "It's complicated"
+    ],
+    "sourceUrl": "https://www.telluridenews.com/news/article_d7e496d1-63e1-4444-90c9-9dff391f1423.html",
+    "topics": [
+      "housing"
+    ]
+  },
+  {
     "date": "2026-12-22",
     "title": "Should the hospital find a new partner?",
     "body": "The hospital district board has one item at its next meeting: whether to keep exploring a partnership with CommonSpirit Health. That's it — no vote taken yet, just a decision on whether to keep the door open.\n\nSome residents will see a partnership with a large health system as a lifeline — stability, resources, services that a small mountain district can't sustain alone. Others will worry about what a corporate affiliation means for local control, community priorities, and care up here in the long run.\n\nSo where do you land: should the district keep pursuing this?",
@@ -422,21 +437,6 @@
       "Real progress",
       "More of the same",
       "Depends on what's in it"
-    ],
-    "sourceUrl": "/gov-hub.html",
-    "topics": [
-      "meeting"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "title": "A banner for the seniors — worth a policy change?",
-    "body": "The Parks & Recreation Commission is looking at adding a new category to the Town Park Pavilion Banner Policy: banners honoring Telluride high school senior athletes in winter sports organizations under contract with the town. Display would run from the first day back after holiday break through the end of ice rink season, with a $10 installation fee per banner.\n\nSome will see it as a small, well-deserved nod to local kids. Others may wonder whether adding a new policy category for one group opens the door to more carve-outs down the line. Where do you draw the line on who gets recognized in public space?",
-    "choices": [
-      "Good recognition for local kids",
-      "Slippery slope on policy",
-      "Ten bucks is too cheap",
-      "It's complicated"
     ],
     "sourceUrl": "/gov-hub.html",
     "topics": [

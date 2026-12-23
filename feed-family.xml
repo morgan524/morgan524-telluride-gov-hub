@@ -6,20 +6,33 @@
     <atom:link href="https://livabletelluride.org/feed-family.xml" rel="self" type="application/rss+xml" />
     <description>Storytime, youth programs, and all-ages activities — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:30:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:27:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
-      <title>[Wed, Dec 23] Drop in Ping Pong at WPL</title>
-      <link>https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-23/</link>
+      <title>[Wed, Dec 23] Drop-In Ping Pong</title>
+      <link>https://telluridelibrary.libcal.com/event/18175025?hs=a</link>
       <guid isPermaLink="false">https://livabletelluride.org/event/drop%20in%20ping%20pong%7C2026-12-23</guid>
       <pubDate>Wed, 23 Dec 2026 17:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/dec-7.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
-📍 Wilkinson Public Library, Telluride
+      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_07_11_51_10.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
+📍 Program Room
 
-Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed – just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estará instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego clásico con familia y amigos. No necesita registrarse – ¡simplemente venga!]]></description>
-      <media:content url="https://koto.org/wp-content/uploads/2026/12/dec-7.png" medium="image" />
+10:00 AM – 2:00 PM · Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you&#39;re a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed - just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estar&aacute; instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego cl&aacute;sico con familia y amigos. No necesita registrarse - &iexcl;simplemente venga!]]></description>
+      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_07_11_51_10.jpg" medium="image" />
       <category>Community Event</category>
-      <category>KOTO</category>
+      <category>Wilkinson Public Library</category>
+    </item>
+    <item>
+      <title>[Wed, Dec 23] DIY Wrapping Paper / DIY Papel Deenvoltura</title>
+      <link>https://telluridelibrary.libcal.com/event/18061203?hs=a</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/diy%20wrapping%20paper%20diy%7C2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_14_34_18.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
+📍 Kids Area
+
+1:00 PM – 3:00 PM · Make your gifts extra special this season! Decorate your own wrapping paper at the library and take it home for your holiday gifts. All supplies provided. &iexcl;Haz que tus reglaos sean a&uacute;n m&aacute;s especiales esta temporada! Decora tu propio papel de regalo en la biblioteca y ll&eacute;vatelo a casa para envolver tus regalos. Todos los materiales est&aacute;n incluidos.]]></description>
+      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_14_34_18.png" medium="image" />
+      <category>Community Event</category>
+      <category>Wilkinson Public Library</category>
     </item>
     <item>
       <title>[Meeting] Regular Board Meeting — 2026-12-24</title>

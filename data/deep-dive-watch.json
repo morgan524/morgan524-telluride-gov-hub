@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T05:30:12.765Z",
+ "generated": "2026-12-23T13:27:24.839Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -142,18 +142,9 @@
      "livestream": ""
     }
    ],
-   "recent": [
-    {
-     "source": "norwood",
-     "date": "2026-12-08",
-     "title": "Norwood Water Commission Meeting",
-     "snippet": "The December 8, 2026 Norwood Water Commission Meeting agenda hasn't been posted yet."
-    }
-   ],
+   "recent": [],
    "developments": [],
-   "stale": [
-    "Norwood Water: norwood discussed it on 2026-12-08 (\"Norwood Water Commission Meeting\") but the deep dive was last edited 2026-07-23."
-   ]
+   "stale": []
   },
   "fieldpaving": {
    "label": "Field Paving at Town Park",

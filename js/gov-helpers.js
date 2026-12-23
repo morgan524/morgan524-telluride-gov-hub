@@ -444,6 +444,14 @@ const DEEP_DIVE_UPDATES = [];
 // (data/daily-questions.json); votes live in Firestore daily_questions/{date}.
 const DAILY_QUESTIONS = [
   {
+    date: "2026-12-23",
+    title: "Whose comp plan is it, anyway?",
+    body: "Telluride is updating its comprehensive plan — the document that's supposed to guide the town's direction on housing, economy, infrastructure, and environment for the next 10 to 20 years. Some residents who showed up to a December input meeting left feeling the process was too structured and that concerns about development pace and town debt weren't really landing.\n\nThat's the split. The town needs a plan, and structured processes exist for a reason. But a comp plan that doesn't reflect what residents actually think isn't much of a guide. So: is the process working, or is something getting lost in the format?",
+    choices: ["Process is fine — keep going", "Real concerns are being filtered out", "Open it up more", "It's complicated"],
+    sourceUrl: "https://www.telluridenews.com/news/article_d7e496d1-63e1-4444-90c9-9dff391f1423.html",
+    topics: ["housing"]
+  },
+  {
     date: "2026-12-22",
     title: "Should the hospital find a new partner?",
     body: "The hospital district board has one item at its next meeting: whether to keep exploring a partnership with CommonSpirit Health. That's it — no vote taken yet, just a decision on whether to keep the door open.\n\nSome residents will see a partnership with a large health system as a lifeline — stability, resources, services that a small mountain district can't sustain alone. Others will worry about what a corporate affiliation means for local control, community priorities, and care up here in the long run.\n\nSo where do you land: should the district keep pursuing this?",
@@ -672,14 +680,6 @@ const DAILY_QUESTIONS = [
     title: "A housing action plan — from the county this time",
     body: "The Board of County Commissioners has a housing action plan on its work session agenda, alongside a hazard mitigation plan update and some routine procurement items. Nothing's been voted on yet — this is still a work session.\n\nHere's where people tend to split. Some residents think the county stepping up on housing is overdue and welcome another hand on the problem. Others wonder whether another plan — on top of what the town is already doing — is duplication, or whether county-level action looks meaningfully different from what's come before.\n\nWhat do you think: does a county housing action plan move the needle, or is it more of the same?",
     choices: ["Real progress", "More of the same", "Depends on what's in it"],
-    sourceUrl: "/gov-hub.html",
-    topics: ["meeting"]
-  },
-  {
-    date: "2026-11-23",
-    title: "A banner for the seniors — worth a policy change?",
-    body: "The Parks & Recreation Commission is looking at adding a new category to the Town Park Pavilion Banner Policy: banners honoring Telluride high school senior athletes in winter sports organizations under contract with the town. Display would run from the first day back after holiday break through the end of ice rink season, with a $10 installation fee per banner.\n\nSome will see it as a small, well-deserved nod to local kids. Others may wonder whether adding a new policy category for one group opens the door to more carve-outs down the line. Where do you draw the line on who gets recognized in public space?",
-    choices: ["Good recognition for local kids", "Slippery slope on policy", "Ten bucks is too cheap", "It's complicated"],
     sourceUrl: "/gov-hub.html",
     topics: ["meeting"]
   }
@@ -2569,6 +2569,18 @@ const MEETING_RECAPS = [
 ];
 
 const TELLURIDE_TIMES_ARTICLES = [
+  {
+    title: "Naughty and nice",
+    source: "Telluride Times",
+    date: "December 23, 2026",
+    firstSeen: "2026-12-23",
+    newsTopic: "arts-culture",
+    copy: "Telluride Theatre's House of Shimmy Shake returns to the Sheridan Opera House Dec. 26–27 with *Tease the Season*, a holiday burlesque and variety show now in its fourth year. This year's theme is \"Decades,\" with acts set in the 60s through 90s. Shows are 21+, 8 p.m. both nights.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/arts_and_entertainment/article_0388f4d1-4b68-4db9-86ec-2bc3adb7d674.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/8/95/89596c73-10eb-4703-8b74-ee08dd2f0637/6b27bbefb0209.image.jpg",
+    imgHiRes: true
+  },
   {
     title: "Lady Miners impress at Bulldog Classic",
     source: "Telluride Times",
@@ -4660,9 +4672,9 @@ const KOTO_COMMUNITY_EVENTS = [
 const WILKINSON_EVENTS = [
   {
     title: "Drop-In Ping Pong",
-    link: "https://telluridelibrary.libcal.com/event/18175024?hs=a",
+    link: "https://telluridelibrary.libcal.com/event/18175025?hs=a",
     description: "10:00 AM – 2:00 PM · Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you&#39;re a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed - just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estar&aacute; instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego cl&aacute;sico con familia y amigos. No necesita registrarse - &iexcl;simplemente venga!",
-    pubDate: "2026-12-22T17:00:00.000Z",
+    pubDate: "2026-12-23T17:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
@@ -4670,81 +4682,26 @@ const WILKINSON_EVENTS = [
     imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_07_11_51_10.jpg"
   },
   {
-    title: "Brain Health Fitness and Connection",
-    link: "https://telluridelibrary.libcal.com/event/18008370?hs=a",
-    description: "10:30 AM – 11:30 AM · Move your body. Ignite your brain. Connect.  Have fun!  Ageless Grace&reg; is a playful brain and body fitness program based on the science of neuroplasticity: the brain's ability to change and grow at any age. Using 21 simple and fun exercises, performed seated in a chair, participants activate all five brain functions through lively, everyday movements. Perfect for all ages and abilities, Ageless Grace helps improve: Joint mobility & flexibility Balance & coordination Memory, focus & cognitive agility You'll learn to respond, react, and recover with ease, while having a great time! We will also enjoy some refreshments and connecting after the class. Registration is recommended, walk-ins are accepted if there is space.",
-    pubDate: "2026-12-22T17:30:00.000Z",
+    title: "Radio Biblioteca",
+    link: "https://telluridelibrary.libcal.com/event/18052484?hs=a",
+    description: "A bilingual library program broadcast on KOTO 91.7 FM, Radio Biblioteca shares local news and upcoming community events in both Spanish and English. The program is a collaboration between Wilkinson Public Library and KOTO community radio.",
+    pubDate: "2026-12-23T19:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
-    location: "Magazine Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_15_05_56.jpg"
+    location: "KOTO Radio Station",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_18_17_28_12.png"
   },
   {
-    title: "Storytime / Hora De Cuentos",
-    link: "https://telluridelibrary.libcal.com/event/18240435?hs=a",
-    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
-    pubDate: "2026-12-22T17:30:00.000Z",
+    title: "DIY Wrapping Paper / DIY Papel Deenvoltura",
+    link: "https://telluridelibrary.libcal.com/event/18061203?hs=a",
+    description: "1:00 PM – 3:00 PM · Make your gifts extra special this season! Decorate your own wrapping paper at the library and take it home for your holiday gifts. All supplies provided. &iexcl;Haz que tus reglaos sean a&uacute;n m&aacute;s especiales esta temporada! Decora tu propio papel de regalo en la biblioteca y ll&eacute;vatelo a casa para envolver tus regalos. Todos los materiales est&aacute;n incluidos.",
+    pubDate: "2026-12-23T20:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Kids Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
-  },
-  {
-    title: "Family Storytime / Hora De Cuentos Familiar",
-    link: "https://telluridelibrary.libcal.com/event/18062124?hs=a",
-    description: "12:00 PM – 1:00 PM · Join us at the Mountain Village Conference Center for a festive storytime.  Acomp&aacute;&ntilde;enos en el Mountain Village Conference Center para una hora del cuento festivo.",
-    pubDate: "2026-12-22T19:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Conference Center in Mountain Village",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_14_29_12.png"
-  },
-  {
-    title: "DIY Holiday Cardmaking / DIY Tarjetas Festivas",
-    link: "https://telluridelibrary.libcal.com/event/18061187?hs=a",
-    description: "1:00 PM – 3:00 PM · Join us for a DIY holiday cardmaking and create a handmade card for someone special. All supplies provided. Drop in and get creative! &iexcl;&Uacute;nete a nuestro taller de tarjetas festivas hechas a mano y crea una tarjeta para alguien especial! Todos los materiales est&aacute;n incluidos. &iexcl;Pasa por la biblioteca, de deja volar tu creatividad!",
-    pubDate: "2026-12-22T20:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Kids Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_14_33_36.png"
-  },
-  {
-    title: "Teen Movie & Cocoa",
-    link: "https://telluridelibrary.libcal.com/event/18062058?hs=a",
-    description: "2:00 PM – 4:00 PM · Join us this winter break for a Teen movie afternoon with Hot Cocoa! On Tuesday Dec 22 we will watch Elf, on Tuesday Dec 29 we will watch The Muppets Christmas Carol. These will both begin at 2pm, in the teen area.",
-    pubDate: "2026-12-22T21:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Teen Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_17_04_52.png"
-  },
-  {
-    title: "Dance Fit Fusion With/con Marlen",
-    link: "https://telluridelibrary.libcal.com/event/17477843?hs=a",
-    description: "5:00 PM – 6:00 PM · Join Marlen for a high-energy dance fitness class fused with barre, pilates and stretching that mixes low-intensity and high-intensity moves for an interval-style, calorie-burning workout that will tone your body and boost your endurance without even realizing how hard you are working. It is exercise in disguise! No dance experience is required—just bring your energy, a water bottle, and a smile. This class is free and open to the public, but donations for the instructor are always welcome. &Uacute;nete a Marlen para una clase de fitness de baile llena de energ&iacute;a combinada con barre, pilates y estiramientos que combina movimientos de baja y alta intensidad para un entrenamiento de intervalos que quema calor&iacute;as, tonificando tu cuerpo y aumentando tu resistencia sin darte cuenta de lo duro que est&aacute;s trabajando. &iexcl;Es ejercicio disfrazado! …",
-    pubDate: "2026-12-23T00:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_08_12_58_10.png"
-  },
-  {
-    title: "Adult Craft Night at TELLURIDE DISTILLING Co: Wooden Ornaments",
-    link: "https://telluridelibrary.libcal.com/event/18070361?hs=a",
-    description: "6:00 PM – 7:00 PM · Join the library and our very own crafter queen, Melissa Sumpter, for a festive Adult Craft Night at Telluride Distilling in Mountain Village. We&#39;ll be making beautiful wooden decoupage ornaments as part of Mountain Village&#39;s Very Merry Market. All supplies will be provided, and no experience is necessary. Come get creative and enjoy a little holiday cheer! This event is free and for adults only.",
-    pubDate: "2026-12-23T01:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Wilkinson Public Library",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_22_11_07_46.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_14_34_18.png"
   }
 ];
 
@@ -5760,73 +5717,14 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Winter Break - Ridgway Schools",
     link: "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
-    description: "Winter break for Ridgway Schools, with students out of class for the holiday season. This community calendar entry marks the start of the school district's scheduled winter recess period.",
-    pubDate: "2026-12-22T07:00:00.000Z",
+    description: "Winter break for Ridgway Schools, with students out of class for the holiday season. This community calendar entry marks the start of the school district's winter recess period.",
+    pubDate: "2026-12-23T07:00:00.000Z",
     endDate: "2027-01-01",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
     location: "",
     imageUrl: "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg"
-  },
-  {
-    title: "Functional Fitness - Strength & Mobility Training For Women",
-    link: "https://events.ourayridgwayevents.com/event/functional-fitness-strength-mobility-training-for-women-8391",
-    description: "Welcome to Ridgway's functional strength and mobility training for women. Functional means we focus on movements that mimic everyday activities and improve overall mobility, strength and fitness. Exercises often work multiple muscle groups simultaneously, improving coordination and stability. I love the female group setting because we get a chance to really connect and not only get stronger physically but build real community. Come for a drop in and get a taste or commit long term to transformation, vitality and longevity. All levels are welcome. Let's do hard things together! Every Tuesday & Thursday 8:15-9:15 am / Please check the website for dates and sign up! Location: 1075 Sherman St, Suite 201 / Weehawken Dance Studio (RIGS Building on the corner of Sherman and Amelia) Parking and entrance to the building are on N. Amelia St. …",
-    pubDate: "2026-12-22T15:15:00.000Z",
-    endDate: "2026-12-31",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Weehawken Ridgway (Old Schoolhouse)",
-    imageUrl: "https://localist-images.azureedge.net/photos/54236057466628/huge/10f1882bcc97fe1b7ad4209e2431edd0781a413f.jpg"
-  },
-  {
-    title: "Cimarron Gathering Place: Tuesdays & Thursdays",
-    link: "https://events.ourayridgwayevents.com/event/cimarron-gathering-place-5106",
-    description: "To see the calendar for each day's detailed schedule of events go to www.gotorocc.org/cimarron-gathering-place . Scheduled activities include: tai chi, Qi Gong, games, crafts, discussion groups, talks and more. All are welcome!!",
-    pubDate: "2026-12-22T16:00:00.000Z",
-    endDate: "2026-12-31",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Ouray County Fairgrounds and 4H Events Center",
-    imageUrl: "https://localist-images.azureedge.net/photos/54648998656681/huge/71db3a4d90dfd3fe16017e677d6af366a282b9ab.jpg"
-  },
-  {
-    title: "Guided Tour: Historic Beaumont Hotel & Spa",
-    link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
-    description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
-    pubDate: "2026-12-22T20:30:00.000Z",
-    endDate: "2027-02-20",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Beaumont Hotel & Spa",
-    imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
-  },
-  {
-    title: "Brooke White",
-    link: "https://events.ourayridgwayevents.com/event/brooke-white-6996",
-    description: "Brooke White performs live at a venue on N Cora Street in Ridgway, with the event listed through the Ouray Ridgway community calendar. It is a live music performance hosted at the Colorado Boy location in Ridgway.",
-    pubDate: "2026-12-22T23:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "687 N Cora Street, Ridgway, CO 81432",
-    imageUrl: "https://localist-images.azureedge.net/photos/52577810192311/huge/0773d8a866e30d9392f3bfb00a66acb1613d8a4b.jpg"
-  },
-  {
-    title: "Singer Songwriter Night",
-    link: "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
-    description: "A recurring singer-songwriter showcase at The Adobe Inn, bringing together local and traveling musicians for an evening of original music. The event is part of an ongoing winter series celebrating acoustic and folk-style performance.",
-    pubDate: "2026-12-23T00:30:00.000Z",
-    endDate: "2027-02-17",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "The Adobe Inn",
-    imageUrl: "https://localist-images.azureedge.net/photos/54598024244665/huge/700b24ef8a9d8d38ff0de4ff40a0b473ff7c7b12.jpg"
   },
   {
     title: "Water Aerobics",
@@ -5839,6 +5737,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray Hot Springs",
     imageUrl: "https://localist-images.azureedge.net/photos/53887699628224/huge/262efc04b203189edcde410b9973aac1ca778195.jpg"
+  },
+  {
+    title: "Guided Tour: Historic Beaumont Hotel & Spa",
+    link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
+    description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
+    pubDate: "2026-12-23T20:30:00.000Z",
+    endDate: "2027-02-20",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Beaumont Hotel & Spa",
+    imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
   },
   {
     title: "Weds Floating Sound Bath",
@@ -5876,6 +5786,18 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg"
   },
   {
+    title: "Functional Fitness - Strength & Mobility Training For Women",
+    link: "https://events.ourayridgwayevents.com/event/functional-fitness-strength-mobility-training-for-women-8391",
+    description: "Welcome to Ridgway's functional strength and mobility training for women. Functional means we focus on movements that mimic everyday activities and improve overall mobility, strength and fitness. Exercises often work multiple muscle groups simultaneously, improving coordination and stability. I love the female group setting because we get a chance to really connect and not only get stronger physically but build real community. Come for a drop in and get a taste or commit long term to transformation, vitality and longevity. All levels are welcome. Let's do hard things together! Every Tuesday & Thursday 8:15-9:15 am / Please check the website for dates and sign up! Location: 1075 Sherman St, Suite 201 / Weehawken Dance Studio (RIGS Building on the corner of Sherman and Amelia) Parking and entrance to the building are on N. Amelia St. …",
+    pubDate: "2026-12-24T15:15:00.000Z",
+    endDate: "2026-12-31",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Weehawken Ridgway (Old Schoolhouse)",
+    imageUrl: "https://localist-images.azureedge.net/photos/54236057466628/huge/10f1882bcc97fe1b7ad4209e2431edd0781a413f.jpg"
+  },
+  {
     title: "Every Sat. Floating Sound Bath",
     link: "https://events.ourayridgwayevents.com/event/floating-sound-bath-4324",
     description: "A weekly group float session held every Saturday at Orvis Hot Springs, combining warm water relaxation with live sound therapy including vocals and singing bowls. Gentle aquatic massage is offered in a group setting, with sliding-scale pricing and advance reservations required through the event organizer.",
@@ -5910,6 +5832,30 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "",
     imageUrl: "https://localist-images.azureedge.net/photos/51631061496012/huge/ef9e5facb2d933bc015ffe261fc1ecd0508088c8.jpg"
+  },
+  {
+    title: "Cimarron Gathering Place: Tuesdays & Thursdays",
+    link: "https://events.ourayridgwayevents.com/event/cimarron-gathering-place-5106",
+    description: "To see the calendar for each day's detailed schedule of events go to www.gotorocc.org/cimarron-gathering-place . Scheduled activities include: tai chi, Qi Gong, games, crafts, discussion groups, talks and more. All are welcome!!",
+    pubDate: "2026-12-29T16:00:00.000Z",
+    endDate: "2026-12-31",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray County Fairgrounds and 4H Events Center",
+    imageUrl: "https://localist-images.azureedge.net/photos/54648998656681/huge/71db3a4d90dfd3fe16017e677d6af366a282b9ab.jpg"
+  },
+  {
+    title: "Singer Songwriter Night",
+    link: "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
+    description: "A recurring Singer Songwriter Night at The Adobe Inn brings together local and traveling artists for an evening of original music. The event celebrates the singer-songwriter format in an intimate setting.",
+    pubDate: "2026-12-30T00:00:00.000Z",
+    endDate: "2027-02-17",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "The Adobe Inn",
+    imageUrl: "https://localist-images.azureedge.net/photos/54598024244665/huge/700b24ef8a9d8d38ff0de4ff40a0b473ff7c7b12.jpg"
   },
   {
     title: "Community Conversation",
@@ -6462,7 +6408,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/mid-winter-break-ridgway-schools",
     description: "Mid-winter break for Ridgway Schools, with students out of class for the holiday period. This community calendar listing marks the break dates for families in the Ridgway school district.",
     pubDate: "2027-02-15T07:00:00.000Z",
-    endDate: "2027-02-20",
+    endDate: "2027-02-21",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6472,17 +6418,6 @@ const OURAY_RIDGWAY_EVENTS = [
 ];
 
 const NORWOOD_EVENTS = [
-  {
-    title: "Board Of Trustees Work Session",
-    link: "https://www.norwoodtown.com/2026-12-16-board-of-trustees-work-session",
-    description: "A work session of the Town of Norwood Board of Trustees, held in Norwood. These sessions allow board members to discuss town business and policy matters in an informal setting outside of regular public meetings.",
-    pubDate: "2026-12-16T12:00:00.000Z",
-    source: "norwood",
-    sourceLabel: "Town of Norwood",
-    category: "Government Meeting",
-    location: "Norwood, CO",
-    imageUrl: ""
-  },
   {
     title: "Planning And Zoning Commission 12 21 2026 P Z Boa Metting Cancelled Meeting",
     link: "https://www.norwoodtown.com/2026-12-21-planning-and-zoning-commission-12-21-2026-p-z-boa-metting-cancelled",
@@ -6519,17 +6454,6 @@ const NORWOOD_EVENTS = [
 ];
 
 const MOUNTAIN_VILLAGE_EVENTS = [
-  {
-    title: "The Very Merry Market",
-    link: "https://townofmountainvillage.com/explore/events/all-events/the-very-merry-market/",
-    description: "A one-day holiday makers' market held inside the Telluride Conference Center in Mountain Village, offering locally made and one-of-a-kind goods in a festive seasonal setting. The event brings together the community to celebrate the holiday season.",
-    pubDate: "2026-12-22T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/47492/tmv_merry-market_1800x900_1.png"
-  },
   {
     title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
     link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
@@ -6815,6 +6739,28 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/50375/rainmaker_tomv.jpg"
+  },
+  {
+    title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
+    link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
+    description: "Magician Ty Gallenbeck brings his close-up magic show, Mind Blown Telluride, to Mountain Lodge Telluride in Mountain Village, with performances running most Friday and Saturday nights. The intimate format puts Gallenbeck's sleight of hand and illusions up close for audiences.",
+    pubDate: "2027-01-22T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50161/mind-blown-listing-2200x1100.jpg"
+  },
+  {
+    title: "Live Music at Mountain Lodge",
+    link: "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
+    description: "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 p.m.",
+    pubDate: "2027-01-22T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
   }
 ];
 
