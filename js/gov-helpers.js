@@ -2575,8 +2575,8 @@ const TELLURIDE_TIMES_ARTICLES = [
     date: "December 22, 2026",
     firstSeen: "2026-12-22",
     newsTopic: "community",
-    copy: "Big brother was watching.",
-    claudeSummary: false,
+    copy: "The Lady Miners went 1-1 at Dove Creek's Bulldog Classic, beating Monticello (Utah) 40-34 and nearly upsetting host Dove Creek before falling 33-29. Caroline Merritt had 16 points and 12 rebounds against Monticello, while Ella-Rose Aplin pulled down 24 rebounds across both games. Telluride sits 2-3 overall heading into league play.",
+    claudeSummary: true,
     href: "https://www.telluridenews.com/sports/article_faec9d83-8602-4d0b-ae72-9a8478cdda0f.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/6a/f6ae2c64-bf96-4a5a-b19f-32f1fea7a847/6b299d4be284b.image.jpg",
     imgHiRes: true
@@ -3339,30 +3339,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "Commissioners consider funding for Chamber of Commerce",
-    source: "Telluride Times",
-    date: "December 9, 2026",
-    firstSeen: "2026-12-10",
-    newsTopic: "government",
-    copy: "San Miguel County commissioners reviewed a $50,000 request to help seed a new Chamber of Commerce, part of a broader push to build economic resilience after last winter's resort closure and low snowfall. The Telluride Foundation has been coordinating a working group across Telluride, Mountain Village, and the county to develop the effort. Commissioners flagged open questions around legal structure, equal member representation, and whether the county's share is proportionate given its smaller budget relative to the towns.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_52d5afd2-e30b-44a3-a273-efecc08b9484.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/99/f99f1775-c3cf-4953-bc4b-7e29003e1ba1/6b1843fe5bce8.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Miner boys fall to Crested Butte Community School in season opener",
-    source: "Telluride Times",
-    date: "December 9, 2026",
-    firstSeen: "2026-12-09",
-    newsTopic: "education",
-    copy: "Telluride boys basketball dropped their season opener to Crested Butte 52-36 on Dec. 5. The Miners cut a 20-9 first-quarter deficit to 24-19 before CBCS pulled away in the fourth. Silbergeld led THS with 12 points, Wilson added nine.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/sports/article_16a23d07-0539-42ad-9c61-ac6ecadbb36c.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/b4/db445a1a-fc24-4198-a3d6-057b0137ed67/6b1729589cdfc.image.jpg",
-    imgHiRes: true
-  },
-  {
     title: "Town Council adopts 2027 fees and charges",
     source: "Town of Telluride",
     date: "November 24, 2026",
@@ -3374,7 +3350,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Notice of Public Hearing for Town of Ridgway Wastewater Treatment Plant Renovation Project - January 13, 2027 (Notice dated December 2, 2026)",
     source: "Town of Ridgway",
-    date: "December 22, 2026",
+    date: "December 23, 2026",
     firstSeen: "2026-12-22",
     newsTopic: "infrastructure",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3385,7 +3361,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     source: "Town of Ridgway",
-    date: "December 22, 2026",
+    date: "December 23, 2026",
     firstSeen: "2026-12-09",
     newsTopic: "housing",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3518,6 +3494,19 @@ const KOTO_FEATURED_STORIES = [
 // page over the coming weeks, the bot will add them with firstSeen=today
 // and the array will naturally shed the sentinels via the same logic.
 const SMB_FORUM_ARTICLES = [
+  {
+    title: "Drought worsens prairie dog issue for landowners",
+    source: "San Miguel Basin Forum",
+    sourceKey: "smb",
+    date: "December 23, 2026",
+    firstSeen: "2026-12-23",
+    dateSource: "article",
+    newsTopic: "community",
+    copy: "Drought conditions across the West End have accelerated prairie dog population growth, with some Norwood-area fields down to 5–10% of former feed production. Landowners are largely managing on their own through shooting or carbon monoxide treatments, with no coordinated large-scale effort yet in place. County officials acknowledge the problem but say serious mitigation planning hasn't started.",
+    claudeSummary: true,
+    href: "https://www.sanmiguelbasinforum.com/stories/drought-worsens-prairie-dog-issue-for-landowners,139673",
+    img: ""
+  },
   {
     title: "Nucla school to serve local beef in lunches",
     source: "San Miguel Basin Forum",
@@ -4173,61 +4162,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 const KOTO_COMMUNITY_EVENTS = [
   {
     title: "Drop in Ping Pong at WPL",
-    link: "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-22/",
-    description: "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed – just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estará instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego clásico con familia y amigos. No necesita registrarse – ¡simplemente venga!",
-    pubDate: "2026-12-22T10:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/dec-7.png"
-  },
-  {
-    title: "Brain Health Fitness and Connection",
-    link: "https://koto.org/event/brain-health-fitness-and-connection/2026-12-22/",
-    description: "A brain and body fitness program at Wilkinson Public Library, featuring Ageless Grace®, a chair-based exercise program rooted in the science of neuroplasticity. The 21 simple movements are designed to be accessible and playful, promoting cognitive and physical wellbeing for participants of all ages.",
-    pubDate: "2026-12-22T10:30:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/brain.png"
-  },
-  {
-    title: "Dance Fit Fusion w/Marlen",
-    link: "https://koto.org/event/dance-fit-fusion-w-marlen/",
-    description: "Join Marlen for a high-energy dance fitness class fused with barre, pilates and stretching that mixes low-intensity and high-intensity moves for an interval-style, calorie-burning workout that will tone your body and boost your endurance without even realizing how hard you are working. It is exercise in disguise! No dance experience is required—just bring your energy, a water bottle, and a smile. This class is free and open to the public, but donations for the instructor are always welcome. Únete a Marlen para una clase de fitness de baile llena de energía combinada con barre, pilates y estiramientos que combina movimientos de baja y alta intensidad para un entrenamiento de intervalos que quema calorías, tonificando tu cuerpo y aumentando tu resistencia sin darte cuenta de lo duro que estás trabajando. ¡Es ejercicio disfrazado! No se requiere experiencia en baile—solo lleva tu energía, una botella de agua y una sonrisa. …",
-    pubDate: "2026-12-22T17:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/DANCE-FIT-2.png"
-  },
-  {
-    title: "Elf – The Musical",
-    link: "https://koto.org/event/elf-the-musical/2026-12-22/",
-    description: "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
-    pubDate: "2026-12-22T18:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Sheridan Opera House, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg"
-  },
-  {
-    title: "Adult Craft Night At Communion Wine Bar: Wooden Ornaments",
-    link: "https://koto.org/event/adult-craft-night-at-communion-wine-bar-wooden-ornaments/",
-    description: "Join the library and our very own crafter queen, Melissa Sumpter, for a festive Adult Craft Night at Communion Wine Bar in Mountain Village. We'll be making beautiful wooden decoupage ornaments as part of Mountain Village's Very Merry Market. All supplies will be provided, and no experience is necessary. Come get creative and enjoy a little holiday cheer! This event is free and for adults only.",
-    pubDate: "2026-12-22T18:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/wooden.png"
-  },
-  {
-    title: "Drop in Ping Pong at WPL",
     link: "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-23/",
     description: "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed – just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estará instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego clásico con familia y amigos. No necesita registrarse – ¡simplemente venga!",
     pubDate: "2026-12-23T10:00:00-07:00",
@@ -4535,6 +4469,17 @@ const KOTO_COMMUNITY_EVENTS = [
     imageUrl: ""
   },
   {
+    title: "Bardic Trails Online Poetry Night",
+    link: "https://koto.org/event/bardic-trails-online-poetry-night/",
+    description: "Poet and librettist Melissa Studdard of Texas, Aspen and around the country stars at Bardic Trails online Jan. 5 th at 7 pm MT. “I got to see Siddartha She , an opera of grace and pageantry in a feminist recasting of Hesse’s novel that Melissa and composer Christopher Theofandis premiered for the Aspen Music Festival a couple years ago,” said Talking Gourds director Art Goodtimes. “We are honored to have her as our first Bardic Trails featured poet of the year.” A 2020 Fischer Prize finalist, Studdard writes poetry, song cycles, and libretti. She’s currently working on Covering My Father’s Face, a collection of poems about grief, love, and the strange ways we continue to communicate with those we've lost . …",
+    pubDate: "2027-01-05T19:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/12/StuddardSitting26.jpeg"
+  },
+  {
     title: "TES Miner Community Meeting",
     link: "https://koto.org/event/tes-miner-community-meeting/",
     description: "Wednesday, January 6th, Telluride R-1 School District hosts a TES/TIS Miner Community Meeting at 3:30 PM in the TES Cafeteria and via Zoom. Link and agenda at tellurideschool.org.",
@@ -4667,6 +4612,17 @@ const KOTO_COMMUNITY_EVENTS = [
     imageUrl: ""
   },
   {
+    title: "Mountainfilm in Rico!",
+    link: "https://koto.org/event/mountainfilm-in-rico/",
+    description: "Join Rico Trails Alliance (RTA) for the 2026 award winning Mountainfilm \"Best Day Ever\" and three additional films, Bar, Door Prizes and a chance to win a 2027 Telluride Mountainfilm pass. This special event will launch RTA's Adaptive Trails initiative – creating accessible trails for everyone!",
+    pubDate: "2027-01-08T18:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "RICO COMMUNITY CENTER (former church), Rico",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/12/Best-Day-Ever-BLOG-fnl.png"
+  },
+  {
     title: "Mind Blown Telluride",
     link: "https://koto.org/event/mind-blown-telluride/2027-01-08/",
     description: "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
@@ -4698,28 +4654,6 @@ const KOTO_COMMUNITY_EVENTS = [
     category: "Community Event",
     location: "Mountain Lodge Telluride, Mountain Village",
     imageUrl: "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
-  },
-  {
-    title: "Gentle Yoga w/Kristen Milord",
-    link: "https://koto.org/event/gentle-yoga-w-kristen-milord/2027-01-10/",
-    description: "Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also has mats, bolsters, blocks and blankets available to use. This class if free, but donations to support the instructor are welcome.",
-    pubDate: "2027-01-10T11:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/gentle-yoga-kristen.png"
-  },
-  {
-    title: "Drop in Tech Time w/Oliver",
-    link: "https://koto.org/event/drop-in-tech-time-w-oliver/2027-01-10/",
-    description: "A free drop-in program at Wilkinson Public Library where Oliver is available at the second-floor desk to help patrons with technology questions covering phones, tablets, laptops, email, and more. Visitors can also learn about the library's special collections, including Kindles, iPads, and laptops available for checkout.",
-    pubDate: "2027-01-10T13:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/tech-time-2.png"
   }
 ];
 
@@ -4832,7 +4766,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Senior • Bengal • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-05",
-    lastSeen: "2026-12-22"
+    lastSeen: "2026-12-23"
   },
   {
     id: "TEL-A-218",
@@ -4846,7 +4780,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Husky / Shepherd • Female",
     firstSeen: "2026-12-19",
     revealDate: "2026-12-19",
-    lastSeen: "2026-12-22"
+    lastSeen: "2026-12-23"
   },
   {
     id: "TEL-A-219",
@@ -4860,7 +4794,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Husky / Shepherd • Male",
     firstSeen: "2026-12-19",
     revealDate: "2026-12-21",
-    lastSeen: "2026-12-22"
+    lastSeen: "2026-12-23"
   },
   {
     id: "TEL-A-220",
@@ -4874,7 +4808,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Husky / Shepherd • Male",
     firstSeen: "2026-12-19",
     revealDate: "2026-12-23",
-    lastSeen: "2026-12-22"
+    lastSeen: "2026-12-23"
   },
   {
     id: "TEL-A-221",
@@ -4888,7 +4822,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Husky / Shepherd • Male",
     firstSeen: "2026-12-19",
     revealDate: "2026-12-25",
-    lastSeen: "2026-12-22"
+    lastSeen: "2026-12-23"
   },
   {
     id: "TEL-A-209",
@@ -4902,7 +4836,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Dog • Collie, Border / Cattle Dog, Australian (Red Heeler) • Female",
     firstSeen: "2026-12-22",
     revealDate: "2026-12-27",
-    lastSeen: "2026-12-22"
+    lastSeen: "2026-12-23"
   }
 ];
 
@@ -5237,6 +5171,18 @@ const ALIBI_EVENTS = [
     category: "Live Music",
     location: "The Alibi • Telluride, CO",
     imageUrl: "https://1v09t9hszk.ucarecd.net/9f1c09af-1a45-4187-b9fb-98829d65642c/-/crop/2550x2551/0,0/-/preview/"
+  },
+  {
+    title: "Where's West",
+    link: "https://www.alibitelluride.com/calendar#eca-event=wheres-west",
+    description: "Where's West is a Los Angeles-based dance rock band performing a late-night show at The Alibi. The group brings a California-influenced sound to Telluride's intimate venue setting.",
+    pubDate: "2027-02-20",
+    time: "9:00 PM",
+    source: "alibi",
+    sourceLabel: "The Alibi",
+    category: "Live Music",
+    location: "The Alibi • Telluride, CO",
+    imageUrl: "https://1v09t9hszk.ucarecd.net/7ab9e029-3d1f-4ac0-9126-b1ffcf82bd5e/-/crop/4499x2250/0,600/-/preview/"
   }
 ];
 
@@ -6242,6 +6188,18 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54753890140197/huge/5d4b23ec4394ac3ece4cba0efb3d81349597657c.jpg"
   },
   {
+    title: "Ping Pong",
+    link: "https://events.ourayridgwayevents.com/event/ping-pong",
+    description: "A weekly ping pong gathering at the Ouray Community Center, running Thursday evenings from January 14 to February 4, 2027. Players of all levels are welcome to compete, rally, or simply enjoy the social atmosphere with music and snacks on hand.",
+    pubDate: "2027-01-15T01:00:00.000Z",
+    endDate: "2027-02-05",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray Community Center",
+    imageUrl: "https://localist-images.azureedge.net/photos/54853469696624/huge/5cc53e2b1f9dfb4202d48a1248713bcc8d23d1ad.jpg"
+  },
+  {
     title: "Community Meditation",
     link: "https://events.ourayridgwayevents.com/event/community-meditation-1981",
     description: "Join us for a peer-led meditation series at the Decker Community Room. We will focus on practices for navigating Ridgway's quiet winter solitude! Free and open to the public! NOTE: The February 11, 2026 meditation will take place in the Space to Create gallery.",
@@ -6353,6 +6311,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "",
     imageUrl: "https://localist-images.azureedge.net/photos/54597700780563/huge/047d65730afb0fa2d75059a936390319bfcd6eb1.jpg"
+  },
+  {
+    title: "Teen Takeover at Ouray Hot Springs Pool",
+    link: "https://events.ourayridgwayevents.com/event/teen-takeover",
+    description: "Teen Takeover at Ouray Hot Springs Pool is a free evening event offering middle and high school students dedicated time at the pool with swimming, basketball, Wibit races, games, music, and more. The event is split into two separate sessions — one for middle schoolers and one for high schoolers — and is free for Ouray Hot Springs members.",
+    pubDate: "2027-01-25T00:00:00.000Z",
+    endDate: "2027-02-08",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray Hot Springs",
+    imageUrl: "https://localist-images.azureedge.net/photos/53924398882536/huge/a5451161d264c1870d73a22c5d5625c3a29a8c63.jpg"
   },
   {
     title: "Visit Ridgway Community Workshop",
@@ -7453,6 +7423,17 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/64435/screenshot_2026-11-19_at_3_11_16_pm.800x533.webp"
+  },
+  {
+    title: "The Steppers",
+    link: "https://www.telluride.com/event/the-steppers/",
+    description: "The Steppers are a fast-picking, hard-driving, mind-bending psychedelic string band from Oklahoma City, OK. Blending …",
+    pubDate: "2027-02-21",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/64439/screenshot_2026-11-19_at_3_23_03_pm.800x533.webp"
   }
 ];
 

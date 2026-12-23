@@ -430,6 +430,18 @@
     "imageUrl": "https://localist-images.azureedge.net/photos/54753890140197/huge/5d4b23ec4394ac3ece4cba0efb3d81349597657c.jpg"
   },
   {
+    "title": "Ping Pong",
+    "link": "https://events.ourayridgwayevents.com/event/ping-pong",
+    "description": "A weekly ping pong gathering at the Ouray Community Center, running Thursday evenings from January 14 to February 4, 2027. Players of all levels are welcome to compete, rally, or simply enjoy the social atmosphere with music and snacks on hand.",
+    "pubDate": "2027-01-15T01:00:00.000Z",
+    "endDate": "2027-02-05",
+    "source": "oray",
+    "sourceLabel": "Ouray Ridgway Calendar",
+    "category": "Community Event",
+    "location": "Ouray Community Center",
+    "imageUrl": "https://localist-images.azureedge.net/photos/54853469696624/huge/5cc53e2b1f9dfb4202d48a1248713bcc8d23d1ad.jpg"
+  },
+  {
     "title": "Community Meditation",
     "link": "https://events.ourayridgwayevents.com/event/community-meditation-1981",
     "description": "Join us for a peer-led meditation series at the Decker Community Room. We will focus on practices for navigating Ridgway's quiet winter solitude! Free and open to the public! NOTE: The February 11, 2026 meditation will take place in the Space to Create gallery.",
@@ -541,6 +553,18 @@
     "category": "Community Event",
     "location": "",
     "imageUrl": "https://localist-images.azureedge.net/photos/54597700780563/huge/047d65730afb0fa2d75059a936390319bfcd6eb1.jpg"
+  },
+  {
+    "title": "Teen Takeover at Ouray Hot Springs Pool",
+    "link": "https://events.ourayridgwayevents.com/event/teen-takeover",
+    "description": "Teen Takeover at Ouray Hot Springs Pool is a free evening event offering middle and high school students dedicated time at the pool with swimming, basketball, Wibit races, games, music, and more. The event is split into two separate sessions — one for middle schoolers and one for high schoolers — and is free for Ouray Hot Springs members.",
+    "pubDate": "2027-01-25T00:00:00.000Z",
+    "endDate": "2027-02-08",
+    "source": "oray",
+    "sourceLabel": "Ouray Ridgway Calendar",
+    "category": "Community Event",
+    "location": "Ouray Hot Springs",
+    "imageUrl": "https://localist-images.azureedge.net/photos/53924398882536/huge/a5451161d264c1870d73a22c5d5625c3a29a8c63.jpg"
   },
   {
     "title": "Visit Ridgway Community Workshop",

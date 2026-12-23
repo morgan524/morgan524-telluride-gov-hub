@@ -27,19 +27,6 @@
     "endDate": "2027-02-20"
   },
   {
-    "title": "Drop in Ping Pong at WPL",
-    "href": "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-22/",
-    "date": "2026-12-22",
-    "time": "10:00 AM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/dec-7.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and…",
-    "type": "Outdoors & Sports"
-  },
-  {
     "title": "Drop-In Ping Pong",
     "href": "https://telluridelibrary.libcal.com/event/18175024?hs=a",
     "date": "2026-12-22",
@@ -54,15 +41,15 @@
   },
   {
     "title": "Brain Health Fitness and Connection",
-    "href": "https://koto.org/event/brain-health-fitness-and-connection/2026-12-22/",
+    "href": "https://telluridelibrary.libcal.com/event/18008370?hs=a",
     "date": "2026-12-22",
     "time": "10:30 AM",
-    "location": "Wilkinson Public Library, Telluride",
+    "location": "Magazine Room",
     "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/brain.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "A brain and body fitness program at Wilkinson Public Library, featuring Ageless Grace®, a chair-based exercise program rooted in the science of neuroplasticity. The 21 simple movements are designed to be accessible and playful, promoting…",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_15_05_56.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "10:30 AM – 11:30 AM · Move your body. Ignite your brain. Connect. Have fun! Ageless Grace is a playful brain and body fitness program based on the science of neuroplasticity: the brain's ability to change and grow at any age. Using 21…",
     "type": "Talks & Classes"
   },
   {
@@ -118,19 +105,6 @@
     "type": "Music"
   },
   {
-    "title": "Dance Fit Fusion w/Marlen",
-    "href": "https://koto.org/event/dance-fit-fusion-w-marlen/",
-    "date": "2026-12-22",
-    "time": "5:00 PM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/DANCE-FIT-2.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Join Marlen for a high-energy dance fitness class fused with barre, pilates and stretching that mixes low-intensity and high-intensity moves for an interval-style, calorie-burning workout that will tone your body and boost your endurance…",
-    "type": "Music"
-  },
-  {
     "title": "Dance Fit Fusion With/con Marlen",
     "href": "https://telluridelibrary.libcal.com/event/17477843?hs=a",
     "date": "2026-12-22",
@@ -168,32 +142,6 @@
     "category": "Community Event",
     "source": "Beacon",
     "desc": "Gathering downstairs at The Well for food, conversation, and bible study.",
-    "type": "Food & Drink"
-  },
-  {
-    "title": "Elf – The Musical",
-    "href": "https://koto.org/event/elf-the-musical/2026-12-22/",
-    "date": "2026-12-22",
-    "time": "6:00 PM",
-    "location": "Sheridan Opera House, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts…",
-    "type": "Arts & Film"
-  },
-  {
-    "title": "Adult Craft Night At Communion Wine Bar: Wooden Ornaments",
-    "href": "https://koto.org/event/adult-craft-night-at-communion-wine-bar-wooden-ornaments/",
-    "date": "2026-12-22",
-    "time": "6:00 PM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/wooden.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Join the library and our very own crafter queen, Melissa Sumpter, for a festive Adult Craft Night at Communion Wine Bar in Mountain Village. We'll be making beautiful wooden decoupage ornaments as part of Mountain Village's Very Merry…",
     "type": "Food & Drink"
   },
   {
@@ -1369,6 +1317,19 @@
     "type": "Community"
   },
   {
+    "title": "Bardic Trails Online Poetry Night",
+    "href": "https://koto.org/event/bardic-trails-online-poetry-night/",
+    "date": "2027-01-05",
+    "time": "7:00 PM",
+    "location": "",
+    "town": "",
+    "img": "https://koto.org/wp-content/uploads/2026/12/StuddardSitting26.jpeg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Poet and librettist Melissa Studdard of Texas, Aspen and around the country stars at Bardic Trails online Jan. 5 th at 7 pm MT. “I got to see Siddartha She , an opera of grace and pageantry in a feminist recasting of Hesse’s novel that…",
+    "type": "Arts & Film"
+  },
+  {
     "title": "Cimarron Gathering Place",
     "href": "https://events.ourayridgwayevents.com/event/cimarron-gathering-place-9625",
     "date": "2027-01-05",
@@ -1658,6 +1619,19 @@
     "type": "Talks & Classes"
   },
   {
+    "title": "Mountainfilm in Rico!",
+    "href": "https://koto.org/event/mountainfilm-in-rico/",
+    "date": "2027-01-08",
+    "time": "6:00 PM",
+    "location": "RICO COMMUNITY CENTER (former church), Rico",
+    "town": "Rico",
+    "img": "https://koto.org/wp-content/uploads/2026/12/Best-Day-Ever-BLOG-fnl.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Join Rico Trails Alliance (RTA) for the 2026 award winning Mountainfilm \"Best Day Ever\" and three additional films, Bar, Door Prizes and a chance to win a 2027 Telluride Mountainfilm pass. This special event will launch RTA's Adaptive…",
+    "type": "Community"
+  },
+  {
     "title": "Mind Blown Telluride",
     "href": "https://koto.org/event/mind-blown-telluride/2027-01-08/",
     "date": "2027-01-08",
@@ -1788,32 +1762,6 @@
     "source": "Mountain Village",
     "desc": "Movies Under the Stars returns to the Conference Center Plaza in Mountain Village this summer, with outdoor film screenings held every Saturday at dusk from June 13 through August 15. The series is a free community event hosted by Mountain…",
     "type": "Arts & Film"
-  },
-  {
-    "title": "Drop in Tech Time w/Oliver",
-    "href": "https://koto.org/event/drop-in-tech-time-w-oliver/2027-01-10/",
-    "date": "2027-01-10",
-    "time": "1:00 PM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/tech-time-2.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "A free drop-in program at Wilkinson Public Library where Oliver is available at the second-floor desk to help patrons with technology questions covering phones, tablets, laptops, email, and more. Visitors can also learn about the library's…",
-    "type": "Community"
-  },
-  {
-    "title": "Gentle Yoga w/Kristen Milord",
-    "href": "https://koto.org/event/gentle-yoga-w-kristen-milord/2027-01-10/",
-    "date": "2027-01-10",
-    "time": "11:00 AM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/gentle-yoga-kristen.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also…",
-    "type": "Wellness"
   },
   {
     "title": "Main Street Committee",
@@ -1986,6 +1934,20 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "A free drop-in program at the Ouray Public Library where children can come in and work on a craft. It's an open, informal session welcoming kids to get creative after school.",
     "type": "Family & Kids"
+  },
+  {
+    "title": "Ping Pong",
+    "href": "https://events.ourayridgwayevents.com/event/ping-pong",
+    "date": "2027-01-14",
+    "time": "6:00 PM",
+    "location": "Ouray Community Center",
+    "town": "Ouray",
+    "img": "https://localist-images.azureedge.net/photos/54853469696624/huge/5cc53e2b1f9dfb4202d48a1248713bcc8d23d1ad.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "A weekly ping pong gathering at the Ouray Community Center, running Thursday evenings from January 14 to February 4, 2027. Players of all levels are welcome to compete, rally, or simply enjoy the social atmosphere with music and snacks on…",
+    "type": "Community",
+    "endDate": "2027-02-05"
   },
   {
     "title": "Community Meditation",
@@ -2473,6 +2435,20 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "PILATES WORKSHOP: BUILT FOR PROGRESS Why the Design of the Pilates Method Helps you Overcome “Why Can’t I Do [Insert Exercise] Yet?” Sunday, January 24 • 1-3 pm • Ridgway Pilates • $50 Who it's for: Pilates teachers who want a deeper…",
     "type": "Wellness"
+  },
+  {
+    "title": "Teen Takeover at Ouray Hot Springs Pool",
+    "href": "https://events.ourayridgwayevents.com/event/teen-takeover",
+    "date": "2027-01-24",
+    "time": "5:00 PM",
+    "location": "Ouray Hot Springs",
+    "town": "Ouray",
+    "img": "https://localist-images.azureedge.net/photos/53924398882536/huge/a5451161d264c1870d73a22c5d5625c3a29a8c63.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Teen Takeover at Ouray Hot Springs Pool is a free evening event offering middle and high school students dedicated time at the pool with swimming, basketball, Wibit races, games, music, and more. The event is split into two separate…",
+    "type": "Outdoors & Sports",
+    "endDate": "2027-02-08"
   },
   {
     "title": "John Craigie & the Bones of J.R. Jones",
@@ -3182,16 +3158,29 @@
     "type": "Music"
   },
   {
-    "title": "Where&#039;s West",
-    "href": "https://www.telluride.com/event/wheres-west/",
+    "title": "Where's West",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=wheres-west",
     "date": "2027-02-20",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/7ab9e029-3d1f-4ac0-9126-b1ffcf82bd5e/-/crop/4499x2250/0,600/-/preview/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "Where's West is a Los Angeles-based dance rock band performing a late-night show at The Alibi. The group brings a California-influenced sound to Telluride's intimate venue setting.",
+    "type": "Music"
+  },
+  {
+    "title": "The Steppers",
+    "href": "https://www.telluride.com/event/the-steppers/",
+    "date": "2027-02-21",
     "time": "5:00 PM",
     "location": "Telluride, CO",
     "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/64435/screenshot_2026-11-19_at_3_11_16_pm.800x533.webp",
+    "img": "https://www.telluride.com/site/assets/files/64439/screenshot_2026-11-19_at_3_23_03_pm.800x533.webp",
     "category": "Community Event",
     "source": "Telluride.com",
-    "desc": "Los Angeles-based dance rock band Where's West? channels the spirit of the California coast through a vibrant blend of …",
+    "desc": "The Steppers are a fast-picking, hard-driving, mind-bending psychedelic string band from Oklahoma City, OK. Blending …",
     "type": "Music"
   }
 ]

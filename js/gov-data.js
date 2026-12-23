@@ -56,7 +56,7 @@ const COUNTY_CIVICCLERK_AGENDA_FILES = {
   919:  1705,  // Planning Commission May 14 2026
 };
 
-const COUNTY_CACHE_DATE = '2026-12-22';
+const COUNTY_CACHE_DATE = '2026-12-23';
 
 const COUNTY_CACHED_DATA = [
   {
@@ -321,7 +321,7 @@ const COUNTY_CACHED_DATA = [
 
 const SMART_BOARD_URL = 'https://smarttelluride.colorado.gov/board-meetings';
 
-const SMART_CACHE_DATE = '2026-12-22';
+const SMART_CACHE_DATE = '2026-12-23';
 
 const SMART_CACHED_DATA = [
   {
@@ -344,7 +344,7 @@ const SMART_CACHED_DATA = [
 
 const TMVOA_URL = 'https://tmvoa.org/meetings-events/meeting-materials/';
 
-const TMVOA_CACHE_DATE = '2026-12-22';
+const TMVOA_CACHE_DATE = '2026-12-23';
 
 // TMVOA (Telluride Mountain Village Owners Association) — a private HOA, not
 // a government body, but its Gondola Leadership/Subcommittee meetings and
@@ -431,7 +431,7 @@ const MV_TC_URL = 'https://townofmountainvillage.com/government/town-council/tow
 
 const MV_DRB_URL = 'https://townofmountainvillage.com/business/planning/design-review-board/';
 
-const MV_CACHE_DATE = '2026-12-22';
+const MV_CACHE_DATE = '2026-12-23';
 
 const MV_CACHED_DATA = [
   {
@@ -504,7 +504,7 @@ const MV_CACHED_DATA = [
 
 const SCHOOL_BOARD_URL = 'https://www.tellurideschool.org/agendasandminutes';
 
-const SCHOOL_CACHE_DATE = '2026-12-22';
+const SCHOOL_CACHE_DATE = '2026-12-23';
 
 const SCHOOL_CACHED_DATA = [
   {
@@ -658,7 +658,7 @@ const SCHOOL_CACHED_DATA = [
 
 const FIRE_BOARD_URL = 'https://www.telluridefire.com/board-meetings';
 
-const FIRE_CACHE_DATE = '2026-12-22';
+const FIRE_CACHE_DATE = '2026-12-23';
 
 const FIRE_CACHED_DATA = [
   {
@@ -694,7 +694,7 @@ const FIRE_CACHED_DATA = [
 
 const MED_BOARD_URL = 'https://www.tellmed.org/board-meetings';
 
-const MED_CACHE_DATE = '2026-12-22';
+const MED_CACHE_DATE = '2026-12-23';
 
 const MED_CACHED_DATA = [
   {
@@ -735,7 +735,7 @@ const NORWOOD_NWC_URL = 'https://www.norwoodtown.com/nwc-meetings';
 
 const NORWOOD_SAN_URL = 'https://www.norwoodtown.com/norwood-sanitation-district-meeting';
 
-const NORWOOD_CACHE_DATE = '2026-12-22';
+const NORWOOD_CACHE_DATE = '2026-12-23';
 
 const NORWOOD_CACHED_DATA = [
   {
@@ -822,7 +822,7 @@ const OPHIR_GA_URL = 'https://townofophir.colorado.gov/general-assembly-2';
 
 const OPHIR_PZ_URL = 'https://townofophir.colorado.gov/planning-and-zoning';
 
-const OPHIR_CACHE_DATE = '2026-12-22';
+const OPHIR_CACHE_DATE = '2026-12-23';
 
 const OPHIR_CACHED_DATA = [
   {
@@ -873,17 +873,6 @@ const RIDGWAY_COUNCIL_URL = 'https://townofridgway.colorado.gov/i-want-to/ridgwa
 // in scripts/content-refresh.js; hand edits are overwritten. (The County left
 // AgendaCenter in July 2025; its RSS feeds are empty.)
 const OURAY_COUNTY_CACHED_DATA = [
-  {
-    date: "December 15, 2026",
-    time: "9:00 AM",
-    title: "Board of County Commissioners",
-    location: "Ouray County 4-H Event Center, 22739 Highway 550, Ridgway, CO 81432",
-    civicClerkId: 1083,
-    note: null,
-    packetUrl: "https://ouraycoco.portal.civicclerk.com/event/1083/files/agenda/7624",
-    board: "bocc",
-    agendaUrl: "https://ouraycoco.portal.civicclerk.com/event/1083/files/agenda/7622"
-  },
   {
     date: "December 16, 2026",
     time: "9:00 AM",
@@ -1154,7 +1143,7 @@ const OURAY_CITY_CACHED_DATA = [
   }
 ];
 
-const RIDGWAY_CACHE_DATE = '2026-12-22';
+const RIDGWAY_CACHE_DATE = '2026-12-23';
 
 // Ridgway meeting stubs. Town Council = 2nd Wednesday @ 6:00 PM; Planning
 // Commission = 3rd Wednesday @ 5:30 PM. The agenda/packet PDF for each date is
@@ -1211,7 +1200,7 @@ const TOWN_CIVICWEB_IDS = {
 
 const TELLURIDE_HARC_URL = 'https://telluride.gov/100/Historic-and-Architectural-Review-Commis';
 
-const TELLURIDE_CACHE_DATE = '2026-12-22';
+const TELLURIDE_CACHE_DATE = '2026-12-23';
 
 const TELLURIDE_CACHED_DATA = [
   {
@@ -1290,7 +1279,7 @@ const TELLURIDE_CACHED_DATA = [
 
 const AIRPORT_BOARD_URL = 'https://tellurideairport.com/traa-board-information/';
 
-const AIRPORT_CACHE_DATE = '2026-12-22';
+const AIRPORT_CACHE_DATE = '2026-12-23';
 
 const AIRPORT_CACHED_DATA = [
   {

@@ -6,7 +6,7 @@
     <atom:link href="https://livabletelluride.org/feed-arts.xml" rel="self" type="application/rss+xml" />
     <description>Concerts, film, theater, gallery openings, and festivals — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:54:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:30:17 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>[Wed, Dec 23] Dance Fit Fusion With/con Marlen</title>
@@ -20,19 +20,6 @@
       <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_08_12_58_10.png" medium="image" />
       <category>Community Event</category>
       <category>Wilkinson Public Library</category>
-    </item>
-    <item>
-      <title>[Wed, Dec 23] Dance Fit Fusion w/Marlen</title>
-      <link>https://koto.org/event/dance-fit-fusion-w-marlen/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/dance%20fit%20fusion%20w%7C2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/DANCE-FIT-2.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
-📍 Wilkinson Public Library, Telluride
-
-Join Marlen for a high-energy dance fitness class fused with barre, pilates and stretching that mixes low-intensity and high-intensity moves for an interval-style, calorie-burning workout that will tone your body and boost your endurance without even realizing how hard you are working. It is exercise in disguise! No dance experience is required—just bring your energy, a water bottle, and a smile. This class is free and open to the public, but donations for the instructor are always welcome. Únete a Marlen para una clase de fitness de baile llena de energía combinada con barre, pilates y estiramientos que combina movimientos de baja y alta intensidad para un entrenamiento de intervalos que quema calorías, tonificando tu cuerpo y aumentando tu resistencia sin darte cuenta de lo duro que estás trabajando. ¡Es ejercicio disfrazado! No se requiere experiencia en baile—solo lleva tu energía, una botella de agua y una sonrisa. …]]></description>
-      <media:content url="https://koto.org/wp-content/uploads/2026/12/DANCE-FIT-2.png" medium="image" />
-      <category>Community Event</category>
-      <category>KOTO</category>
     </item>
     <item>
       <title>[Wed, Dec 23] Augment Music Series - Robin Lemmerz</title>
@@ -100,6 +87,19 @@ Join the Telluride Theatre at the Sheridan Opera House for Tease the Season, a H
       <category>Telluride.com</category>
     </item>
     <item>
+      <title>[Mon, Dec 28] Roy Rivers: A John Denver Tribute</title>
+      <link>https://www.telluride.com/event/roy-rivers-a-john-denver-tribute/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/roy%20rivers%20a%20john%7C2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/63690/screenshot_2026-10-01_at_12_48_31_pm.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
+📍 Telluride, CO
+
+Roy Rivers has spent a lifetime following the thread that first drew him to music: songs with heart, melody, and a …]]></description>
+      <media:content url="https://www.telluride.com/site/assets/files/63690/screenshot_2026-10-01_at_12_48_31_pm.800x533.webp" medium="image" />
+      <category>Community Event</category>
+      <category>Telluride.com</category>
+    </item>
+    <item>
       <title>[Meeting] Open Space Commission Meeting — 2026-12-28</title>
       <link>https://sanmiguelcoco.portal.civicclerk.com/event/1060/files</link>
       <guid isPermaLink="false">https://livabletelluride.org/meeting/county%7C2026-12-28%7COpen%20Space%20Commission%20Meeting</guid>
@@ -109,6 +109,32 @@ Join the Telluride Theatre at the Sheridan Opera House for Tease the Season, a H
 Upcoming San Miguel County meeting. The agenda hasn’t been posted yet — details will follow closer to the meeting.]]></description>
       <category>Meeting</category>
       <category>San Miguel County</category>
+    </item>
+    <item>
+      <title>[Mon, Dec 28] Monday Movie Matinee: Dial M For Murder</title>
+      <link>https://koto.org/event/monday-movie-matinee-dial-m-for-murder/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/monday%20movie%20matinee%20dial%7C2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 20:30:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/monday-movie.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
+📍 Wilkinson Public Library, Telluride
+
+Join us on the last Monday of each month for a Classic Movie Afternoon! Bring a dessert to share if you’d like, then sit back, relax, and enjoy a classic film from Kanopy. This December, we’ll be showing Dial M for Murder! This program is free and open to the public. Everyone is welcome!]]></description>
+      <media:content url="https://koto.org/wp-content/uploads/2026/12/monday-movie.png" medium="image" />
+      <category>Community Event</category>
+      <category>KOTO</category>
+    </item>
+    <item>
+      <title>[Tue, Dec 29] Karl Denson&amp;#039;s Afro Sonic</title>
+      <link>https://www.telluride.com/event/karl-densons-afro-sonic/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/karl%20denson%20and%20039%7C2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/63693/karl-denson-pic-2026.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
+📍 Telluride, CO
+
+For almost four decades, Karl Denson has been one of American music’s most in-demand horn players and bandleaders — …]]></description>
+      <media:content url="https://www.telluride.com/site/assets/files/63693/karl-denson-pic-2026.800x533.webp" medium="image" />
+      <category>Community Event</category>
+      <category>Telluride.com</category>
     </item>
   </channel>
 </rss>

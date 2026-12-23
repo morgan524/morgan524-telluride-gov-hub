@@ -5,8 +5,8 @@
     "date": "December 22, 2026",
     "firstSeen": "2026-12-22",
     "newsTopic": "community",
-    "copy": "Big brother was watching.",
-    "claudeSummary": false,
+    "copy": "The Lady Miners went 1-1 at Dove Creek's Bulldog Classic, beating Monticello (Utah) 40-34 and nearly upsetting host Dove Creek before falling 33-29. Caroline Merritt had 16 points and 12 rebounds against Monticello, while Ella-Rose Aplin pulled down 24 rebounds across both games. Telluride sits 2-3 overall heading into league play.",
+    "claudeSummary": true,
     "href": "https://www.telluridenews.com/sports/article_faec9d83-8602-4d0b-ae72-9a8478cdda0f.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/6a/f6ae2c64-bf96-4a5a-b19f-32f1fea7a847/6b299d4be284b.image.jpg",
     "imgHiRes": true
@@ -769,30 +769,6 @@
     "imgHiRes": true
   },
   {
-    "title": "Commissioners consider funding for Chamber of Commerce",
-    "source": "Telluride Times",
-    "date": "December 9, 2026",
-    "firstSeen": "2026-12-10",
-    "newsTopic": "government",
-    "copy": "San Miguel County commissioners reviewed a $50,000 request to help seed a new Chamber of Commerce, part of a broader push to build economic resilience after last winter's resort closure and low snowfall. The Telluride Foundation has been coordinating a working group across Telluride, Mountain Village, and the county to develop the effort. Commissioners flagged open questions around legal structure, equal member representation, and whether the county's share is proportionate given its smaller budget relative to the towns.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/news/article_52d5afd2-e30b-44a3-a273-efecc08b9484.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/99/f99f1775-c3cf-4953-bc4b-7e29003e1ba1/6b1843fe5bce8.image.jpg",
-    "imgHiRes": true
-  },
-  {
-    "title": "Miner boys fall to Crested Butte Community School in season opener",
-    "source": "Telluride Times",
-    "date": "December 9, 2026",
-    "firstSeen": "2026-12-09",
-    "newsTopic": "education",
-    "copy": "Telluride boys basketball dropped their season opener to Crested Butte 52-36 on Dec. 5. The Miners cut a 20-9 first-quarter deficit to 24-19 before CBCS pulled away in the fourth. Silbergeld led THS with 12 points, Wilson added nine.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/sports/article_16a23d07-0539-42ad-9c61-ac6ecadbb36c.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/b4/db445a1a-fc24-4198-a3d6-057b0137ed67/6b1729589cdfc.image.jpg",
-    "imgHiRes": true
-  },
-  {
     "title": "Town Council adopts 2027 fees and charges",
     "source": "Town of Telluride",
     "date": "November 24, 2026",
@@ -804,7 +780,7 @@
   {
     "title": "Notice of Public Hearing for Town of Ridgway Wastewater Treatment Plant Renovation Project - January 13, 2027 (Notice dated December 2, 2026)",
     "source": "Town of Ridgway",
-    "date": "December 22, 2026",
+    "date": "December 23, 2026",
     "firstSeen": "2026-12-22",
     "newsTopic": "infrastructure",
     "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -815,7 +791,7 @@
   {
     "title": "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     "source": "Town of Ridgway",
-    "date": "December 22, 2026",
+    "date": "December 23, 2026",
     "firstSeen": "2026-12-09",
     "newsTopic": "housing",
     "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
