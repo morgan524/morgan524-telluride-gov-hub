@@ -41,19 +41,6 @@
     "endDate": "2027-02-17"
   },
   {
-    "title": "Drop in Ping Pong at WPL",
-    "href": "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-23/",
-    "date": "2026-12-23",
-    "time": "10:00 AM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/dec-7.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and…",
-    "type": "Outdoors & Sports"
-  },
-  {
     "title": "Drop-In Ping Pong",
     "href": "https://telluridelibrary.libcal.com/event/18175025?hs=a",
     "date": "2026-12-23",
@@ -462,7 +449,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "LIVE MUSIC! 🎶 Sundays from 4:00–7:00 p.m., Standard Alchemy (Zan Waller on trumpet, Stefan Davenport on guitar) plays swing, cocktail jazz and Great American Songbook standards, with occasional special guest vocalists. Enjoy live cocktail…",
     "type": "Music",
-    "endDate": "2027-02-07"
+    "endDate": "2027-02-21"
   },
   {
     "title": "Mind Blown Telluride",
@@ -1581,6 +1568,32 @@
     "type": "Music"
   },
   {
+    "title": "Yoga With/con Lauren",
+    "href": "https://koto.org/event/yoga-with-con-lauren/2027-01-09/",
+    "date": "2027-01-09",
+    "time": "10:00 AM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/wellness-lineup-21.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Move, breathe, and energize in this dynamic bilingual class, led by Lauren Norton, designed to uplift your body and mind! Blending the strength and flow of Pilates, the rhythm and energy of dance, and the grounding presence of yoga and…",
+    "type": "Wellness"
+  },
+  {
+    "title": "Mind Blown Telluride",
+    "href": "https://koto.org/event/mind-blown-telluride-2/2027-01-09/",
+    "date": "2027-01-09",
+    "time": "5:30 PM",
+    "location": "Mountain Lodge Telluride, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing…",
+    "type": "Community"
+  },
+  {
     "title": "Ridgway Film Club - Film Screening and Discussion",
     "href": "https://events.ourayridgwayevents.com/event/ridgway-film-club-8555",
     "date": "2027-01-09",
@@ -1619,6 +1632,32 @@
     "source": "Mountain Village",
     "desc": "Movies Under the Stars returns to the Conference Center Plaza this summer, running every Saturday at dusk from June 13 through August 15. New this year,",
     "type": "Community"
+  },
+  {
+    "title": "Drop in Tech Time w/Oliver",
+    "href": "https://koto.org/event/drop-in-tech-time-w-oliver/2027-01-10/",
+    "date": "2027-01-10",
+    "time": "1:00 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/tech-time-2.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads,…",
+    "type": "Community"
+  },
+  {
+    "title": "Gentle Yoga w/Kristen Milord",
+    "href": "https://koto.org/event/gentle-yoga-w-kristen-milord/2027-01-10/",
+    "date": "2027-01-10",
+    "time": "11:00 AM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/gentle-yoga-kristen.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also…",
+    "type": "Wellness"
   },
   {
     "title": "Main Street Committee",

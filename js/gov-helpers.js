@@ -146,12 +146,6 @@ function resolveEventImage(e, opts) {
 // stays current automatically; the static config is the fallback for
 // sources without a PDF agenda.
 const MEETING_AGENDA_META = {
-  "county|2026-11-23|Open Space Commission Meeting":
-    {"sv":4,"ph":"1ff606174e68cca5"},
-
-  "county|2026-11-23|Open Space Commission Meeting 11/23":
-    {"sv":4,"ph":"5b6f06437c0ffd41"},
-
   "med|2026-11-26|Regular Board Meeting":
     {"sv":4,"ph":"b858cb282617fb09"},
 
@@ -883,16 +877,10 @@ const ENGAGE_MEETINGS = [
     dateUrl: "https://engagetelluride.org/wayfinding-project/widgets/79287/key_dates#43459"
   }
 ];         // Engage Telluride project key dates
-const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-22';
+const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-24';
 const LEGAL_NOTICES_CACHE_DATE = '2026-12-21';
 
 const MANUAL_SUMMARIES = {
-  "county|2026-11-23|Open Space Commission Meeting":
-    "The November 23 Open Space Commission Meeting agenda hasn't been posted yet.",
-
-  "county|2026-11-23|Open Space Commission Meeting 11/23":
-    "The November 23 San Miguel County Open Space Commission agenda hasn't been posted yet.",
-
   "med|2026-11-26|Regular Board Meeting":
     "The November 26, 2026 Mountain Village Metropolitan District Regular Board Meeting agenda hasn't been posted yet.",
 
@@ -2570,6 +2558,18 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "Commissioners adopt amended housing covenant",
+    source: "Telluride Times",
+    date: "December 23, 2026",
+    firstSeen: "2026-12-24",
+    newsTopic: "housing",
+    copy: "San Miguel County commissioners voted Dec. 16 to adopt an amended housing covenant covering new deed-restricted developments, with a 3% annual appreciation cap replacing unlimited price growth that had made some units unaffordable. Existing owners aren't affected unless they choose to opt in. Eligibility rules were also updated, including new volunteer-hour and retirement provisions.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_60627b9d-41e4-49ef-a0c0-d87f2b931fe7.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/7/71/7715cea0-3632-4be6-90e2-5b3274a50e2d/6b2a886a6ccae.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "Naughty and nice",
     source: "Telluride Times",
     date: "December 23, 2026",
@@ -3164,193 +3164,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "The state of the Norwood Water Commission",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-11",
-    newsTopic: "public-safety",
-    copy: "Norwood Water Commission serves 800+ customers across Wright's Mesa, Deer Mesa, and Redvale, and has already adopted tiered water rates to encourage conservation during ongoing drought. A ~$10M Redundant Line project is nearing construction, replacing aging pipe that regularly breaks during fire hydrant use. A 10% rate increase — roughly $4–5/month — goes to public hearing in January.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/norwood_post/article_9a660524-7cd0-44d0-a7df-dc1d84210d90.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/6/c7/6c79caf0-135c-4b84-9b99-1ebcf55b90a9/6b13176e54d6d.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Making bread under a desert sky",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-11",
-    newsTopic: "community",
-    copy: "A columnist shares a quick trip to Tucson to visit her 94-year-old mother, reflecting on family friction, storytelling, and the slow work of making peace. The drive back through Monument Valley and Moab left her sitting with the idea that understanding isn't the starting point — acceptance is. Tucson has changed since she was young, but the desert and the night sky are still holding their own.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/norwood_post/article_a2b89eb8-c89f-4852-b8c9-4876bd501bb4.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/f6/0f69d35b-f6a0-4a7b-a048-43dffb94e9c0/6b131b2b4b1b3.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Upcoming youth events",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-11",
-    newsTopic: "government",
-    copy: "A busy stretch for local youth — basketball and wrestling teams head to Simla and Salida Dec. 11–12, and there's a WEB Leader Dance on the 10th. The school board meets twice in December: a special session on the 14th at 7 a.m. and the regular meeting on the 16th at 6 p.m., both in Room 120.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/norwood_post/article_41a976f8-b205-4a0b-8069-8e911c53cdfa.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/2/06/206434cc-0d7f-4bf3-bb2d-0c4342c9997d/6b132649db0c7.image.png",
-    imgHiRes: true
-  },
-  {
-    title: "New business Mountaintop Rx is making time for Telluride",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-11",
-    newsTopic: "health",
-    copy: "A pharmacist named Ashley Parrish has opened Mountaintop Rx, an independent, cash-pay pharmacy practice in Telluride offering medication therapy management and some basic care needs that might otherwise mean a trip to Montrose or the regional medical center. She spends up to 90 minutes with patients reviewing everything they take and checking for interactions. Her stated focus is helping older locals stay active outdoors as long as possible.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/business/article_11d772fb-9793-469a-8c00-4fa6aded88a7.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/c/f3/cf314dcf-26a0-4ff3-b852-c7ac864bbb20/6b197a93d1db4.image.webp",
-    imgHiRes: true
-  },
-  {
-    title: "Wilkinson Public Library hosts evening with Amy Irvine Monday, Dec. 14",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-11",
-    newsTopic: "community",
-    copy: "Amy Irvine comes to Wilkinson Public Library Monday, Dec. 14 at 5:30 p.m. to discuss her memoir *Almost Animal*, a book about motherhood, isolation on a remote Colorado mesa, and finding her way back through the natural world. Poet Rosemerry Wahtola Trommer will be in conversation with her.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news_release/article_5e24631c-b32d-4197-ac9c-e06eb1637017.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/7b/f7bda5fb-a704-45c5-a9fc-45cfadbe7c47/6b098624e4770.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Giving thanks for our compassionate, generous community",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-11",
-    newsTopic: "public-safety",
-    copy: "Second Chance Humane Society is reflecting on a full year — one that included evacuating the shelter during the Gold Mountain Fire in July, with nearly 200 emergency fosters stepping up. The organization maintains a 98% save rate and runs on community donations, volunteers, and thrift store sales.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news_release/article_3d95bbbe-384e-40ba-894f-6d91b602da86.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/7/8a/78a013fa-e52d-4006-a191-3d8a5ac15a07/6b1681c19dc37.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Alicia Myers and Dan Rosenberg feature at upcoming Stories & Poems",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-11",
-    newsTopic: "arts-culture",
-    copy: "Fruita poets Alicia Rebecca Myers and Dan Rosenberg read at the Wilkinson Public Library Dec. 15 at 5:15 p.m. as part of Talking Gourds' monthly Stories & Poems series. Both have ties to the program's Cantor Poetry Prize. The event is free, open to all ages, and attendees are welcome to share their own work.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news_release/article_33d27da3-63e8-4c95-bca8-29a75b534d77.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/4/76/47622c2d-810d-4005-8f3f-71c4c6d95a35/6b1687633bb7e.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Letters to the Editor",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-11",
-    newsTopic: "education",
-    copy: "A Telluride High School student is working toward her Seal of Biliteracy in Hungarian; another is learning lighting design at the Palm Theater. The community also recognized Justin Chandler's 20-plus years running local soccer and ski programs, and a Telluride Lodge homeowner received a $3,500 Green Grant for an energy-efficient window replacement.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/opinion/letters_to_editor/article_c139fc47-1ca2-462f-9549-fd17784b3a76.html",
-    img: "",
-    letterAuthor: "Sincerely, Brendalee Trujillo",
-    isLetter: true,
-    imgHiRes: true
-  },
-  {
-    title: "At the tipping point",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-11",
-    newsTopic: "recreation",
-    copy: "A family Thanksgiving detour into the Grand Canyon — South Kaibab down, Tonto Trail across, Bright Angel back up. A young girl who started the day uncertain about the hike decided at the trail junction to push on, and led the group the rest of the way.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/opinion/columnists/article_e8ef2633-af4f-400c-b571-e82adfcd9d8c.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/a/67/a67d4ff7-19e1-4208-90fc-6a77a7ce3772/6b1699073a701.image.jpg",
-    isLetter: true,
-    imgHiRes: true
-  },
-  {
-    title: "Teachers are planning upcoming field trips. Who pays for them?",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-11",
-    newsTopic: "education",
-    copy: "The Telluride Education Foundation funds local school field trips — things like avalanche safety for eighth graders and rock climbing for third graders — along with teacher support like gas stipends. New director Luke Reynolds is asking for year-end donations by Dec. 31 at tellurideeducation.org/donate.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/opinion/columnists/article_7a049732-9ddc-4b6d-99ff-0f5035968905.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/30/03002708-9b38-446e-bdfa-476e1ba2fa8c/6b168f966bb9d.image.jpg",
-    isLetter: true,
-    imgHiRes: true
-  },
-  {
-    title: "After the 2026 election, we are standing ourselves back up",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-11",
-    newsTopic: "government",
-    copy: "Voters across the country delivered a sharp rebuke to Trump in 2026, handing Democrats a historic win — though polls show party approval still below 30%, making it more a no on Trump than a yes on Democrats. The writer calls on Congress to build veto-proof, bipartisan majorities on broadly shared priorities like ICE reform, tariffs, corruption, and AI oversight. Whether either party can rise to that is the real question now.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/opinion/columnists/article_3082c7ec-4ce3-4193-bae5-790e572f001e.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/4/7f/47f31516-5492-475e-80b3-bea09cb1b532/6b169b893db34.image.jpg",
-    isLetter: true,
-    imgHiRes: true
-  },
-  {
-    title: "The great journey",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-11",
-    newsTopic: "community",
-    copy: "Mule deer are making their fall migration now, moving 30–100 miles down from the high country into lower sage plains for winter. Long-time Wrights Mesa observer Bob McKeever notes the deer arrived in a flood this year the moment late rains brought up fresh cheatgrass. It's an ancient cycle — these animals have been moving through this landscape since the last Ice Age.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/opinion/columnists/article_51995398-aa8a-4a2e-b419-27eba158f6d9.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/8/a8/8a859010-c934-4055-8cd7-70c0b07daa17/6b16931bafa47.image.jpg",
-    isLetter: true,
-    imgHiRes: true
-  },
-  {
-    title: "What to know about San Miguel County’s 2027 budget",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-11",
-    newsTopic: "government",
-    copy: "San Miguel County's 2027 draft budget projects $40.2M in revenue against $40.7M in expenses across 18 funds and 27 departments. Road and Bridge, Public Health, and Human Services are under pressure from rising costs and flat or declining state revenues. Property tax collections will come in around $17.3M after a required levy reduction of 0.755 mills.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/opinion/columnists/article_40f5359f-1faa-4b5d-8176-de3a2858166c.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/7a/97a3729b-0dfa-44d5-a395-9a00983944b6/6b16d826353b1.image.jpg",
-    isLetter: true,
-    imgHiRes: true
-  },
-  {
-    title: "Legals and Public Notices for Dec. 10-16, 2026",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-10",
-    newsTopic: "public-safety",
-    copy: "Telluride Ski Ranches Association has filed a foreclosure action against Kevin and Krista Kirton over Lot 7, Telluride Ski Ranches Filing 4A, citing a covenant default. A sheriff's sale is scheduled for January 6, 2027, at 10 a.m. on the steps of 305 W. Colorado Ave. Parties with an interest have until 15 days prior to file a notice of intent to cure.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/legals/article_c42b55b3-ceba-4b3b-9155-cb94762bf47f.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Wendy Elson Solomon",
-    source: "Telluride Times",
-    date: "December 10, 2026",
-    firstSeen: "2026-12-10",
-    newsTopic: "education",
-    copy: "Wendy Elson Solomon, who spent about 25 years in Telluride, passed away November 15, 2026, at age 84. A Spanish teacher by trade, she was known for her love of family, animals, and lifelong friendships. She is survived by two sons and three grandchildren.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/obituaries/article_56328508-58bd-47e7-aae1-a83f6ceddf39.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
-    imgHiRes: true
-  },
-  {
     title: "Town Council adopts 2027 fees and charges",
     source: "Town of Telluride",
     date: "November 24, 2026",
@@ -3362,7 +3175,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Notice of Public Hearing for Town of Ridgway Wastewater Treatment Plant Renovation Project - January 13, 2027 (Notice dated December 2, 2026)",
     source: "Town of Ridgway",
-    date: "December 23, 2026",
+    date: "December 24, 2026",
     firstSeen: "2026-12-22",
     newsTopic: "infrastructure",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3373,7 +3186,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     source: "Town of Ridgway",
-    date: "December 23, 2026",
+    date: "December 24, 2026",
     firstSeen: "2026-12-09",
     newsTopic: "housing",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3395,6 +3208,14 @@ const TELLURIDE_TIMES_ARTICLES = [
 ];
 
 const KOTO_NEWSCASTS = [
+  {
+    title: "Newscast 12-23-26",
+    source: "KOTO Community Radio",
+    date: "December 24, 2026",
+    newsTopic: "community",
+    copy: "Region Moves Forward with Chamber of Commerce; West End Roundup with the San Miguel Basin Forum; A Look Back: Naturita Burro Race Brings Big Hearts and a Lot of Attitude",
+    href: "https://koto.org/news/newscast-12-23-26/"
+  },
   {
     title: "Newscast 12-21-26",
     source: "KOTO Community Radio",
@@ -3450,14 +3271,6 @@ const KOTO_NEWSCASTS = [
     newsTopic: "community",
     copy: "West End Roundup with the San Miguel Basin Forum; Open Mic Invites Writers to Get Risky; West End Hammers Hit the Mats",
     href: "https://koto.org/news/newscast-12-10-26/"
-  },
-  {
-    title: "Newscast 12-9-26",
-    source: "KOTO Community Radio",
-    date: "December 10, 2026",
-    newsTopic: "community",
-    copy: "Telski Announces Terrain for Opening Day; Menorah Lighting Illuminates the Darkness; Local Poets Bring Words and Birds",
-    href: "https://koto.org/news/newscast-12-9-26/"
   }
 ];
 
@@ -4173,17 +3986,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 
 const KOTO_COMMUNITY_EVENTS = [
   {
-    title: "Drop in Ping Pong at WPL",
-    link: "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-23/",
-    description: "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed – just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estará instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego clásico con familia y amigos. No necesita registrarse – ¡simplemente venga!",
-    pubDate: "2026-12-23T10:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/dec-7.png"
-  },
-  {
     title: "Elf – The Musical",
     link: "https://koto.org/event/elf-the-musical/2026-12-23/",
     description: "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts and is transported to the North Pole. The would-be elf is raised, unaware that he is actually a human until his enormous size and poor toy-making abilities cause him to face the truth. With Santa's permission, Buddy embarks on a journey to New York City to find his birth father and discover his true identity. Faced with the harsh realities that his father is on the naughty list and his half-brother doesn't even believe in Santa, Buddy is determined to win over his new family and help New York remember the true meaning of Christmas. This modern-day holiday classic is sure to make everyone embrace their inner elf. …",
@@ -4666,6 +4468,61 @@ const KOTO_COMMUNITY_EVENTS = [
     category: "Community Event",
     location: "RICO COMMUNITY CENTER (former church), Rico",
     imageUrl: "https://koto.org/wp-content/uploads/2026/12/Best-Day-Ever-BLOG-fnl.png"
+  },
+  {
+    title: "Yoga With/con Lauren",
+    link: "https://koto.org/event/yoga-with-con-lauren/2027-01-09/",
+    description: "Move, breathe, and energize in this dynamic bilingual class, led by Lauren Norton, designed to uplift your body and mind! Blending the strength and flow of Pilates, the rhythm and energy of dance, and the grounding presence of yoga and breathwork, this session will leave you feeling strong, balanced, and revitalized. Open to all levels, this fun and fast-paced class welcomes everyone looking to build strength, flexibility, and mindfulness in a supportive community space. This class is free, but donations for the instructor are welcome. Muévase, respire y llénese de energía en esta dinámica clase bilingüe, dirigido por Lauren Norton, diseñada para fortalecer su cuerpo y mente. Combinando la fuerza y fluidez del pilates, el ritmo y la energía de la danza, y la presencia equilibrante del yoga y la respiración, esta sesión le dejará sintiéndose fuerte, en armonía y revitalizado/a. …",
+    pubDate: "2027-01-09T10:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Wilkinson Public Library, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/12/wellness-lineup-21.png"
+  },
+  {
+    title: "Mind Blown Telluride",
+    link: "https://koto.org/event/mind-blown-telluride-2/2027-01-09/",
+    description: "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
+    pubDate: "2027-01-09T17:30:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Mountain Lodge Telluride, Mountain Village",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
+  },
+  {
+    title: "Mind Blown Telluride",
+    link: "https://koto.org/event/mind-blown-telluride-3/2027-01-09/",
+    description: "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
+    pubDate: "2027-01-09T17:30:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Mountain Lodge Telluride, Mountain Village",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
+  },
+  {
+    title: "Gentle Yoga w/Kristen Milord",
+    link: "https://koto.org/event/gentle-yoga-w-kristen-milord/2027-01-10/",
+    description: "Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also has mats, bolsters, blocks and blankets available to use. This class if free, but donations to support the instructor are welcome.",
+    pubDate: "2027-01-10T11:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Wilkinson Public Library, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/12/gentle-yoga-kristen.png"
+  },
+  {
+    title: "Drop in Tech Time w/Oliver",
+    link: "https://koto.org/event/drop-in-tech-time-w-oliver/2027-01-10/",
+    description: "Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! Pásate por el 2º piso para Tech Time con Oliver (habla español) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnología (teléfonos, tabletas, computadoras portátiles, correo electrónico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras portátiles que nuestros usuarios pueden rentar, así como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electrónicos, audiolibros, películas, música, revistas y más",
+    pubDate: "2027-01-10T13:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Wilkinson Public Library, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/12/tech-time-2.png"
   }
 ];
 
@@ -4723,7 +4580,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Senior • Bengal • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-05",
-    lastSeen: "2026-12-23"
+    lastSeen: "2026-12-24"
   },
   {
     id: "TEL-A-218",
@@ -4737,7 +4594,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Husky / Shepherd • Female",
     firstSeen: "2026-12-19",
     revealDate: "2026-12-19",
-    lastSeen: "2026-12-23"
+    lastSeen: "2026-12-24"
   },
   {
     id: "TEL-A-219",
@@ -4751,7 +4608,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Husky / Shepherd • Male",
     firstSeen: "2026-12-19",
     revealDate: "2026-12-21",
-    lastSeen: "2026-12-23"
+    lastSeen: "2026-12-24"
   },
   {
     id: "TEL-A-220",
@@ -4765,21 +4622,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Husky / Shepherd • Male",
     firstSeen: "2026-12-19",
     revealDate: "2026-12-23",
-    lastSeen: "2026-12-23"
-  },
-  {
-    id: "TEL-A-221",
-    name: "- Peeps",
-    species: "Dog",
-    breed: "Husky / Shepherd",
-    ageGroup: "Young Puppy",
-    sex: "Male",
-    photo: "https://new-s3.shelterluv.com/profile-pictures/521252830a9be315b9a6108f8fce289e/890997796f22eb01c698aa6e17caa668.PNG",
-    profileUrl: "https://www.shelterluv.com/embed/animal/215269210",
-    summary: "Young Puppy • Husky / Shepherd • Male",
-    firstSeen: "2026-12-19",
-    revealDate: "2026-12-25",
-    lastSeen: "2026-12-23"
+    lastSeen: "2026-12-24"
   },
   {
     id: "TEL-A-209",
@@ -4793,7 +4636,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Dog • Collie, Border / Cattle Dog, Australian (Red Heeler) • Female",
     firstSeen: "2026-12-22",
     revealDate: "2026-12-27",
-    lastSeen: "2026-12-23"
+    lastSeen: "2026-12-24"
   }
 ];
 
@@ -5814,7 +5657,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/live-music-in-the-garden-zan-waller-stefan-davenport-1540",
     description: "LIVE MUSIC! 🎶 Sundays from 4:00–7:00 p.m., Standard Alchemy (Zan Waller on trumpet, Stefan Davenport on guitar) plays swing, cocktail jazz and Great American Songbook standards, with occasional special guest vocalists. Enjoy live cocktail jazz with the perfect wine and scrumptious charcuterie. Sip, savor, and settle in for a relaxed afternoon of music and Colorado magic! 🍷🧀💛 We can’t wait to see you there! Join us! 🎵",
     pubDate: "2026-12-27T23:00:00.000Z",
-    endDate: "2027-02-07",
+    endDate: "2027-02-21",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6455,17 +6298,6 @@ const NORWOOD_EVENTS = [
 
 const MOUNTAIN_VILLAGE_EVENTS = [
   {
-    title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
-    link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
-    description: "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
-    pubDate: "2026-12-22T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
-  },
-  {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
     link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
     description: "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
@@ -6852,17 +6684,6 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/62862/download_9.800x533.webp"
-  },
-  {
-    title: "The Very Merry Market",
-    link: "https://www.telluride.com/event/the-very-merry-market/",
-    description: "Celebrate the season at The Very Merry Market - a cozy, one-day holiday makers’ market inside the Telluride …",
-    pubDate: "2026-12-22",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/60167/website_event_header_image_2000x1000.800x533.webp"
   },
   {
     title: "Children’s Book Reading of Scout’s Snout",
