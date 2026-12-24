@@ -6,14 +6,14 @@
     <atom:link href="https://livabletelluride.org/feed.xml" rel="self" type="application/rss+xml" />
     <description>This week&apos;s upcoming Gov-Hub meetings and community events across the Telluride region (Town of Telluride, Mountain Village, San Miguel County, the Sheridan Opera House, The Alibi, Wilkinson Library, KOTO, telluride.com, and more).</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:18:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:02:35 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>📅 The Week Ahead — Dec 24–30</title>
       <link>https://livabletelluride.org/events.html</link>
       <guid isPermaLink="false">https://livabletelluride.org/week-ahead/2026-51</guid>
-      <pubDate>Thu, 24 Dec 2026 01:18:04 GMT</pubDate>
-      <description><![CDATA[Christmas Eve kicks off the week with the Torchlight Parade on the mountain and services across town, and the holiday energy carries straight through New Year's Eve weekend with live music nearly every night — Roy Rivers doing John Denver on Monday, Karl Denson's Afro Sonic on Tuesday, a Beastie Boys tribute Wednesday, and the Sheridan Arts Foundation's Holiday Rewind on Saturday. On the government side, both the Telluride Medical Center board and the San Miguel County Open Space Commission have meetings this week, but neither has posted an agenda yet, so there's nothing specific to track down at the moment.]]></description>
+      <pubDate>Thu, 24 Dec 2026 10:02:35 GMT</pubDate>
+      <description><![CDATA[Christmas Eve brings the Torchlight Parade down the mountain and holiday services across town, so the box canyon is going to feel full and festive through the week. The stretch from Christmas Day through New Year's Eve eve is packed — Karl Denson's Afro Sonic, a Beastie Boys tribute, a John Denver tribute with Roy Rivers, holiday burlesque at the Sheridan, and more fill the calendar. On the government side, both scheduled meetings this week — the Telluride Medical Center board and the San Miguel County Open Space Commission — haven't posted agendas yet, so nothing to track down at the moment.]]></description>
       <category>The Week Ahead</category>
     </item>
     <item>
@@ -28,20 +28,6 @@ The December 24, 2026 Regular Board Meeting agenda hasn't been posted yet.]]></d
       <category>Telluride Medical Center</category>
     </item>
     <item>
-      <title>[Thu, Dec 24] DJ BRX</title>
-      <link>https://www.alibitelluride.com/calendar#eca-event=dj-brx</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/dj%20brx%7C2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://1v09t9hszk.ucarecd.net/efa9a498-c8c1-4451-810f-b1140f112962/-/crop/1294x1295/0,0/-/preview/" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 The Alibi
-📍 The Alibi • Telluride, CO
-🕒 9:00 PM
-
-$5 at door]]></description>
-      <media:content url="https://1v09t9hszk.ucarecd.net/efa9a498-c8c1-4451-810f-b1140f112962/-/crop/1294x1295/0,0/-/preview/" medium="image" />
-      <category>Community Event</category>
-      <category>The Alibi</category>
-    </item>
-    <item>
       <title>[Thu, Dec 24] Christmas Eve Worship Service</title>
       <link>https://www.telluride.com/event/christmas-eve-worship-service/</link>
       <guid isPermaLink="false">https://livabletelluride.org/event/christmas%20eve%20worship%20service%7C2026-12-24</guid>
@@ -49,7 +35,7 @@ $5 at door]]></description>
       <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/64741/img_2367.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
 📍 Telluride, CO
 
-All are welcome for a Christmas Eve Worship Service with the Alpine Chapel.]]></description>
+A Christmas Eve worship service hosted by Alpine Chapel, open to all members of the community. The service takes place in Telluride on December 24, 2026.]]></description>
       <media:content url="https://www.telluride.com/site/assets/files/64741/img_2367.800x533.webp" medium="image" />
       <category>Community Event</category>
       <category>Telluride.com</category>
@@ -82,9 +68,9 @@ Join the Christ Presbyterian Church community for a Christmas Eve service of les
     </item>
     <item>
       <title>[Thu, Dec 24] Elf – The Musical</title>
-      <link>https://koto.org/event/elf-the-musical/2026-12-23/</link>
+      <link>https://koto.org/event/elf-the-musical/2026-12-24/</link>
       <guid isPermaLink="false">https://livabletelluride.org/event/elf%20the%20musical%7C2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 01:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 21:00:00 GMT</pubDate>
       <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
 📍 Sheridan Opera House, Telluride
 
@@ -105,6 +91,20 @@ Christ Presbyterian Church welcomes everyone to 3 different Christmas Eve servic
       <media:content url="https://koto.org/wp-content/uploads/2026/12/IMG_0925.jpeg" medium="image" />
       <category>Community Event</category>
       <category>KOTO</category>
+    </item>
+    <item>
+      <title>[Fri, Dec 25] DJ BRX</title>
+      <link>https://www.alibitelluride.com/calendar#eca-event=dj-brx</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/dj%20brx%7C2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://1v09t9hszk.ucarecd.net/efa9a498-c8c1-4451-810f-b1140f112962/-/crop/1294x1295/0,0/-/preview/" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 The Alibi
+📍 The Alibi • Telluride, CO
+🕒 9:00 PM
+
+DJ BRX takes the stage at The Alibi on Christmas night for a late-evening set. The show carries a $5 cover at the door.]]></description>
+      <media:content url="https://1v09t9hszk.ucarecd.net/efa9a498-c8c1-4451-810f-b1140f112962/-/crop/1294x1295/0,0/-/preview/" medium="image" />
+      <category>Community Event</category>
+      <category>The Alibi</category>
     </item>
     <item>
       <title>[Fri, Dec 25] Christmas Day Buffet</title>
@@ -293,7 +293,7 @@ Drop by the library for casual table tennis matches. Our ping pong table will be
       <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/brain.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
 📍 Wilkinson Public Library, Telluride
 
-Move your body. Ignite your brain. Connect. Have fun! Ageless Grace® is a playful brain and body fitness program based on the science of neuroplasticity: the brain’s ability to change and grow at any age. Using 21 simple and fun exercises, performed seated in a chair, participants activate all five brain functions through lively, everyday movements. Perfect for all ages and abilities, Ageless Grace helps improve: Joint mobility & flexibility Balance & coordination Memory, focus & cognitive agility You’ll learn to respond, react, and recover with ease, while having a great time! We will also enjoy some refreshments and connecting after the class. Registration is recommended, walk-ins are accepted if there is space]]></description>
+A brain and body fitness program at Wilkinson Public Library, Ageless Grace® uses 21 chair-based exercises drawn from the science of neuroplasticity to support cognitive and physical wellbeing at any age. The program is designed to be playful and accessible, combining movement, mental engagement, and community connection.]]></description>
       <media:content url="https://koto.org/wp-content/uploads/2026/12/brain.png" medium="image" />
       <category>Community Event</category>
       <category>KOTO</category>
@@ -307,7 +307,7 @@ Move your body. Ignite your brain. Connect. Have fun! Ageless Grace® is a playf
 📍 The Alibi • Telluride, CO
 🕒 7:00 PM
 
-Augment X The Alibi present - Local Wednesdays, Free Show]]></description>
+A free Wednesday night live music show at The Alibi, presented as part of the ongoing Augment Music Series in collaboration with the venue. Corey Hooker performs as part of the Local Wednesdays concert series.]]></description>
       <media:content url="https://1v09t9hszk.ucarecd.net/af00a52d-b87f-4715-aa1a-0b6463e6ab34/" medium="image" />
       <category>Community Event</category>
       <category>The Alibi</category>

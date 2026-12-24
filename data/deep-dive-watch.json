@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T01:17:59.808Z",
+ "generated": "2026-12-24T10:02:30.059Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -80,18 +80,9 @@
    "label": "Wildfire Resiliency",
    "lastUpdated": "2026-06-01",
    "upcoming": [],
-   "recent": [
-    {
-     "source": "county",
-     "date": "2026-12-09",
-     "title": "Board of County Commissioners Regular Meeting",
-     "snippet": "The December 9 BOCC regular meeting is anchored by budget and tax resolutions for 2027. Finance Director Ramona Rummel brings six resolutions covering San Miguel County's budget adoption, fund…"
-    }
-   ],
+   "recent": [],
    "developments": [],
-   "stale": [
-    "Wildfire Resiliency: county discussed it on 2026-12-09 (\"Board of County Commissioners Regular Meeting\") but the deep dive was last edited 2026-06-01."
-   ]
+   "stale": []
   },
   "diamond": {
    "label": "Diamond Ridge",
