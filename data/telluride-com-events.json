@@ -154,17 +154,6 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/64741/img_2367.800x533.webp"
   },
   {
-    "title": "Christmas Eve Torchlight Parade",
-    "link": "https://www.telluride.com/event/christmas-eve-torchlight-parade/",
-    "description": "The Christmas Eve Torchlight Parade will start at the top of the Gondola and head down into the Town of Telluride. …",
-    "pubDate": "2026-12-24",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/43838/img_0715_rb-2100x1335-500d5271-0938-4018-a4ed-fd9c1cfeb5de.800x533.webp"
-  },
-  {
     "title": "Christ Presbyterian Church Christmas Eve Services",
     "link": "https://www.telluride.com/event/christ-presbyterian-church-christmas-eve-services/",
     "description": "Join the Christ Presbyterian Church community for a Christmas Eve service of lessons and carols. The first service will …",
@@ -258,7 +247,7 @@
   {
     "title": "New Year&#039;s Eve Torchlight Parade & Fireworks",
     "link": "https://www.telluride.com/event/new-years-eve-torchlight-parade-fireworks/",
-    "description": "Watch as Telluride Ski and Snowboard School instructors meander down the mountain with torches to light up the …",
+    "description": "The 2026 torchlight parade will be on the Telluride side of the mountain down Telluride Trail. \n\nWatch as Telluride …",
     "pubDate": "2026-12-31",
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
@@ -298,6 +287,17 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/63699/soh_photo_1.800x533.webp"
+  },
+  {
+    "title": "Neal&#039;s Final Winter Blowout Sale Party",
+    "link": "https://www.telluride.com/event/neals-final-winter-blowout-sale-party/",
+    "description": "As some of you may know, Neal is retiring from the business and this is his last winter. We want to celebrate him as he …",
+    "pubDate": "2027-01-02",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65072/neals_elegant_retirement_new_years_party.800x533.webp"
   },
   {
     "title": "Falco & Book Play Jerry Garcia",

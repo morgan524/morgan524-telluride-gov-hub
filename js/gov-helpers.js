@@ -804,6 +804,26 @@ const REGIONAL_NEWS_ARTICLES = [
     img: ""
   },
   {
+    title: "Fortuna Tierra Club",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "education",
+    copy: "Year established as a nonprofit: 1970 What does your organization do for Ouray County? Fortuna Tierra Club is a philanthropic women s organization that fundraises for scholarships and grants for teachers, which started in 1970 on north Log Hill Mesa. We hold the Log Hill Hustle on the Sunday before ",
+    href: "https://www.ouraynews.com/2026/12/23/fortuna-tierra-club-20261224-0409-050693/?ta_paidstory",
+    img: ""
+  },
+  {
+    title: "‘Everyone should have a coach Craig in their life’",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "education",
+    copy: "Four years ago, as the Supertramp song goes, Craig Kaminsky was “like a king without a castle” — essentially, a coach without a team. After seven consecutive seasons directing the Ouray High School girls’ basketball squad, he faced a deserted roster for the subsequent campaign that featured one lone",
+    href: "https://www.ouraynews.com/2026/12/23/everyone-coach-craig-life/?ta_paidstory",
+    img: ""
+  },
+  {
     title: "Parish Bulletin for December 20",
     source: "St. Patrick's Catholic Church",
     sourceKey: "stpatricks",
@@ -811,26 +831,6 @@ const REGIONAL_NEWS_ARTICLES = [
     newsTopic: "arts-culture",
     copy: "Please see this week's bulletin for all the upcoming activities.Reminder- Sunday, Dec. 20 there will be a special concert at 6 pm. Tuesday, December 22--Please come and help to decorate the church for Christmas at 10 am. Christmas...",
     href: "https://stpatrickstelluride.com/2026/parish-news/parish-bulletin-for-december-20/",
-    img: ""
-  },
-  {
-    title: "Proposal to merge Ridgway Fire, county EMS extends to 11th hour",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 17, 2026",
-    newsTopic: "public-safety",
-    copy: "Split commission issues Friday deadline to confirm ambulance license, finalize details Ouray County and the Ridgway Fire Protection District are scrambling to finalize an agreement to move emergency medical services from the county to the fire district at the beginning of the year. The merger is sup",
-    href: "https://www.ouraynews.com/2026/12/16/proposal-merge-ridgway-fire-county-ems-extends-11th-hour/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "Suite dreams",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 17, 2026",
-    newsTopic: "community",
-    copy: "",
-    href: "https://www.ouraynews.com/2026/12/16/suite-dreams/",
     img: ""
   },
   {
@@ -2557,6 +2557,42 @@ const MEETING_RECAPS = [
 ];
 
 const TELLURIDE_TIMES_ARTICLES = [
+  {
+    title: "Loyalty is reciprocal",
+    source: "Telluride Times",
+    date: "December 24, 2026",
+    firstSeen: "2026-12-24",
+    newsTopic: "public-safety",
+    copy: "Dogs are renowned for loyalty. Hoof & Paw Animal Rescue, a nonprofit based in Naturita, gives that loyalty right back, standing by its critters when times are tough and working to make their lives more comfortable through fundraising for new,…",
+    claudeSummary: false,
+    href: "https://www.telluridenews.com/norwood_post/article_055a9ea8-656d-4374-ba16-d6244a77f5d6.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/f5/5f5df7de-ab55-483c-b0b6-9819a120f185/6b259e9e6c343.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Mavericks win Rod Mickel Wrestling Tournament",
+    source: "Telluride Times",
+    date: "December 24, 2026",
+    firstSeen: "2026-12-24",
+    newsTopic: "education",
+    copy: "On Saturday, Dec. 12, the Norwood High School wrestling team traveled to Salida to compete in the Rod Mickel Wrestling Tournament. The Mavericks won the team championship while recording three individual champions, two second-place finishes, two third-place finishes, one fourth-place…",
+    claudeSummary: false,
+    href: "https://www.telluridenews.com/norwood_post/article_6f2d8e5f-e2c0-4ad7-a043-8f684cc640de.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/eb/5eb64f12-23e5-4a71-bff5-3fd1f7e46d28/6b25a39edc048.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Quality carries Miners to a tourney win in Bulldog Classic",
+    source: "Telluride Times",
+    date: "December 24, 2026",
+    firstSeen: "2026-12-24",
+    newsTopic: "community",
+    copy: "Desperate to draw a foul and, at the very least, stop the game clock with fewer than 20 seconds remaining, Henry Raible failed in his endeavor.",
+    claudeSummary: false,
+    href: "https://www.telluridenews.com/sports/article_69582842-4940-433b-81b6-6ad3f6def71d.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/08/9085a8a8-ce41-4496-a8f9-ad92859d0ece/6b2998826288c.image.jpg",
+    imgHiRes: true
+  },
   {
     title: "To all grievers: a message of compassion, connection and hope",
     source: "Telluride Times",
@@ -6596,6 +6632,17 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
+  },
+  {
+    title: "Movies Under the Stars",
+    link: "https://townofmountainvillage.com/explore/events/all-events/movies-under-the-stars/",
+    description: "Movies Under the Stars is a recurring outdoor film series hosted by Mountain Village at the Conference Center Plaza, taking place every Saturday at dusk from June 13 through August 15. The community event brings free open-air screenings to the plaza throughout the summer season.",
+    pubDate: "2027-01-23T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/35410/mus_social_1200x628_2026.png"
   }
 ];
 
@@ -6755,17 +6802,6 @@ const TELLURIDE_COM_EVENTS = [
     imageUrl: "https://www.telluride.com/site/assets/files/64741/img_2367.800x533.webp"
   },
   {
-    title: "Christmas Eve Torchlight Parade",
-    link: "https://www.telluride.com/event/christmas-eve-torchlight-parade/",
-    description: "The Christmas Eve Torchlight Parade will start at the top of the Gondola and head down into the Town of Telluride. …",
-    pubDate: "2026-12-24",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/43838/img_0715_rb-2100x1335-500d5271-0938-4018-a4ed-fd9c1cfeb5de.800x533.webp"
-  },
-  {
     title: "Christ Presbyterian Church Christmas Eve Services",
     link: "https://www.telluride.com/event/christ-presbyterian-church-christmas-eve-services/",
     description: "Join the Christ Presbyterian Church community for a Christmas Eve service of lessons and carols. The first service will …",
@@ -6859,7 +6895,7 @@ const TELLURIDE_COM_EVENTS = [
   {
     title: "New Year&#039;s Eve Torchlight Parade & Fireworks",
     link: "https://www.telluride.com/event/new-years-eve-torchlight-parade-fireworks/",
-    description: "Watch as Telluride Ski and Snowboard School instructors meander down the mountain with torches to light up the …",
+    description: "The 2026 torchlight parade will be on the Telluride side of the mountain down Telluride Trail. \n\nWatch as Telluride …",
     pubDate: "2026-12-31",
     source: "telluride-com",
     sourceLabel: "Telluride.com",
@@ -6899,6 +6935,17 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/63699/soh_photo_1.800x533.webp"
+  },
+  {
+    title: "Neal&#039;s Final Winter Blowout Sale Party",
+    link: "https://www.telluride.com/event/neals-final-winter-blowout-sale-party/",
+    description: "As some of you may know, Neal is retiring from the business and this is his last winter. We want to celebrate him as he …",
+    pubDate: "2027-01-02",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/65072/neals_elegant_retirement_new_years_party.800x533.webp"
   },
   {
     title: "Falco & Book Play Jerry Garcia",

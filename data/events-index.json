@@ -53,19 +53,6 @@
     "type": "Community"
   },
   {
-    "title": "Christmas Eve Torchlight Parade",
-    "href": "https://www.telluride.com/event/christmas-eve-torchlight-parade/",
-    "date": "2026-12-24",
-    "time": "5:00 PM",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/43838/img_0715_rb-2100x1335-500d5271-0938-4018-a4ed-fd9c1cfeb5de.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "The Christmas Eve Torchlight Parade will start at the top of the Gondola and head down into the Town of Telluride. …",
-    "type": "Festivals"
-  },
-  {
     "title": "Christ Presbyterian Church Christmas Eve Services",
     "href": "https://www.telluride.com/event/christ-presbyterian-church-christmas-eve-services/",
     "date": "2026-12-24",
@@ -660,7 +647,7 @@
     "img": "https://www.telluride.com/site/assets/files/43841/torch2-2100x1400-0321debd-b521-4a85-89e7-ae7e6aba206f.800x533.webp",
     "category": "Community Event",
     "source": "Telluride.com",
-    "desc": "Watch as Telluride Ski and Snowboard School instructors meander down the mountain with torches to light up the …",
+    "desc": "The 2026 torchlight parade will be on the Telluride side of the mountain down Telluride Trail. Watch as Telluride …",
     "type": "Festivals"
   },
   {
@@ -858,6 +845,19 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Lace up for a day of ice skating! Join us Saturday, January 2 from noon to 5 PM at the Rotary Park Ice Rink in Ouray for skating, games, and learn-to-skate sessions for all ages. 12:30 to 1 PM: Learn to Skate (Pre-K-4th Grade) 1 to 2 PM:…",
     "type": "Family & Kids"
+  },
+  {
+    "title": "Neal&#039;s Final Winter Blowout Sale Party",
+    "href": "https://www.telluride.com/event/neals-final-winter-blowout-sale-party/",
+    "date": "2027-01-02",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/65072/neals_elegant_retirement_new_years_party.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "As some of you may know, Neal is retiring from the business and this is his last winter. We want to celebrate him as he …",
+    "type": "Community"
   },
   {
     "title": "Falco & Book Play Jerry Garcia",
@@ -2240,6 +2240,19 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "SATURDAY || Doors: 6:30 PM || Show: 7:00 PM || $30 Advance / $33 day of (if available) || A limited quantity of reserved tables will be available in advance. Setting: Open floor for dancing with some reserved tables toward the front + some…",
     "type": "Community"
+  },
+  {
+    "title": "Movies Under the Stars",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/movies-under-the-stars/",
+    "date": "2027-01-23",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/35410/mus_social_1200x628_2026.png",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "Movies Under the Stars is a recurring outdoor film series hosted by Mountain Village at the Conference Center Plaza, taking place every Saturday at dusk from June 13 through August 15. The community event brings free open-air screenings to…",
+    "type": "Arts & Film"
   },
   {
     "title": "Pilates Workshop",
