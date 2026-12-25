@@ -1,12 +1,24 @@
 [
   {
-    "title": "'Unfurling Time'",
+    "title": "The Lone Cone Legacy Trust has come a long way",
     "source": "Telluride Times",
     "date": "December 25, 2026",
     "firstSeen": "2026-12-25",
     "newsTopic": "community",
-    "copy": "“What does it feel like to rest on the past and look up at the present?”",
-    "claudeSummary": false,
+    "copy": "Started from zero in 2015, the Lone Cone Legacy Trust has grown to award over $130,000 in grants across Wright's Mesa, with $26,000 distributed this year alone. The locally controlled endowment — with neighbors making the grant decisions — is targeting a $1 million fund. A separate pool fund for Norwood already tops $700,000.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/norwood_post/article_ae004bc8-ebdb-436c-8063-9a03a41009d4.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/ee/beee8094-9aa9-4894-9a28-5aa264abce93/6b259d49e32a2.image.webp",
+    "imgHiRes": true
+  },
+  {
+    "title": "'Unfurling Time'",
+    "source": "Telluride Times",
+    "date": "December 25, 2026",
+    "firstSeen": "2026-12-25",
+    "newsTopic": "arts-culture",
+    "copy": "A 13-foot steel bench called \"Unfurling Time\" now sits in Galloping Goose Park, created by local sculptor Kirk Drogsvold as part of Colorado's sesquicentennial art program. Shaped like a fiddlehead fern, its 250 slats trace the history of human timekeeping from 1776 to today. It was built locally at the Telluride Wheelhouse.",
+    "claudeSummary": true,
     "href": "https://www.telluridenews.com/arts_and_entertainment/article_5ad5dcba-eec3-4e7d-8293-25d3c9cc422a.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/ed/0edbf2bf-474e-465a-aec9-942644f9f0f4/6b2c6dc38cb55.image.jpg",
     "imgHiRes": true
