@@ -878,7 +878,7 @@ const ENGAGE_MEETINGS = [
   }
 ];         // Engage Telluride project key dates
 const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-24';
-const LEGAL_NOTICES_CACHE_DATE = '2026-12-21';
+const LEGAL_NOTICES_CACHE_DATE = '2026-12-25';
 
 const MANUAL_SUMMARIES = {
   "med|2026-11-26|Regular Board Meeting":
@@ -3395,14 +3395,7 @@ const KOTO_NEWSCASTS = [
 ];
 
 const KOTO_FEATURED_STORIES = [
-  {
-    title: "West End Hammers Hit the Mats",
-    source: "KOTO Community Radio",
-    date: "December 11, 2026",
-    newsTopic: "community",
-    copy: "Twice a week, the West End Hammers gather at the old Huntem Tires building in Nucla for wrestling practice. They take winning seriously — while also building confidence and community within the team.",
-    href: "https://koto.org/news/west-end-hammers-hit-the-mats/"
-  }
+
 ];
 
 // San Miguel Basin Forum (West End — Norwood, Nucla, Naturita, Paradox).
@@ -7416,25 +7409,6 @@ const LEGAL_NOTICES = [
     url: "https://www.telluridenews.com/news/legals/article_ba744009-b2ab-4c5a-b98a-f9fb25c487cd.html",
     address: "Town of Telluride, CO",
     noticeKey: "ord-1647"
-  },
-  {
-    title: "Sheriff's Sale -- Real Property Foreclosure, Lot 7 Telluride Ski Ranches Filing 4A (Sale No. 26-147)",
-    entity: "San Miguel County Sheriff / Telluride Ski Ranches Association",
-    entityClass: "ent-county",
-    entityLogo: "county",
-    icon: "🏛️",
-    iconClass: "type-rfp",
-    type: "Public Notice",
-    filterTag: "public-entity",
-    summary: "Telluride Ski Ranches Association obtained a court order to foreclose on Lot 7, Telluride Ski Ranches Filing 4A, owned by Kevin M. Kirton and Krista S. Kirton, due to default under the subdivision's protective covenants. A Sheriff's Sale will be held at 10:00 a.m. on January 6, 2026 (as published) on the steps at 305 W Colorado Ave., Telluride; bidders must have cash or certified funds. Any Notice of Intent to Cure must be filed no later than 15 calendar days before the sale date.",
-    deadline: "2026-12-22",
-    expires: "2026-12-24",
-    dates: "11/26",
-    papers: ["ttimes_1126"],
-    url: "https://www.telluridenews.com/news/legals/article_ba744009-b2ab-4c5a-b98a-f9fb25c487cd.html",
-    address: "Lot 7, Telluride Ski Ranches Filing No. 4, Phase A, Telluride, CO 81435; Sale at 305 W Colorado Ave., Telluride, CO 81435",
-    noticeKey: "sheriffs-sale-26-147-2026CV030027",
-    caseNumber: "2026CV030027"
   },
   {
     title: "RFP -- Slash Pile Burning, Community Scale Shaded Fuel Break Project (Town of Mountain Village)",
