@@ -6,29 +6,15 @@
     <atom:link href="https://livabletelluride.org/feed.xml" rel="self" type="application/rss+xml" />
     <description>This week&apos;s upcoming Gov-Hub meetings and community events across the Telluride region (Town of Telluride, Mountain Village, San Miguel County, the Sheridan Opera House, The Alibi, Wilkinson Library, KOTO, telluride.com, and more).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:13:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:04:56 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>📅 The Week Ahead — Dec 25–31</title>
       <link>https://livabletelluride.org/events.html</link>
       <guid isPermaLink="false">https://livabletelluride.org/week-ahead/2026-51</guid>
-      <pubDate>Fri, 25 Dec 2026 01:13:23 GMT</pubDate>
-      <description><![CDATA[New Year's Eve is the anchor of this week — the Torchlight Parade and Fireworks close out 2026 on Thursday, with DJ sets, live music, and a full countdown to 2027 rounding out the night. Before you get there, the holiday stretch has plenty going on: a John Denver tribute Monday, Karl Denson's Afro Sonic Tuesday, a Beastie Boys tribute Wednesday, and burlesque and holiday concerts carrying the weekend. On the government side, the Open Space Commission meets Sunday but hasn't posted an agenda yet.]]></description>
+      <pubDate>Fri, 25 Dec 2026 10:04:56 GMT</pubDate>
+      <description><![CDATA[New Year's Eve is the main event this week — the Torchlight Parade and Fireworks close out the week Thursday night, with a full Countdown to 2027 lineup that includes Mascolo's DJ set at The Alibi and Sixtiesmania. Before you get there, the holiday stretch has plenty going on: a John Denver tribute Monday, Karl Denson's Afro Sonic Tuesday, a Beastie Boys tribute Wednesday, and the Sheridan Arts Foundation's Holiday Rewind Saturday. The one government meeting on the books, the Open Space Commission, hasn't posted an agenda yet.]]></description>
       <category>The Week Ahead</category>
-    </item>
-    <item>
-      <title>[Fri, Dec 25] DJ BRX</title>
-      <link>https://www.alibitelluride.com/calendar#eca-event=dj-brx</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/dj%20brx%7C2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://1v09t9hszk.ucarecd.net/efa9a498-c8c1-4451-810f-b1140f112962/-/crop/1294x1295/0,0/-/preview/" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 The Alibi
-📍 The Alibi • Telluride, CO
-🕒 9:00 PM
-
-$5 at door]]></description>
-      <media:content url="https://1v09t9hszk.ucarecd.net/efa9a498-c8c1-4451-810f-b1140f112962/-/crop/1294x1295/0,0/-/preview/" medium="image" />
-      <category>Community Event</category>
-      <category>The Alibi</category>
     </item>
     <item>
       <title>[Fri, Dec 25] Christmas Day Buffet</title>
@@ -42,19 +28,6 @@ Christmas Day buffet at Alloy Kitchen in Mountain Lodge Telluride, Mountain Vill
       <media:content url="https://www.telluride.com/site/assets/files/64201/maddyb-2026-alloy-women-toast-wide-6ab42305e0333.800x533.webp" medium="image" />
       <category>Community Event</category>
       <category>Telluride.com</category>
-    </item>
-    <item>
-      <title>[Fri, Dec 25] Christmas Eve Services</title>
-      <link>https://koto.org/event/christmas-eve-services/2026-12-24/2/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/christmas%20eve%20services%7C2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 01:30:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/IMG_0925.jpeg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
-📍 Christ Church Telluride, TELLURIDE
-
-Christ Presbyterian Church welcomes everyone to 3 different Christmas Eve services on Dec 24th. From 5:00pm- 5:30 pm, youre invited to an outdoor family service of carols and candles. Dress warmly, as the service is outdoors on the lawn of Telluride Elementary School at 447 W Columbia Ave. If your prefer the warmth of the church, they have a traditional indoor service from 6:30pm- 7:15pm at 434 W. Columbia . For those wanting to silent, contemplative service, got to the church at 9:30pm for readings, candles and silence.]]></description>
-      <media:content url="https://koto.org/wp-content/uploads/2026/12/IMG_0925.jpeg" medium="image" />
-      <category>Community Event</category>
-      <category>KOTO</category>
     </item>
     <item>
       <title>[Fri, Dec 25] Up-Off Gymnastics, Dance, and Spanish</title>

@@ -1,5 +1,17 @@
 [
   {
+    "title": "'Unfurling Time'",
+    "source": "Telluride Times",
+    "date": "December 25, 2026",
+    "firstSeen": "2026-12-25",
+    "newsTopic": "community",
+    "copy": "“What does it feel like to rest on the past and look up at the present?”",
+    "claudeSummary": false,
+    "href": "https://www.telluridenews.com/arts_and_entertainment/article_5ad5dcba-eec3-4e7d-8293-25d3c9cc422a.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/ed/0edbf2bf-474e-465a-aec9-942644f9f0f4/6b2c6dc38cb55.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "Chalkboard",
     "source": "Telluride Times",
     "date": "December 24, 2026",
@@ -92,7 +104,7 @@
     "copy": "A Telluride High School senior wrote in about the school's Mentorship Program, working alongside SAR Coordinator Fischer Hazen to learn search and rescue basics — mapping with CalTopo, knot tying, pulley systems, and how the notification process works. Hands-on training happened right in the school gym.",
     "claudeSummary": true,
     "href": "https://www.telluridenews.com/opinion/letters_to_editor/article_b40feb60-f764-433b-bc3c-ea011253ffcc.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    "img": "",
     "isLetter": true,
     "imgHiRes": true
   },

@@ -351,7 +351,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "telluride|2027-01-12|Town Council - Jan 12 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330","sv":4,"ph":"0e228495dc74b352"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330","sv":4,"ph":"c71fa85683a18a6e"},
 
   "norwood|2027-01-13|Board of Trustees Meeting":
     {"sv":4,"ph":"b858cb282617fb09"},
@@ -437,6 +437,14 @@ const DEEP_DIVE_UPDATES = [];
 //   sourceUrl, topics: [] }. Rendered by hub-bub.html from the JSON mirror
 // (data/daily-questions.json); votes live in Firestore daily_questions/{date}.
 const DAILY_QUESTIONS = [
+  {
+    date: "2026-12-25",
+    title: "Psychedelic therapy is legal in Colorado — now what does Ouray do with it?",
+    body: "Colorado voters legalized psychedelic-assisted therapy, and now municipalities are working out what that looks like on the ground. Ouray City Council is taking a first reading on an ordinance that would impose time, place, and manner restrictions on natural medicine facilities in town.\n\nSome residents will see local regulation as reasonable — a way to shape where and how these businesses operate before they arrive. Others will argue that adding restrictions on something voters already approved puts up unnecessary barriers. Neither side is obviously wrong.\n\nWhat do you think — should Ouray put local guardrails on natural medicine facilities, or let the state framework stand on its own?",
+    choices: ["Local rules make sense here", "State law should be enough", "Depends on the restrictions", "It's complicated"],
+    sourceUrl: "/gov-hub.html",
+    topics: ["meeting"]
+  },
   {
     date: "2026-12-24",
     title: "Thirty years in, Franz Klammer gets a full gut job",
@@ -666,14 +674,6 @@ const DAILY_QUESTIONS = [
     title: "Gas-powered leaf blowers — Telluride's next ban?",
     body: "The Ecology Commission is looking at a proposal to prohibit combustion-powered lawn care equipment in Telluride, possibly including a phase-out ordinance aimed at commercial operators. Supporters would say cleaner air and quieter streets are worth it. Opponents — especially commercial landscapers — might argue the costs and logistics of switching equipment fall hardest on small operators who work here for a living. Nothing is decided yet; this is still at the discussion stage.\n\nSo where do you land: is a ban on gas-powered lawn equipment a reasonable step, or too much of a burden on the people doing the work?",
     choices: ["Ban makes sense", "Too hard on workers", "Phase-out yes, full ban no", "It's complicated"],
-    sourceUrl: "/gov-hub.html",
-    topics: ["meeting"]
-  },
-  {
-    date: "2026-11-25",
-    title: "The eligibility policy the school board just took up",
-    body: "The Telluride Board of Education took a first reading of Policy JJJ — a revised extracurricular eligibility policy that incorporates Colorado's statutory definitions of male and female for athletic team participation. It also updates rules for homeschooled, charter, and nonpublic-school students joining district activities. Some will say aligning with state statute is the right call — consistent, legally grounded, end of story. Others will say a policy built around those definitions excludes kids who belong on the field. The board hasn't voted yet. So where do you come down?",
-    choices: ["The statute sets the right standard", "This policy excludes kids unfairly", "Let local families decide", "It's complicated"],
     sourceUrl: "/gov-hub.html",
     topics: ["meeting"]
   }
@@ -2558,6 +2558,18 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "'Unfurling Time'",
+    source: "Telluride Times",
+    date: "December 25, 2026",
+    firstSeen: "2026-12-25",
+    newsTopic: "community",
+    copy: "“What does it feel like to rest on the past and look up at the present?”",
+    claudeSummary: false,
+    href: "https://www.telluridenews.com/arts_and_entertainment/article_5ad5dcba-eec3-4e7d-8293-25d3c9cc422a.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/ed/0edbf2bf-474e-465a-aec9-942644f9f0f4/6b2c6dc38cb55.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "Chalkboard",
     source: "Telluride Times",
     date: "December 24, 2026",
@@ -2650,7 +2662,7 @@ const TELLURIDE_TIMES_ARTICLES = [
     copy: "A Telluride High School senior wrote in about the school's Mentorship Program, working alongside SAR Coordinator Fischer Hazen to learn search and rescue basics — mapping with CalTopo, knot tying, pulley systems, and how the notification process works. Hands-on training happened right in the school gym.",
     claudeSummary: true,
     href: "https://www.telluridenews.com/opinion/letters_to_editor/article_b40feb60-f764-433b-bc3c-ea011253ffcc.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    img: "",
     isLetter: true,
     imgHiRes: true
   },
@@ -4056,17 +4068,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 
 const KOTO_COMMUNITY_EVENTS = [
   {
-    title: "Christmas Eve Services",
-    link: "https://koto.org/event/christmas-eve-services/2026-12-24/2/",
-    description: "Christ Presbyterian Church welcomes everyone to 3 different Christmas Eve services on Dec 24th. From 5:00pm- 5:30 pm, youre invited to an outdoor family service of carols and candles. Dress warmly, as the service is outdoors on the lawn of Telluride Elementary School at 447 W Columbia Ave. If your prefer the warmth of the church, they have a traditional indoor service from 6:30pm- 7:15pm at 434 W. Columbia . For those wanting to silent, contemplative service, got to the church at 9:30pm for readings, candles and silence.",
-    pubDate: "2026-12-24T18:30:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Christ Church Telluride, TELLURIDE",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/IMG_0925.jpeg"
-  },
-  {
     title: "Up-Off Gymnastics, Dance, and Spanish",
     link: "https://koto.org/event/up-off-gymnastics-dance-and-spanish/2026-12-25/",
     description: "We are a MOBILE family business offering non-competitive Gymnastics, Preschool Spanish, & Dance classes to the San Miguel County area. Tia Uphoff was a competitive gymnast and an instructor for 20+ years, helping children develop balance, flexibility, strength and proper tumbling techniques while using positive reinforcement and encouragement for success. Infant to Age 5 — Padres & Pequenos Class – $10.00 per class This class invites adults & kids to participate in Educational songs, in English & Spanish, with intro to gymnastics. Sign up at any time and get started weekly. Fridays — 11:15-11:40 am @ Lone Cone Library Norwood K to 3rd Grade week Session 8 Week Winter Session $150 for the 8 sessions. Thursdays – 430-530 pm @ Lone Cone Library Norwood For more information and to register: Contact Tia @ liv2danz247@gmail.com or find us on Facebook!",
@@ -4675,18 +4676,6 @@ const HUMANE_SOCIETY_ANIMALS = [
  * Seeded 2026-05-29 with 3 events so the Events tab shows content
  * on Day 1; bot overwrites on first run. */
 const ALIBI_EVENTS = [
-  {
-    title: "DJ BRX",
-    link: "https://www.alibitelluride.com/calendar#eca-event=dj-brx",
-    description: "$5 at door",
-    pubDate: "2026-12-25",
-    time: "9:00 PM",
-    source: "alibi",
-    sourceLabel: "The Alibi",
-    category: "Live Music",
-    location: "The Alibi • Telluride, CO",
-    imageUrl: "https://1v09t9hszk.ucarecd.net/efa9a498-c8c1-4451-810f-b1140f112962/-/crop/1294x1295/0,0/-/preview/"
-  },
   {
     title: "Augment Music Series - Corey Hooker",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-1",
