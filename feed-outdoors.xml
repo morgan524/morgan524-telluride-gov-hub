@@ -6,19 +6,8 @@
     <atom:link href="https://livabletelluride.org/feed-outdoors.xml" rel="self" type="application/rss+xml" />
     <description>Hikes, races, ski events, and stewardship days — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:33:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:13:23 GMT</lastBuildDate>
     <ttl>360</ttl>
-    <item>
-      <title>[Meeting] Regular Board Meeting — 2026-12-24</title>
-      <link>https://livabletelluride.org/gov-hub.html</link>
-      <guid isPermaLink="false">https://livabletelluride.org/meeting/med%7C2026-12-24%7CRegular%20Board%20Meeting</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Telluride Medical Center • 2026-12-24
-
-The December 24, 2026 Regular Board Meeting agenda hasn't been posted yet.]]></description>
-      <category>Meeting</category>
-      <category>Telluride Medical Center</category>
-    </item>
     <item>
       <title>[Meeting] Open Space Commission Meeting — 2026-12-28</title>
       <link>https://sanmiguelcoco.portal.civicclerk.com/event/1060/files</link>
@@ -29,6 +18,19 @@ The December 24, 2026 Regular Board Meeting agenda hasn't been posted yet.]]></d
 Upcoming San Miguel County meeting. The agenda hasn’t been posted yet — details will follow closer to the meeting.]]></description>
       <category>Meeting</category>
       <category>San Miguel County</category>
+    </item>
+    <item>
+      <title>[Thu, Dec 31] New Year&amp;#039;s Eve Torchlight Parade &amp; Fireworks</title>
+      <link>https://www.telluride.com/event/new-years-eve-torchlight-parade-fireworks/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/new%20year%20and%20039%7C2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/43841/torch2-2100x1400-0321debd-b521-4a85-89e7-ae7e6aba206f.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
+📍 Telluride, CO
+
+The 2026 torchlight parade will be on the Telluride side of the mountain down Telluride Trail. Watch as Telluride …]]></description>
+      <media:content url="https://www.telluride.com/site/assets/files/43841/torch2-2100x1400-0321debd-b521-4a85-89e7-ae7e6aba206f.800x533.webp" medium="image" />
+      <category>Community Event</category>
+      <category>Telluride.com</category>
     </item>
   </channel>
 </rss>

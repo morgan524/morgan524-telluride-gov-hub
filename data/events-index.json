@@ -14,32 +14,6 @@
     "endDate": "2027-02-20"
   },
   {
-    "title": "Elf – The Musical",
-    "href": "https://koto.org/event/elf-the-musical/2026-12-24/",
-    "date": "2026-12-24",
-    "time": "2:00 PM",
-    "location": "Sheridan Opera House, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/11/ELF_INSTAGRAM.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "LIVE @ THE SHERIDAN OPERA HOUSE! Based on the beloved holiday film, this hilarious fish-out-of-water comedy follows Buddy the Elf in his quest to find his true identity. Buddy, a young orphan, mistakenly crawls into Santa's bag of gifts…",
-    "type": "Arts & Film"
-  },
-  {
-    "title": "Christmas Eve Services",
-    "href": "https://koto.org/event/christmas-eve-services/2026-12-24/1/",
-    "date": "2026-12-24",
-    "time": "5:00 PM",
-    "location": "Christ Church Telluride, TELLURIDE",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/IMG_0925.jpeg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Christ Presbyterian Church welcomes everyone to 3 different Christmas Eve services on Dec 24th. From 5:00pm- 5:30 pm, youre invited to an outdoor family service of carols and candles. Dress warmly, as the service is outdoors on the lawn of…",
-    "type": "Family & Kids"
-  },
-  {
     "title": "Christmas Eve Worship Service",
     "href": "https://www.telluride.com/event/christmas-eve-worship-service/",
     "date": "2026-12-24",
@@ -49,7 +23,7 @@
     "img": "https://www.telluride.com/site/assets/files/64741/img_2367.800x533.webp",
     "category": "Community Event",
     "source": "Telluride.com",
-    "desc": "A Christmas Eve worship service hosted by Alpine Chapel, open to all members of the community. The service takes place in Telluride on December 24, 2026.",
+    "desc": "All are welcome for a Christmas Eve Worship Service with the Alpine Chapel.",
     "type": "Community"
   },
   {
@@ -64,6 +38,19 @@
     "source": "Telluride.com",
     "desc": "Join the Christ Presbyterian Church community for a Christmas Eve service of lessons and carols. The first service will …",
     "type": "Community"
+  },
+  {
+    "title": "Christmas Eve Services",
+    "href": "https://koto.org/event/christmas-eve-services/2026-12-24/2/",
+    "date": "2026-12-24",
+    "time": "6:30 PM",
+    "location": "Christ Church Telluride, TELLURIDE",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/IMG_0925.jpeg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Christ Presbyterian Church welcomes everyone to 3 different Christmas Eve services on Dec 24th. From 5:00pm- 5:30 pm, youre invited to an outdoor family service of carols and candles. Dress warmly, as the service is outdoors on the lawn of…",
+    "type": "Family & Kids"
   },
   {
     "title": "Functional Fitness - Strength & Mobility Training For Women",
@@ -89,7 +76,7 @@
     "img": "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "Winter break for Ridgway Schools, running through the holiday season. Students and staff are off during this period as part of the district's scheduled academic calendar.",
+    "desc": "",
     "type": "Community",
     "endDate": "2027-01-01"
   },
@@ -169,7 +156,7 @@
     "img": "https://1v09t9hszk.ucarecd.net/efa9a498-c8c1-4451-810f-b1140f112962/-/crop/1294x1295/0,0/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "DJ BRX takes the stage at The Alibi on Christmas night for a late-evening set. The show carries a $5 cover at the door.",
+    "desc": "$5 at door",
     "type": "Music"
   },
   {
@@ -195,7 +182,7 @@
     "img": "https://townofmountainvillage.com/site/assets/files/50161/mind-blown-listing-2200x1100.jpg",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Gallenbeck performs most Friday and Saturday nights, delivering an intimate magic experience for audiences.",
+    "desc": "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
     "type": "Community"
   },
   {
@@ -221,7 +208,7 @@
     "img": "https://localist-images.azureedge.net/photos/54329446861527/huge/5ff492866a14a5e49ce0e515c6d714c1010eeea6.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "A weekly group float session held every Saturday at Orvis Hot Springs, combining warm water relaxation with live sound therapy including vocals and singing bowls. Gentle aquatic massage is offered in a group setting, with sliding-scale…",
+    "desc": "Group float in warm, healing waters every Saturday @ 3pm. Receive gentle aquatic massage surrounded by live sound therapy; vocals, bowls and more. Contact Vanessa W. 720-470-2823 to reserve your spot. Sliding Scale: $35-$85/person. Please…",
     "type": "Wellness",
     "endDate": "2027-02-20"
   },
@@ -289,8 +276,8 @@
     "img": "https://townofmountainvillage.com/site/assets/files/35410/mus_social_1200x628_2026.png",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "Movies Under the Stars is a recurring outdoor film series held at the Conference Center Plaza in Mountain Village, screening on Saturday evenings at dusk. The series runs weekly from June 13 through August 15, bringing community members…",
-    "type": "Arts & Film"
+    "desc": "Movies Under the Stars returns to the Conference Center Plaza this summer, running every Saturday at dusk from June 13 through August 15. New this year,",
+    "type": "Community"
   },
   {
     "title": "Tea and Tarot",
@@ -315,7 +302,7 @@
     "img": "https://localist-images.azureedge.net/photos/53950055817938/huge/4924d3606a12c233af2b47a380c304869dfaf267.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "Standard Alchemy, featuring Zan Waller on trumpet and Stefan Davenport on guitar, performs swing, cocktail jazz, and Great American Songbook standards at Chloe's Charcuterie & Wine. The duo occasionally welcomes special guest vocalists,…",
+    "desc": "LIVE MUSIC! 🎶 Sundays from 4:00–7:00 p.m., Standard Alchemy (Zan Waller on trumpet, Stefan Davenport on guitar) plays swing, cocktail jazz and Great American Songbook standards, with occasional special guest vocalists. Enjoy live cocktail…",
     "type": "Music",
     "endDate": "2027-02-21"
   },
@@ -370,7 +357,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Senior Lunch Every Monday Seniors meet to share a wonderful lunch, have a chance to socialize and enjoy an entertaining program. Transportation is provided. Neighbor to Neighbor, 970-325-4586.",
     "type": "Community",
-    "endDate": "2027-02-15"
+    "endDate": "2027-02-22"
   },
   {
     "title": "Roy Rivers: A John Denver Tribute",
@@ -421,7 +408,7 @@
     "img": "https://koto.org/wp-content/uploads/2026/12/brain.png",
     "category": "Community Event",
     "source": "KOTO Community Calendar",
-    "desc": "A brain and body fitness program at Wilkinson Public Library, Ageless Grace® uses 21 chair-based exercises drawn from the science of neuroplasticity to support cognitive and physical wellbeing at any age. The program is designed to be…",
+    "desc": "Move your body. Ignite your brain. Connect. Have fun! Ageless Grace® is a playful brain and body fitness program based on the science of neuroplasticity: the brain’s ability to change and grow at any age. Using 21 simple and fun exercises,…",
     "type": "Talks & Classes"
   },
   {
@@ -434,7 +421,7 @@
     "img": "https://localist-images.azureedge.net/photos/54598024244665/huge/700b24ef8a9d8d38ff0de4ff40a0b473ff7c7b12.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "A recurring Singer Songwriter Night at The Adobe Inn brings together local and traveling artists for an evening of original music. The event celebrates the singer-songwriter format in an intimate setting.",
+    "desc": "Enjoy an evening of music with songwriters from near and far all winter long.",
     "type": "Music",
     "endDate": "2027-02-17"
   },
@@ -515,7 +502,7 @@
     "img": "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "This eco-grief workshop, hosted in Mountain Village, brings together Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners, and the Wilkinson Public Library to explore the emotional experience of living through…",
+    "desc": "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
     "type": "Talks & Classes"
   },
   {
@@ -582,8 +569,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/af00a52d-b87f-4715-aa1a-0b6463e6ab34/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "A free Wednesday night live music show at The Alibi, presented as part of the ongoing Augment Music Series in collaboration with the venue. Corey Hooker performs as part of the Local Wednesdays concert series.",
-    "type": "Music"
+    "desc": "Augment X The Alibi present - Local Wednesdays, Free Show",
+    "type": "Community"
   },
   {
     "title": "Vinyasa Yoga",
@@ -634,8 +621,8 @@
     "img": "https://localist-images.azureedge.net/photos/54851352179273/huge/9a14096a3bc95c6d8f40ca18e2745485ddc07ca6.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "A family-friendly New Year's Eve celebration at Alpenglow Treat Co featuring an early countdown, a firework-themed art station for kids, complimentary sparkling apple cider toasts, and adult hot chocolate available for purchase. The event…",
-    "type": "Family & Kids"
+    "desc": "Join us on Dec. 31st for a little New Year's Eve magic! Kids can create their own colorful firework paintings before joining us for an early countdown from 3pm - 6pm. - Complimentary sparkling apple cider toasts for kids - Adult hot…",
+    "type": "Arts & Film"
   },
   {
     "title": "New Year&#039;s Eve Torchlight Parade & Fireworks",
@@ -726,7 +713,7 @@
     "img": "https://1v09t9hszk.ucarecd.net/c5b3912c-a04e-4a42-b283-66695bb266a4/-/crop/2922x1168/0,1910/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Mascolo, a French-American vocalist, multi-instrumentalist, and producer, takes the decks at The Alibi for a New Year's Eve DJ set. The night offers a live music sendoff to 2026 at one of Telluride's beloved local venues.",
+    "desc": "Mascolo is a French-American vocalist, multi-instrumentalist, and producer. His ...",
     "type": "Music"
   },
   {
@@ -804,7 +791,7 @@
     "img": "https://townofmountainvillage.com/site/assets/files/50161/mind-blown-listing-2200x1100.jpg",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Performances take place most Friday and Saturday nights.",
+    "desc": "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
     "type": "Community"
   },
   {
@@ -909,8 +896,8 @@
     "img": "https://townofmountainvillage.com/site/assets/files/35410/mus_social_1200x628_2026.png",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "Movies Under the Stars returns to the Conference Center Plaza in Mountain Village, offering free outdoor film screenings every Saturday evening at dusk from June 13 through August 15. The beloved community series brings residents and…",
-    "type": "Arts & Film"
+    "desc": "Movies Under the Stars returns to the Conference Center Plaza this summer, running every Saturday at dusk from June 13 through August 15. New this year,",
+    "type": "Community"
   },
   {
     "title": "Drop in Tech Time w/Oliver",
@@ -922,7 +909,7 @@
     "img": "https://koto.org/wp-content/uploads/2026/12/tech-time-2.png",
     "category": "Community Event",
     "source": "KOTO Community Calendar",
-    "desc": "A free drop-in program at Wilkinson Public Library where Oliver is available on the second floor to answer questions about everyday technology such as phones, tablets, laptops, and email. Visitors can also learn about special library…",
+    "desc": "Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads,…",
     "type": "Community"
   },
   {
@@ -1026,7 +1013,7 @@
     "img": "https://localist-images.azureedge.net/photos/54532606385088/huge/459531119ef8c0df8c5ec458451a30206ae6736e.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "A recurring community gathering at the Ridgway Public Library for new and expecting mothers to connect and support one another through the prenatal and postpartum journey. The group focuses on breastfeeding confidence, physical recovery,…",
+    "desc": "A supportive skill-building community for new and expecting moms to connect, share, and grow in breastfeeding confidence, physical recovery, and emotional wellbeing throughout the prenatal and postpartum journey. Gathering in person and…",
     "type": "Community",
     "endDate": "2027-02-02"
   },
@@ -1145,7 +1132,7 @@
     "img": "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "This community workshop in Mountain Village brings together Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners, and the Wilkinson Public Library to explore the emotional experience of living through environmental…",
+    "desc": "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
     "type": "Talks & Classes"
   },
   {
@@ -1211,8 +1198,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/ef5a0663-b7c7-4368-8de1-8bf421c7d75d/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "A recurring local music series at The Alibi, Augment Music Series features Jack Haight in a free Wednesday night performance. The show is part of The Alibi's ongoing collaboration with Augment to spotlight live music in Telluride.",
-    "type": "Music"
+    "desc": "Augment X The Alibi present - Local Wednesdays, Free Show",
+    "type": "Community"
   },
   {
     "title": "Movie Night @ The Wright: Echoes in The Canyon",
@@ -1303,7 +1290,7 @@
     "img": "https://koto.org/wp-content/uploads/2026/12/tuna0107_2200x1237-scaled.jpg",
     "category": "Community Event",
     "source": "KOTO Community Calendar",
-    "desc": "Chef Jordan Rubin — chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai in Portland, Maine, and a Food & Wine 2025 Best New Chef and James Beard Foundation semifinalist — joins Telluride Foundation and Telluride…",
+    "desc": "Join Telluride Foundation & Telluride Science for an evening with Chef Jordan Rubin of Portland, Maine. He is the chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai. He was named one of Food & Wine’s 2025 Best New…",
     "type": "Food & Drink"
   },
   {
@@ -1460,7 +1447,7 @@
     "img": "https://townofmountainvillage.com/site/assets/files/50161/mind-blown-listing-2200x1100.jpg",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Performances run most Friday and Saturday nights.",
+    "desc": "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
     "type": "Community"
   },
   {
@@ -1526,8 +1513,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/1e9423ee-d009-4f7d-a14e-6d74175c0b53/-/crop/2495x1248/0,1440/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "A late-night live music event at The Alibi featuring three acts — Phyphr, Adriance, and DolfyPongo. Phyphr's sound draws from soul bass, delta blues, and electronic influences, joining the other performers for a night of original music.",
-    "type": "Music"
+    "desc": "Phyphr is creating his own sound that lies between Soul Bass, Delta Blues and Du...",
+    "type": "Community"
   },
   {
     "title": "Movies Under the Stars",
@@ -1539,8 +1526,8 @@
     "img": "https://townofmountainvillage.com/site/assets/files/35410/mus_social_1200x628_2026.png",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "Movies Under the Stars returns to the Conference Center Plaza in Mountain Village this summer, with outdoor film screenings held every Saturday at dusk from June 13 through August 15. The series is a free community event hosted by Mountain…",
-    "type": "Arts & Film"
+    "desc": "Movies Under the Stars returns to the Conference Center Plaza this summer, running every Saturday at dusk from June 13 through August 15. New this year,",
+    "type": "Community"
   },
   {
     "title": "Drop in Tech Time w/Oliver",
@@ -1552,7 +1539,20 @@
     "img": "https://koto.org/wp-content/uploads/2026/12/tech-time-2.png",
     "category": "Community Event",
     "source": "KOTO Community Calendar",
-    "desc": "A free drop-in program at Wilkinson Public Library where Oliver is available at the second-floor desk to help patrons with technology questions covering phones, tablets, laptops, email, and more. Visitors can also learn about the library's…",
+    "desc": "Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads,…",
+    "type": "Community"
+  },
+  {
+    "title": "Tea and Tarot",
+    "href": "https://koto.org/event/tea-and-tarot/2027-01-10/",
+    "date": "2027-01-10",
+    "time": "1:30 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2025/04/tea-1.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective in the Telluride Room. Seating is limited; please sign up at telluridelibrary.org in advance.",
     "type": "Community"
   },
   {
@@ -1567,6 +1567,19 @@
     "source": "KOTO Community Calendar",
     "desc": "Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also…",
     "type": "Wellness"
+  },
+  {
+    "title": "Mind Blown Telluride",
+    "href": "https://koto.org/event/mind-blown-telluride-2/2027-01-10/",
+    "date": "2027-01-10",
+    "time": "5:30 PM",
+    "location": "Mountain Lodge Telluride, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing…",
+    "type": "Community"
   },
   {
     "title": "Main Street Committee",
@@ -1592,7 +1605,7 @@
     "img": "https://localist-images.azureedge.net/photos/52236172073282/huge/134613035140f6c008febe657f2e7e23acc365e9.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "A monthly veterans' gathering hosted by the Welcome Home Alliance at The Sherbino, offering coffee, donuts, and camaraderie for veterans of every branch, era, and ability. Representatives are on hand to share information on topics…",
+    "desc": "",
     "type": "Community",
     "endDate": "2027-02-09"
   },
@@ -1606,7 +1619,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/community-4.jpg",
     "category": "Community Event",
     "source": "Ouray County",
-    "desc": "A formal swearing-in ceremony hosted by Ouray County, marking the official start of elected officials' terms of office. A reception follows the ceremony at the Ouray County Courthouse.",
+    "desc": "https://ouraycountyco.gov/calendar.aspx?EID=3867",
     "type": "Community"
   },
   {
@@ -1619,7 +1632,7 @@
     "img": "https://localist-images.azureedge.net/photos/54471036324426/huge/fc6cf810c04892eebfbf5221c1cc88f3a93b0d8b.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "The Ridgway High School boys basketball team hosts Telluride at Ridgway Secondary School in a league matchup. Admission fees support the athletic program, with concessions available at the gym.",
+    "desc": "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Telluride! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a…",
     "type": "Outdoors & Sports"
   },
   {
@@ -1698,7 +1711,7 @@
     "img": "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "This community workshop in Mountain Village brings together guides from Through the Woods Doula, EcoAction Partners, and the Wilkinson Public Library to explore the emotional landscape of ecological grief and gratitude. The gathering…",
+    "desc": "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
     "type": "Talks & Classes"
   },
   {
@@ -1724,8 +1737,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/f2cfaf2b-1534-41dd-b1ae-5414d0d9fd2e/-/crop/2976x1488/0,0/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Nicola's Big Mountain Blues brings a blend of blues, soulful Americana, and guitar-driven sound to The Alibi as part of the ongoing Augment Music Series. The evening features live music in an intimate Telluride setting.",
-    "type": "Music"
+    "desc": "Nicola’s Big Mountain Blues blends elements of blues, soulful Americana, and gui...",
+    "type": "Community"
   },
   {
     "title": "OPL After School Craft Time",
@@ -1737,20 +1750,20 @@
     "img": "https://localist-images.azureedge.net/photos/54753890140197/huge/5d4b23ec4394ac3ece4cba0efb3d81349597657c.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "A free drop-in program at the Ouray Public Library where children can come in and work on a craft. It's an open, informal session welcoming kids to get creative after school.",
+    "desc": "Open time for children to come make a craft at the Ouray Public Library.",
     "type": "Family & Kids"
   },
   {
-    "title": "Ping Pong",
+    "title": "Ping Pong (21+)",
     "href": "https://events.ourayridgwayevents.com/event/ping-pong",
     "date": "2027-01-14",
     "time": "6:00 PM",
     "location": "Ouray Community Center",
     "town": "Ouray",
-    "img": "https://localist-images.azureedge.net/photos/54853469696624/huge/5cc53e2b1f9dfb4202d48a1248713bcc8d23d1ad.jpg",
+    "img": "https://localist-images.azureedge.net/photos/54853469696624/huge/9da653ec3f497e53ea79c920a30c3bce87ca5b78.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "A weekly ping pong gathering at the Ouray Community Center, running Thursday evenings from January 14 to February 4, 2027. Players of all levels are welcome to compete, rally, or simply enjoy the social atmosphere with music and snacks on…",
+    "desc": "Every Thursday, the Ouray Community Center turns into an ping pong hangout, with a playlist, snacks, and a room full of friendly competitors. Challenge a friend, take on a stranger, or just rally for fun and see where the night goes. When:…",
     "type": "Community",
     "endDate": "2027-02-05"
   },
@@ -1778,7 +1791,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/community-5.jpg",
     "category": "Community Event",
     "source": "Ouray County",
-    "desc": "A regular meeting of the Ouray County MAC (Multiple Agency Coordination) Group, held at the 4-H Event Center in Ridgway. Two or more Ouray County Commissioners may be in attendance.",
+    "desc": "Two or more Ouray County Commissioners may attend and participate in this event. https://ouraycountyco.gov/calendar.aspx?EID=2380",
     "type": "Community"
   },
   {
@@ -1805,7 +1818,7 @@
     "img": "https://1v09t9hszk.ucarecd.net/1d104e47-b207-464f-9410-f7c1ef52bc1a/-/crop/1544x618/0,1381/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Pink Fuzz, a Denver-based three-piece band led by a brother-sister duo, brings their sound to The Alibi for a night of live music with support from Megaface. The show begins at 9:00 PM.",
+    "desc": "Pink Fuzz is a brother/sister led three-piece out of Denver made up of singer/gu...",
     "type": "Music"
   },
   {
@@ -1871,7 +1884,7 @@
     "img": "https://townofmountainvillage.com/site/assets/files/50161/mind-blown-listing-2200x1100.jpg",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Performances run most Friday and Saturday nights.",
+    "desc": "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
     "type": "Community"
   },
   {
@@ -1897,8 +1910,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/5a0e2028-07e8-4974-b039-d62e8ab44ab4/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Easy Jim takes the stage at The Alibi for the first night of a residency engagement, bringing live music to the bar in downtown Telluride. The residency format promises multiple nights of performances from the act in the weeks ahead.",
-    "type": "Music"
+    "desc": "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
+    "type": "Community"
   },
   {
     "title": "Movies Under the Stars",
@@ -1910,8 +1923,8 @@
     "img": "https://townofmountainvillage.com/site/assets/files/35410/mus_social_1200x628_2026.png",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "Movies Under the Stars is a recurring outdoor film series held at the Conference Center Plaza in Mountain Village, screening on Saturday evenings at dusk from June 13 through August 15. The long-running community event brings together…",
-    "type": "Arts & Film"
+    "desc": "Movies Under the Stars returns to the Conference Center Plaza this summer, running every Saturday at dusk from June 13 through August 15. New this year,",
+    "type": "Community"
   },
   {
     "title": "Comedy Night @ The Wright",
@@ -1936,8 +1949,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/5a0e2028-07e8-4974-b039-d62e8ab44ab4/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Easy Jim continues their residency at The Alibi with a second night of live music. The late-night show is part of an ongoing series at the beloved Telluride bar.",
-    "type": "Music"
+    "desc": "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
+    "type": "Community"
   },
   {
     "title": "Decker Room New Volunteer Orientation",
@@ -2016,7 +2029,7 @@
     "img": "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "A community workshop in Mountain Village exploring eco-grief — the emotional weight of environmental loss — alongside gratitude and love in the face of a changing world. Led by Lauren Norton of Through the Woods Doula, Mollie Theis of…",
+    "desc": "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
     "type": "Talks & Classes"
   },
   {
@@ -2055,7 +2068,7 @@
     "img": "https://1v09t9hszk.ucarecd.net/ea654895-7d46-41fa-a686-d53a5c15f100/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "The Augment Music Series returns to The Alibi for its Local Wednesdays showcase, featuring a free performance by Lily Akers. This weekly series highlights local talent in an intimate bar setting in downtown Telluride.",
+    "desc": "Augment X The Alibi present - Local Wednesdays, Free Show",
     "type": "Community"
   },
   {
@@ -2081,8 +2094,8 @@
     "img": "https://townofmountainvillage.com/site/assets/files/50375/rainmaker_tomv.jpg",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "A community event in Mountain Village exploring the future of water in the West, with a focus on snowpack, cloud seeding, and climate-adaptive strategies as winters become increasingly unpredictable. The discussion centers on how emerging…",
-    "type": "Talks & Classes"
+    "desc": "Snowpack is the West’s water bank, feeding our rivers, ranches, ski economy and communities downstream. As winters grow less predictable, cloud seeding,",
+    "type": "Community"
   },
   {
     "title": "OPL After School Story Time",
@@ -2147,7 +2160,7 @@
     "img": "https://1v09t9hszk.ucarecd.net/95d4af27-e537-4056-9efe-d76e7f8ab8bc/-/crop/2290x1146/0,148/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Flannel Feedback is a four-piece rock band performing live at The Alibi in Telluride. The late-night show begins at 9:00 PM.",
+    "desc": "Flannel Feedback is a four-piece rock band whose music is heavily influenced by ...",
     "type": "Music"
   },
   {
@@ -2186,7 +2199,7 @@
     "img": "https://1v09t9hszk.ucarecd.net/cf4d0f51-0134-4776-81d8-e9bcf32d80e5/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Josh Teed joins forces with the 5AM Trio for a late-night live music event at The Alibi, with Starfox also featured on the bill. The 5AM Trio draw from an eclectic mix of dance music, funk, hip-hop, and jazz, promising a genre-blending set…",
+    "desc": "Pulling threads from dance music, funk, hip-hop, jazz, and beyond, 5AM Trio blur...",
     "type": "Music"
   },
   {
@@ -2199,7 +2212,7 @@
     "img": "https://townofmountainvillage.com/site/assets/files/50161/mind-blown-listing-2200x1100.jpg",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "Magician Ty Gallenbeck brings his close-up magic show, Mind Blown Telluride, to Mountain Lodge Telluride in Mountain Village, with performances running most Friday and Saturday nights. The intimate format puts Gallenbeck's sleight of hand…",
+    "desc": "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
     "type": "Community"
   },
   {
@@ -2225,7 +2238,7 @@
     "img": "https://localist-images.azureedge.net/photos/54471108905325/huge/4f27e206b0b18ddc50a86d8c8a3897b524416c95.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "The Ridgway High School Boys Basketball team hosts Dolores at Ridgway Secondary School. Admission supports the athletic program, with concessions available at the gym.",
+    "desc": "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Dolores! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great…",
     "type": "Outdoors & Sports"
   },
   {
@@ -2251,8 +2264,8 @@
     "img": "https://townofmountainvillage.com/site/assets/files/35410/mus_social_1200x628_2026.png",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "Movies Under the Stars is a recurring outdoor film series hosted by Mountain Village at the Conference Center Plaza, taking place every Saturday at dusk from June 13 through August 15. The community event brings free open-air screenings to…",
-    "type": "Arts & Film"
+    "desc": "Movies Under the Stars returns to the Conference Center Plaza this summer, running every Saturday at dusk from June 13 through August 15. New this year,",
+    "type": "Community"
   },
   {
     "title": "Pilates Workshop",
@@ -2277,7 +2290,7 @@
     "img": "https://localist-images.azureedge.net/photos/53924398882536/huge/a5451161d264c1870d73a22c5d5625c3a29a8c63.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "Teen Takeover at Ouray Hot Springs Pool is a free evening event offering middle and high school students dedicated time at the pool with swimming, basketball, Wibit races, games, music, and more. The event is split into two separate…",
+    "desc": "Grab your friends and take over the Ouray Hot Springs Pool for an evening of swimming, games, food, music, and hanging out. Activities include high-energy games, basketball, races on the Wibit, music, and more. Middle School Takeover |…",
     "type": "Outdoors & Sports",
     "endDate": "2027-02-08"
   },
@@ -2304,7 +2317,7 @@
     "img": "https://1v09t9hszk.ucarecd.net/c259bebf-9fe4-48c3-b51c-8402400f2fea/-/crop/3550x1774/83,0/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Atlas Radio is a funk-forward jam band led by guitarist Blake Beitzel, performing live at The Alibi in Telluride. The group brings an energetic, groove-driven sound rooted in funk and jam band traditions.",
+    "desc": "Led by guitarist Blake Beitzel, Atlas Radio is a funk-forward jam band based in ...",
     "type": "Music"
   },
   {
@@ -2343,7 +2356,7 @@
     "img": "https://localist-images.azureedge.net/photos/54471130902529/huge/06fe1a28a7ffd2ffcc61ec42b7218a95f350a2dd.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "A high school boys basketball game between Ridgway and Ouray takes place at the Ridgway Secondary School gym. The event is open to the community, with concessions available and admission proceeds supporting the athletic program.",
+    "desc": "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Ouray! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great…",
     "type": "Outdoors & Sports"
   },
   {
@@ -2395,8 +2408,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/c8dcec88-b02c-4f2b-bd33-33808389ff4b/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "A free Wednesday night live music show at The Alibi, presented as part of the ongoing Augment Music Series in collaboration with the venue. Winnin' Ugly performs as part of the Local Wednesdays series, a recurring event spotlighting live…",
-    "type": "Music"
+    "desc": "Augment X The Alibi present - Local Wednesdays, Free Show",
+    "type": "Community"
   },
   {
     "title": "Chill with Chamber Music! — Norwood",
@@ -2461,7 +2474,7 @@
     "img": "https://localist-images.azureedge.net/photos/54471156063889/huge/6a5a2462bf08a166cd2ccfe4b121a051706d226b.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "A home boys basketball game at Ridgway Secondary School, with the Ridgway High School boys team facing off against Nucla. Admission supports the athletic program, and concessions will be available for spectators.",
+    "desc": "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Nucla! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great…",
     "type": "Outdoors & Sports"
   },
   {
@@ -2500,8 +2513,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/151c0230-7e9c-4319-a795-4546b599a78a/-/crop/4000x2002/0,319/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "A live music night at The Alibi featuring a Jimmy Buffett tribute experience. The event is the first of a multi-night run, bringing Buffett-inspired sounds to Telluride's beloved local venue.",
-    "type": "Music"
+    "desc": "Jimmy Buffett often spoke of “traveling the songlines,” a phrase borrowed from t...",
+    "type": "Community"
   },
   {
     "title": "Jammy Buffet - Night 2",
@@ -2513,8 +2526,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/151c0230-7e9c-4319-a795-4546b599a78a/-/crop/4000x2002/0,319/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Jammy Buffet returns to The Alibi for a second night of live music in Telluride. The show begins at 9:00 PM.",
-    "type": "Music"
+    "desc": "Jimmy Buffett often spoke of “traveling the songlines,” a phrase borrowed from t...",
+    "type": "Community"
   },
   {
     "title": "Brainstory",
@@ -2526,8 +2539,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/d54f42ea-754a-46f7-8516-2b7656610144/-/crop/1012x506/0,139/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Brainstory is a live music act performing at The Alibi in Telluride. The show begins at 9:00 PM.",
-    "type": "Music"
+    "desc": "Based in L.A. but hailing from the Inland Empire's own Rialto, CA, two-thirds of...",
+    "type": "Community"
   },
   {
     "title": "Private Event",
@@ -2539,8 +2552,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/85f937b5-0ba2-4537-bb21-855c0fc1b2b6/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "A private live music event is taking place at The Alibi in Telluride. The venue is not open to the general public for this occasion, and those with inquiries can reach out directly to the venue for more information.",
-    "type": "Music"
+    "desc": "Please contact hello@alibitelluride.com with all event inquiries!",
+    "type": "Community"
   },
   {
     "title": "The Science of Resilience",
@@ -2552,7 +2565,7 @@
     "img": "https://localist-images.azureedge.net/photos/54844751904298/huge/d22af05250c08d7175ef4c8c38529bbf8ae3f26e.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "A talk at the Telluride Innovation Center featuring Dr. Haley Perlus exploring the science behind resilience — what it is, how it works in the brain and body, and how to cultivate it. The presentation addresses how people adapt to…",
+    "desc": "Life rarely goes according to plan. Whether it’s a setback, a surprise, or a change we didn’t see coming, we’re all asked to adapt. Join Dr. Haley Perlus for a talk on what resilience really is and how to build it. She’ll explain what…",
     "type": "Talks & Classes"
   },
   {
@@ -2617,7 +2630,7 @@
     "img": "https://www.telluride.com/site/assets/files/64850/vandelux_on_the_plaza.800x533.webp",
     "category": "Community Event",
     "source": "Telluride.com",
-    "desc": "Vandelux takes the plaza for a DJ set, with support from systrom also performing a DJ set. The event brings live electronic music to an outdoor Telluride venue in the heart of winter.",
+    "desc": "Vandelux On the Plaza (DJ Set) with support from systrom (DJ Set).",
     "type": "Music"
   },
   {
@@ -2670,8 +2683,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/aaba049c-36e6-45c7-90a4-3c31a2693666/-/crop/2624x1311/0,1191/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Trestles, a surf and psych outfit from Santa Cruz, California, takes the stage at The Alibi for a night of live music. The band, formed in 2021, brings their California-rooted sound to Telluride.",
-    "type": "Music"
+    "desc": "Trestles is a surf/psych outfit from Santa Cruz, California. Formed in 2021, the...",
+    "type": "Community"
   },
   {
     "title": "Ridgway HS Boys Basketball vs. Dove Creek",
@@ -2683,7 +2696,7 @@
     "img": "https://localist-images.azureedge.net/photos/54471176611639/huge/0c6b986117e853c750f71e4d972e50af373822fe.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "The Ridgway High School Boys Basketball team hosts Dove Creek at Ridgway Secondary School in an evening home game. Admission supports the school's athletic program, and concessions will be available for spectators.",
+    "desc": "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Dove Creek! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a…",
     "type": "Outdoors & Sports"
   },
   {
@@ -2709,8 +2722,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/3f3193e5-52d6-4bd5-9cef-2ea5822747c1/-/crop/3407x1705/0,1785/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Hunter Archer & the Quiver take the stage at The Alibi for a late-night live music set. The band has been described as \"acoustically electric and eclectic,\" suggesting a dynamic sound that blends multiple influences.",
-    "type": "Music"
+    "desc": "Acoustically electric & eclectic - this musical bunch of giants captures the sto...",
+    "type": "Arts & Film"
   },
   {
     "title": "Augment Music at the SHOW Bar: Apres Nova",
@@ -2735,8 +2748,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/b6ae28bf-51f2-4a70-922e-64e92e64fd0f/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "A free Wednesday night concert at The Alibi, presented as part of the ongoing Augment Music Series partnership with the venue. The Gold Kings take the stage for a live performance open to the public at no charge.",
-    "type": "Music"
+    "desc": "Augment X The Alibi present - Local Wednesdays, Free Show",
+    "type": "Community"
   },
   {
     "title": "Telluride Comedy Festival",
@@ -2762,8 +2775,8 @@
     "img": "https://localist-images.azureedge.net/photos/54744959057137/huge/0e058fcfba267de0c40d3e5157d0ae8f6e9a66b3.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "Ouray School's Parents and Teachers Together (PATT) hosts its annual community pasta bar at the Ouray Community Center, bringing families and neighbors together over a shared meal. The event includes an auction, with separate admission…",
-    "type": "Community"
+    "desc": "this year's community pasta bar, hosted by Ouray School's Parents and Teachers Together (PATT) will held: Thursday February 11, 20275:30pm to 7pm @ Ouray's Community Center $20 for adults, $10 for children Items available for auction All…",
+    "type": "Family & Kids"
   },
   {
     "title": "The Bright Light Social Hour",
@@ -2775,8 +2788,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/795ce096-ef61-49ee-8989-1fad50608d24/-/crop/3677x1839/0,323/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "The Bright Light Social Hour performs a live music show at The Alibi in Telluride. Known for an expansive sound and a penchant for experimentation, the band brings an energetic and ambitious live performance to the stage.",
-    "type": "Music"
+    "desc": "“Their expansive sound, penchant for experimentation and incredible shows combin...",
+    "type": "Community"
   },
   {
     "title": "Ridgway HS Boys Basketball vs. Mancos",
@@ -2788,7 +2801,7 @@
     "img": "https://localist-images.azureedge.net/photos/54471197923973/huge/7b4424af770afad34f046bf1550797862a449a5a.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "A home boys basketball game at Ridgway Secondary School, with the Ridgway High School boys team facing off against Mancos. Admission supports the athletic program, and concessions will be available.",
+    "desc": "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Mancos! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great…",
     "type": "Outdoors & Sports"
   },
   {
@@ -2853,7 +2866,7 @@
     "img": "https://1v09t9hszk.ucarecd.net/5a0e2028-07e8-4974-b039-d62e8ab44ab4/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Easy Jim is performing the first night of a residency at The Alibi in Telluride. The show begins at 9:00 PM.",
+    "desc": "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
     "type": "Community"
   },
   {
@@ -2866,8 +2879,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/5a0e2028-07e8-4974-b039-d62e8ab44ab4/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Easy Jim continues their residency at The Alibi with a second night of live music. The show gets underway at 9:00 PM at the beloved Telluride bar and venue.",
-    "type": "Music"
+    "desc": "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
+    "type": "Community"
   },
   {
     "title": "Mid-Winter Break - Ridgway Schools",
@@ -2879,8 +2892,8 @@
     "img": "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg",
     "category": "Community Event",
     "source": "Ouray Ridgway Calendar",
-    "desc": "Mid-winter break for Ridgway Schools, with students out of class for the holiday period. This community calendar listing marks the break dates for families in the Ridgway school district.",
-    "type": "Talks & Classes",
+    "desc": "",
+    "type": "Community",
     "endDate": "2027-02-22"
   },
   {
@@ -2919,8 +2932,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/1622cd13-b873-4038-8607-c4ad1c4f1810/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "The Augment Music Series returns to The Alibi for a free Wednesday night show featuring The Sweet Heavy. This is part of the ongoing Local Wednesdays series, a collaboration between Augment and The Alibi highlighting live music in…",
-    "type": "Music"
+    "desc": "Augment X The Alibi present - Local Wednesdays, Free Show",
+    "type": "Community"
   },
   {
     "title": "Moonlight Skin and Skis",
@@ -2985,8 +2998,8 @@
     "img": "https://1v09t9hszk.ucarecd.net/9f1c09af-1a45-4187-b9fb-98829d65642c/-/crop/2550x2551/0,0/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Desiderata, a band based in Fort Collins, Colorado, performs a live music set at The Alibi. The show begins at 9:00 PM.",
-    "type": "Music"
+    "desc": "Now Based in Fort Collins, Colorado, Desiderata emerges from the heart of the So...",
+    "type": "Community"
   },
   {
     "title": "Where's West",
@@ -2998,7 +3011,7 @@
     "img": "https://1v09t9hszk.ucarecd.net/7ab9e029-3d1f-4ac0-9126-b1ffcf82bd5e/-/crop/4499x2250/0,600/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "Where's West is a Los Angeles-based dance rock band performing a late-night show at The Alibi. The group brings a California-influenced sound to Telluride's intimate venue setting.",
+    "desc": "Los Angeles-based dance rock band Where's West? channels the spirit of the Calif...",
     "type": "Music"
   },
   {
@@ -3011,7 +3024,7 @@
     "img": "https://1v09t9hszk.ucarecd.net/2b6f0ec2-e2ef-4f68-818a-aafff08143ef/-/crop/1588x794/0,213/-/preview/",
     "category": "Live Music",
     "source": "The Alibi",
-    "desc": "The Steppers bring their fast-picking, hard-driving psychedelic string band sound to The Alibi for a late-night live music set. Expect an energetic evening of mind-bending string-driven music at this Telluride venue.",
-    "type": "Music"
+    "desc": "The Steppers are a fast-picking, hard-driving, mind-bending psychedelic string b...",
+    "type": "Community"
   }
 ]

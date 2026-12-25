@@ -115,5 +115,14 @@
     "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     "time": "12:00 PM",
     "civicwebId": 8441
+  },
+  {
+    "date": "March 25, 2027",
+    "title": "Planning & Zoning Commission",
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8375",
+    "hasAgenda": false,
+    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+    "time": "5:30 PM",
+    "civicwebId": 8375
   }
 ]
