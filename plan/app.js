@@ -56,7 +56,7 @@ function projectSources(){
 }
 function planDownloads(){const car=currentSite==="carhenge",name=car?"Carhenge":"Shandoka Lot L",ic='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>';
  const btn=(cls,href,label,size,note)=>`<a class="plan-download ${cls}" href="${href}" target="_blank" rel="noopener" download>${ic}<span><b>${label}</b><small>${note||"Full "+name+" plans"} · PDF, ${size}</small></span></a>`;
- return `<div class="plan-downloads" aria-label="Download the full plans">${btn("our",car?links.car:links.sh,"Download the Livable Telluride plans",car?"10 MB":"18 MB")}${btn("town",car?links.tcSet:links.tsSet,"Download the Town’s plans",car?"95 MB":"99 MB",car?"Complete Carhenge set: December 2026 drawings plus the May 2026 set":"Complete Lot L set: December 2026 packet plus the earlier building drawings")}</div>`}
+ return `<div class="plan-downloads" aria-label="Download the full plans">${btn("our",car?links.car:links.sh,"Download the Livable Telluride plans",car?"19 MB":"15 MB")}${btn("town",car?links.tcSet:links.tsSet,"Download the Town’s plans",car?"95 MB":"99 MB",car?"Complete Carhenge set: December 2026 drawings plus the May 2026 set":"Complete Lot L set: December 2026 packet plus the earlier building drawings")}</div>`}
 function costStrip(){
  const c=currentSite==="carhenge"?[["$96.9–119.3M","147 homes, garage and site"],["$274.8–316.5M","220 homes, garage, commercial space and site"]]:[["$35.5–44.6M","Garage, rooftop park, walkway and site"],["$124.8–156.7M","Garage, housing, mixed-use space and site"]];
  const car=currentSite==="carhenge",u=car?[["$659,000–811,000","Overall estimate, garage included, divided by 147 homes"],["$1.25–1.44M","Overall estimate, garage and commercial space included, divided by 220 homes"]]:[["$0","No homes in this design"],["$1.09M","53 homes · $57.6M for 57,550 sq ft of residential and commercial space at $1,000 per sq ft"]];
@@ -97,7 +97,6 @@ function gallerySide(kind){
 }
 function galleryExplanation(){
  if(chosenGroup==="massing"&&currentSite==="carhenge")return "Compare the size and layout of each design from above. The Town side includes its December 2026 aerial drawing, Livable Telluride renders of that filing, and earlier Town views, each labeled with its date.";
- if(chosenGroup==="massing"&&currentSite==="shandoka")return "Compare roof form, building mass, river frontage and neighboring buildings in aerial views of each design. Livable Telluride made the Town Design renders from the Town’s December 2026 plans.";
  if(chosenGroup==="public")return "Compare the public-facing spaces and landscape intent. Reference images are labeled separately from proposed project renderings.";
  if(chosenGroup==="plans")return "Drawings seen from directly above: site, floor and parking plans. Click a drawing to enlarge it. The full source documents are below.";
  if(chosenGroup==="elevations")return "Drawings seen from the side: building elevations and cross-sections. Click a drawing to enlarge it.";

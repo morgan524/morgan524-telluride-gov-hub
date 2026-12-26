@@ -114,8 +114,7 @@ const galleries={
   hero:["shandoka-birdseye-river","town-lotl-lt-overview"],
   featured:{our:["shandoka-mahoney","shandoka-black-bear","shandoka-river","shandoka-field"],town:["town-lotl-lt-render-3","town-lotl-lt-render-5","town-lotl-lt-render-6","town-lotl-lt-overview"]},
   our:[
-   photo("shandoka-birdseye-river","Bird’s-eye from the river side · rooftop field, Hanging Flume and neighbors","massing","Independent Lot L concept · December 2026 · illustrative view"),
-   photo("shandoka-aerial","Aerial · rooftop field and existing neighborhood","massing",sOur+" · photo-informed visualization"),
+   photo("shandoka-birdseye-river","Bird’s-eye from the river side · rooftop field, Hanging Flume and neighbors","hero","Independent Lot L concept · December 2026 · illustrative view"),
    photo("shandoka-mahoney","Mahoney Drive · arrival and vehicle access","public",sOur+" · p. 26","parking"),
    photo("shandoka-black-bear","Black Bear Road · existing sheds","public",sOur+" · p. 27"),
    photo("shandoka-river","River frontage · Hanging Flume and existing trail","public",sOur+" · p. 28"),
@@ -139,8 +138,6 @@ const galleries={
    photo("shandoka-ramp-profiles","East access · vehicle ramp profiles","elevations",sOur+" · p. 21","parking",true),
   ],
   town:[
-   photo("town-lotl-lt-render-1","Town Design – Render by Livable Telluride · View 1 · aerial from Black Bear / Mahoney, looking northwest","massing","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
-   photo("town-lotl-lt-render-2","Town Design – Render by Livable Telluride · View 2 · aerial from the turnaround side, looking northeast","massing","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
    photo("town-lotl-lt-render-3","Town Design – Render by Livable Telluride · View 3 · Mahoney Drive frontage, looking west","public","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
    photo("town-lotl-lt-render-4","Town Design – Render by Livable Telluride · View 4 · Black Bear Road / Mahoney corner, looking northwest","public","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
    photo("town-lotl-lt-render-5","Town Design – Render by Livable Telluride · View 5 · Black Bear Road frontage, looking northeast","public","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
