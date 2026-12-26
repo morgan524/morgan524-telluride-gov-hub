@@ -71,7 +71,7 @@ $('side-t').textContent='Loading the 3D model…';new GLTFLoader().setMeshoptDec
    if(!KEEP.includes(mn)){o.material=CTX;o.castShadow=false;o.receiveShadow=false;o.renderOrder=2;return}}
   if(o.isMesh){o.castShadow=!/Site \||Streets/.test(nmOf(o)+nmOf(o.parent));o.receiveShadow=true;for(const m of [].concat(o.material)){m.side=THREE.DoubleSide;if(m.map)m.map.anisotropy=8}}
 });
- for(const m of Object.values(META)){m.h=m.H;if(m.img)m.img='../assets/'+m.img+'.jpg?i=5';if(m.img2)m.img2='../assets/'+m.img2+'.jpg?i=5';LIST[m.n]=[m.l,m.P,m.T,40,m]}
+ for(const m of Object.values(META)){m.h=m.H;if(m.img)m.img='../assets/'+m.img+'.jpg?i=6';if(m.img2)m.img2='../assets/'+m.img2+'.jpg?i=6';LIST[m.n]=[m.l,m.P,m.T,40,m]}
  LIST=LIST.filter(Boolean);
  const pins=[];
  LIST.forEach((v,i)=>{const m=v[4];if(!m||m.o)return;const cv=document.createElement('canvas');cv.width=cv.height=128;const c=cv.getContext('2d');
