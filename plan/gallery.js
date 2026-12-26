@@ -17,12 +17,13 @@ const galleries={
   headline:"Carhenge comparison",
   kicker:"Lift 7 · Lots 34 & 34B",
   intro:"Two approaches to workforce housing, parking and a walkable neighborhood at the base of Chair 7.",
-  hero:["carhenge-aerial-v2","town-lt-render-aerial"],
+  hero:["carhenge-overview","town-carhenge-lt-overview"],
   featured:{our:["carhenge-aerial-v2","carhenge-promenade","carhenge-south-court-sept","carhenge-east-end"],town:["town-carhenge-aerial-dec-2","town-carhenge-bridge"]},
   our:[
    photo("carhenge-north-arrival","View 1 · North arrival from Tomboy Bridge, looking south","public",cOur+" · illustrative render","parking"),
    photo("carhenge-promenade","View 2 · Main promenade, looking south","public",cOur+" · illustrative render"),
    photo("carhenge-walkway","View 3 · Middle / East garden walk, looking south","public",cOur+" · illustrative render"),
+   photo("carhenge-overview","Bird’s-eye from the river side, looking south","hero",cOur+" · illustrative render"),
    photo("carhenge-aerial-v2","Aerial neighborhood view","hero",cOur+" · illustrative render"),
    photo("carhenge-aerial-line","Aerial line drawing · whole site in its surroundings, same viewpoint as the Town’s aerial","massing","Independent Carhenge concept · line drawing · earlier study; building details since revised in the December 20, 2026 application"),
    photo("carhenge-model-from-town","3D model · whole site from the town side, in its surroundings","massing","Independent Carhenge concept · view of the December 20, 2026 coordinated 3D model · neighboring buildings shown in white"),
@@ -55,6 +56,7 @@ const galleries={
    photo("carhenge-gable-detail","Typical gable and private porch","architecture",cOur+" · A-313R","housing",true)
   ],
   town:[
+   photo("town-carhenge-lt-overview","Town Design – Render by Livable Telluride · bird’s-eye from the river side, looking south","hero",""),
    photo("town-lt-render-aerial","Town Design – Render by Livable Telluride · aerial view · whole site from above the river, looking south","massing","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s footprints and elevations · not a Town render or a surveyed camera match"),
    photo("town-carhenge-model-river-v3","Town Design – Render by Livable Telluride · aerial along the river from the bridge end, independent massing model","massing","Created by Livable Telluride · independent massing model of the Town’s Dec. 16, 2026 HARC filing, built from its footprints and elevation heights · not a Town exhibit · roofs and windows simplified, heights approximate · neighboring buildings shown in white"),
    photo("town-carhenge-model-above-v3","Town Design – Render by Livable Telluride · whole site from above the hillside, independent massing model","massing","Created by Livable Telluride · independent massing model of the Town’s Dec. 16, 2026 HARC filing, built from its footprints and elevation heights · not a Town exhibit · roofs and windows simplified, heights approximate · neighboring buildings shown in white"),
@@ -121,6 +123,8 @@ const galleries={
    photo("shandoka-mahoney","Mahoney Drive · arrival and vehicle access","public",sOur+" · p. 26","parking"),
    photo("shandoka-black-bear","Black Bear Road · existing sheds","public",sOur+" · p. 27"),
    photo("shandoka-river","River frontage · Hanging Flume and existing trail","public",sOur+" · p. 28"),
+   photo("shandoka-river-sept","River trail and Hanging Flume · September sun at 1 pm, looking west","sun",sOur+" · building shadows are illustrative"),
+   photo("shandoka-river-dec","River trail and Hanging Flume · December sun at 1 pm, looking west","sun",sOur+" · building shadows are illustrative"),
    photo("shandoka-under-flume","River trail · inset upper brace connections","architecture",sOur+" · p. 29","engineering"),
    photo("shandoka-brackets","Hanging Flume · timber and steel brackets","architecture",sOur+" · p. 31","engineering"),
    photo("shandoka-pavilion","Rooftop pavilion and two restrooms","public",sOur+" · p. 32"),
