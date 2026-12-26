@@ -28,9 +28,9 @@ button.on{background:#1f5f3a;color:#fff;border-color:#1f5f3a}
 <canvas id="c"></canvas>
 <div id="load" role="status" aria-live="polite"><i></i><span>Loading</span></div>
 <script>(function(){var t=setInterval(function(){var s=document.getElementById("side-t");if(window.__rendered||(s&&/could not/.test(s.textContent))){document.getElementById("load").hidden=true;clearInterval(t)}},150)})()</script>
-<div id="head"><a id="exit" href="../carhenge.html#gallery-3d" onclick="window.close()">← Exit 3D view</a><div><b>Livable Telluride Design</b><i>Dec. 26, 2026 model · Dec. 20 drawings, South porch posts aligned</i></div><div id="hint"><span class="m">Click and drag with the mouse to turn around. Hold the shift key to pan across the model.</span><span class="t">Drag with a finger to turn around</span></div></div>
+<div id="head"><a id="exit" href="../carhenge.html#gallery-3d" onclick="window.close()">← Exit 3D view</a><div><b>Livable Telluride Design</b><i>Dec. 26, 2026 model · South porch posts per sheet A-311R, aligned</i></div><div id="hint"><span class="m">Click and drag with the mouse to turn around. Hold the shift key to pan across the model.</span><span class="t">Drag with a finger to turn around</span></div></div>
 <div id="bar"></div>
-<div id="side"><h2 id="side-t"></h2><p id="side-s"></p><p id="side-c1" hidden style="font-weight:700;margin:0 0 5px"></p><a id="side-a" target="_blank" rel="noopener" hidden><img id="side-i" alt=""></a><p id="side-c2" hidden style="font-weight:700;margin:12px 0 5px"></p><a id="side-a2" target="_blank" rel="noopener" hidden><img id="side-i2" alt=""></a><p class="note" id="side-n" hidden>Livable Telluride concept render. Approximate and illustrative; the dimensional drawings govern. Not a surveyed camera match.</p><h3>Where the views are taken from</h3><a class="key" href="../assets/carhenge-render-locations.jpg?k=2" target="_blank" rel="noopener"><img src="../assets/carhenge-render-locations.jpg?k=2" alt="Plan showing the eight numbered camera positions"></a></div>
+<div id="side"><h2 id="side-t"></h2><p id="side-s"></p><p id="side-c1" hidden style="font-weight:700;margin:0 0 5px"></p><a id="side-a" target="_blank" rel="noopener" hidden><img id="side-i" alt=""></a><p id="side-c2" hidden style="font-weight:700;margin:12px 0 5px"></p><a id="side-a2" target="_blank" rel="noopener" hidden><img id="side-i2" alt=""></a><p class="note" id="side-n" hidden>Livable Telluride concept render. Approximate and illustrative; the dimensional drawings govern. Not a surveyed camera match.</p><h3>Where the views are taken from</h3><a class="key" href="../assets/carhenge-render-locations.jpg?k=3" target="_blank" rel="noopener"><img src="../assets/carhenge-render-locations.jpg?k=3" alt="Plan showing the eight numbered camera positions"></a></div>
 <script type="module">
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -55,15 +55,15 @@ const META={1:{P:[-16,112,-128],T:[-20,0,4],H:58,o:1,n:0,l:'Overview',t:'Overvie
 const RA=1617/972;let curH=0,curV=40;
 const lens=()=>{cam.fov=curH?Math.min(84,2*Math.atan(Math.tan(curH*Math.PI/360)/cam.aspect)*180/Math.PI):curV;cam.updateProjectionMatrix()};
 const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;lens();window.__dirty=true};addEventListener('resize',fit);fit();
-$('side-t').textContent='Loading the 3D model…';new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load('carhenge-livable-telluride.glb?m=6',g=>{
+$('side-t').textContent='Loading the 3D model…';new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load('carhenge-livable-telluride.glb?m=7',g=>{
  const root=g.scenes[0];scene.add(root);root.updateMatrixWorld(true);
  const LIST=[];
  const nmOf=o=>(o.name||'').replace(/_/g,' ');root.traverse(o=>{
   if(o.isMesh){o.castShadow=!/Site|Plaza/.test(nmOf(o)+nmOf(o.parent));o.receiveShadow=true;for(const m of [].concat(o.material)){m.side=THREE.DoubleSide;if(m.map)m.map.anisotropy=8;}}
   if(o.isCamera){const k=(nmOf(o)+' '+nmOf(o.parent)).match(/(\d\d) \|/),m=k&&META[parseInt(k[1])];if(!m)return;const p=new THREE.Vector3(),q=new THREE.Quaternion();o.getWorldPosition(p);o.getWorldQuaternion(q);
    const f=new THREE.Vector3(0,0,-1).applyQuaternion(q),dist=f.y<-.2?p.y/-f.y:45,t=p.clone().addScaledVector(f,dist);
-   m.h=m.H||2*Math.atan(Math.tan(o.fov*Math.PI/360)*(o.aspect||1.75))*180/Math.PI*(m.z||1);if(m.P){p.fromArray(m.P);t.fromArray(m.T)}m.img='../assets/'+m.img+'.jpg?i=3';LIST[m.n]=[m.l,p.toArray(),t.toArray(),o.fov,m]}});
- for(const m of Object.values(META))if(m.P&&!LIST[m.n]){m.h=m.H;m.img='../assets/'+m.img+'.jpg?i=3';if(m.img2)m.img2='../assets/'+m.img2+'.jpg?i=3';LIST[m.n]=[m.l,m.P,m.T,40,m]}
+   m.h=m.H||2*Math.atan(Math.tan(o.fov*Math.PI/360)*(o.aspect||1.75))*180/Math.PI*(m.z||1);if(m.P){p.fromArray(m.P);t.fromArray(m.T)}m.img='../assets/'+m.img+'.jpg?i=4';LIST[m.n]=[m.l,p.toArray(),t.toArray(),o.fov,m]}});
+ for(const m of Object.values(META))if(m.P&&!LIST[m.n]){m.h=m.H;m.img='../assets/'+m.img+'.jpg?i=4';if(m.img2)m.img2='../assets/'+m.img2+'.jpg?i=4';LIST[m.n]=[m.l,m.P,m.T,40,m]}
  const pins=[];
  LIST.forEach((v,i)=>{const m=v[4];if(!m||m.o)return;const cv=document.createElement('canvas');cv.width=cv.height=128;const c=cv.getContext('2d');
   c.fillStyle='#2f6f9f';c.beginPath();c.arc(64,64,56,0,7);c.fill();c.lineWidth=8;c.strokeStyle='#fff';c.stroke();c.fillStyle='#fff';c.font='bold 76px Helvetica,Arial';c.textAlign='center';c.textBaseline='middle';c.fillText(m.n,64,69);
