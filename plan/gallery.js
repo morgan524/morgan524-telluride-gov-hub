@@ -70,6 +70,7 @@ const galleries={
    photo("town-lt-render-8-dec","Town Design – Render by Livable Telluride · View 8 · December sun at 1 pm · D2 courtyard, looking east","public",""),
    photo("town-lt-render-9","Town Design – Render by Livable Telluride · View 9 · September sun at 1 pm · E1 court, looking toward E2","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s HARC drawings · Sept. 30 at 1 pm, solar elevation about 49.6°; building shadows are illustrative · camera location approximate · not a Town render or a surveyed camera match"),
    photo("town-lt-render-9-dec","Town Design – Render by Livable Telluride · View 9 · December sun at 1 pm · E1 court, looking toward E2","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s HARC drawings · Dec. 20 at 1 pm, solar elevation about 27.5°; building shadows are illustrative · camera location approximate · not a Town render or a surveyed camera match"),
+   photo("town-lt-render-10","Town Design – Render by Livable Telluride · View 10 · West plaza between Buildings D1 and E1, looking east","public",""),
    photo("town-carhenge-river","Across the San Miguel River","public",cTown+" · p. 18"),
    photo("town-carhenge-aerial-dec-2","Town aerial view · whole project, December 2026 design","massing",cTownDec+" · p. 39","housing",true),
    photo("town-carhenge-evolution","Town design evolution · Sep. 2025 vs. May 2026","public",cTown+" · p. 19; earlier views shown for historical context","housing",true),
