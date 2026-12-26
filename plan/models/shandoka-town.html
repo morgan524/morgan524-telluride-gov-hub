@@ -50,18 +50,19 @@ const META={0:{P:[60,132,132],T:[14,0,4],H:54,o:1,n:0,l:'Overview',t:'Choose a n
  4:{P:[80,1.7,56],T:[45,6,22],H:75,n:4,l:'4 · Corner',t:'Black Bear Road / Mahoney corner',d:'looking northwest from the intersection',w:'The relationship of the two principal street facades.'},
  5:{P:[-15,1.7,58],T:[40,7,38],H:75,n:5,l:'5 · Black Bear Road',t:'Black Bear Road frontage',d:'looking northeast along Black Bear Road, shown as rendered and in estimated December sun',c1:'As rendered',c2:'Estimated sunlight, 3:40 pm on December 20',img2:'town-lotl-lt-render-5-sun',w:'From the west approach: the long southern garage facade and attached street-facing buildings.'},
  6:{P:[88,2.5,-55],T:[35,5,-28],H:60,n:6,l:'6 · Bridge',t:'Mahoney Drive bridge approach',d:'looking southwest from the river crossing',w:'Riverfront housing seen from the Mahoney Drive bridge, with the river and park corridor in front.'},
- 7:{P:[72,1.7,-21],T:[20,5,-21],H:46,n:7,l:'7 · Garage walk',t:'Walk between the garage and the river housing',d:'looking west from the Mahoney Drive end, shown in September and December sun',c1:'September sun at 1 pm',c2:'December sun at 1 pm',img2:'town-lotl-lt-render-7-dec',w:'The pedestrian way between Building 1, the parking garage, on the left and the river-side housing on the right.'},
+ 7:{P:[72,1.75,-21],T:[20,1.7,-21],H:46,n:7,l:'7 · Garage walk',t:'Walk between the garage and the river housing',d:'looking west from the Mahoney Drive end, shown in September and December sun',c1:'September sun at 1 pm',c2:'December sun at 1 pm',img2:'town-lotl-lt-render-7-dec',w:'The pedestrian way between Building 1, the parking garage, on the left and the river-side housing on the right.'},
  8:{P:[-14,1.7,46],T:[-14,5,-10],H:46,n:8,l:'8 · West courtyard',t:'West courtyard from Black Bear Road',d:'looking north between Building 4 and the garage',w:'The open court between Building 4 on the left and Building 1, the parking garage, on the right, toward the buildings on the river side.'}};
 for(const k in META)if(+k)META[k].img='town-lotl-lt-render-'+k;
 const RA=1617/972;let curH=0,curV=40;
 const lens=()=>{cam.fov=curH?Math.min(84,2*Math.atan(Math.tan(curH*Math.PI/360)/cam.aspect)*180/Math.PI):curV;cam.updateProjectionMatrix()};
 const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;lens();window.__dirty=true};addEventListener('resize',fit);fit();
-$('side-t').textContent='Loading the 3D model…';new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load('shandoka-town.glb?m=5',g=>{
+$('side-t').textContent='Loading the 3D model…';new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load('shandoka-town.glb?m=6',g=>{
  const root=g.scenes[0];root.scale.z=-1; /* the file has north as +z, which mirrors the site; flip it to match the plans */ scene.add(root);root.updateMatrixWorld(true);
  let LIST=[];
  const CTX=new THREE.MeshStandardMaterial({color:0xffffff,roughness:1,transparent:true,opacity:.55,depthWrite:false,side:THREE.FrontSide});
  const nmOf=o=>(o.name||'').replace(/_/g,' ');root.traverse(o=>{
-  if(o.isMesh&&/Roof PV arrays/.test(nmOf(o)+nmOf(o.parent))&&['#b49a79','#333b3d'].includes((o.material.name||'').toLowerCase())){o.visible=false;return} /* no rooftop fence: the Town roof is solar, not parking */
+  if(o.isMesh&&/Roof PV arrays/.test(nmOf(o)+nmOf(o.parent))&&['#b49a79','#333b3d'].includes((o.material.name||'').toLowerCase())){o.visible=false;return} /* no fence around the roof parking and solar panels */
+  if(o.isMesh&&/(^|\|)Building 1/.test(nmOf(o)+"|"+nmOf(o.parent))){const back={"#bfb8ad":2,"#c1a687":4,"#97724e":4}[(o.material.name||"").toLowerCase()];if(back){o.material=o.material.clone();o.material.polygonOffset=true;o.material.polygonOffsetFactor=0;o.material.polygonOffsetUnits=back}} /* some wall panels share a plane on Building 1: set concrete, then wood, a hair behind so they do not flicker */
   if(o.isMesh&&/^Context/.test(nmOf(o)+'|'+nmOf(o.parent))){
    // surrounding buildings: plain white, see-through, no window detail; trees, trunks and ground pads keep their colours
    const mn=(o.material.name||'').toLowerCase(),KEEP=['#597549','#69804f','#718854','#81955d','#9aa36a','#77715d','#97928a'],WIN=['#5c5850','#62717a'];
