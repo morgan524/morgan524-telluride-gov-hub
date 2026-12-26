@@ -236,7 +236,7 @@ small.req{font-size:15.5px;font-weight:400;color:var(--muted)}
 .render-tile{container-type:inline-size}
 @container (max-width:240px){.render-image:has(.design-badge),.sheet-tile .render-image:has(.design-badge){aspect-ratio:auto;padding:0;display:flex;flex-direction:column;background:#fff}.render-image:has(.design-badge) img{order:2;height:auto;aspect-ratio:1.58}.render-image .design-badge{position:static;order:1;margin:7px}.render-image .badge-town{align-self:flex-end}.render-image .badge-our{align-self:flex-start}}
 @media(max-width:640px){.render-grid{grid-template-columns:minmax(0,1fr)}}
-.hero-visual:has(img[src*="carhenge"]){aspect-ratio:951/754}
+.hero-visual:has(img[src*="carhenge"]){aspect-ratio:1618/972}.hero-visual img[src*="town-carhenge-lt-overview"]{object-position:center 62%}
 .head-units{white-space:nowrap}
 .map-fit img{object-fit:contain;object-position:center}.render-tile:hover .map-fit img{transform:none}.map-fit.map-right .render-expand{right:auto;left:6px}
 .hero-visual.map-fit img,.hero-visual.map-fit:hover img{object-fit:contain;transform:none}.hero-visual.map-left .enlarge-tag{left:auto;right:12px}

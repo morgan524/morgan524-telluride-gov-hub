@@ -69,7 +69,7 @@ function heroCard(kind,file){
  const p=projects[kind].find(x=>x.id===currentSite),im=catalogue(kind,file);
  return `<article class="hero-card proposal-${kind}">
   <div class="hero-label"><span class="proposal-key"></span><b>${headName(kind)}</b><span>December 2026</span></div>
-  <button class="hero-visual${(kind==="town"&&currentSite==="shandoka")||file==="carhenge-overview"?mapSide(file):""}" data-gallery-open="${file}" data-kind="${kind}" aria-label="Enlarge ${esc(im.title)}"><img src="${asset(file)}" alt="${esc(im.title)}">${badge(kind)}<span class="enlarge-tag">View full image</span></button>
+  <button class="hero-visual${(kind==="town"&&currentSite==="shandoka")||file==="carhenge-aerial-v2"?mapSide(file):""}" data-gallery-open="${file}" data-kind="${kind}" aria-label="Enlarge ${esc(im.title)}"><img src="${asset(file)}" alt="${esc(im.title)}">${badge(kind)}<span class="enlarge-tag">View full image</span></button>
   <div class="hero-caption"><span>${ttl(im.title,kind)}</span>${im.credit?`<small>${esc(im.credit)}</small>`:""}</div>
   <div class="hero-body"><h2>${p.title}</h2><p>${p.intro}</p><div class="stats hero-stats">${p.stats.map(stat).join("")}</div>
    <div class="hero-actions"><a href="#gallery">Explore drawings and renders</a><button class="plain-button" data-comment="general" data-site="${currentSite}" data-proposal="${esc(proposalLabel(kind))}">${talk} Give feedback</button></div>
