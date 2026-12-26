@@ -6,7 +6,7 @@
     <atom:link href="https://livabletelluride.org/feed-arts.xml" rel="self" type="application/rss+xml" />
     <description>Concerts, film, theater, gallery openings, and festivals — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:34:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:02:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>[Sat, Dec 26] Sheridan Arts Foundation Holiday Rewind: A Tribute Concert Series</title>
@@ -93,7 +93,7 @@ For almost four decades, Karl Denson has been one of American music’s most in-
 📍 The Alibi • Telluride, CO
 🕒 7:00 PM
 
-A free Wednesday night live music show at The Alibi, presented as part of the ongoing Augment Music Series in collaboration with the venue. Corey Hooker performs as part of the Local Wednesdays concert series.]]></description>
+Augment X The Alibi present - Local Wednesdays, Free Show]]></description>
       <media:content url="https://1v09t9hszk.ucarecd.net/af00a52d-b87f-4715-aa1a-0b6463e6ab34/" medium="image" />
       <category>Community Event</category>
       <category>The Alibi</category>
@@ -107,10 +107,23 @@ A free Wednesday night live music show at The Alibi, presented as part of the on
 📍 The Alibi • Telluride, CO
 🕒 8:30 PM
 
-Mascolo, a French-American vocalist, multi-instrumentalist, and producer, takes the decks at The Alibi for a New Year's Eve DJ set. The night offers a live music sendoff to 2026 at one of Telluride's beloved local venues.]]></description>
+Mascolo is a French-American vocalist, multi-instrumentalist, and producer. His ...]]></description>
       <media:content url="https://1v09t9hszk.ucarecd.net/c5b3912c-a04e-4a42-b283-66695bb266a4/-/crop/2922x1168/0,1910/-/preview/" medium="image" />
       <category>Community Event</category>
       <category>The Alibi</category>
+    </item>
+    <item>
+      <title>[Fri, Jan 1] New Years Eve Dance Party</title>
+      <link>https://koto.org/event/new-years-eve-dance-party/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/new%20years%20eve%20dance%7C2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/Dec-31-2026-7.jpeg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
+📍 Adobe Inn, Ridgway
+
+RING IN THE NEW YEAR AT THE ADOBE INN. DJ BLANCH AND FRIENDS ON THE DECKS, SURREALIST ART INSTALLATION, TAROT CARD READINGS, LATE NIGHT SNACKS, LIGHT SHOW AND MORE!]]></description>
+      <media:content url="https://koto.org/wp-content/uploads/2026/12/Dec-31-2026-7.jpeg" medium="image" />
+      <category>Community Event</category>
+      <category>KOTO</category>
     </item>
   </channel>
 </rss>

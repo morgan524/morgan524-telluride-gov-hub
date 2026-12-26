@@ -319,5 +319,26 @@
     "address": "305 West Colorado Avenue, Telluride, Colorado 81435 (San Miguel County District Court)",
     "noticeKey": "2026CV30052-summons-koll",
     "caseNumber": "2026CV30052"
+  },
+  {
+    "title": "Sheriff's Sale -- Foreclosure of HOA Lien, Lot 7 Telluride Ski Ranches Filing 4A (2026CV030027 / Sale 26-147)",
+    "entity": "Telluride Ski Ranches Association / San Miguel County Sheriff",
+    "entityClass": "ent-county",
+    "entityLogo": "assessor",
+    "icon": "💰",
+    "iconClass": "type-tax",
+    "type": "Tax & Finance",
+    "filterTag": "tax-finance",
+    "summary": "Telluride Ski Ranches Association obtained a court order to foreclose on its HOA lien against Kevin M. and Krista S. Kirton for Lot 7, Telluride Ski Ranches Filing No. 4, Phase A (also known as Lot 7, Telluride Ski Ranches Filing 4A, Telluride, CO 81435). The San Miguel County Sheriff will conduct a public auction of the property on the steps of 305 W. Colorado Ave., Telluride, on January 6, 2027 at 10:00 a.m.; bidders must have cash or certified funds. Any Notice of Intent to Cure the default must be filed no later than 15 calendar days before the sale date (by December 22, 2026).",
+    "deadline": "2027-01-06",
+    "expires": "2027-01-06",
+    "dates": "12/24",
+    "papers": [
+      "ttimes_1224"
+    ],
+    "url": "https://www.telluridenews.com/news/legals/article_653b1a50-eb08-46f0-8d12-81c9be7d2884.html",
+    "address": "Lot 7, Telluride Ski Ranches Filing No. 4, Phase A, Telluride, CO 81435",
+    "noticeKey": "2026CV030027-sheriffs-sale-26-147",
+    "caseNumber": "2026CV030027"
   }
 ]
