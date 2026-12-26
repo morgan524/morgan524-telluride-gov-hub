@@ -137,7 +137,6 @@ const galleries={
    photo("shandoka-river-elevation","River and Black Bear elevations","elevations",sOur+" · p. 19","housing",true),
    photo("shandoka-street-elevation","Mahoney Drive and Shandoka elevations","elevations",sOur+" · p. 20","housing",true),
    photo("shandoka-ramp-profiles","East access · vehicle ramp profiles","elevations",sOur+" · p. 21","parking",true),
-   photo("shandoka-landscape-edge","Black Bear Road · foundation-sensitive landscape","architecture",sOur+" · p. 8","housing",true)
   ],
   town:[
    photo("town-lotl-lt-render-1","Town Design – Render by Livable Telluride · View 1 · aerial from Black Bear / Mahoney, looking northwest","massing","Created by Livable Telluride · render of the Town’s Dec. 17, 2026 design, based on the applicant’s exhibits · illustrative, not a Town render or a surveyed camera match"),
