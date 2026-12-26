@@ -97,7 +97,7 @@ function gallerySide(kind){
 }
 function galleryExplanation(){
  if(chosenGroup==="massing"&&currentSite==="carhenge")return "Compare the size and layout of each design from above. The Town side includes its December 2026 aerial drawing, Livable Telluride renders of that filing, and earlier Town views, each labeled with its date.";
- if(chosenGroup==="massing"&&currentSite==="shandoka")return "Compare roof form, building mass, river frontage and neighboring buildings through the current model and the Town’s six published aerial views.";
+ if(chosenGroup==="massing"&&currentSite==="shandoka")return "Compare roof form, building mass, river frontage and neighboring buildings in aerial views of each design. Livable Telluride made the Town Design renders from the Town’s December 2026 plans.";
  if(chosenGroup==="public")return "Compare the public-facing spaces and landscape intent. Reference images are labeled separately from proposed project renderings.";
  if(chosenGroup==="plans")return "Drawings seen from directly above: site, floor and parking plans. Click a drawing to enlarge it. The full source documents are below.";
  if(chosenGroup==="elevations")return "Drawings seen from the side: building elevations and cross-sections. Click a drawing to enlarge it.";
