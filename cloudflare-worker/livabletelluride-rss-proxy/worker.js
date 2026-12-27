@@ -1400,8 +1400,8 @@ async function handlePlanCommentAgree(request, env) {
 const PS_COLLECTION = "plan_survey";
 const PS_SCALES = ["b_housing", "b_intown", "b_parking", "b_cost", "car_fit_lt", "car_fit_town", "sh_fit_lt", "sh_fit_town"];
 const PS_REQUIRED = ["lives", "age", "housing", "affordable_amount", "car_choice", "sh_parking", "support_carhenge", "support_shandoka", "identity"];
-const PS_SINGLE = [...PS_REQUIRED, ...PS_SCALES, "years", "work", "travel", "affordable_support", "budget_first", "covenant_shandoka", "covenant_carhenge"];
-const PS_MULTI = ["car_factors", "sh_factors"];
+const PS_SINGLE = [...PS_REQUIRED, ...PS_SCALES, "years", "work", "travel", "affordable_support", "budget_first", "covenant_shandoka", "covenant_carhenge", "pk_days", "pk_where", "pk_time", "pk_full"];
+const PS_MULTI = ["car_factors", "sh_factors", "pk_when"];
 const PS_POINTS = ["a_housing", "a_parking", "a_gondola", "a_wastewater", "a_parks_rec", "a_heritage_arts", "a_childcare_programs", "a_save_debt"];
 const PS_TEXT = ["open_right", "open_worry", "open_bias"];
 
