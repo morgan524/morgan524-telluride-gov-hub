@@ -104,6 +104,7 @@ dialog::backdrop{background:rgba(10,20,25,.7)}
 <div class="q"><b>The last time you parked in Telluride, where did you park?</b><div class="opts two" data-radio="pk_where">Carhenge|Shandoka Lot L|Metered street|Free or permit street|Silver Jack garage|Private or employer space|Somewhere else|I don't park in Telluride</div></div>
 <div class="q"><b>That time, how long did it take to find a space?</b><div class="opts two" data-radio="pk_time">Under 5 minutes|5–10 minutes|More than 10 minutes|I gave up or went elsewhere|I have my own space|Doesn't apply</div></div>
 <div class="q"><b>When, if ever, do you have real trouble finding parking?</b><p class="note">Choose any.</p><div class="opts two" data-check="pk_when">Ski season weekdays|Ski season weekends and holidays|Summer weekdays|Summer weekends|Festivals|Off-season|Never|I don't park in Telluride</div></div>
+<div class="q"><b>What keeps you from using the Silver Jack garage (at the Ah Haa School)?</b><p class="note">Choose any.</p><div class="opts two" data-check="pk_silverjack">My vehicle is too big, or it's too tight|The cost|I didn't know about it|It's too far from where I'm going|I'd rather park on the street|Another reason|Nothing, I use it|I don't park in Telluride</div></div>
 <div class="q"><b>If the free lots were full, what would you most likely do?</b><div class="opts two" data-radio="pk_full">Pay to park closer in|Take the bus or gondola|Carpool|Walk or bike|Come at another time|Not come|Doesn't apply</div></div>
 </section>
 
@@ -202,9 +203,9 @@ $("#alloc").addEventListener("input",e=>{const over=allocSum()-100;if(over>0)e.t
 $("#f").addEventListener("change",e=>{if(e.target.name==="identity")$("#idbox").hidden=!document.body.classList.contains("review")&&e.target.value!=="With my name"});
 // zoom
 document.addEventListener("click",e=>{if(e.target.matches("figure img")){$("#zoom img").src=e.target.src;$("#zoom").showModal()}else if(e.target.closest("#zoom"))$("#zoom").close()});
-// "Never" and "I don't park" cannot be combined with other answers
-$("#f").addEventListener("change",e=>{if(e.target.name!=="pk_when"||!e.target.checked)return;const alone=x=>/^(Never|I don't)/.test(x.value);
- $$('[name="pk_when"]').forEach(x=>{if(x!==e.target&&(alone(e.target)||alone(x)))x.checked=false})});
+// "Never", "Nothing" and "I don't park" cannot be combined with other answers
+$("#f").addEventListener("change",e=>{if(!/^pk_(when|silverjack)$/.test(e.target.name)||!e.target.checked)return;const alone=x=>/^(Never|Nothing|I don't park)/.test(x.value);
+ $$(`[name="${e.target.name}"]`).forEach(x=>{if(x!==e.target&&(alone(e.target)||alone(x)))x.checked=false})});
 // steps
 const steps=$$(".step");let cur=0;
 function show(){steps.forEach((s,i)=>s.classList.toggle("on",i===cur));$("#where").textContent=`Step ${cur+1} of ${steps.length} · ${steps[cur].dataset.title}`;$("#bar").style.width=(cur/(steps.length-1)*100)+"%";$("#back").style.visibility=cur&&cur<steps.length-1?"visible":"hidden";$("#next").textContent=cur===0?"Start":cur===steps.length-2?"Finish":"Next";$("#next").hidden=cur===steps.length-1;$("#err").style.display="none";window.scrollTo({top:0})}
