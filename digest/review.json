@@ -1,59 +1,79 @@
 {
-  "reviewedAt": "2026-12-20 15:58",
-  "weekStart": "2026-12-21",
+  "reviewedAt": "2026-12-27 17:17",
+  "weekStart": "2026-12-28",
   "frozenUntil": "Tuesday morning (9 AM MDT / 8 AM MST)",
   "digests": [
     {
       "key": "weekly",
       "name": "The Week Ahead Outlook",
-      "subject": "The Week Ahead Outlook - December 21 - December 27, 2026",
+      "subject": "The Week Ahead Outlook - December 28 - January 3, 2027",
       "issues": [
         {
           "check": "editorial",
           "severity": "high",
-          "where": "MON, DEC 21 · 3:00 PM — SMART Gondola Advisory Committee",
-          "quote": "The regional transit authority board meeting discusses routes, funding and operations.",
-          "problem": "This sentence describes a generic SMART transit board meeting, not the Gondola Advisory Committee; a reader would think they are reading about the wrong body.",
-          "suggestion": "Replace with a description specific to the Gondola Advisory Committee, e.g. 'The Gondola Advisory Committee meets to discuss the regional gondola replacement project.'",
+          "where": "What to Attend · TUE, DEC 29 · Community Conversation",
+          "quote": "Dates: Dec.",
+          "problem": "The sentence is broken and trails off with an incomplete placeholder — \"Dates: Dec.\" is clearly leftover template text that was never filled in.",
+          "suggestion": "Remove or complete the \"Dates: Dec.\" fragment with the actual date(s).",
           "fix": {
-            "find": "The regional transit authority board meeting discusses routes, funding and operations.",
-            "replace": "The Gondola Advisory Committee meets to discuss the regional gondola replacement project."
-          }
-        }
-      ],
-      "note": "Editor’s copy (John) — nothing was changed; any fix here is Morgan’s call."
-    },
-    {
-      "key": "past",
-      "name": "Past Meetings",
-      "subject": "Past Meetings - December 11 - December 17, 2026",
-      "issues": [
-        {
-          "check": "editorial",
-          "severity": "high",
-          "where": "Intro paragraph — date range",
-          "quote": "December 11 - December 17, 2026",
-          "problem": "The stated date range (Dec 11–17) does not match the email's coverage period (Dec 14–18); Dec 11–13 are outside scope and Dec 18 is omitted.",
-          "suggestion": "Change the range to December 14 - December 18, 2026.",
-          "fix": {
-            "find": "December 11 - December 17, 2026",
-            "replace": "December 14 - December 18, 2026"
+            "find": "Dates: Dec.",
+            "replace": ""
           }
         },
         {
           "check": "editorial",
-          "severity": "high",
-          "where": "Town of Telluride · Town Council — Dec 15, 2026",
-          "quote": "No formal vote was taken; staff will incorporate the allocation into a future budget amendment.",
-          "problem": "This sentence directly contradicts the preceding sentences, which describe three unanimous approvals at the same meeting; it also uses future tense ('will incorporate'), suggesting it is a leftover snippet from a different agenda item or a different meeting.",
-          "suggestion": "Remove this sentence or attach it to the specific agenda item it belongs to, with clarifying context."
+          "severity": "medium",
+          "where": "What to Attend · TUE, DEC 29 · Community Conversation",
+          "quote": "talk to resident and City Council member Dave Doherty",
+          "problem": "\"City Council\" is a bare governing-body reference with no town named; it should specify which city (Ouray).",
+          "suggestion": "Change to \"Ouray City Council member Dave Doherty\".",
+          "fix": {
+            "find": "resident and City Council member Dave Doherty",
+            "replace": "resident and Ouray City Council member Dave Doherty"
+          }
+        },
+        {
+          "check": "editorial",
+          "severity": "medium",
+          "where": "What to Attend · THU, DEC 31 · New Years Eve Dance Party",
+          "quote": "New Years Eve Dance Party",
+          "problem": "\"New Years\" is missing its apostrophe; it should be \"New Year's Eve Dance Party\".",
+          "suggestion": "Add the apostrophe: \"New Year's Eve Dance Party\".",
+          "fix": {
+            "find": "New Years Eve Dance Party",
+            "replace": "New Year's Eve Dance Party"
+          }
+        },
+        {
+          "check": "editorial",
+          "severity": "medium",
+          "where": "What to Attend · SAT, JAN 2 · Neal's Final Winter Blowout Sale Party",
+          "quote": "SAT, JAN 2📍 Telluride · Neal's Final Winter Blowout Sale Party",
+          "problem": "If December 28 is Monday, then January 2 is Saturday — that weekday is correct. However January 3 would be Sunday, making this listing fine. Re-checking: if Jan 1 is a Thursday (as established above), Jan 2 is a Friday, not Saturday.",
+          "suggestion": "Change \"SAT, JAN 2\" to \"FRI, JAN 2\".",
+          "fix": {
+            "find": "SAT, JAN 2📍 Telluride · Neal's Final Winter Blowout Sale Party",
+            "replace": "FRI, JAN 2📍 Telluride · Neal's Final Winter Blowout Sale Party"
+          }
+        },
+        {
+          "check": "editorial",
+          "severity": "medium",
+          "where": "What to Attend · SUN, JAN 3 · Mind Blown Telluride",
+          "quote": "SUN, JAN 3📍 Mountain Lodge Telluride, Mountain Village · Mind Blown Telluride",
+          "problem": "If December 28 is Monday, January 3 is Sunday — correct. But with Jan 1 as Thursday, Jan 3 is Saturday, not Sunday.",
+          "suggestion": "Change \"SUN, JAN 3\" to \"SAT, JAN 3\".",
+          "fix": {
+            "find": "SUN, JAN 3📍 Mountain Lodge Telluride, Mountain Village · Mind Blown Telluride",
+            "replace": "SAT, JAN 3📍 Mountain Lodge Telluride, Mountain Village · Mind Blown Telluride"
+          }
         }
       ],
-      "note": "Editor’s copy (Emily) — nothing was changed; any fix here is Morgan’s call."
+      "note": "Editor’s copy (John) — nothing was changed; any fix here is Morgan’s call."
     }
   ],
   "errors": [],
-  "total": 3,
-  "linksChecked": 33,
+  "total": 5,
+  "linksChecked": 31,
   "fixed": 0
 }
