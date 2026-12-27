@@ -3,7 +3,7 @@ const page=document.body.dataset.page||"our";
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const ttl=(t,kind)=>{const e=esc(t),T="Town Design Plan",O="Livable Telluride Design",R="Town Design – Render by Livable Telluride";if(e.startsWith(R))return `<strong>Town Design</strong><span class="ttl-rest">${e.slice(11)}</span>`;if(e.startsWith(T))return `<strong>${T}</strong><span class="ttl-rest">${e.slice(T.length)}</span>`;if(e.startsWith("Existing Shandoka"))return e;const L=kind==="our"?O:kind==="town"?T:"";return L?`<strong>${L}</strong><span class="ttl-rest">: ${e}</span>`:e};
-const asset=name=>"assets/"+name+".jpg?v=12";
+const asset=name=>"assets/"+name+".jpg?v=13";
 // Title badge on every design picture: Livable Telluride top left, Town top right (Morgan, 2026-12-26). Sun studies add the date and time.
 const sunDate=f=>/render-5-sun$/.test(f)?"Dec. 20, 3:40 pm":/^(carhenge-(south-court|garden-north)|town-lt-render-[689]|town-lotl-lt-render-[67]|shandoka-river|town-lotl-lt-river)-dec$/.test(f)?"Dec. 20, 1:00 pm":/^(carhenge-(south-court|garden-north)-sept|shandoka-river-sept|town-lotl-lt-river-sept|town-lt-render-[689]|town-lotl-lt-render-7)$/.test(f)?"Sept. 30, 1:00 pm":"";
 const badge=(kind,date="",id="")=>`<span class="design-badge badge-${kind}"><span>${/west-turnaround/.test(id)?"Existing Neighbors":kind==="our"?"Livable Telluride Design":"Town Design"}${date?":":""}</span>${date?` <span>${date}</span>`:""}</span>`;
@@ -56,7 +56,7 @@ function projectSources(){
 }
 function planDownloads(){const car=currentSite==="carhenge",name=car?"Carhenge":"Shandoka Lot L",ic='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>';
  const btn=(cls,href,label,size,note)=>`<a class="plan-download ${cls}" href="${href}" target="_blank" rel="noopener" download>${ic}<span><b>${label}</b><small>${note||"Full "+name+" plans"} · PDF, ${size}</small></span></a>`;
- return `<div class="plan-downloads" aria-label="Download the full plans">${btn("our",car?links.car:links.sh,"Download the Livable Telluride plans",car?"18 MB":"15 MB")}${btn("town",car?links.tcSet:links.tsSet,"Download the Town’s plans",car?"95 MB":"99 MB",car?"Complete Carhenge set: December 2026 drawings plus the May 2026 set":"Complete Lot L set: December 2026 packet plus the earlier building drawings")}</div>`}
+ return `<div class="plan-downloads" aria-label="Download the full plans">${btn("our",car?links.car:links.sh,"Download the Livable Telluride plans",car?"17 MB":"15 MB")}${btn("town",car?links.tcSet:links.tsSet,"Download the Town’s plans",car?"95 MB":"99 MB",car?"Complete Carhenge set: December 2026 drawings plus the May 2026 set":"Complete Lot L set: December 2026 packet plus the earlier building drawings")}</div>`}
 function costStrip(){
  const c=currentSite==="carhenge"?[["$96.9–119.3M","147 homes, garage and site"],["$274.8–316.5M","220 homes, garage, commercial space and site"]]:[["$35.5–44.6M","Garage, rooftop park, walkway and site"],["$124.8–156.7M","Garage, housing, mixed-use space and site"]];
  const car=currentSite==="carhenge",u=car?[["$659,000–811,000","Overall estimate, garage included, divided by 147 homes"],["$1.25–1.44M","Overall estimate, garage and commercial space included, divided by 220 homes"]]:[["$0","No homes in this design"],["$1.09M","53 homes · $57.6M for 57,550 sq ft of residential and commercial space at $1,000 per sq ft"]];
@@ -80,7 +80,7 @@ function currentImages(kind){
  return chosenGroup==="featured"?g.featured[kind].map(id=>catalogue(kind,id)).filter(Boolean):g[kind].filter(im=>(im.category===chosenGroup||(im.also||[]).includes(chosenGroup))&&!(currentSite==="shandoka"&&sunPairs.shandoka[kind].flat().includes(im.file)));
 }
 function galleryTile(im,kind,dated=true){
- return `<button class="render-tile ${im.sheet?"sheet-tile":""}" data-gallery-open="${im.file}" data-kind="${kind}" data-group="${chosenGroup}" aria-label="Enlarge ${esc(im.title)}"><div class="render-image${mapSide(im.file)}"><img src="assets/thumbs/${im.file}.jpg?v=12" loading="lazy" alt="${esc(im.title)}">${badge(kind,dated?sunDate(im.file):"",im.file)}<span class="render-expand" aria-hidden="true">⤢</span></div><div class="render-title"><b>${ttl(im.title,kind)}</b>${im.credit?`<small>${esc(im.credit)}</small>`:""}</div></button>`;
+ return `<button class="render-tile ${im.sheet?"sheet-tile":""}" data-gallery-open="${im.file}" data-kind="${kind}" data-group="${chosenGroup}" aria-label="Enlarge ${esc(im.title)}"><div class="render-image${mapSide(im.file)}"><img src="assets/thumbs/${im.file}.jpg?v=13" loading="lazy" alt="${esc(im.title)}">${badge(kind,dated?sunDate(im.file):"",im.file)}<span class="render-expand" aria-hidden="true">⤢</span></div><div class="render-title"><b>${ttl(im.title,kind)}</b>${im.credit?`<small>${esc(im.credit)}</small>`:""}</div></button>`;
 }
 function pairUp(list){
  const out=list.slice(),base=f=>f.replace(/-(sept|dec|sun)$/,""),pair=(a,b)=>a&&b&&a.file!==b.file&&/-(dec|sun)$/.test(b.file)&&base(a.file)===base(b.file);
