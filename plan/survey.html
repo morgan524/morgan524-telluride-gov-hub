@@ -39,7 +39,7 @@ figure img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;cursor:z
 figcaption{padding:10px 12px;font-size:15.5px}
 figcaption b{display:block;font-size:17px;color:var(--ink)}
 .col h3{margin:0 0 8px;padding:6px 10px;border-radius:7px;background:#e3efe9;color:var(--green)}.col.town h3{background:#e4edf5;color:var(--town)}.col figure{margin-bottom:10px}.info a,.note a{color:var(--green);font-weight:600}
-.design{margin-top:16px}.design+.design{margin-top:40px}.side{display:flex;gap:14px;align-items:flex-start}.side figure{margin:0;min-width:0}.side .tall{flex:1.2613 1 0}.side .court{flex:1.6636 1 0}.side .sq{flex:1 1 0}.side .wide{flex:1 1 0}.ask{margin:14px 0 0;font-weight:600}
+.design{margin-top:16px}.design+.design{margin-top:40px}.side{display:flex;gap:14px;align-items:flex-start}.side figure{margin:0;min-width:0}.side .tall{flex:1.2613 1 0}.side .court{flex:1.6636 1 0}.side .wide{flex:1 1 0}.ask{margin:14px 0 0;font-weight:600}
 .facts{width:100%;border-collapse:collapse;margin-top:12px;font-size:15.5px}
 .facts th,.facts td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
 .facts thead th{background:var(--green);color:#fff}
@@ -56,9 +56,9 @@ button.back{background:#fff;color:var(--green)}
 .err{color:#9b2c1f;font-weight:600;margin-top:12px;display:none}
 dialog{border:0;border-radius:10px;padding:0;max-width:min(1100px,94vw)}dialog img{display:block;max-width:100%;max-height:86vh}
 dialog::backdrop{background:rgba(10,20,25,.7)}
-@media(max-width:640px){.side{flex-direction:column}.side .tall,.side .court,.side .sq,.side .wide{flex:none;width:100%}.pair,.opts.two{grid-template-columns:1fr}.scale{grid-template-columns:repeat(3,1fr)}.alloc{grid-template-columns:1fr 54px}.alloc input{grid-column:1/-1}h1{font-size:28px}.facts{table-layout:fixed}.facts th,.facts td{padding:7px 6px;overflow-wrap:break-word}.facts tbody th,.facts thead th:first-child{width:32%;-webkit-hyphens:auto;hyphens:auto}}
+@media(max-width:640px){.side{flex-direction:column}.side .tall,.side .court,.side .wide{flex:none;width:100%}.pair,.opts.two{grid-template-columns:1fr}.scale{grid-template-columns:repeat(3,1fr)}.alloc{grid-template-columns:1fr 54px}.alloc input{grid-column:1/-1}h1{font-size:28px}.facts{table-layout:fixed}.facts th,.facts td{padding:7px 6px;overflow-wrap:break-word}.facts tbody th,.facts thead th:first-child{width:32%;-webkit-hyphens:auto;hyphens:auto}}
 .review .progress,.review .nav{display:none}.review .step+.step{border-top:3px solid var(--green);margin-top:36px;padding-top:20px}.screen{font-size:15.5px;font-weight:700;color:var(--green);margin-bottom:6px}
-.badge{position:absolute;top:10px;left:10px;z-index:1;background:#fff;color:var(--green);border:2px solid var(--green);border-radius:6px;padding:2px 9px;font-size:15.5px;font-weight:700;pointer-events:none}.town .badge{left:auto;right:10px;color:var(--town);border-color:var(--town)}figure.wide img{aspect-ratio:900/488}figure.tall img{aspect-ratio:951/754}figure.sq img{aspect-ratio:1}figure.court img{aspect-ratio:1617/972}figure img[src*="town-carhenge-river-view"]{object-position:center 62%}
+.badge{position:absolute;top:10px;left:10px;z-index:1;background:#fff;color:var(--green);border:2px solid var(--green);border-radius:6px;padding:2px 9px;font-size:15.5px;font-weight:700;pointer-events:none}.town .badge{left:auto;right:10px;color:var(--town);border-color:var(--town)}figure.wide img{aspect-ratio:900/488}figure.tall img{aspect-ratio:951/754}figure.court img{aspect-ratio:1617/972}figure img[src*="town-carhenge-river-view"]{object-position:center 62%}
 @media(max-width:560px){.alloc{grid-template-columns:minmax(0,1fr) auto!important}.alloc label{grid-column:1/-1;margin-top:8px}.alloc input{grid-column:1!important;width:100%;min-width:0}}
 </style></head><body>
 <header class="top"><b>LIVABLE TELLURIDE PLAN</b><span>Community survey: Carhenge and Shandoka Lot L</span></header>
@@ -175,7 +175,7 @@ sh:{
  lt:{eye:[["shandoka-aerial","From above"],["shandoka-corner","Mahoney Drive and Black Bear Road corner"]],who:"Livable Telluride's design",facts:["390","60 more spaces","None","Rooftop park and field, pavilion, river walkway","5 ft below grade","643 spaces, 25 more than today"]},
  rows:["Parking spaces","Change from today (330 spaces)","Homes","Other uses","Lowest parking level","Parking at both lots combined (618 spaces today)"]}};
 for(const [k,s] of Object.entries(sites)){order[k+"_designs"]={first:ab[0],second:ab[1]};
- const figs=d=>s[d].eye.map(([f,c])=>`<figure class="${k==="sh"?"wide":/render-east$/.test(f)?"sq":"court"}"><span class="badge">${d==="lt"?"Livable Telluride Design":"Town Design"}</span><img src="assets/survey/${f}.jpg?s=7" loading="lazy" alt="${s[d].who}: ${c}"><figcaption>${c}</figcaption></figure>`).join("");
+ const figs=d=>s[d].eye.map(([f,c])=>`<figure class="${k==="sh"?"wide":"court"}"><span class="badge">${d==="lt"?"Livable Telluride Design":"Town Design"}</span><img src="assets/survey/${f}.jpg?s=8" loading="lazy" alt="${s[d].who}: ${c}"><figcaption>${c}</figcaption></figure>`).join("");
  const fit=d=>`<div class="scale">${["Very well","Fairly well","Neutral","Poorly","Very poorly","Not sure"].map(l=>`<label><input type="radio" name="${k}_fit_${d}" value="${l}">${l}</label>`).join("")}</div>`;
  $("#"+k+"-designs").innerHTML=ab.map(d=>`<div class="col design ${d}"><h3>${s[d].who}</h3><div class="side">${figs(d)}</div><p class="ask">How well does this design fit Telluride?</p>${fit(d)}</div>`).join("");
  ab.forEach((d,i)=>$$(`[data-who="${k}-${"AB"[i]}"]`).forEach(h=>h.textContent=s[d].who));
