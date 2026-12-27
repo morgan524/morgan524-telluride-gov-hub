@@ -1,0 +1,16 @@
+# Plan survey (Carhenge and Shandoka Lot L)
+
+`plan/survey.html` is the public survey; `plan/survey-results.html` is the private
+results page (info@ sign-in). `survey.html?review` shows every screen on one page,
+requires nothing and sends nothing.
+
+- Answers go to the site Worker (`/plan-survey`) and are stored in Firestore
+  `plan_survey/{id}`, which browsers cannot read or write.
+- Anonymous answers are stored with no name, email or IP address. Named answers are
+  `pending` until the person presses the button from the emailed link, then
+  `verified`. A newer verified response from the same address marks the older one
+  `replaced`. Verified and anonymous are always reported separately.
+- The question names are listed in both `plan/survey.html` and the Worker's `PS_*`
+  lists. The Worker drops any answer it does not know, so **add a new question in
+  both places** (and in `Q`, `P` or `T` on the results page).
+- Pushing `worker.js` to main deploys the Worker automatically.

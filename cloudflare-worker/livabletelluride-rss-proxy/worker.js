@@ -1381,6 +1381,163 @@ async function handlePlanCommentAgree(request, env) {
   } catch (e) { return json({ ok: false }, 502); }
 }
 
+// ════════════════════ PLAN SURVEY ════════════════════
+// Answers from /plan/survey.html (Carhenge and Shandoka Lot L), 2026-12-26.
+//
+//   POST /plan-survey          {id, answers, order}. Anonymous answers are stored
+//                               as status:"anonymous". Answers given with a name
+//                               are stored as "pending" until the emailed link is
+//                               confirmed, then become "verified".
+//   GET  /plan-survey-confirm  the emailed link: shows one button, changes nothing
+//                               (mail scanners follow links in incoming mail).
+//   POST /plan-survey-confirm  the button. A person's earlier verified answers
+//                               become "replaced", so each address counts once.
+//   POST /plan-survey-results  {idToken} every response, for the info@ sign-in only.
+//
+// Stored in Firestore `plan_survey/{id}`, which browsers cannot read or write (the
+// rules' catch-all). No IP address, or anything derived from one, is kept on a
+// response; the daily caps use a separate counter that expires after two days.
+const PS_COLLECTION = "plan_survey";
+const PS_SCALES = ["b_housing", "b_intown", "b_parking", "b_cost", "car_fit_lt", "car_fit_town", "sh_fit_lt", "sh_fit_town"];
+const PS_REQUIRED = ["lives", "age", "housing", "affordable_amount", "car_choice", "sh_parking", "support_carhenge", "support_shandoka", "identity"];
+const PS_SINGLE = [...PS_REQUIRED, ...PS_SCALES, "years", "work", "travel", "affordable_support", "budget_first", "covenant_shandoka", "covenant_carhenge"];
+const PS_MULTI = ["car_factors", "sh_factors"];
+const PS_POINTS = ["a_housing", "a_parking", "a_gondola", "a_wastewater", "a_parks_rec", "a_heritage_arts", "a_childcare_programs", "a_save_debt"];
+const PS_TEXT = ["open_right", "open_worry", "open_bias"];
+
+// Keeps only known questions, trims lengths; returns null when a required one is missing.
+function psClean(a) {
+  const o = {};
+  if (!a || typeof a !== "object") return null;
+  for (const k of PS_SINGLE) if (typeof a[k] === "string" && a[k].trim()) o[k] = a[k].trim().slice(0, 160);
+  for (const k of PS_MULTI) {
+    const l = [].concat(a[k] == null ? [] : a[k]).filter(v => typeof v === "string" && v.trim()).slice(0, 15).map(v => v.trim().slice(0, 160));
+    if (l.length) o[k] = l;
+  }
+  for (const k of PS_TEXT) if (typeof a[k] === "string" && a[k].trim()) o[k] = a[k].replace(/\r\n/g, "\n").trim().slice(0, PC_MAX);
+  const pts = PS_POINTS.map(k => Math.round(Number(a[k]) || 0));
+  if (pts.every(n => n >= 0 && n <= 100) && pts.reduce((t, n) => t + n, 0) === 100) PS_POINTS.forEach((k, i) => { o[k] = pts[i]; });
+  return PS_REQUIRED.every(k => o[k]) ? o : null;
+}
+const psGet = async (env, id) => { const d = await pcFs(env, "/" + PS_COLLECTION + "/" + id); return d ? pcDecode(d) : null; };
+const psUpdate = (env, id, data) => pcFs(env,
+  "/" + PS_COLLECTION + "/" + id + "?" + Object.keys(data).map(k => "updateMask.fieldPaths=" + k).join("&"),
+  { method: "PATCH", body: JSON.stringify({ fields: pcEncode(data) }) });
+const psSign = (env, id, exp) => modSign(env, "plan-survey|" + id + "|" + exp);
+
+function psEmailHtml(name, link) {
+  return `<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:580px;margin:0 auto;color:#1a2e29;font-size:17px;line-height:1.55">
+  <div style="background:#21443c;color:#ffffff;padding:20px 24px;border-radius:8px 8px 0 0">
+    <div style="font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:#e7b24a">Livable Telluride Plan</div>
+    <div style="font-size:21px;font-weight:700;margin-top:4px">Confirm your survey answers</div></div>
+  <div style="border:1px solid #e6e9e6;border-top:0;border-radius:0 0 8px 8px;padding:22px 24px">
+    <p style="margin:0 0 16px">Hello ${pcEsc(name)},</p>
+    <p style="margin:0 0 18px">Thank you for taking the Carhenge and Shandoka Lot L survey. Please confirm that these answers came from you, so they can be counted as verified.</p>
+    <p style="margin:0 0 18px"><a href="${pcEsc(link)}" style="display:inline-block;background:#21443c;color:#ffffff;text-decoration:none;font-weight:700;font-size:17px;padding:14px 26px;border-radius:8px">Confirm my answers</a></p>
+    <p style="font-size:16px;color:#41514b;margin:22px 0 0">The link works for seven days. If you did not take this survey, ignore this message and the answers will not be counted. Your email address is never shown or shared.</p>
+  </div></div>`;
+}
+
+async function handlePlanSurvey(request, env) {
+  const cors = profileCorsHeaders(request.headers.get("Origin") || "");
+  const json = (obj, status) => new Response(JSON.stringify(obj), { status: status || 200, headers: cors });
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+  if (request.method !== "POST") return json({ ok: false }, 405);
+  if (!env.FIREBASE_SERVICE_ACCOUNT) return json({ ok: false, msg: "The survey is not taking answers yet." }, 503);
+  const raw = await request.text().catch(() => "");
+  let d; try { d = raw.length < 30000 ? JSON.parse(raw) : null; } catch { d = null; }
+  if (!d) return json({ ok: false, msg: "We couldn't read your answers. Please try again." }, 400);
+  if (d.website) return json({ ok: true }); // honeypot field: bots fill it, people never see it
+  // The page makes the id once, so pressing Finish again after a dropped connection cannot count twice.
+  const id = String(d.id || "");
+  if (!/^[A-Za-z0-9_-]{20,40}$/.test(id)) return json({ ok: false, msg: "Please reload the page and try again." }, 400);
+  const answers = psClean(d.answers);
+  if (!answers) return json({ ok: false, msg: "A required question is missing an answer." }, 400);
+  const named = answers.identity === "With my name";
+  if (!named && answers.identity !== "Anonymously") return json({ ok: false, msg: "Choose how to count your answers." }, 400);
+  const name = named ? String(d.answers.name || "").replace(/[\u0000-\u001f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 80) : "";
+  const email = named ? String(d.answers.email || "").trim().toLowerCase() : "";
+  if (named && (!name || email.length > 200 || !/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email))) return json({ ok: false, msg: "Enter your name and a valid email address." }, 400);
+
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  if (await pcOverLimit(env, "s:" + (await pcHash("survey|" + ip)), 40) || (named && await pcOverLimit(env, "se:" + (await pcHash("survey|" + email)), 6))) {
+    return json({ ok: false, msg: "We've had a lot of answers from this connection today. Please try again tomorrow." }, 429);
+  }
+  const now = Date.now(), exp = now + PC_TTL_MS;
+  const rec = {
+    status: named ? "pending" : "anonymous", submittedAt: now, answers: JSON.stringify(answers),
+    order: JSON.stringify(d.order && typeof d.order === "object" ? d.order : {}).slice(0, 6000),
+    ...(named ? { name, email, quoteOk: d.answers.quote_ok === "yes", panelOk: d.answers.panel_ok === "yes" } : {}),
+  };
+  try {
+    await pcFs(env, "/" + PS_COLLECTION + "/" + id + "?currentDocument.exists=false", { method: "PATCH", body: JSON.stringify({ fields: pcEncode(rec) }) });
+  } catch (e) {
+    if (!/^firestore (409|400) .*(ALREADY_EXISTS|already exists|FAILED_PRECONDITION)/is.test(String(e && e.message))) return json({ ok: false, msg: "We couldn't save your answers just now. They are still on this page. Please try again in a minute." }, 502);
+    // Already saved by an earlier press. Only a named response still waiting on its email needs anything more.
+    const old = await psGet(env, id).catch(() => null);
+    if (!old) return json({ ok: false, msg: "We couldn't save your answers just now. Please try again in a minute." }, 502);
+    if (old.status !== "pending") return json({ ok: true, pending: false });
+    if (!named) return json({ ok: false, msg: "These answers were already saved with your name. Check your email for the link." }, 409);
+    try { await psUpdate(env, id, rec); } catch (_) { return json({ ok: false, msg: "We couldn't save your answers just now. Please try again in a minute." }, 502); }
+  }
+  if (!named) return json({ ok: true, pending: false });
+  try {
+    const link = new URL(request.url).origin + "/plan-survey-confirm?id=" + id + "&exp=" + exp + "&sig=" + (await psSign(env, id, exp));
+    await pcSendEmail(env, email, "Confirm your survey answers", psEmailHtml(name, link));
+  } catch (e) {
+    return json({ ok: false, msg: "We couldn't send the confirmation email. Please check the address and press Finish again." }, 502);
+  }
+  return json({ ok: true, pending: true });
+}
+
+async function handlePlanSurveyConfirm(request, env) {
+  const url = new URL(request.url);
+  let id = url.searchParams.get("id") || "", exp = url.searchParams.get("exp") || "", sig = url.searchParams.get("sig") || "";
+  if (request.method === "POST") {
+    const f = await request.formData().catch(() => null);
+    if (f) { id = String(f.get("id") || ""); exp = String(f.get("exp") || ""); sig = String(f.get("sig") || ""); }
+  } else if (request.method !== "GET") return new Response("Method Not Allowed", { status: 405 });
+  if (!/^[A-Za-z0-9_-]{20,40}$/.test(id) || !exp || !sig || (await psSign(env, id, exp)) !== sig) {
+    return pcPage("This link didn't work", "<p>The link is incomplete or has been changed. Open the confirmation email again and use its button.</p>");
+  }
+  try {
+    const r = await psGet(env, id);
+    if (!r) return pcPage("Answers not found", "<p>These answers are no longer waiting to be confirmed.</p>");
+    if (r.status === "verified") return pcPage("Already confirmed", "<p>Your answers are counted as verified. Thank you.</p>");
+    if (r.status !== "pending") return pcPage("Replaced by newer answers", "<p>You confirmed a newer set of answers, and those are the ones we count.</p>");
+    if (Date.now() > Number(exp)) return pcPage("This link has expired", "<p>Confirmation links work for seven days. You are welcome to take the survey again.</p>");
+    if (request.method === "GET") {
+      return pcPage("Confirm your survey answers", "<p>Press the button to count your answers as verified. Your email address is never shown or shared.</p><form method=post>" +
+        "<input type=hidden name=id value='" + pcEsc(id) + "'><input type=hidden name=exp value='" + pcEsc(exp) + "'><input type=hidden name=sig value='" + pcEsc(sig) + "'>" +
+        "<button style='font:inherit;font-weight:700;cursor:pointer;padding:13px 24px;border-radius:8px;background:#21443c;color:#fff;border:2px solid #21443c'>Confirm my answers</button></form>");
+    }
+    const same = await pcFs(env, ":runQuery", { method: "POST", body: JSON.stringify({ structuredQuery: { from: [{ collectionId: PS_COLLECTION }],
+      where: { fieldFilter: { field: { fieldPath: "email" }, op: "EQUAL", value: { stringValue: r.email } } }, limit: 50 } }) });
+    await psUpdate(env, id, { status: "verified", confirmedAt: Date.now() });
+    for (const x of same || []) {
+      const other = x.document && x.document.name.split("/").pop();
+      if (other && other !== id && pcDecode(x.document).status === "verified") await psUpdate(env, other, { status: "replaced" });
+    }
+    return pcPage("Your answers are confirmed", "<p>Thank you. Your answers are now counted as verified.</p>");
+  } catch (e) {
+    return pcPage("Something went wrong", "<p>We couldn't confirm your answers. Please use the link in your email again in a few minutes.</p>");
+  }
+}
+
+async function handlePlanSurveyResults(request, env) {
+  const cors = { ...profileCorsHeaders(request.headers.get("Origin") || ""), "Cache-Control": "no-store" };
+  const json = (obj, status) => new Response(JSON.stringify(obj), { status: status || 200, headers: cors });
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+  if (request.method !== "POST") return json({ ok: false }, 405);
+  let d; try { d = await request.json(); } catch { return json({ ok: false }, 400); }
+  if (!d || !d.idToken || (await pcModeratorEmail(String(d.idToken))) !== PC_MODERATOR) return json({ ok: false, msg: "Sign-in required." }, 403);
+  try {
+    const rows = await pcFs(env, ":runQuery", { method: "POST", body: JSON.stringify({ structuredQuery: { from: [{ collectionId: PS_COLLECTION }], limit: 10000 } }) });
+    const parse = (t) => { try { return JSON.parse(t); } catch (_) { return {}; } };
+    return json({ ok: true, rows: (rows || []).filter(r => r.document).map(r => { const c = pcDecode(r.document); return { ...c, id: r.document.name.split("/").pop(), answers: parse(c.answers), order: parse(c.order) }; }) });
+  } catch (e) { return json({ ok: false, msg: "Couldn't load the answers. Try again." }, 502); }
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -1422,6 +1579,15 @@ export default {
     }
     if (url.pathname === "/plan-comment-agree") {
       return handlePlanCommentAgree(request, env);
+    }
+    if (url.pathname === "/plan-survey") {
+      return handlePlanSurvey(request, env);
+    }
+    if (url.pathname === "/plan-survey-confirm") {
+      return handlePlanSurveyConfirm(request, env);
+    }
+    if (url.pathname === "/plan-survey-results") {
+      return handlePlanSurveyResults(request, env);
     }
     if (request.method !== "GET" && request.method !== "HEAD") {
       return new Response("Method Not Allowed", { status: 405 });

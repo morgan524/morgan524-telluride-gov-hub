@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Community Survey | Livable Telluride Plan</title>
+<style>
+:root{--ink:#183747;--green:#21443c;--line:#cfdad4;--soft:#f3f6f4;--town:#2f5878;--warn:#7a5200}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f8f6;color:#22313a;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+header.top{background:var(--ink);color:#fff;padding:14px 20px}
+header.top b{letter-spacing:.06em;font-size:15.5px}
+header.top span{display:block;font-size:15.5px;opacity:.8}
+main{max-width:860px;margin:0 auto;padding:22px 18px 80px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;color:var(--ink);font-weight:500;line-height:1.2}
+h1{font-size:34px;margin:10px 0 8px}h2{font-size:27px;margin:0 0 6px}
+h3{font-size:18px;margin:26px 0 6px;color:var(--ink)}
+p{margin:8px 0}
+.note{font-size:15.5px;color:#55666e}
+.progress{height:8px;background:#dfe6e2;border-radius:99px;overflow:hidden;margin:8px 0 4px}
+.progress i{display:block;height:100%;background:var(--green);width:0;transition:width .25s}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 22px 14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.step{display:none}.step.on{display:block}
+.q{border-top:1px solid #e6ece8;margin-top:20px;padding-top:16px}
+.q:first-of-type{border-top:0;margin-top:8px}
+.q>b{display:block;font-size:18px;color:var(--ink)}
+.req{color:#9b2c1f;font-weight:400;font-size:15.5px}
+.tag{display:inline-block;font-size:15.5px;font-weight:600;border-radius:99px;padding:1px 10px;margin-left:6px;background:#e3efe9;color:#1d5a46;vertical-align:2px}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.opts label,.scale label{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:9px;padding:10px 12px;cursor:pointer;background:#fff}
+.opts label:has(input:checked),.scale label:has(input:checked){border-color:var(--green);background:#e9f3ee;box-shadow:inset 0 0 0 1px var(--green)}
+.opts small{display:block;color:#5b6b72;font-size:15.5px}
+input[type=radio],input[type=checkbox]{margin-top:4px;accent-color:var(--green);width:17px;height:17px;flex:none}
+.scale{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:8px}
+.row:has(>.scale){margin-top:20px}.row:has(>.scale)+.row{margin-top:34px;padding-top:32px;background:linear-gradient(#b9c8c0,#b9c8c0) left top/38% 1.5px no-repeat}
+.scale label{flex-direction:column;align-items:center;text-align:center;font-size:15.5px;padding:8px 4px;gap:4px;line-height:1.25}
+.row{margin-top:14px}.row>span{display:block;font-weight:600}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px}
+figure{position:relative;margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+figure img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;cursor:zoom-in}figure img[src*="town-lotl"]{object-fit:contain}
+figcaption{padding:10px 12px;font-size:15.5px}
+figcaption b{display:block;font-size:17px;color:var(--ink)}
+.col h3{margin:0 0 8px;padding:6px 10px;border-radius:7px;background:#e3efe9;color:var(--green)}.col.town h3{background:#e4edf5;color:var(--town)}.col figure{margin-bottom:10px}.info a,.note a{color:var(--green);font-weight:600}
+.design{margin-top:16px}.design+.design{margin-top:40px}.side{display:flex;gap:14px;align-items:flex-start}.side figure{margin:0;min-width:0}.side .tall{flex:1.2613 1 0}.side .court{flex:1.6636 1 0}.side .sq{flex:1 1 0}.side .wide{flex:1 1 0}.ask{margin:14px 0 0;font-weight:600}
+.facts{width:100%;border-collapse:collapse;margin-top:12px;font-size:15.5px}
+.facts th,.facts td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.facts thead th{background:var(--green);color:#fff}
+.facts tbody th{background:var(--soft);font-weight:600;width:28%}
+.info{background:var(--soft);border-left:4px solid var(--green);border-radius:6px;padding:10px 14px;margin-top:12px;font-size:15.5px}
+.alloc{display:grid;grid-template-columns:1fr 150px 54px;gap:8px 12px;align-items:center;margin-top:10px}
+.alloc output{font-weight:700;text-align:right}
+.total{margin-top:10px;font-weight:700}.total.done{color:var(--green);background:#e9f3ee;border:1px solid var(--green);border-radius:8px;padding:9px 12px}
+input[type=text],input[type=email],textarea,select{width:100%;font:inherit;padding:9px 11px;border:1px solid #b9c7c0;border-radius:8px;background:#fff}
+textarea{min-height:90px}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:22px}
+button{font:inherit;font-weight:600;border-radius:9px;padding:11px 20px;cursor:pointer;border:1px solid var(--green);background:var(--green);color:#fff}
+button.back{background:#fff;color:var(--green)}
+.err{color:#9b2c1f;font-weight:600;margin-top:12px;display:none}
+dialog{border:0;border-radius:10px;padding:0;max-width:min(1100px,94vw)}dialog img{display:block;max-width:100%;max-height:86vh}
+dialog::backdrop{background:rgba(10,20,25,.7)}
+@media(max-width:640px){.side{flex-direction:column}.side .tall,.side .court,.side .sq,.side .wide{flex:none;width:100%}.pair,.opts.two{grid-template-columns:1fr}.scale{grid-template-columns:repeat(3,1fr)}.alloc{grid-template-columns:1fr 54px}.alloc input{grid-column:1/-1}h1{font-size:28px}.facts{table-layout:fixed}.facts th,.facts td{padding:7px 6px;overflow-wrap:break-word}.facts tbody th,.facts thead th:first-child{width:32%;-webkit-hyphens:auto;hyphens:auto}}
+.review .progress,.review .nav{display:none}.review .step+.step{border-top:3px solid var(--green);margin-top:36px;padding-top:20px}.screen{font-size:15.5px;font-weight:700;color:var(--green);margin-bottom:6px}
+.badge{position:absolute;top:10px;left:10px;z-index:1;background:#fff;color:var(--green);border:2px solid var(--green);border-radius:6px;padding:2px 9px;font-size:15.5px;font-weight:700;pointer-events:none}.town .badge{left:auto;right:10px;color:var(--town);border-color:var(--town)}figure.wide img{aspect-ratio:900/488}figure.tall img{aspect-ratio:951/754}figure.sq img{aspect-ratio:1}figure.court img{aspect-ratio:1617/972}figure img[src*="town-carhenge-river-view"]{object-position:center 62%}
+@media(max-width:560px){.alloc{grid-template-columns:minmax(0,1fr) auto!important}.alloc label{grid-column:1/-1;margin-top:8px}.alloc input{grid-column:1!important;width:100%;min-width:0}}
+</style></head><body>
+<header class="top"><b>LIVABLE TELLURIDE PLAN</b><span>Community survey: Carhenge and Shandoka Lot L</span></header>
+<main>
+<div class="note" id="where">Step 1 of 8</div><div class="progress"><i id="bar"></i></div>
+<form id="f" class="card" novalidate>
+
+<section class="step" data-title="Welcome">
+<h1>What should happen at Carhenge and Shandoka Lot L?</h1>
+<p>The Town of Telluride is planning housing and parking on two Town-owned lots. This survey asks what you think, including whether anything should be built at all, what the benefits are, and what you would give up to get them.</p>
+<div class="info"><b>Who is asking?</b> Livable Telluride runs this survey and has also drawn its own alternative design for each lot. Both the Town's design and ours are shown the same way, ours first and then the Town's. Tell us if a question seems slanted; there is a box for that at the end.</div>
+<p class="note">About 8 minutes. You can answer with your name or anonymously. Individual answers are never published with a name unless you say so.</p>
+</section>
+
+<section class="step" data-title="About you">
+<h2>About you</h2><p class="note">These questions let results be compared across the community.</p>
+<div class="q"><b>Where do you live? <span class="req">(required)</span></b><div class="opts two" data-radio="lives" data-req>Telluride|Mountain Village|Lawson Hill|Deep Creek and Down Valley|San Miguel County, elsewhere|Other</div></div>
+<div class="q"><b>Your age <span class="req">(required)</span></b><div class="opts two" data-radio="age" data-req>Under 25|25–34|35–44|45–54|55–64|65 or older|Prefer not to say</div></div>
+<div class="q"><b>Your housing <span class="req">(required)</span></b><div class="opts" data-radio="housing" data-req>I own my home, free market|I own a deed-restricted home|I rent, free market|I rent deed-restricted housing|I live in employer-provided housing|I live with family or friends, or have no stable housing|I own a second home here and live elsewhere more than half of the year|Prefer not to say</div></div>
+<div class="q"><b>How long have you lived full-time or part-time in the region?</b><div class="opts two" data-radio="years">Less than 2 years|2–5 years|6–15 years|16–30 years|More than 30 years|I do not live here</div></div>
+<div class="q"><b>Where do you work?</b><div class="opts two" data-radio="work">In Telluride|In Mountain Village|Elsewhere in the region|Remotely|Retired or not working</div></div>
+<div class="q"><b>How do you usually get into Telluride?</b><div class="opts two" data-radio="travel">I walk or bike|I drive and park|Gondola|Bus or shuttle|It varies</div></div>
+</section>
+
+<section class="step" data-title="Starting point">
+<h2>Your starting point</h2><p class="note">No project details yet. These are general questions that will be repeated in later surveys.</p>
+<div class="q"><b>Do you support the Town building affordable housing in the Town of Telluride?</b><div class="opts" data-radio="affordable_support">Yes|No|Maybe</div></div>
+<div class="q"><b>Over the next ten years, how much additional affordable housing should the Town of Telluride build?</b><div class="opts" data-radio="affordable_amount" data-req>None|1–25 units|26–100 units|101–200 units|201–300 units|More than 300 units|Not sure</div></div>
+<div class="q"><b>How much do you agree?</b>
+<div data-scale="b_housing">The region needs more housing that local workers can afford.</div>
+<div data-scale="b_intown">That housing should be built inside the town of Telluride, even if it means larger buildings.</div>
+<div data-scale="b_parking">Telluride needs more public parking than it has today.</div>
+<div data-scale="b_cost">I would want to know the full cost before supporting any public project.</div></div>
+<div class="q"><b>If the Town had “100 points” of new money to spend, how would you divide it?</b><p class="note">Move the sliders until the total is 100, or leave them all at 0 to skip this question.</p><div class="alloc" id="alloc"></div><div class="total" id="alloc-total" aria-live="polite"></div></div>
+<div class="q"><b>Should Town Council approve a publicly available working budget for Carhenge and Shandoka before P&amp;Z and HARC complete their reviews?</b><div class="opts" data-radio="budget_first">Yes|No|Not sure</div></div>
+</section>
+
+<section class="step" data-title="Carhenge">
+<h2>Carhenge</h2><p>Carhenge is the Town-owned parking lot at the base of Chair 7. It has about 288 surface spaces today. For more information <a href="carhenge.html" target="_blank" rel="noopener">click here</a>. All images are only approximations of the actual designs and are quite accurate as to mass, scale and spacing.</p>
+<div class="q" id="car-reveal"><b>What each design contains</b>
+<table class="facts"><thead><tr><th></th><th data-who="car-A"></th><th data-who="car-B"></th></tr></thead><tbody id="car-facts"></tbody></table></div>
+<div class="q"><b>How well does each design fit Telluride?</b><p class="note">On each small map, the red arrow shows where the view is from and which way it looks.</p><div id="car-designs"></div></div>
+<div class="q"><b>What should happen at Carhenge? <span class="req">(required)</span></b><div class="opts" data-radio="car_choice" data-req data-shuffle>Leave it as a surface parking lot|Build something smaller than either design|Build around 150 homes in three-story buildings|Build about 220 homes in buildings up to four floors|Not sure</div></div>
+<div class="q"><b>Which of these matter to you at Carhenge?</b><p class="note">Choose any. Benefits and concerns are mixed together on purpose.</p><div class="opts two" data-check="car_factors" data-shuffle>Residential housing for people who work in Town|Fewer workers commuting up the valley|Commercial shops or services near Chair 7|A better connection to the river trail and the lift|Building height and blocked views|More traffic and noise in the neighborhood|Residential housing for people who work for Telski|The cost of the project|Years of construction next to homes|Building in groundwater and the flood zone</div></div>
+</section>
+
+<section class="step" data-title="Shandoka Lot L">
+<h2>Shandoka Lot L</h2><p>Lot L is the Town-owned parking lot beside the Shandoka apartments on Mahoney Drive. It has about 330 surface spaces today. For more information <a href="shandoka.html" target="_blank" rel="noopener">click here</a>. All images are only approximations of the actual designs and are quite accurate as to mass, scale and spacing.</p>
+<div class="q"><b>What each design contains</b>
+<table class="facts"><thead><tr><th></th><th data-who="sh-A"></th><th data-who="sh-B"></th></tr></thead><tbody id="sh-facts"></tbody></table>
+<p class="note">The Town says its garage would replace the 330 spaces here and the 288 at Carhenge and add at least 100 public spaces.</p></div>
+<div class="q"><b>How well does each design fit Telluride?</b><p class="note">On each small map, the red arrow shows where the view is from and which way it looks.</p><div id="sh-designs"></div></div>
+<div class="q"><b>How much parking should Lot L hold? <span class="req">(required)</span></b><div class="opts" data-radio="sh_parking" data-req>Keep the parking as currently provided|About 390 spaces on two shallow levels, with an open space on top|About 600 spaces on three shallow levels, with parking on top|About 890 spaces, with levels both above and below the water table|Not sure</div></div>
+<div class="q"><b>Which of these matter to you at Lot L regarding parking?</b><div class="opts two" data-check="sh_factors" data-shuffle>Creating as much parking as possible|The financial impact on Town taxpayers|More parking for commuters|More parking for skiers/festival goers|The size of the overall structure|The cost per parking space|The availability of free versus paid parking|Pedestrian safety and access to transit|Noise, lighting and impacts on neighboring residents|More cars drawn into town|The length and disruption of construction next to homes</div></div>
+</section>
+
+<section class="step" data-title="Your overall view">
+<h2>Your overall view</h2>
+<div class="q"><b>After seeing these possible designs for Carhenge, where do you stand on building there, regardless of which design you may like? <span class="req">(required)</span></b><div class="opts" data-radio="support_carhenge" data-req>Strongly support|Somewhat support|Mixed feelings|Somewhat oppose|Strongly oppose|I still do not know enough</div></div>
+<div class="q"><b>After seeing these possible designs for Shandoka Lot L, where do you stand on building there, regardless of which design you may like? <span class="req">(required)</span></b><div class="opts" data-radio="support_shandoka" data-req>Strongly support|Somewhat support|Mixed feelings|Somewhat oppose|Strongly oppose|I still do not know enough</div></div>
+<h3>The Backman Village contracts</h3>
+<div class="q"><p>For the next question, assume that contracts signed by the Town limit development for Shandoka Lot L to parking only.</p>
+<b>If so, how important is it to you that the Town keeps to the contractual limit of parking only at Shandoka Lot L?</b><div class="opts" data-radio="covenant_shandoka">Very important|Somewhat important|Not very important|Not at all important|Not sure</div></div>
+<div class="q"><p>For the next question, assume that contracts signed by the Town limit development for Carhenge to no more than 151 homes and 28,200 square feet of commercial space, or 176 homes with no commercial space.</p>
+<b>If so, how important is it to you that the Town keeps to the contractual development limit at Carhenge?</b><div class="opts" data-radio="covenant_carhenge">Very important|Somewhat important|Not very important|Not at all important|Not sure</div></div>
+</section>
+
+<section class="step" data-title="In your words">
+<h2>In your own words</h2>
+<div class="q"><b>What is the most important thing the Town should get right?</b><textarea name="open_right" maxlength="900"></textarea></div>
+<div class="q"><b>What worries you most?</b><textarea name="open_worry" maxlength="900"></textarea></div>
+<div class="q"><b>Was any question unfair or slanted? Which one, and how?</b><textarea name="open_bias" maxlength="900"></textarea></div>
+</section>
+
+<section class="step" data-title="How to count your answer">
+<h2>How should we count your answer?</h2><p>Answers from people who confirm who they are carry more weight with decision makers. Anonymous answers are welcome and are reported separately.</p>
+<div class="q"><div class="opts" data-radio="identity" data-req>With my name<small>Give your name and email. We send one email with a link to confirm. Your answers are counted as verified.</small>|Anonymously<small>No name or email. Your answers are counted in a separate anonymous group.</small></div></div>
+<div class="q" id="idbox" hidden><b>Your name and email</b>
+<div class="row"><span>Name</span><input type="text" name="name" autocomplete="name"></div>
+<div class="row"><span>Email</span><input type="email" name="email" autocomplete="email"></div>
+<div class="opts" style="margin-top:12px"><label><input type="checkbox" name="quote_ok" value="yes"><span>You may quote my written comments with my name.</span></label><label><input type="checkbox" name="panel_ok" value="yes"><span>Invite me to future Livable Telluride surveys.</span></label></div>
+<p class="note">Your email is used only to confirm this response, and to send you future surveys if you check that box. It is never shown or shared.</p></div>
+</section>
+
+<section class="step" data-title="Done">
+<h2>Thank you</h2><p id="done">Your answers have been saved.</p>
+<div class="info"><b>Want the full picture?</b> Every drawing, render and 3D model is on the <a href="carhenge.html" target="_blank" rel="noopener">Carhenge page</a> and the <a href="shandoka.html" target="_blank" rel="noopener">Shandoka Lot L page</a>.</div>
+</section>
+
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+<div class="err" id="err" role="alert">Please answer the required questions on this page.</div>
+<div class="nav"><button type="button" class="back" id="back">Back</button><button type="button" id="next">Next</button></div>
+</form></main>
+<dialog id="zoom"><img alt=""></dialog>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const order={};
+// choice lists
+$$("[data-radio],[data-check]").forEach(el=>{const name=el.dataset.radio||el.dataset.check,type=el.dataset.radio?"radio":"checkbox";let items=el.innerHTML.split("|").map(s=>s.trim());
+ if("shuffle" in el.dataset){const last=items.filter(t=>/^Not sure/.test(t));items=shuffle(items.filter(t=>!/^Not sure/.test(t))).concat(last);order[name]=items.map(t=>t.replace(/<.*/,""))}
+ el.innerHTML=items.map(t=>{const v=t.replace(/<small>.*/,"");return `<label><input type="${type}" name="${name}" value="${v.replace(/"/g,"&quot;")}"><span>${t}</span></label>`}).join("")});
+// agreement scales
+$$("[data-scale]").forEach(el=>{const labels=(el.dataset.labels||"Strongly agree|Agree|Neutral|Disagree|Strongly disagree|Not sure").split("|");
+ el.className="row";el.innerHTML=`<span>${el.innerHTML}</span><div class="scale">${labels.map(l=>`<label><input type="radio" name="${el.dataset.scale}" value="${l}">${l}</label>`).join("")}</div>`});
+// the two sites: designs are named; Livable Telluride is always left, the Town right
+const ab=["lt","town"];
+const sites={car:{
+ town:{eye:[["town-carhenge-river-view","From across the river, looking south"],["town-lt-render-east","Walkway between buildings, looking east"]],who:"The Town's design (220 units)",facts:["220","Nine, up to four floors","225, below grade","63 fewer spaces","About 10,000 sq ft"]},
+ lt:{eye:[["carhenge-river-view","From above the river, looking south"],["carhenge-plaza-east","South courtyard, looking east"]],who:"Livable Telluride's design (147 units)",facts:["147","Six, three floors","253 marked (94 are tandem), 5 ft below grade","35 fewer spaces","None"]},
+ rows:["Homes","Buildings","Parking spaces","Change from today (288 spaces)","Shops and services"]},
+sh:{
+ town:{eye:[["town-lotl-lt-render-1","From above"],["town-lotl-corner","Mahoney Drive and Black Bear Road corner"]],who:"The Town's design (Dec. 2026)",facts:["890","560 more spaces","53, at least 80% deed-restricted","Transit center, childcare, food bank, café","About 32 ft below grade","1,115 spaces, 497 more than today"]},
+ lt:{eye:[["shandoka-aerial","From above"],["shandoka-corner","Mahoney Drive and Black Bear Road corner"]],who:"Livable Telluride's design",facts:["390","60 more spaces","None","Rooftop park and field, pavilion, river walkway","5 ft below grade","643 spaces, 25 more than today"]},
+ rows:["Parking spaces","Change from today (330 spaces)","Homes","Other uses","Lowest parking level","Parking at both lots combined (618 spaces today)"]}};
+for(const [k,s] of Object.entries(sites)){order[k+"_designs"]={first:ab[0],second:ab[1]};
+ const figs=d=>s[d].eye.map(([f,c])=>`<figure class="${k==="sh"?"wide":/east$/.test(f)?"sq":"court"}"><span class="badge">${d==="lt"?"Livable Telluride Design":"Town Design"}</span><img src="assets/survey/${f}.jpg?s=6" loading="lazy" alt="${s[d].who}: ${c}"><figcaption>${c}</figcaption></figure>`).join("");
+ const fit=d=>`<div class="scale">${["Very well","Fairly well","Neutral","Poorly","Very poorly","Not sure"].map(l=>`<label><input type="radio" name="${k}_fit_${d}" value="${l}">${l}</label>`).join("")}</div>`;
+ $("#"+k+"-designs").innerHTML=ab.map(d=>`<div class="col design ${d}"><h3>${s[d].who}</h3><div class="side">${figs(d)}</div><p class="ask">How well does this design fit Telluride?</p>${fit(d)}</div>`).join("");
+ ab.forEach((d,i)=>$$(`[data-who="${k}-${"AB"[i]}"]`).forEach(h=>h.textContent=s[d].who));
+ $("#"+k+"-facts").innerHTML=s.rows.map((r,n)=>`<tr><th>${r}</th>${ab.map(d=>`<td>${s[d].facts[n]}</td>`).join("")}</tr>`).join("")}
+// 100-point allocator
+const cats=shuffle([["a_housing","New housing for the local workforce"],["a_parking","A new parking structure"],["a_gondola","A new high capacity gondola"],["a_wastewater","New larger-capacity wastewater plant"],["a_parks_rec","Parks, trails, open space and recreation"],["a_heritage_arts","Historic preservation, arts and culture"],["a_childcare_programs","Childcare and community programs"]]).concat([["a_save_debt","None of these: save it or pay down Town debt"]]);
+$("#alloc").innerHTML=cats.map(([n,l])=>`<label for="${n}">${l}</label><input type="range" id="${n}" name="${n}" min="0" max="100" step="5" value="0"><output>0</output>`).join("");
+const allocSum=()=>cats.reduce((t,[n])=>t+ +$("#"+n).value,0);
+function allocShow(){cats.forEach(([n])=>$("#"+n).nextElementSibling.textContent=$("#"+n).value);const t=allocSum(),el=$("#alloc-total");el.textContent=t===100?"✓ 100% reached. To give one item more, lower another first.":`Total: ${t} of 100`+(t?` (${100-t} left)`:" (skipped)");el.classList.toggle("done",t===100)}
+// a slider stops where the total would pass 100
+$("#alloc").addEventListener("input",e=>{const over=allocSum()-100;if(over>0)e.target.value=+e.target.value-over;allocShow()});allocShow();
+// identity
+$("#f").addEventListener("change",e=>{if(e.target.name==="identity")$("#idbox").hidden=!document.body.classList.contains("review")&&e.target.value!=="With my name"});
+// zoom
+document.addEventListener("click",e=>{if(e.target.matches("figure img")){$("#zoom img").src=e.target.src;$("#zoom").showModal()}else if(e.target.closest("#zoom"))$("#zoom").close()});
+// steps
+const steps=$$(".step");let cur=0;
+function show(){steps.forEach((s,i)=>s.classList.toggle("on",i===cur));$("#where").textContent=`Step ${cur+1} of ${steps.length} · ${steps[cur].dataset.title}`;$("#bar").style.width=(cur/(steps.length-1)*100)+"%";$("#back").style.visibility=cur&&cur<steps.length-1?"visible":"hidden";$("#next").textContent=cur===0?"Start":cur===steps.length-2?"Finish":"Next";$("#next").hidden=cur===steps.length-1;$("#err").style.display="none";window.scrollTo({top:0})}
+const needReq=$("#err").textContent;
+function valid(){const s=steps[cur];let msg=needReq,ok=$$(".step.on [data-req]").every(g=>g.querySelector("input:checked"));
+ if(s.querySelector("#alloc")&&![0,100].includes(allocSum())){ok=false;msg="Your 100 points must add up to exactly 100, or set them all to 0 to skip that question."}
+ if(s.querySelector("#idbox")&&!$("#idbox").hidden){const f=$("#f").elements;if(!f.name.value.trim()||!/^\S+@\S+\.\S+$/.test(f.email.value.trim()))ok=false}
+ if(!$$(".step.on [data-req]").every(g=>g.querySelector("input:checked")))msg=needReq;
+ $("#err").textContent=msg;return ok}
+const API="https://livabletelluride-rss-proxy.morgan-8f0.workers.dev/plan-survey";
+// one id per visit, so pressing Finish again after a dropped connection cannot count twice
+const sid=btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(18)))).replace(/\+/g,"-").replace(/\//g,"_");
+function answers(){const fd=new FormData($("#f")),o={};for(const [k,v] of fd){if(v===""||k==="website")continue;o[k]=k in o?[].concat(o[k],v):v}
+ if(!allocSum())cats.forEach(([n])=>delete o[n]); // skipped
+ if(o.identity!=="With my name")["name","email","quote_ok","panel_ok"].forEach(k=>delete o[k]);
+ return o}
+async function send(){const a=answers();
+ const r=await fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:sid,answers:a,order,website:$("#f").elements.website.value})}),j=await r.json().catch(()=>({}));
+ if(!j.ok)throw Object.assign(new Error,{msg:j.msg});
+ $("#done").textContent=j.pending?`One more step: we sent an email to ${a.email}. Open it and press the button to confirm your answers. Until then they are saved but not counted as verified.`:"Your answers have been saved. Thank you for taking the time."}
+let sending=false;
+$("#next").onclick=async()=>{if(sending)return;if(!valid()){$("#err").style.display="block";return}
+ if(cur===steps.length-2){sending=true;$("#next").disabled=$("#back").disabled=true;$("#next").textContent="Sending…";$("#err").style.display="none";
+  try{await send()}catch(e){$("#err").textContent=e.msg||"We couldn't reach the server. Your answers are still on this page. Please press Finish again.";$("#err").style.display="block";$("#next").textContent="Finish";return}
+  finally{sending=false;$("#next").disabled=$("#back").disabled=false}}
+ cur++;show()};
+$("#f").addEventListener("submit",e=>{e.preventDefault();if(!document.body.classList.contains("review"))$("#next").click()});
+$("#back").onclick=()=>{cur--;show()};show();
+// review view (survey.html?review): every screen on one page, nothing required
+if(new URLSearchParams(location.search).has("review")){document.body.classList.add("review");$("#idbox").hidden=false;$("#where").textContent="Review view: all screens on one page. Nothing is required or saved.";
+ steps.forEach((s,i)=>{s.classList.add("on");s.insertAdjacentHTML("afterbegin",`<div class="screen">Screen ${i+1} of ${steps.length}</div>`)})}
+</script></body></html>
