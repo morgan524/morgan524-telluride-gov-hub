@@ -135,15 +135,6 @@ const COUNTY_CACHED_DATA = [
     packetUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1188/files/agenda/2117"
   },
   {
-    date: "December 28, 2026",
-    time: "4:00 PM",
-    title: "Open Space Commission Meeting",
-    type: "other",
-    location: "333 West Colorado Ave, 2nd floor, Telluride, CO 81435",
-    civicClerkId: 1060,
-    note: null
-  },
-  {
     date: "January 6, 2027",
     time: "9:30 AM",
     title: "Board of County Commissioners Meeting",

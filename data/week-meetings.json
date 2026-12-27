@@ -1,25 +1,5 @@
 [
   {
-    "source": "county",
-    "sourceLabel": "San Miguel County",
-    "title": "Open Space Commission Meeting",
-    "date": "2026-12-28",
-    "time": "4:00 PM",
-    "location": "333 West Colorado Ave, 2nd floor, Telluride, CO 81435",
-    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1060/files",
-    "packetUrl": "",
-    "link": "https://sanmiguelcoco.portal.civicclerk.com/event/1060/files",
-    "hasAgenda": true,
-    "summary": "",
-    "zoomLink": "",
-    "zoomMeetingId": "",
-    "zoomPasscode": "",
-    "zoomPhone": "",
-    "livestream": "https://www.youtube.com/@sanmiguelcountyco/streams",
-    "commentEmail": "bocc@sanmiguelcountyco.gov",
-    "hook": ""
-  },
-  {
     "source": "ouraycity",
     "sourceLabel": "City of Ouray",
     "title": "Ouray City Council Regular Meeting",
