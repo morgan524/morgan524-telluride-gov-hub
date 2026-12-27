@@ -33,7 +33,7 @@ button.on{background:#1f5f3a;color:#fff;border-color:#1f5f3a}
 <div id="side"><h2 id="side-t"></h2><p id="side-s"></p><p id="side-c1" hidden style="font-weight:700;margin:0 0 5px"></p><a id="side-a" target="_blank" rel="noopener" hidden><img id="side-i" alt=""></a><p id="side-c2" hidden style="font-weight:700;margin:12px 0 5px"></p><a id="side-a2" target="_blank" rel="noopener" hidden><img id="side-i2" alt=""></a><p class="note" id="side-n" hidden>Livable Telluride render: an independent illustration of the Town’s Dec. 16, 2026 design, based on the applicant’s elevations. Not a Town render and not a surveyed camera match.</p></div>
 <script type="module">
 import * as THREE from 'three';
-import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';import {keepAboveGround} from './ground.js?v=1';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
 const canvas=document.getElementById('c'),bar=document.getElementById('bar'),$=id=>document.getElementById(id);
@@ -80,7 +80,7 @@ $('side-t').textContent='Loading the 3D model…';new GLTFLoader().setMeshoptDec
  canvas.addEventListener('pointerup',e=>{if(!d0||Math.hypot(e.clientX-d0[0],e.clientY-d0[1])>5)return;const r=canvas.getBoundingClientRect();rc.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),cam);
   const h=rc.intersectObjects(pins.filter(x=>x.visible).map(x=>x.children[0]))[0];if(h)show(LIST[h.object.userData.i])});
  const tip=document.createElement('span');tip.textContent='Tap a numbered marker to stand there · '+(matchMedia('(pointer:coarse)').matches?'drag to turn · pinch to zoom':'drag to turn · scroll to zoom · shift + drag to pan');bar.appendChild(tip);
- ctl.addEventListener('change',()=>{window.__dirty=true});show(LIST[0]);
- let n=0;(function loop(){requestAnimationFrame(loop);if(window.__dirty||n<10){window.__dirty=false;const up=cam.position.y>75;pins.forEach(x=>{x.visible=up});renderer.render(scene,cam);if(++n===10)window.__rendered=true}})();
+ root.updateMatrixWorld(true);const guard=keepAboveGround(root,cam,ctl);window.__guard=guard;window.__cam=cam;window.__ctl=ctl;ctl.addEventListener('change',()=>{window.__dirty=true});show(LIST[0]);
+ let n=0;(function loop(){requestAnimationFrame(loop);if(window.__dirty||n<10){window.__dirty=false;guard();const up=cam.position.y>75;pins.forEach(x=>{x.visible=up});renderer.render(scene,cam);if(++n===10)window.__rendered=true}})();
  window.__ready=true;window.__show=i=>show(LIST[i]);window.__list=LIST},undefined,e=>{$('side-t').textContent='The 3D model could not be loaded.';console.error(e)});
 </script></body></html>
