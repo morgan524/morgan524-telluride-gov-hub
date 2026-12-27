@@ -81,27 +81,6 @@
     "smcBidID": "208"
   },
   {
-    "title": "Public Notice -- Petition for Change of Name, Lara Marie Zibners Lohr (Case No. 2026C30012)",
-    "entity": "San Miguel Combined Court",
-    "entityClass": "ent-county",
-    "entityLogo": "county",
-    "icon": "🏛️",
-    "iconClass": "type-rfp",
-    "type": "Public Notice",
-    "filterTag": "public-entity",
-    "summary": "A Petition for Change of Name of an Adult was filed on October 26, 2026 in San Miguel County Court requesting that Lara Marie Zibners Lohr's name be changed to Lara Marie Zibners (removing the last name 'Lohr'). The notice is published as required by law in the Telluride Times.",
-    "deadline": "",
-    "expires": "2026-12-26",
-    "dates": "11/19",
-    "papers": [
-      "ttimes_1119"
-    ],
-    "url": "https://www.telluridenews.com/news/legals/article_a0b9535a-57a0-48ea-91a5-bf3583aa9d95.html",
-    "address": "San Miguel Combined Court, P.O. Box 919, Telluride, CO 81435",
-    "noticeKey": "name-change-2026C30012-zibners-lohr",
-    "caseNumber": "2026C30012"
-  },
-  {
     "title": "Request for Proposal -- Painting of the San Miguel County Jail",
     "entity": "San Miguel County",
     "entityClass": "ent-county",
