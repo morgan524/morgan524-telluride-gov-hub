@@ -20,7 +20,7 @@ const galleries={
   hero:["carhenge-river-aerial","town-carhenge-lt-overview"],
   featured:{our:["carhenge-river-aerial","carhenge-promenade","carhenge-south-court-sept","carhenge-plaza-east"],town:["town-carhenge-aerial-dec-2","town-carhenge-bridge"]},
   our:[
-   photo("carhenge-north-arrival","View 1 · North arrival from Tomboy Bridge, looking south","public",cOur+" · illustrative render","parking"),
+   photo("carhenge-north-arrival","View 1 · North arrival, looking south","public",cOur+" · illustrative render","parking"),
    photo("carhenge-promenade","View 2 · Main promenade, looking south","public",cOur+" · illustrative render"),
    photo("carhenge-walkway","View 3 · Middle / East garden walk, looking south","public",cOur+" · illustrative render"),
    photo("carhenge-overview","Bird’s-eye from the river side, looking south","hero",cOur+" · illustrative render"),
