@@ -1,112 +1,16 @@
 [
   {
-    "title": "Guided Tour: Historic Beaumont Hotel & Spa",
-    "href": "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
-    "date": "2026-12-26",
-    "time": "1:30 PM",
-    "location": "Beaumont Hotel & Spa",
-    "town": "Ridgway",
-    "img": "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg",
-    "category": "Community Event",
-    "source": "Ouray Ridgway Calendar",
-    "desc": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours…",
-    "type": "Community",
-    "endDate": "2027-02-24"
-  },
-  {
-    "title": "Studio Ghibli Movie Matinee: Whisper of the Heart",
-    "href": "https://telluridelibrary.libcal.com/event/17413391?hs=a",
-    "date": "2026-12-26",
-    "time": "2:00 PM",
-    "location": "Program Room",
+    "title": "Drop-In Tech Time with Oliver",
+    "href": "https://telluridelibrary.libcal.com/event/15970406?hs=a",
+    "date": "2026-12-27",
+    "time": "1:00 PM",
+    "location": "2nd Floor Desk",
     "town": "Telluride",
-    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_08_21_16_08_32.png",
+    "img": "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714410099.jpg",
     "category": "Library Event",
     "source": "Wilkinson Public Library",
-    "desc": "2:00 PM – 4:00 PM · Join us for Studio Ghibli matinee! Watch Whisper of the Heart , a charming story about a young girl who loves books and dreams of becoming a writer. Free and open to all ages. nete a nuestra matin de Studio Ghibli!…",
-    "type": "Arts & Film"
-  },
-  {
-    "title": "Every Sat. Floating Sound Bath",
-    "href": "https://events.ourayridgwayevents.com/event/floating-sound-bath-4324",
-    "date": "2026-12-26",
-    "time": "3:00 PM",
-    "location": "Orvis Hot Springs",
-    "town": "Ridgway",
-    "img": "https://localist-images.azureedge.net/photos/54329446861527/huge/5ff492866a14a5e49ce0e515c6d714c1010eeea6.jpg",
-    "category": "Community Event",
-    "source": "Ouray Ridgway Calendar",
-    "desc": "A weekly group float session held every Saturday at Orvis Hot Springs, combining warm water relaxation with live sound therapy including vocals and singing bowls. Gentle aquatic massage is offered in a group setting, with sliding-scale…",
-    "type": "Wellness",
-    "endDate": "2027-02-20"
-  },
-  {
-    "title": "Holiday Programming",
-    "href": "https://www.telluride.com/event/holiday-programming/",
-    "date": "2026-12-26",
-    "time": "5:00 PM",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/64634/bb78c058-5455-cdfe-20aa-acbfede1a7f0-7ea79a6151ce3151.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "Back by popular demand, the Telluride Mountain Village Owners Association (TMVOA) is bringing six days of holiday magic …",
-    "type": "Community",
-    "endDate": "2027-01-01"
-  },
-  {
-    "title": "Tease the Season: A Holiday Burlesque",
-    "href": "https://www.telluride.com/event/tease-the-season-a-holiday-burlesque/",
-    "date": "2026-12-26",
-    "time": "5:00 PM",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/55819/holidayburlesque2025_hero_1920x1080-min.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "Join the Telluride Theatre at the Sheridan Opera House for Tease the Season, a Holiday Burlesque. It's a special night …",
-    "type": "Arts & Film",
-    "endDate": "2026-12-28"
-  },
-  {
-    "title": "Sheridan Arts Foundation Holiday Rewind: A Tribute Concert Series: Tease the Season: Holiday Burlesque, Ft. The House of Shimmy Shake",
-    "href": "https://www.telluride.com/event/sheridan-arts-foundation-holiday-concert-series/",
-    "date": "2026-12-26",
-    "time": "",
-    "location": "Telluride",
-    "town": "Telluride",
-    "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
-    "category": "",
-    "source": "Telluride.com",
-    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
-    "type": "Music"
-  },
-  {
-    "title": "Winter Break - Ridgway Schools",
-    "href": "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
-    "date": "2026-12-26",
-    "time": "",
-    "location": "",
-    "town": "Ridgway",
-    "img": "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg",
-    "category": "Community Event",
-    "source": "Ouray Ridgway Calendar",
-    "desc": "Winter break for Ridgway Schools, with students out of class for the holiday period. This community calendar listing marks the continuation of the scheduled school recess around the winter holidays.",
-    "type": "Talks & Classes",
-    "endDate": "2027-01-01"
-  },
-  {
-    "title": "Movies Under the Stars",
-    "href": "https://townofmountainvillage.com/explore/events/all-events/movies-under-the-stars/",
-    "date": "2026-12-26",
-    "time": "",
-    "location": "Mountain Village, CO",
-    "town": "Mountain Village",
-    "img": "https://townofmountainvillage.com/site/assets/files/35410/mus_social_1200x628_2026.png",
-    "category": "Community Event",
-    "source": "Mountain Village",
-    "desc": "Movies Under the Stars is a recurring outdoor film series held at the Conference Center Plaza in Mountain Village, screening on Saturday evenings at dusk. The series runs weekly from June 13 through August 15, bringing community members…",
-    "type": "Arts & Film"
+    "desc": "1:00 PM – 3:00 PM · Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as…",
+    "type": "Community"
   },
   {
     "title": "Tea and Tarot",
@@ -120,6 +24,19 @@
     "source": "KOTO Community Calendar",
     "desc": "Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective in the Telluride Room. Seating is limited; please sign up at telluridelibrary.org in advance.",
     "type": "Community"
+  },
+  {
+    "title": "Gentle Yoga with Kristen Milord",
+    "href": "https://telluridelibrary.libcal.com/event/16536477?hs=a",
+    "date": "2026-12-27",
+    "time": "11:00 AM",
+    "location": "Program Room",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_03_03_14_50_39.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "11:00 AM – 12:00 PM · Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat,…",
+    "type": "Wellness"
   },
   {
     "title": "Live Jazz at Chloe's: Standard Alchemy Jazz",
@@ -136,6 +53,19 @@
     "endDate": "2027-02-21"
   },
   {
+    "title": "The Real Book Club: Jazz Standards",
+    "href": "https://telluridelibrary.libcal.com/event/18273348?hs=a",
+    "date": "2026-12-27",
+    "time": "5:00 PM",
+    "location": "Program Room",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_10_13_52_37.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "5:00 PM – 7:00 PM · Join us for The Real Book Club, a monthly jazz jam session for musicians of all levels who want to dive into classic jazz standards together! Whether you re a seasoned improviser or just starting out, this is a…",
+    "type": "Talks & Classes"
+  },
+  {
     "title": "Mind Blown Telluride",
     "href": "https://koto.org/event/mind-blown-telluride-2/2026-12-27/1/",
     "date": "2026-12-27",
@@ -146,6 +76,19 @@
     "category": "Community Event",
     "source": "KOTO Community Calendar",
     "desc": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing…",
+    "type": "Community"
+  },
+  {
+    "title": "Around the World: Bubbles",
+    "href": "https://telluridelibrary.libcal.com/event/18095631?hs=a",
+    "date": "2026-12-27",
+    "time": "5:30 PM",
+    "location": "Wine Mine",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_24_14_35_24.png",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "A library program hosted at The Wine Mine in which participants blind taste a selection of sparkling wines from various regions around the world. Attendees must be 21 or older to participate.",
     "type": "Community"
   },
   {
@@ -160,6 +103,20 @@
     "source": "Telluride.com",
     "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
     "type": "Music"
+  },
+  {
+    "title": "Winter Break - Ridgway Schools",
+    "href": "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
+    "date": "2026-12-27",
+    "time": "",
+    "location": "",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Winter break for Ridgway Schools, with students out of class during this period of the holiday season. This community calendar entry marks the ongoing school closure around the last days of December 2026.",
+    "type": "Talks & Classes",
+    "endDate": "2027-01-01"
   },
   {
     "title": "Monday Movie Matinee: Dial M For Murder",
@@ -227,6 +184,20 @@
     "source": "Telluride.com",
     "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
     "type": "Music"
+  },
+  {
+    "title": "Guided Tour: Historic Beaumont Hotel & Spa",
+    "href": "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
+    "date": "2026-12-29",
+    "time": "1:30 PM",
+    "location": "Beaumont Hotel & Spa",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours…",
+    "type": "Community",
+    "endDate": "2027-02-24"
   },
   {
     "title": "Drop in Ping Pong at WPL",
@@ -702,6 +673,20 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Lace up for a day of ice skating! Join us Saturday, January 2 from noon to 5 PM at the Rotary Park Ice Rink in Ouray for skating, games, and learn-to-skate sessions for all ages. 12:30 to 1 PM: Learn to Skate (Pre-K-4th Grade) 1 to 2 PM:…",
     "type": "Family & Kids"
+  },
+  {
+    "title": "Every Sat. Floating Sound Bath",
+    "href": "https://events.ourayridgwayevents.com/event/floating-sound-bath-4324",
+    "date": "2027-01-02",
+    "time": "3:00 PM",
+    "location": "Orvis Hot Springs",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54329446861527/huge/5ff492866a14a5e49ce0e515c6d714c1010eeea6.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "A weekly group experience at Orvis Hot Springs combining floating in warm water with live sound therapy, including vocals and singing bowls. Offered on a sliding scale, with spots reserved in advance by contacting the organizer directly.",
+    "type": "Wellness",
+    "endDate": "2027-02-20"
   },
   {
     "title": "Neal&#039;s Final Winter Blowout Sale Party",
@@ -2320,6 +2305,19 @@
     "source": "Beacon",
     "desc": "Gathering downstairs at The Well for food, conversation, and bible study.",
     "type": "Food & Drink"
+  },
+  {
+    "title": "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
+    "date": "2027-01-26",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "This eco-grief workshop, hosted in Mountain Village, brings together Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners, and the Wilkinson Public Library to explore the emotional landscape of living through…",
+    "type": "Talks & Classes"
   },
   {
     "title": "Augment Music Series - Winnin' Ugly",

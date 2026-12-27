@@ -435,6 +435,14 @@ const DEEP_DIVE_UPDATES = [];
 // (data/daily-questions.json); votes live in Firestore daily_questions/{date}.
 const DAILY_QUESTIONS = [
   {
+    date: "2026-12-27",
+    title: "Open space money, on pause",
+    body: "Telluride has passed an ordinance suspending the Open Space Fund dedication from real estate transfer tax revenues for 2027. That money normally goes toward preserving open land. Redirecting it — even for one year — will strike some residents as a reasonable way to free up funds for pressing needs like community support or arts. Others will see a dedicated conservation stream as exactly the kind of thing you shouldn't touch, even temporarily. Once a suspension becomes a precedent, what does that mean for the fund long-term?\n\nIs pausing the Open Space dedication for a year a sensible tradeoff, or a line that shouldn't be crossed?",
+    choices: ["Reasonable tradeoff", "Don't touch it", "Depends where it goes", "It's complicated"],
+    sourceUrl: "/gov-hub.html",
+    topics: ["meeting"]
+  },
+  {
     date: "2026-12-26",
     title: "A homegrown endowment — but how big is big enough?",
     body: "The Lone Cone Legacy Trust started from zero in 2015 and has now awarded over $130,000 in grants across Wright's Mesa — $26,000 this year alone. Neighbors make the grant decisions, which is the whole point. They're aiming for a $1 million fund. A separate pool for Norwood already tops $700,000.\n\nSome folks like exactly this model: local money, local control, no outside strings. Others might ask whether a community endowment this size can really move the needle on the challenges up here — or whether the energy is better spent elsewhere.\n\nSo: is a locally controlled endowment the right tool for a small rural community?",
@@ -663,14 +671,6 @@ const DAILY_QUESTIONS = [
     title: "Should someone outside town hall review how housing gets handed out?",
     body: "The Housing Authority Subcommittee is weighing a request for proposals to bring in outside consultants for a comprehensive review of the town's employee rental housing policies. On one hand, an independent look might surface blind spots that insiders miss — who gets a unit, how long they keep it, what the rules actually say versus what happens in practice. On the other hand, some will wonder whether hiring consultants is just a way to delay hard decisions the town already has the authority to make. Is outside expertise the right call here, or is this one the town should work out itself?",
     choices: ["Bring in outside eyes", "Town can figure this out", "Depends on the scope"],
-    sourceUrl: "/gov-hub.html",
-    topics: ["meeting"]
-  },
-  {
-    date: "2026-11-27",
-    title: "Who gets to live in town housing — and on what terms?",
-    body: "The Telluride Housing Authority Subcommittee is moving to hire outside consultants to do a comprehensive review of the town's employee rental housing policies. That means the rules governing who qualifies, for how long, and under what conditions could be on the table.\n\nSome residents will say it's overdue — that the current policies have gaps or inequities worth fixing. Others may worry that a consultant-driven review opens the door to tightening eligibility or changing terms that working locals depend on right now.\n\nWhat do you think this review should actually be for?",
-    choices: ["Fix what's broken", "Don't touch what works", "Depends on the findings"],
     sourceUrl: "/gov-hub.html",
     topics: ["meeting"]
   }
@@ -2755,6 +2755,18 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "‘The stars align’ to bestow a gift",
+    source: "Telluride Times",
+    date: "December 27, 2026",
+    firstSeen: "2026-12-27",
+    newsTopic: "education",
+    copy: "Ridgway residents Howard Greene and Dr. Jim Kennedy helped establish the town's dark-sky lighting regulations about a decade ago, leading to its certified Dark Sky community status. The Kennedy family recently donated a high-end Tele Vue 101mm refractor telescope to Ridgway Secondary School, where it'll support science classes during the school year and public stargazing at Top of the Pines in summer.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/arts_and_entertainment/article_12d1211d-5de5-4a5f-91d5-febc9fa0e710.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/2/3a/23a9a030-404b-48f5-8a74-1ce705381714/6b2d8cdf3a4e2.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "Jessica Barnes is The National’s star baker — and a mom",
     source: "Telluride Times",
     date: "December 26, 2026",
@@ -4781,15 +4793,59 @@ const KOTO_COMMUNITY_EVENTS = [
 
 const WILKINSON_EVENTS = [
   {
-    title: "Studio Ghibli Movie Matinee: Whisper of the Heart",
-    link: "https://telluridelibrary.libcal.com/event/17413391?hs=a",
-    description: "2:00 PM – 4:00 PM · Join us for Studio Ghibli matinee! Watch  Whisper of the Heart , a charming story about a young girl who loves books and dreams of becoming a writer. Free and open to all ages.  &iexcl;&Uacute;nete a nuestra matin&eacute; de Studio Ghibli! Disfruta de  Susurros del Coraz&oacute;n,  una historia sobre una joven que ama los libros y sue&ntilde;a con convertirse en escritora. Entrada gratuita y abierta a todas las edades.",
-    pubDate: "2026-12-26T21:00:00.000Z",
+    title: "Gentle Yoga with Kristen Milord",
+    link: "https://telluridelibrary.libcal.com/event/16536477?hs=a",
+    description: "11:00 AM – 12:00 PM · Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also has mats, bolsters, blocks and blankets available to use. This class if free, but donations to support the instructor are welcome.",
+    pubDate: "2026-12-27T18:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_08_21_16_08_32.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_03_03_14_50_39.jpg"
+  },
+  {
+    title: "Drop-In Tech Time with Oliver",
+    link: "https://telluridelibrary.libcal.com/event/15970406?hs=a",
+    description: "1:00 PM – 3:00 PM · Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! P&aacute;sate por el 2&ordm; piso para Tech Time con Oliver (habla espa&ntilde;ol) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnolog&iacute;a (tel&eacute;fonos, tabletas, computadoras port&aacute;tiles, correo electr&oacute;nico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras port&aacute;tiles que nuestros usuarios pueden rentar, as&iacute; como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electr&oacute;nicos, audiolibros, pel&iacute;culas, m&uacute;sica, revistas y m&aacute;s.",
+    pubDate: "2026-12-27T20:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "2nd Floor Desk",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714410099.jpg"
+  },
+  {
+    title: "Tea and Tarot",
+    link: "https://telluridelibrary.libcal.com/event/17347294?hs=a",
+    description: "2:30 PM – 4:30 PM · Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective Seating is limited; please sign up here in advance.   Tea Ceremony is a perfect elemental art. Silently, we drink tea from ancient trees grown in reverence. In this special space we give the water, fire and tea leaves a chance to communicate with us in their subtle and silent tongue. Old growth trees have been taking in sunlight, rainwater and starlight for hundreds of years. Drinking tea from their leaves in a ceremonial space allows us access parts of our heart which we usually cannot reach.",
+    pubDate: "2026-12-27T21:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_15_13_40_00.jpg"
+  },
+  {
+    title: "The Real Book Club: Jazz Standards",
+    link: "https://telluridelibrary.libcal.com/event/18273348?hs=a",
+    description: "5:00 PM – 7:00 PM · Join us for The Real Book Club, a monthly jazz jam session for musicians of all levels who want to dive into classic jazz standards together! Whether you&#39;re a seasoned improviser or just starting out, this is a welcoming space to play, practice, and connect with fellow jazz enthusiasts. Each month, we'll focus on three jazz standards selected from The Real Book. You'll receive PDFs of the tunes in advance so you can shed at home and come ready to jam. Lead sheets will also be available on the day of the event. The songs we will play at this jam are: Bring your instrument and amplification (if necessary), and your love for jazz. Let's swing, comp, and solo our way through the standards.",
+    pubDate: "2026-12-28T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_10_13_52_37.jpg"
+  },
+  {
+    title: "Around the World: Bubbles",
+    link: "https://telluridelibrary.libcal.com/event/18095631?hs=a",
+    description: "A library program hosted at The Wine Mine in which participants blind taste a selection of sparkling wines from various regions around the world. Attendees must be 21 or older to participate.",
+    pubDate: "2026-12-28T00:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Wine Mine",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_24_14_35_24.png"
   }
 ];
 
@@ -5775,38 +5831,14 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Winter Break - Ridgway Schools",
     link: "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
-    description: "Winter break for Ridgway Schools, with students out of class for the holiday period. This community calendar listing marks the continuation of the scheduled school recess around the winter holidays.",
-    pubDate: "2026-12-26T07:00:00.000Z",
+    description: "Winter break for Ridgway Schools, with students out of class during this period of the holiday season. This community calendar entry marks the ongoing school closure around the last days of December 2026.",
+    pubDate: "2026-12-27T07:00:00.000Z",
     endDate: "2027-01-01",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
     location: "",
     imageUrl: "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg"
-  },
-  {
-    title: "Guided Tour: Historic Beaumont Hotel & Spa",
-    link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
-    description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
-    pubDate: "2026-12-26T20:30:00.000Z",
-    endDate: "2027-02-24",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Beaumont Hotel & Spa",
-    imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
-  },
-  {
-    title: "Every Sat. Floating Sound Bath",
-    link: "https://events.ourayridgwayevents.com/event/floating-sound-bath-4324",
-    description: "A weekly group float session held every Saturday at Orvis Hot Springs, combining warm water relaxation with live sound therapy including vocals and singing bowls. Gentle aquatic massage is offered in a group setting, with sliding-scale pricing and advance reservations required through the event organizer.",
-    pubDate: "2026-12-26T22:00:00.000Z",
-    endDate: "2027-02-20",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Orvis Hot Springs",
-    imageUrl: "https://localist-images.azureedge.net/photos/54329446861527/huge/5ff492866a14a5e49ce0e515c6d714c1010eeea6.jpg"
   },
   {
     title: "Live Jazz at Chloe's: Standard Alchemy Jazz",
@@ -5867,6 +5899,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray County Fairgrounds and 4H Events Center",
     imageUrl: "https://localist-images.azureedge.net/photos/54648998656681/huge/71db3a4d90dfd3fe16017e677d6af366a282b9ab.jpg"
+  },
+  {
+    title: "Guided Tour: Historic Beaumont Hotel & Spa",
+    link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
+    description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
+    pubDate: "2026-12-29T20:30:00.000Z",
+    endDate: "2027-02-24",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Beaumont Hotel & Spa",
+    imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
   },
   {
     title: "Singer Songwriter Night",
@@ -5993,6 +6037,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray Rotary Park",
     imageUrl: "https://localist-images.azureedge.net/photos/54790426651028/huge/e826174202cfdba2e9f0d00ae50c9d34ea7e096c.jpg"
+  },
+  {
+    title: "Every Sat. Floating Sound Bath",
+    link: "https://events.ourayridgwayevents.com/event/floating-sound-bath-4324",
+    description: "A weekly group experience at Orvis Hot Springs combining floating in warm water with live sound therapy, including vocals and singing bowls. Offered on a sliding scale, with spots reserved in advance by contacting the organizer directly.",
+    pubDate: "2027-01-02T22:00:00.000Z",
+    endDate: "2027-02-20",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Orvis Hot Springs",
+    imageUrl: "https://localist-images.azureedge.net/photos/54329446861527/huge/5ff492866a14a5e49ce0e515c6d714c1010eeea6.jpg"
   },
   {
     title: "Cimarron Gathering Place",
@@ -6743,6 +6799,17 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/35410/mus_social_1200x628_2026.png"
+  },
+  {
+    title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
+    link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
+    description: "This eco-grief workshop, hosted in Mountain Village, brings together Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners, and the Wilkinson Public Library to explore the emotional landscape of living through environmental change. The program offers participants a space to process feelings of grief and gratitude connected to the natural world.",
+    pubDate: "2027-01-26T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
   }
 ];
 
