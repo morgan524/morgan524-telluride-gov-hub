@@ -81,7 +81,7 @@ function formatEventLocation(loc) {
 // agendaUrl is deliberately NOT set here even though the API reports
 // `hasAgenda`. Per the project rule (CLAUDE.md, "never link to an agenda that
 // doesn't exist") the URL must come from the real published file, which
-// syncCountyAgendas() resolves and patchAgendaUrls() folds in afterwards. A row
+// rebuildCountyMeetings() resolves per event with countyAgendaFor(). A row
 // with `civicClerkId` still gets a working portal link at render time.
 const COUNTY_PORTAL_BASE = 'https://sanmiguelcoco.portal.civicclerk.com';
 
@@ -118,6 +118,21 @@ function countyRowsFromEvents(events, opts = {}) {
   return rows;
 }
 
+// "December 28, 2026" → "2026-12-28". String work only, so the answer never
+// depends on the runner's time zone (Actions runs in UTC).
+function isoOfRowDate(date) {
+  const m = /^([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})$/.exec(String(date || '').trim());
+  const mo = m ? MONTHS.indexOf(m[1]) + 1 : 0;
+  return mo ? `${m[3]}-${String(mo).padStart(2, '0')}-${m[2].padStart(2, '0')}` : null;
+}
+const mtDay = (d) => d.toLocaleDateString('en-CA', { timeZone: 'America/Denver' });
+
+// The CivicClerk event a portal link belongs to, or null for any other URL.
+function eventIdOfUrl(url) {
+  const m = /civicclerk\.com\/event\/(\d+)\//i.exec(String(url || ''));
+  return m ? Number(m[1]) : null;
+}
+
 // Merge freshly-fetched API rows over whatever is already in the file.
 //
 // The existing list is NOT disposable: it carries hand-written `note` text and
@@ -125,42 +140,131 @@ function countyRowsFromEvents(events, opts = {}) {
 // live in DocumentCenter, not CivicClerk). So:
 //   • API rows win on the facts they own — time, title, location, civicClerkId;
 //   • a hand-written note survives unless the API supplies one;
-//   • rows the API doesn't know about are KEPT, not deleted;
+//   • rows without a civicClerkId that the API doesn't know about are KEPT;
 //   • anything older than `lookbackDays` ages out.
-// Identity is date + type, so a meeting the county RENAMES updates in place
-// instead of appearing twice.
+//
+// A meeting's identity is its civicClerkId, NOT its date. It used to be
+// date + type, which broke both ways (2026-12-27):
+//   • MOVED: the county moved the Open Space meeting (event 1060) from Dec 28 to
+//     Dec 14. The new date got a new row and the Dec 28 row stayed, unmatched,
+//     so the site listed a meeting that had already been held.
+//   • SAME DAY: a Fair Board meeting added on Dec 14 shared "date + other" with
+//     Open Space, overwrote it, and kept Open Space's agenda link.
+// date + type is still the fallback for hand-typed rows, which have no id.
+//
+// An existing row whose event is missing from the fetch is dropped only when
+// the fetch is known to be complete (`opts.complete`), the row's date is still
+// ahead and inside the fetched range (`opts.through`), and few rows are missing.
+// So a failed, partial or half-empty feed never removes a meeting, and neither
+// does a past meeting's event being taken down later. A cancelled meeting that
+// the county keeps on its calendar keeps its event, so its row stays too.
+//
+// opts.onDrop(row, reason, replacement) reports each removed row; reason is
+// 'moved', 'replaced' or 'removed'.
 function mergeCountyRows(existing, fresh, opts = {}) {
   const lookbackDays = opts.lookbackDays == null ? 21 : opts.lookbackDays;
   const now = opts.now || new Date();
   const cutoff = new Date(now.getTime() - lookbackDays * 86400000);
+  const today = mtDay(now);
+  const through = opts.through ? mtDay(opts.through) : null;
+  const onDrop = opts.onDrop || (() => {});
+  const freshRows = (fresh || []).filter((r) => r && r.date);
+  const freshById = new Map();
+  for (const r of freshRows) if (r.civicClerkId) freshById.set(r.civicClerkId, r);
 
-  const keyOf = (r) => `${r.date}|${r.type || ''}`;
-  const byKey = new Map();
-
-  for (const r of existing || []) {
-    if (!r || !r.date) continue;
-    const d = new Date(r.date);
-    if (isNaN(d) || d < cutoff) continue;
-    byKey.set(keyOf(r), { ...r });
-  }
   // An ABSENT API value must not erase a good existing one. CivicClerk leaves
   // eventLocation empty and the start time at midnight on plenty of events; a
   // naive spread would blank a location and a time that were already correct.
   const isEmpty = (v) => v == null || v === '';
-  for (const r of fresh || []) {
-    const prior = byKey.get(keyOf(r));
-    if (!prior) { byKey.set(keyOf(r), r); continue; }
+  const mergeRow = (prior, r) => {
     const merged = { ...prior };
     for (const [k, v] of Object.entries(r)) {
       if (!isEmpty(v)) merged[k] = v;          // API owns the facts it actually has
     }
-    // agendaUrl/packetUrl are never in `r` (patchAgendaUrls owns them), and a
-    // hand-written note outlives the API's null.
+    // A hand-written note outlives the API's null.
     merged.note = isEmpty(r.note) ? (prior.note ?? null) : r.note;
-    byKey.set(keyOf(r), merged);
+    // Never carry another event's document onto this row.
+    for (const k of ['agendaUrl', 'packetUrl']) {
+      const owner = eventIdOfUrl(merged[k]);
+      if (owner && merged.civicClerkId && owner !== merged.civicClerkId) delete merged[k];
+    }
+    return merged;
+  };
+  const sameSlot = (a, b) => a.date === b.date && (a.type || '') === (b.type || '');
+
+  const priorFor = new Map();   // fresh row → the existing row it updates
+  const kept = [];
+  const missing = [];
+  for (const r of existing || []) {
+    if (!r || !r.date) continue;
+    const d = new Date(r.date);
+    if (isNaN(d) || d < cutoff) continue;
+
+    if (r.civicClerkId) {
+      const f = freshById.get(r.civicClerkId);
+      if (!f) { missing.push(r); continue; }
+      if (f.date === r.date) { priorFor.set(f, r); continue; }
+      // Moved. The new date's row comes from the API. A note typed for the old
+      // date is not carried over, because it may describe the old arrangements.
+      onDrop(r, 'moved', f);
+      if (!priorFor.has(f)) priorFor.set(f, { ...r, date: f.date, note: null });
+      continue;
+    }
+    // Hand-typed row: same day and type. Several unrelated boards share the
+    // type 'other', so prefer the same title and only then a sole candidate.
+    const slot = freshRows.filter((f) => sameSlot(f, r));
+    const f = slot.find((x) => x.title === r.title) || (slot.length === 1 ? slot[0] : null);
+    if (f && !priorFor.has(f)) priorFor.set(f, r);
+    else if (!f) kept.push({ ...r });
   }
 
-  return [...byKey.values()].sort((a, b) => new Date(a.date) - new Date(b.date));
+  // Events the API no longer returns.
+  const gone = [];
+  for (const r of missing) {
+    const iso = isoOfRowDate(r.date);
+    // Deleted and re-entered under a new event number on the same day.
+    const twin = opts.complete && freshRows.find((f) => f.date === r.date
+      && (f.title === r.title || (sameSlot(f, r) && r.type !== 'other')));
+    if (twin) { onDrop(r, 'replaced', twin); continue; }
+    if (opts.complete && iso && iso >= today && through && iso < through) gone.push(r);
+    else kept.push({ ...r });
+  }
+  const upcomingKnown = (existing || []).filter((r) => r && r.civicClerkId && (isoOfRowDate(r.date) || '') >= today).length;
+  if (gone.length > Math.max(2, Math.floor(upcomingKnown / 3))) {
+    console.warn(`  County: ${gone.length} of ${upcomingKnown} upcoming meetings are missing from CivicClerk — too many to trust, keeping them all`);
+    kept.push(...gone.map((r) => ({ ...r })));
+  } else {
+    for (const r of gone) onDrop(r, 'removed', null);
+  }
+
+  const out = [...kept];
+  const listed = new Map();
+  for (const r of freshRows) {
+    const row = mergeRow(priorFor.get(r) || {}, r);
+    // The same meeting entered twice under two event numbers is one card.
+    const same = `${row.date}|${row.time || ''}|${row.title}`;
+    if (listed.has(same)) { out[listed.get(same)] = row; continue; }
+    listed.set(same, out.length);
+    out.push(row);
+  }
+  const mins = (t) => {
+    const x = /(\d{1,2}):(\d{2})\s*([AP])M/i.exec(String(t || ''));
+    return x ? ((+x[1] % 12) + (/p/i.test(x[3]) ? 12 : 0)) * 60 + +x[2] : 1440;
+  };
+  return out.sort((a, b) => new Date(a.date) - new Date(b.date) || mins(a.time) - mins(b.time));
+}
+
+// Summary, preview and agenda-meta keys ("county|YYYY-MM-DD|title") left behind
+// by meetings that mergeCountyRows() dropped. They have to go as well:
+// getCountyCachedMeetings() builds a card from any upcoming county summary that
+// has no row, so a leftover summary would bring the old date straight back, and
+// build-rss-feed.js reads the summaries directly.
+//
+//   dropped: rows reported by onDrop;  rows: the merged list
+function staleCountyKeys(keys, dropped, rows) {
+  const live = new Set((rows || []).map((r) => `county|${isoOfRowDate(r.date)}|${r.title}`));
+  const dead = new Set((dropped || []).map((r) => `county|${isoOfRowDate(r.date)}|${r.title}`));
+  return (keys || []).filter((k) => dead.has(k) && !live.has(k));
 }
 
 // ── Which published file IS the agenda? ────────────────────────────────────
@@ -226,6 +330,6 @@ function describePublishedFiles(publishedFiles) {
 
 module.exports = {
   wallParts, fmtMeetingDate, fmtMeetingTime, countyTypeOf, formatEventLocation,
-  countyRowsFromEvents, mergeCountyRows, MONTHS,
+  countyRowsFromEvents, mergeCountyRows, staleCountyKeys, MONTHS,
   pickAgendaFile, pickPacketFile, describePublishedFiles, COUNTY_PORTAL_BASE,
 };
