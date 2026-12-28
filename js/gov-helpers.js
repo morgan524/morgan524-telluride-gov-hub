@@ -5481,43 +5481,7 @@ const BEACON_EVENTS = [
   {
     title: "Weekly Young Adult Gathering",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Gathering downstairs at The Well for food, conversation, and bible study.",
-    date: "2026-12-22",
-    time: "6:00 PM",
-    source: "beacon",
-    sourceLabel: "Beacon",
-    category: "Community Event",
-    location: "The Well, 122 S Aspen",
-    imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
-  },
-  {
-    title: "Moonlight Skin and Skis",
-    link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Uphill skin to the top of lift 10; no experience necessary. $10 equipment rentals available.",
-    date: "2026-12-25",
-    time: "",
-    source: "beacon",
-    sourceLabel: "Beacon",
-    category: "Community Event",
-    location: "Lift 10, Telluride",
-    imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
-  },
-  {
-    title: "Ski and Board Days",
-    link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Once a week young adults gather over lunch to ski and board together.",
-    date: "2026-12-25",
-    time: "11:00 AM-1:00 PM",
-    source: "beacon",
-    sourceLabel: "Beacon",
-    category: "Community Event",
-    location: "Beacon, Telluride",
-    imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
-  },
-  {
-    title: "Weekly Young Adult Gathering",
-    link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Gathering downstairs at The Well for food, conversation, and bible study.",
+    description: "Gather for food, conversation and bible study downstairs at The Well.",
     date: "2026-12-29",
     time: "6:00 PM",
     source: "beacon",
@@ -5531,7 +5495,7 @@ const BEACON_EVENTS = [
     link: "https://www.beacontelluride.com/upcoming-events",
     description: "Once a week young adults gather over lunch to ski and board together.",
     date: "2027-01-01",
-    time: "11:00 AM-1:00 PM",
+    time: "11:00-1:00 PM",
     source: "beacon",
     sourceLabel: "Beacon",
     category: "Community Event",
@@ -5541,7 +5505,7 @@ const BEACON_EVENTS = [
   {
     title: "Weekly Young Adult Gathering",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Gathering downstairs at The Well for food, conversation, and bible study.",
+    description: "Gather for food, conversation and bible study downstairs at The Well.",
     date: "2027-01-05",
     time: "6:00 PM",
     source: "beacon",
@@ -5553,7 +5517,7 @@ const BEACON_EVENTS = [
   {
     title: "Meal Prep/Cooking Classes",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Meal prep and cooking classes held at AH HAA School for the Arts; times vary by session (5-8 pm, 6-8 pm, or 5:30-8:30 pm).",
+    description: "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary by date: Dec 11 5-8 pm, Jan 6 6-8 pm, Jan 24 5-8 pm, Feb 3 5-8 pm, Feb 16 5:30-8:30 pm.",
     date: "2027-01-06",
     time: "",
     source: "beacon",
@@ -5579,7 +5543,7 @@ const BEACON_EVENTS = [
     link: "https://www.beacontelluride.com/upcoming-events",
     description: "Once a week young adults gather over lunch to ski and board together.",
     date: "2027-01-08",
-    time: "11:00 AM-1:00 PM",
+    time: "11:00-1:00 PM",
     source: "beacon",
     sourceLabel: "Beacon",
     category: "Community Event",
@@ -5589,7 +5553,7 @@ const BEACON_EVENTS = [
   {
     title: "Weekly Young Adult Gathering",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Gathering downstairs at The Well for food, conversation, and bible study.",
+    description: "Gather for food, conversation and bible study downstairs at The Well.",
     date: "2027-01-12",
     time: "6:00 PM",
     source: "beacon",
@@ -5601,13 +5565,13 @@ const BEACON_EVENTS = [
   {
     title: "Coffeehouse Nights",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Good coffee, games, and local community gathering; locations rotate between The Coffee Cowboy and The Well.",
+    description: "Good coffee, games, and local community gathering. Held at The Coffee Cowboy (Dec 12) and The Well (Jan 15, Jan 29).",
     date: "2027-01-15",
     time: "7:00-9:00 PM",
     source: "beacon",
     sourceLabel: "Beacon",
     category: "Community Event",
-    location: "The Coffee Cowboy / The Well",
+    location: "Beacon, Telluride",
     imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
   },
   {
@@ -5615,7 +5579,7 @@ const BEACON_EVENTS = [
     link: "https://www.beacontelluride.com/upcoming-events",
     description: "Once a week young adults gather over lunch to ski and board together.",
     date: "2027-01-15",
-    time: "11:00 AM-1:00 PM",
+    time: "11:00-1:00 PM",
     source: "beacon",
     sourceLabel: "Beacon",
     category: "Community Event",
@@ -5625,7 +5589,7 @@ const BEACON_EVENTS = [
   {
     title: "Weekly Young Adult Gathering",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Gathering downstairs at The Well for food, conversation, and bible study.",
+    description: "Gather for food, conversation and bible study downstairs at The Well.",
     date: "2027-01-19",
     time: "6:00 PM",
     source: "beacon",
@@ -5643,7 +5607,7 @@ const BEACON_EVENTS = [
     source: "beacon",
     sourceLabel: "Beacon",
     category: "Community Event",
-    location: "Lift 10, Telluride",
+    location: "Beacon, Telluride",
     imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
   },
   {
@@ -5663,7 +5627,7 @@ const BEACON_EVENTS = [
     link: "https://www.beacontelluride.com/upcoming-events",
     description: "Once a week young adults gather over lunch to ski and board together.",
     date: "2027-01-22",
-    time: "11:00 AM-1:00 PM",
+    time: "11:00-1:00 PM",
     source: "beacon",
     sourceLabel: "Beacon",
     category: "Community Event",
@@ -5673,7 +5637,7 @@ const BEACON_EVENTS = [
   {
     title: "Meal Prep/Cooking Classes",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Meal prep and cooking classes held at AH HAA School for the Arts; times vary by session (5-8 pm, 6-8 pm, or 5:30-8:30 pm).",
+    description: "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary by date: Dec 11 5-8 pm, Jan 6 6-8 pm, Jan 24 5-8 pm, Feb 3 5-8 pm, Feb 16 5:30-8:30 pm.",
     date: "2027-01-24",
     time: "",
     source: "beacon",
@@ -5685,7 +5649,7 @@ const BEACON_EVENTS = [
   {
     title: "Weekly Young Adult Gathering",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Gathering downstairs at The Well for food, conversation, and bible study.",
+    description: "Gather for food, conversation and bible study downstairs at The Well.",
     date: "2027-01-26",
     time: "6:00 PM",
     source: "beacon",
@@ -5697,21 +5661,9 @@ const BEACON_EVENTS = [
   {
     title: "Coffeehouse Nights",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Good coffee, games, and local community gathering; locations rotate between The Coffee Cowboy and The Well.",
+    description: "Good coffee, games, and local community gathering. Held at The Coffee Cowboy (Dec 12) and The Well (Jan 15, Jan 29).",
     date: "2027-01-29",
     time: "7:00-9:00 PM",
-    source: "beacon",
-    sourceLabel: "Beacon",
-    category: "Community Event",
-    location: "The Coffee Cowboy / The Well",
-    imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
-  },
-  {
-    title: "Ski and Board Days",
-    link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Once a week young adults gather over lunch to ski and board together.",
-    date: "2027-01-29",
-    time: "11:00 AM-1:00 PM",
     source: "beacon",
     sourceLabel: "Beacon",
     category: "Community Event",
@@ -5719,9 +5671,33 @@ const BEACON_EVENTS = [
     imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
   },
   {
+    title: "Ski and Board Days",
+    link: "https://www.beacontelluride.com/upcoming-events",
+    description: "Once a week young adults gather over lunch to ski and board together.",
+    date: "2027-01-29",
+    time: "11:00-1:00 PM",
+    source: "beacon",
+    sourceLabel: "Beacon",
+    category: "Community Event",
+    location: "Beacon, Telluride",
+    imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
+  },
+  {
+    title: "Weekly Young Adult Gathering",
+    link: "https://www.beacontelluride.com/upcoming-events",
+    description: "Gather for food, conversation and bible study downstairs at The Well.",
+    date: "2027-02-02",
+    time: "6:00 PM",
+    source: "beacon",
+    sourceLabel: "Beacon",
+    category: "Community Event",
+    location: "The Well, 122 S Aspen",
+    imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
+  },
+  {
     title: "Meal Prep/Cooking Classes",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Meal prep and cooking classes held at AH HAA School for the Arts; times vary by session (5-8 pm, 6-8 pm, or 5:30-8:30 pm).",
+    description: "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary by date: Dec 11 5-8 pm, Jan 6 6-8 pm, Jan 24 5-8 pm, Feb 3 5-8 pm, Feb 16 5:30-8:30 pm.",
     date: "2027-02-03",
     time: "",
     source: "beacon",
@@ -5743,6 +5719,18 @@ const BEACON_EVENTS = [
     imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
   },
   {
+    title: "Ski and Board Days",
+    link: "https://www.beacontelluride.com/upcoming-events",
+    description: "Once a week young adults gather over lunch to ski and board together.",
+    date: "2027-02-05",
+    time: "11:00-1:00 PM",
+    source: "beacon",
+    sourceLabel: "Beacon",
+    category: "Community Event",
+    location: "Beacon, Telluride",
+    imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
+  },
+  {
     title: "Dodgeball Tournament",
     link: "https://www.beacontelluride.com/upcoming-events",
     description: "A dodgeball tournament open to the community.",
@@ -5757,7 +5745,7 @@ const BEACON_EVENTS = [
   {
     title: "Meal Prep/Cooking Classes",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "Meal prep and cooking classes held at AH HAA School for the Arts; times vary by session (5-8 pm, 6-8 pm, or 5:30-8:30 pm).",
+    description: "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary by date: Dec 11 5-8 pm, Jan 6 6-8 pm, Jan 24 5-8 pm, Feb 3 5-8 pm, Feb 16 5:30-8:30 pm.",
     date: "2027-02-16",
     time: "",
     source: "beacon",
@@ -5775,7 +5763,7 @@ const BEACON_EVENTS = [
     source: "beacon",
     sourceLabel: "Beacon",
     category: "Community Event",
-    location: "Lift 10, Telluride",
+    location: "Beacon, Telluride",
     imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
   },
   {
@@ -5823,15 +5811,15 @@ const BEACON_EVENTS = [
     source: "beacon",
     sourceLabel: "Beacon",
     category: "Community Event",
-    location: "Lift 10, Telluride",
+    location: "Beacon, Telluride",
     imageUrl: "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp"
   },
   {
     title: "Bi-Weekly Friday Feast – Luau at Lift Ops",
     link: "https://www.beacontelluride.com/upcoming-events",
-    description: "A Luau edition of the free Friday Feast dinner for seasonal workers, held at Lift Ops.",
+    description: "A free home cooked dinner event for lifties and seasonal workers, with a Luau theme at Lift Ops.",
     date: "2027-04-02",
-    time: "11:00 AM-1:00 PM",
+    time: "11:00-1:00 PM",
     source: "beacon",
     sourceLabel: "Beacon",
     category: "Community Event",

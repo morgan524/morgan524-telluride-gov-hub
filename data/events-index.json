@@ -128,7 +128,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
     "category": "",
     "source": "Telluride.com",
-    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
+    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the Sheridan Arts Foundation non-profit.",
     "type": "Music"
   },
   {
@@ -236,7 +236,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Gathering downstairs at The Well for food, conversation, and bible study.",
+    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
     "type": "Food & Drink"
   },
   {
@@ -277,7 +277,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
     "category": "",
     "source": "Telluride.com",
-    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
+    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the Sheridan Arts Foundation non-profit.",
     "type": "Music"
   },
   {
@@ -383,7 +383,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/livemusic.jpg",
     "category": "",
     "source": "Telluride.com",
-    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
+    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the Sheridan Arts Foundation non-profit.",
     "type": "Music"
   },
   {
@@ -560,7 +560,7 @@
     "title": "Ski and Board Days",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-01",
-    "time": "11:00 AM-1:00 PM",
+    "time": "11:00-1:00 PM",
     "location": "Beacon, Telluride",
     "town": "Telluride",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
@@ -737,7 +737,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/theater.jpg",
     "category": "",
     "source": "Telluride.com",
-    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
+    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the Sheridan Arts Foundation non-profit.",
     "type": "Arts & Film"
   },
   {
@@ -816,7 +816,7 @@
     "img": "https://livabletelluride.org/assets/digest/fallbacks/theater.jpg",
     "category": "",
     "source": "Telluride.com",
-    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the non-profit Sheridan Arts Foundation.",
+    "desc": "Five nights of world-class entertainment at the historic Sheridan Opera House as part of the largest fundraiser of the year for the Sheridan Arts Foundation non-profit.",
     "type": "Arts & Film"
   },
   {
@@ -934,7 +934,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Gathering downstairs at The Well for food, conversation, and bible study.",
+    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
     "type": "Food & Drink"
   },
   {
@@ -1093,7 +1093,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts; times vary by session (5-8 pm, 6-8 pm, or 5:30-8:30 pm).",
+    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary by date: Dec 11 5-8 pm, Jan 6 6-8 pm, Jan 24 5-8 pm, Feb 3 5-8 pm, Feb 16 5:30-8:30 pm.",
     "type": "Community"
   },
   {
@@ -1218,7 +1218,7 @@
     "title": "Ski and Board Days",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-08",
-    "time": "11:00 AM-1:00 PM",
+    "time": "11:00-1:00 PM",
     "location": "Beacon, Telluride",
     "town": "Telluride",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
@@ -1593,7 +1593,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Gathering downstairs at The Well for food, conversation, and bible study.",
+    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
     "type": "Food & Drink"
   },
   {
@@ -1772,7 +1772,7 @@
     "title": "Ski and Board Days",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-15",
-    "time": "11:00 AM-1:00 PM",
+    "time": "11:00-1:00 PM",
     "location": "Beacon, Telluride",
     "town": "Telluride",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
@@ -1800,12 +1800,12 @@
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-15",
     "time": "7:00-9:00 PM",
-    "location": "The Coffee Cowboy / The Well",
-    "town": "",
+    "location": "Beacon, Telluride",
+    "town": "Telluride",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Good coffee, games, and local community gathering; locations rotate between The Coffee Cowboy and The Well.",
+    "desc": "Good coffee, games, and local community gathering. Held at The Coffee Cowboy (Dec 12) and The Well (Jan 15, Jan 29).",
     "type": "Community"
   },
   {
@@ -1950,7 +1950,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Gathering downstairs at The Well for food, conversation, and bible study.",
+    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
     "type": "Food & Drink"
   },
   {
@@ -2023,7 +2023,7 @@
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-20",
     "time": "",
-    "location": "Lift 10, Telluride",
+    "location": "Beacon, Telluride",
     "town": "Telluride",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
@@ -2127,7 +2127,7 @@
     "title": "Ski and Board Days",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-22",
-    "time": "11:00 AM-1:00 PM",
+    "time": "11:00-1:00 PM",
     "location": "Beacon, Telluride",
     "town": "Telluride",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
@@ -2290,7 +2290,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts; times vary by session (5-8 pm, 6-8 pm, or 5:30-8:30 pm).",
+    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary by date: Dec 11 5-8 pm, Jan 6 6-8 pm, Jan 24 5-8 pm, Feb 3 5-8 pm, Feb 16 5:30-8:30 pm.",
     "type": "Community"
   },
   {
@@ -2356,7 +2356,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Gathering downstairs at The Well for food, conversation, and bible study.",
+    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
     "type": "Food & Drink"
   },
   {
@@ -2429,7 +2429,7 @@
     "title": "Ski and Board Days",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-29",
-    "time": "11:00 AM-1:00 PM",
+    "time": "11:00-1:00 PM",
     "location": "Beacon, Telluride",
     "town": "Telluride",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
@@ -2443,12 +2443,12 @@
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-29",
     "time": "7:00-9:00 PM",
-    "location": "The Coffee Cowboy / The Well",
-    "town": "",
+    "location": "Beacon, Telluride",
+    "town": "Telluride",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Good coffee, games, and local community gathering; locations rotate between The Coffee Cowboy and The Well.",
+    "desc": "Good coffee, games, and local community gathering. Held at The Coffee Cowboy (Dec 12) and The Well (Jan 15, Jan 29).",
     "type": "Community"
   },
   {
@@ -2543,6 +2543,19 @@
     "type": "Arts & Film"
   },
   {
+    "title": "Weekly Young Adult Gathering",
+    "href": "https://www.beacontelluride.com/upcoming-events",
+    "date": "2027-02-02",
+    "time": "6:00 PM",
+    "location": "The Well, 122 S Aspen",
+    "town": "",
+    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
+    "category": "Community Event",
+    "source": "Beacon",
+    "desc": "Gather for food, conversation and bible study downstairs at The Well.",
+    "type": "Food & Drink"
+  },
+  {
     "title": "Brainstory",
     "href": "https://www.alibitelluride.com/calendar#eca-event=brainstory",
     "date": "2027-02-02",
@@ -2630,7 +2643,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts; times vary by session (5-8 pm, 6-8 pm, or 5:30-8:30 pm).",
+    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary by date: Dec 11 5-8 pm, Jan 6 6-8 pm, Jan 24 5-8 pm, Feb 3 5-8 pm, Feb 16 5:30-8:30 pm.",
     "type": "Community"
   },
   {
@@ -2645,6 +2658,19 @@
     "source": "Telluride.com",
     "desc": "Vandelux takes the plaza for a DJ set, with support from systrom also performing a DJ set. The event brings live electronic music to an outdoor Telluride venue in the heart of winter.",
     "type": "Music"
+  },
+  {
+    "title": "Ski and Board Days",
+    "href": "https://www.beacontelluride.com/upcoming-events",
+    "date": "2027-02-05",
+    "time": "11:00-1:00 PM",
+    "location": "Beacon, Telluride",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
+    "category": "Community Event",
+    "source": "Beacon",
+    "desc": "Once a week young adults gather over lunch to ski and board together.",
+    "type": "Community"
   },
   {
     "title": "Bi-Weekly Friday Feast",
@@ -2919,7 +2945,7 @@
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
     "source": "Beacon",
-    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts; times vary by session (5-8 pm, 6-8 pm, or 5:30-8:30 pm).",
+    "desc": "Meal prep and cooking classes held at AH HAA School for the Arts. Times vary by date: Dec 11 5-8 pm, Jan 6 6-8 pm, Jan 24 5-8 pm, Feb 3 5-8 pm, Feb 16 5:30-8:30 pm.",
     "type": "Community"
   },
   {
@@ -2953,7 +2979,7 @@
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-02-17",
     "time": "",
-    "location": "Lift 10, Telluride",
+    "location": "Beacon, Telluride",
     "town": "Telluride",
     "img": "https://livabletelluride.org/logo/Telluride%20-%20Beacon.webp",
     "category": "Community Event",
