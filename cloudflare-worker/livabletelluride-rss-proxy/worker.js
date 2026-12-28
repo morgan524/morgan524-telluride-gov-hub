@@ -1237,14 +1237,14 @@ async function handlePlanComment(request, env, ctx) {
 }
 
 // ── GET/POST /plan-comment-confirm ──
-function pcPage(title, inner) {
+function pcPage(title, inner, lang = "en") {
   return new Response(
-    "<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>" +
+    "<!doctype html><html lang=" + lang + "><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>" +
     "<meta name=robots content=noindex><title>" + pcEsc(title) + " | Livable Telluride Plan</title>" +
     "<body style='font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:600px;margin:48px auto;padding:0 22px;color:#1a2e29;font-size:17px;line-height:1.6'>" +
     "<p style='font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:#2f7a5f;font-weight:700;margin:0'>Livable Telluride Plan</p>" +
     "<h1 style='color:#21443c;font-size:28px;line-height:1.2;margin:6px 0 18px'>" + pcEsc(title) + "</h1>" + inner +
-    "<p style='margin-top:30px'><a href='" + PC_SITE + "' style='color:#2f7a5f;font-size:17px'>Open Community Discussion &rarr;</a></p></body></html>",
+    "<p style='margin-top:30px'><a href='" + PC_SITE + "' style='color:#2f7a5f;font-size:17px'>" + (lang === "es" ? "Abrir la discusión comunitaria (en inglés)" : "Open Community Discussion") + " &rarr;</a></p></body></html>",
     { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "Referrer-Policy": "no-referrer" } });
 }
 async function handlePlanCommentConfirm(request, env) {
@@ -1400,7 +1400,7 @@ async function handlePlanCommentAgree(request, env) {
 const PS_COLLECTION = "plan_survey";
 const PS_SCALES = ["b_housing", "b_intown", "b_parking", "b_cost", "car_fit_lt", "car_fit_town", "sh_fit_lt", "sh_fit_town"];
 const PS_REQUIRED = ["lives", "age", "housing", "affordable_amount", "car_choice", "sh_parking", "support_carhenge", "support_shandoka", "identity"];
-const PS_SINGLE = [...PS_REQUIRED, ...PS_SCALES, "years", "work", "travel", "affordable_support", "budget_first", "covenant_shandoka", "covenant_carhenge", "pk_days", "pk_where", "pk_time", "pk_full"];
+const PS_SINGLE = [...PS_REQUIRED, ...PS_SCALES, "years", "work", "travel", "affordable_support", "budget_first", "covenant_shandoka", "covenant_carhenge", "pk_days", "pk_where", "pk_time", "pk_full", "lang"];
 const PS_MULTI = ["car_factors", "sh_factors", "pk_when", "pk_silverjack"];
 const PS_POINTS = ["a_housing", "a_parking", "a_gondola", "a_wastewater", "a_parks_rec", "a_heritage_arts", "a_childcare_programs", "a_save_debt"];
 const PS_TEXT = ["open_right", "open_worry", "open_bias"];
@@ -1425,16 +1425,31 @@ const psUpdate = (env, id, data) => pcFs(env,
   { method: "PATCH", body: JSON.stringify({ fields: pcEncode(data) }) });
 const psSign = (env, id, exp) => modSign(env, "plan-survey|" + id + "|" + exp);
 
-function psEmailHtml(name, link) {
+// Email and confirmation-page text, English and Spanish ("lang" on the response picks one).
+const PS_MSG = {
+  en: { subject: "Confirm your survey answers", hello: "Hello", ask: "Thank you for taking the Carhenge and Shandoka Lot L survey. Please confirm that these answers came from you, so they can be counted as verified.",
+    button: "Confirm my answers", small: "The link works for seven days. If you did not take this survey, ignore this message and the answers will not be counted. Your email address is never shown or shared.",
+    already: ["Already confirmed", "Your answers are counted as verified. Thank you."], replaced: ["Replaced by newer answers", "You confirmed a newer set of answers, and those are the ones we count."],
+    expired: ["This link has expired", "Confirmation links work for seven days. You are welcome to take the survey again."], confirm: ["Confirm your survey answers", "Press the button to count your answers as verified. Your email address is never shown or shared."],
+    done: ["Your answers are confirmed", "Thank you. Your answers are now counted as verified."] },
+  es: { subject: "Confirme sus respuestas a la encuesta", hello: "Hola", ask: "Gracias por responder la encuesta sobre Carhenge y Shandoka Lote L. Por favor, confirme que estas respuestas son suyas para que podamos contarlas como verificadas.",
+    button: "Confirmar mis respuestas", small: "El enlace funciona durante siete días. Si usted no respondió esta encuesta, ignore este mensaje y las respuestas no se contarán. Su correo electrónico nunca se muestra ni se comparte.",
+    already: ["Ya confirmadas", "Sus respuestas se cuentan como verificadas. Gracias."], replaced: ["Reemplazadas por respuestas más recientes", "Usted confirmó otras respuestas más recientes, y esas son las que contamos."],
+    expired: ["Este enlace ha vencido", "Los enlaces de confirmación funcionan durante siete días. Puede responder la encuesta otra vez si lo desea."], confirm: ["Confirme sus respuestas a la encuesta", "Presione el botón para que sus respuestas se cuenten como verificadas. Su correo electrónico nunca se muestra ni se comparte."],
+    done: ["Sus respuestas están confirmadas", "Gracias. Sus respuestas ahora se cuentan como verificadas."] },
+};
+const psMsg = (answers) => PS_MSG[answers && answers.lang === "Spanish" ? "es" : "en"];
+
+function psEmailHtml(name, link, m = PS_MSG.en) {
   return `<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:580px;margin:0 auto;color:#1a2e29;font-size:17px;line-height:1.55">
   <div style="background:#21443c;color:#ffffff;padding:20px 24px;border-radius:8px 8px 0 0">
     <div style="font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:#e7b24a">Livable Telluride Plan</div>
-    <div style="font-size:21px;font-weight:700;margin-top:4px">Confirm your survey answers</div></div>
+    <div style="font-size:21px;font-weight:700;margin-top:4px">${m.subject}</div></div>
   <div style="border:1px solid #e6e9e6;border-top:0;border-radius:0 0 8px 8px;padding:22px 24px">
-    <p style="margin:0 0 16px">Hello ${pcEsc(name)},</p>
-    <p style="margin:0 0 18px">Thank you for taking the Carhenge and Shandoka Lot L survey. Please confirm that these answers came from you, so they can be counted as verified.</p>
-    <p style="margin:0 0 18px"><a href="${pcEsc(link)}" style="display:inline-block;background:#21443c;color:#ffffff;text-decoration:none;font-weight:700;font-size:17px;padding:14px 26px;border-radius:8px">Confirm my answers</a></p>
-    <p style="font-size:16px;color:#41514b;margin:22px 0 0">The link works for seven days. If you did not take this survey, ignore this message and the answers will not be counted. Your email address is never shown or shared.</p>
+    <p style="margin:0 0 16px">${m.hello} ${pcEsc(name)},</p>
+    <p style="margin:0 0 18px">${m.ask}</p>
+    <p style="margin:0 0 18px"><a href="${pcEsc(link)}" style="display:inline-block;background:#21443c;color:#ffffff;text-decoration:none;font-weight:700;font-size:17px;padding:14px 26px;border-radius:8px">${m.button}</a></p>
+    <p style="font-size:16px;color:#41514b;margin:22px 0 0">${m.small}</p>
   </div></div>`;
 }
 
@@ -1483,7 +1498,8 @@ async function handlePlanSurvey(request, env) {
   if (!named) return json({ ok: true, pending: false });
   try {
     const link = new URL(request.url).origin + "/plan-survey-confirm?id=" + id + "&exp=" + exp + "&sig=" + (await psSign(env, id, exp));
-    await pcSendEmail(env, email, "Confirm your survey answers", psEmailHtml(name, link));
+    const m = psMsg(answers);
+    await pcSendEmail(env, email, m.subject, psEmailHtml(name, link, m));
   } catch (e) {
     return json({ ok: false, msg: "We couldn't send the confirmation email. Please check the address and press Finish again." }, 502);
   }
@@ -1503,13 +1519,15 @@ async function handlePlanSurveyConfirm(request, env) {
   try {
     const r = await psGet(env, id);
     if (!r) return pcPage("Answers not found", "<p>These answers are no longer waiting to be confirmed.</p>");
-    if (r.status === "verified") return pcPage("Already confirmed", "<p>Your answers are counted as verified. Thank you.</p>");
-    if (r.status !== "pending") return pcPage("Replaced by newer answers", "<p>You confirmed a newer set of answers, and those are the ones we count.</p>");
-    if (Date.now() > Number(exp)) return pcPage("This link has expired", "<p>Confirmation links work for seven days. You are welcome to take the survey again.</p>");
+    let a; try { a = JSON.parse(r.answers); } catch (_) { a = null; }
+    const m = psMsg(a), page = ([title, text], extra) => pcPage(title, "<p>" + text + "</p>" + (extra || ""), m === PS_MSG.es ? "es" : "en");
+    if (r.status === "verified") return page(m.already);
+    if (r.status !== "pending") return page(m.replaced);
+    if (Date.now() > Number(exp)) return page(m.expired);
     if (request.method === "GET") {
-      return pcPage("Confirm your survey answers", "<p>Press the button to count your answers as verified. Your email address is never shown or shared.</p><form method=post>" +
+      return page(m.confirm, "<form method=post>" +
         "<input type=hidden name=id value='" + pcEsc(id) + "'><input type=hidden name=exp value='" + pcEsc(exp) + "'><input type=hidden name=sig value='" + pcEsc(sig) + "'>" +
-        "<button style='font:inherit;font-weight:700;cursor:pointer;padding:13px 24px;border-radius:8px;background:#21443c;color:#fff;border:2px solid #21443c'>Confirm my answers</button></form>");
+        "<button style='font:inherit;font-weight:700;cursor:pointer;padding:13px 24px;border-radius:8px;background:#21443c;color:#fff;border:2px solid #21443c'>" + m.button + "</button></form>");
     }
     const same = await pcFs(env, ":runQuery", { method: "POST", body: JSON.stringify({ structuredQuery: { from: [{ collectionId: PS_COLLECTION }],
       where: { fieldFilter: { field: { fieldPath: "email" }, op: "EQUAL", value: { stringValue: r.email } } }, limit: 50 } }) });
@@ -1518,7 +1536,7 @@ async function handlePlanSurveyConfirm(request, env) {
       const other = x.document && x.document.name.split("/").pop();
       if (other && other !== id && pcDecode(x.document).status === "verified") await psUpdate(env, other, { status: "replaced" });
     }
-    return pcPage("Your answers are confirmed", "<p>Thank you. Your answers are now counted as verified.</p>");
+    return page(m.done);
   } catch (e) {
     return pcPage("Something went wrong", "<p>We couldn't confirm your answers. Please use the link in your email again in a few minutes.</p>");
   }

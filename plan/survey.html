@@ -6,6 +6,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:#f7f8f6;color:#22313a;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
 header.top{background:var(--ink);color:#fff;padding:14px 20px}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:14px}#lang{flex:none;min-width:104px;background:#fff;color:var(--ink);border-color:#fff}#lang:focus-visible{outline:3px solid #f5c52c;outline-offset:2px}
 header.top b{letter-spacing:.06em;font-size:15.5px}
 header.top span{display:block;font-size:15.5px;opacity:.8}
 main{max-width:860px;margin:0 auto;padding:22px 18px 80px}
@@ -61,9 +62,9 @@ dialog::backdrop{background:rgba(10,20,25,.7)}
 .badge{position:absolute;top:10px;left:10px;z-index:1;background:#fff;color:var(--green);border:2px solid var(--green);border-radius:6px;padding:2px 9px;font-size:15.5px;font-weight:700;pointer-events:none}.town .badge{left:auto;right:10px;color:var(--town);border-color:var(--town)}figure.wide img{aspect-ratio:900/488}figure.tall img{aspect-ratio:951/754}figure.court img{aspect-ratio:1617/972}figure img[src*="town-carhenge-river-view"]{object-position:center 62%}
 @media(max-width:560px){.alloc{grid-template-columns:minmax(0,1fr) auto!important}.alloc label{grid-column:1/-1;margin-top:8px}.alloc input{grid-column:1!important;width:100%;min-width:0}}
 </style></head><body>
-<header class="top"><b>LIVABLE TELLURIDE PLAN</b><span>Community survey: Carhenge and Shandoka Lot L</span></header>
+<header class="top"><div><b>LIVABLE TELLURIDE PLAN</b><span>Community survey: Carhenge and Shandoka Lot L</span></div><button type="button" id="lang" lang="es">Español</button></header>
 <main>
-<div class="note" id="where">Step 1 of 8</div><div class="progress"><i id="bar"></i></div>
+<div class="note" id="where" data-dyn>Step 1 of 8</div><div class="progress"><i id="bar"></i></div>
 <form id="f" class="card" novalidate>
 
 <section class="step" data-title="Welcome">
@@ -93,7 +94,7 @@ dialog::backdrop{background:rgba(10,20,25,.7)}
 <div data-scale="b_intown">That housing should be built inside the town of Telluride, even if it means larger buildings.</div>
 <div data-scale="b_parking">Telluride needs more public parking than it has today.</div>
 <div data-scale="b_cost">I would want to know the full cost before supporting any public project.</div></div>
-<div class="q"><b>If the Town had “100 points” of new money to spend, how would you divide it?</b><p class="note">Move the sliders until the total is 100, or leave them all at 0 to skip this question.</p><div class="alloc" id="alloc"></div><div class="total" id="alloc-total" aria-live="polite"></div></div>
+<div class="q"><b>If the Town had “100 points” of new money to spend, how would you divide it?</b><p class="note">Move the sliders until the total is 100, or leave them all at 0 to skip this question.</p><div class="alloc" id="alloc"></div><div class="total" id="alloc-total" data-dyn aria-live="polite"></div></div>
 <div class="q"><b>Should Town Council approve a publicly available working budget for Carhenge and Shandoka before P&amp;Z and HARC complete their reviews?</b><div class="opts" data-radio="budget_first">Yes|No|Not sure</div></div>
 </section>
 
@@ -156,16 +157,21 @@ dialog::backdrop{background:rgba(10,20,25,.7)}
 </section>
 
 <section class="step" data-title="Done">
-<h2>Thank you</h2><p id="done">Your answers have been saved.</p>
+<h2>Thank you</h2><p id="done" data-dyn>Your answers have been saved.</p>
 <div class="info"><b>Want the full picture?</b> Every drawing, render and 3D model is on the <a href="carhenge.html" target="_blank" rel="noopener">Carhenge page</a> and the <a href="shandoka.html" target="_blank" rel="noopener">Shandoka Lot L page</a>.</div>
 </section>
 
 <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
-<div class="err" id="err" role="alert">Please answer the required questions on this page.</div>
-<div class="nav"><button type="button" class="back" id="back">Back</button><button type="button" id="next">Next</button></div>
+<div class="err" id="err" data-dyn role="alert">Please answer the required questions on this page.</div>
+<div class="nav"><button type="button" class="back" id="back">Back</button><button type="button" id="next" data-dyn>Next</button></div>
 </form></main>
 <dialog id="zoom"><img alt=""></dialog>
+<script src="survey-es.js?v=1"></script>
 <script>
+// Spanish button: only the text on screen changes. Saved answers stay in English, so both languages count together.
+const q=new URLSearchParams(location.search),ES=window.SURVEY_ES||{};let lang="en";
+try{lang=localStorage.getItem("plan-survey-lang")==="es"?"es":"en"}catch{}if(q.has("lang"))lang=q.get("lang")==="es"?"es":"en";
+const t=(en,v={},where="")=>{const x=lang==="es"?ES[where+"::"+en]||ES[en]||en:en;return x.replace(/\{(\w)\}/g,(m,k)=>k in v?v[k]:m)};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const order={};
@@ -187,7 +193,7 @@ sh:{
  lt:{eye:[["shandoka-aerial","From above"],["shandoka-corner","Mahoney Drive and Black Bear Road corner"]],who:"Livable Telluride's design",facts:["390","60 more spaces","None","Rooftop park and field, pavilion, river walkway","5 ft below grade","643 spaces, 25 more than today"]},
  rows:["Parking spaces","Change from today (330 spaces)","Homes","Other uses","Lowest parking level","Parking at both lots combined (618 spaces today)"]}};
 for(const [k,s] of Object.entries(sites)){order[k+"_designs"]={first:ab[0],second:ab[1]};
- const figs=d=>s[d].eye.map(([f,c])=>`<figure class="${k==="sh"?"wide":"court"}"><span class="badge">${d==="lt"?"Livable Telluride Design":"Town Design"}</span><img src="assets/survey/${f}.jpg?s=9" loading="lazy" alt="${s[d].who}: ${c}"><figcaption>${c}</figcaption></figure>`).join("");
+ const figs=d=>s[d].eye.map(([f,c])=>`<figure class="${k==="sh"?"wide":"court"}"><span class="badge">${d==="lt"?"Livable Telluride Design":"Town Design"}</span><img src="assets/survey/${f}.jpg?s=9" loading="lazy" alt="${s[d].who}: ${c}" data-alt="${s[d].who}|${c}"><figcaption>${c}</figcaption></figure>`).join("");
  const fit=d=>`<div class="scale">${["Very well","Fairly well","Neutral","Poorly","Very poorly","Not sure"].map(l=>`<label><input type="radio" name="${k}_fit_${d}" value="${l}">${l}</label>`).join("")}</div>`;
  $("#"+k+"-designs").innerHTML=ab.map(d=>`<div class="col design ${d}"><h3>${s[d].who}</h3><div class="side">${figs(d)}</div><p class="ask">How well does this design fit Telluride?</p>${fit(d)}</div>`).join("");
  ab.forEach((d,i)=>$$(`[data-who="${k}-${"AB"[i]}"]`).forEach(h=>h.textContent=s[d].who));
@@ -196,7 +202,7 @@ for(const [k,s] of Object.entries(sites)){order[k+"_designs"]={first:ab[0],secon
 const cats=shuffle([["a_housing","New housing for the local workforce"],["a_parking","A new parking structure"],["a_gondola","A new high capacity gondola"],["a_wastewater","New larger-capacity wastewater plant"],["a_parks_rec","Parks, trails, open space and recreation"],["a_heritage_arts","Historic preservation, arts and culture"],["a_childcare_programs","Childcare and community programs"]]).concat([["a_save_debt","None of these: save it or pay down Town debt"]]);
 $("#alloc").innerHTML=cats.map(([n,l])=>`<label for="${n}">${l}</label><input type="range" id="${n}" name="${n}" min="0" max="100" step="5" value="0"><output>0</output>`).join("");
 const allocSum=()=>cats.reduce((t,[n])=>t+ +$("#"+n).value,0);
-function allocShow(){cats.forEach(([n])=>$("#"+n).nextElementSibling.textContent=$("#"+n).value);const t=allocSum(),el=$("#alloc-total");el.textContent=t===100?"✓ 100% reached. To give one item more, lower another first.":`Total: ${t} of 100`+(t?` (${100-t} left)`:" (skipped)");el.classList.toggle("done",t===100)}
+function allocShow(){cats.forEach(([n])=>$("#"+n).nextElementSibling.textContent=$("#"+n).value);const n=allocSum(),el=$("#alloc-total");el.textContent=n===100?t("✓ 100% reached. To give one item more, lower another first."):t("Total: {a} of 100",{a:n})+" "+(n?t("({a} left)",{a:100-n}):t("(skipped)"));el.classList.toggle("done",n===100)}
 // a slider stops where the total would pass 100
 $("#alloc").addEventListener("input",e=>{const over=allocSum()-100;if(over>0)e.target.value=+e.target.value-over;allocShow()});allocShow();
 // identity
@@ -207,34 +213,48 @@ document.addEventListener("click",e=>{if(e.target.matches("figure img")){$("#zoo
 $("#f").addEventListener("change",e=>{if(!/^pk_(when|silverjack)$/.test(e.target.name)||!e.target.checked)return;const alone=x=>/^(Never|Nothing|I don't park)/.test(x.value);
  $$(`[name="${e.target.name}"]`).forEach(x=>{if(x!==e.target&&(alone(e.target)||alone(x)))x.checked=false})});
 // steps
-const steps=$$(".step");let cur=0;
-function show(){steps.forEach((s,i)=>s.classList.toggle("on",i===cur));$("#where").textContent=`Step ${cur+1} of ${steps.length} · ${steps[cur].dataset.title}`;$("#bar").style.width=(cur/(steps.length-1)*100)+"%";$("#back").style.visibility=cur&&cur<steps.length-1?"visible":"hidden";$("#next").textContent=cur===0?"Start":cur===steps.length-2?"Finish":"Next";$("#next").hidden=cur===steps.length-1;$("#err").style.display="none";window.scrollTo({top:0})}
+const steps=$$(".step");let cur=0,sending=false,done=["Your answers have been saved."],errMsg="";
+const fail=m=>{errMsg=m;$("#err").textContent=t(m)};
+function label(){$("#where").textContent=document.body.classList.contains("review")?t("Review view: all screens on one page. Nothing is required or saved."):t("Step {a} of {b}",{a:cur+1,b:steps.length})+" · "+t(steps[cur].dataset.title);$("#next").textContent=t(sending?"Sending…":cur===0?"Start":cur===steps.length-2?"Finish":"Next");$("#done").textContent=t(...done)}
+function show(){steps.forEach((s,i)=>s.classList.toggle("on",i===cur));label();$("#bar").style.width=(cur/(steps.length-1)*100)+"%";$("#back").style.visibility=cur&&cur<steps.length-1?"visible":"hidden";$("#next").hidden=cur===steps.length-1;$("#err").style.display="none";window.scrollTo({top:0})}
 const needReq=$("#err").textContent;
 function valid(){const s=steps[cur];let msg=needReq,ok=$$(".step.on [data-req]").every(g=>g.querySelector("input:checked"));
  if(s.querySelector("#alloc")&&![0,100].includes(allocSum())){ok=false;msg="Your 100 points must add up to exactly 100, or set them all to 0 to skip that question."}
  if(s.querySelector("#idbox")&&!$("#idbox").hidden){const f=$("#f").elements;if(!f.name.value.trim()||!/^\S+@\S+\.\S+$/.test(f.email.value.trim()))ok=false}
  if(!$$(".step.on [data-req]").every(g=>g.querySelector("input:checked")))msg=needReq;
- $("#err").textContent=msg;return ok}
+ fail(msg);return ok}
 const API="https://livabletelluride-rss-proxy.morgan-8f0.workers.dev/plan-survey";
 // one id per visit, so pressing Finish again after a dropped connection cannot count twice
 const sid=btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(18)))).replace(/\+/g,"-").replace(/\//g,"_");
 function answers(){const fd=new FormData($("#f")),o={};for(const [k,v] of fd){if(v===""||k==="website")continue;o[k]=k in o?[].concat(o[k],v):v}
  if(!allocSum())cats.forEach(([n])=>delete o[n]); // skipped
+ o.lang=lang==="es"?"Spanish":"English";
  if(o.identity!=="With my name")["name","email","quote_ok","panel_ok"].forEach(k=>delete o[k]);
  return o}
 async function send(){const a=answers();
  const r=await fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:sid,answers:a,order,website:$("#f").elements.website.value})}),j=await r.json().catch(()=>({}));
  if(!j.ok)throw Object.assign(new Error,{msg:j.msg});
- $("#done").textContent=j.pending?`One more step: we sent an email to ${a.email}. Open it and press the button to confirm your answers. Until then they are saved but not counted as verified.`:"Your answers have been saved. Thank you for taking the time."}
-let sending=false;
+ done=j.pending?["One more step: we sent an email to {a}. Open it and press the button to confirm your answers. Until then they are saved but not counted as verified.",{a:a.email}]:["Your answers have been saved. Thank you for taking the time."]}
 $("#next").onclick=async()=>{if(sending)return;if(!valid()){$("#err").style.display="block";return}
- if(cur===steps.length-2){sending=true;$("#next").disabled=$("#back").disabled=true;$("#next").textContent="Sending…";$("#err").style.display="none";
-  try{await send()}catch(e){$("#err").textContent=e.msg||"We couldn't reach the server. Your answers are still on this page. Please press Finish again.";$("#err").style.display="block";$("#next").textContent="Finish";return}
-  finally{sending=false;$("#next").disabled=$("#back").disabled=false}}
+ if(cur===steps.length-2){sending=true;$("#next").disabled=$("#back").disabled=true;label();$("#err").style.display="none";
+  try{await send()}catch(e){fail(e.msg||"We couldn't reach the server. Your answers are still on this page. Please press Finish again.");$("#err").style.display="block";return}
+  finally{sending=false;$("#next").disabled=$("#back").disabled=false;label()}}
  cur++;show()};
 $("#f").addEventListener("submit",e=>{e.preventDefault();if(!document.body.classList.contains("review"))$("#next").click()});
 $("#back").onclick=()=>{cur--;show()};show();
 // review view (survey.html?review): every screen on one page, nothing required
-if(new URLSearchParams(location.search).has("review")){document.body.classList.add("review");$("#idbox").hidden=false;$("#where").textContent="Review view: all screens on one page. Nothing is required or saved.";
- steps.forEach((s,i)=>{s.classList.add("on");s.insertAdjacentHTML("afterbegin",`<div class="screen">Screen ${i+1} of ${steps.length}</div>`)})}
+if(q.has("review")){document.body.classList.add("review");$("#idbox").hidden=false;label();
+ steps.forEach((s,i)=>{s.classList.add("on");s.insertAdjacentHTML("afterbegin",`<div class="screen" data-dyn data-n="${i+1}"></div>`)})}
+// language: swap the text in place, so chosen answers, typed comments and slider values stay put
+const texts=[];{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(w.nextNode()){const n=w.currentNode,p=n.parentElement;if(!n.data.trim()||p.closest("script,style,textarea,output,#lang,[data-dyn]"))continue;
+ const l=p.closest("label"),i=l&&l.querySelector("input"),b=p.closest("tbody");texts.push([n,n.data,n.data.trim(),i?i.name:b?b.id:""])}}
+const title=document.title;
+function setLang(l){lang=l;document.documentElement.lang=l;document.title=t(title);
+ texts.forEach(([n,full,key,where])=>{n.data=full.replace(key,()=>t(key,{},where))});
+ $$("[data-alt]").forEach(i=>i.alt=i.dataset.alt.split("|").map(x=>t(x)).join(": "));
+ $$(".screen").forEach(x=>x.textContent=t("Screen {a} of {b}",{a:x.dataset.n,b:steps.length}));
+ allocShow();label();if(errMsg)$("#err").textContent=t(errMsg);
+ const b=$("#lang");b.textContent=l==="es"?"English":"Español";b.lang=l==="es"?"en":"es"}
+$("#lang").onclick=()=>{setLang(lang==="es"?"en":"es");try{localStorage.setItem("plan-survey-lang",lang)}catch{}};
+setLang(lang);
 </script></body></html>

@@ -14,3 +14,8 @@ requires nothing and sends nothing.
   lists. The Worker drops any answer it does not know, so **add a new question in
   both places** (and in `Q`, `P` or `T` on the results page).
 - Pushing `worker.js` to main deploys the Worker automatically.
+- Spanish: the button at the top (or `survey.html?lang=es`) swaps the text using
+  `plan/survey-es.js`, keyed by the exact English text. **Any English wording change
+  needs the same change to its key there** (then bump `survey-es.js?v=`), or that line
+  shows in English. Saved answers stay in English; `lang` records the language used,
+  and the confirmation email and page follow it (`PS_MSG` in the Worker).
