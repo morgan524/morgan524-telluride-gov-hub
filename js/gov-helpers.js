@@ -3885,7 +3885,7 @@ const BLOG_POSTS = [
     date: "Oct 8, 2026",
     href: "https://livabletelluride.org/digest/one-off/can-the-town-simply-ignore-its-own-contract-2026-10-08.html",
     image: "https://livabletelluride.org/assets/newsletters/can-the-town-simply-ignore-its-own-contract-2026-10-08/image-1.png",
-    excerpt: "  Can the Town Simply Ignore Its Own Contract? by Morgan Smith October 8, 2026 In 1979, the Town of Telluride signed a contract with Telco, the owner of Backman Village land. That contract, the recorded plat , and the covenants set the number of residential units that can be built on the lots now called Carhenge, and the total is 157 plus some commercial . The Town’s proposed design for this prope",
+    excerpt: "  Can the Town Simply Ignore Its Own Contract? by Morgan Smith October 8, 2026 In 1979, the Town of Telluride signed a contract with Telco, the owner of Backman Village land. That contract, the recorded plat , and the covenants set the number of residential units that can be built on the lots now called Carhenge, and the total is 176, or 157 with some commercial . The Town’s proposed design for this prope",
     category: "Newsletter",
     source: "one-off"
   },
@@ -3894,7 +3894,7 @@ const BLOG_POSTS = [
     date: "Sep 27, 2026",
     href: "https://livabletelluride.org/digest/one-off/carhenge-rules-2026-09-27.html",
     image: "https://livabletelluride.org/assets/Carhenge/carhenge-site-plan-buildings.jpg?v=20260927",
-    excerpt: "On September 30, the Town’s design proposal for Carhenge goes before HARC, and the Town of Telluride remains the applicant, asking the Town of Telluride to approve its development. The Town’s plan now calls for 220 units. The 1979 subdivision agreements that created Backman Village, which the Town signed, allow a maximum of 157. For three months, Backman Village owners have asked the Town one question, and all we hear is crickets.",
+    excerpt: "On September 30, the Town’s design proposal for Carhenge goes before HARC, and the Town of Telluride remains the applicant, asking the Town of Telluride to approve its development. The Town’s plan now calls for 220 units. The 1979 subdivision agreements that created Backman Village, which the Town signed, allow a maximum of 176. For three months, Backman Village owners have asked the Town one question, and all we hear is crickets.",
     category: "Newsletter",
     source: "one-off"
   },
