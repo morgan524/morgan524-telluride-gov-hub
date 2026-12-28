@@ -221,6 +221,11 @@ ingest before touching the render rules:
   recognise. The run log tells you which it is — `no agenda file for event
   <id> — publishedFiles: …` prints `none` for a genuine omission and names the
   files otherwise.
+- **County meetings that move.** `mergeCountyRows()` matches a county row to its
+  CivicClerk event by `civicClerkId`, never by date, so a moved meeting leaves
+  its old date and two boards can meet on one day. A row is dropped as "gone"
+  only after a complete fetch. Its old summary is cleared too
+  (`staleCountyKeys()`), or `getCountyCachedMeetings()` would bring the old date back.
 - **Timing.** `MEETING_AGENDA_META`'s `ph` hash is the fingerprint of the
   summary inputs. If it hasn't changed across days of commits
   (`git log -S'"<source>|<date>|<title>":'`), the ingest never saw anything new

@@ -1347,7 +1347,7 @@ function countyAgendaFileOverrides() {
 
 // Resolve one CivicClerk event to its agenda document URL, or '' when the
 // county genuinely hasn't published one. Shared by fetchSmcCountyMeetings()
-// (which feeds MEETING_AGENDA_META) and syncCountyAgendas() (which patches
+// (which feeds MEETING_AGENDA_META) and rebuildCountyMeetings() (which writes
 // COUNTY_CACHED_DATA) so the two can never disagree about whether an agenda
 // exists — they used to carry two copies of the same `f.type === 'Agenda'`
 // line. `label` just tags the log line with which pass reported the miss.
@@ -1375,20 +1375,23 @@ function countyAgendaFor(ev, label) {
 // query was truncated to the first 15 (found 2026-09-29: Ouray County had 21,
 // San Miguel's 90-day rebuild was capped too). Page with $skip (needs
 // $orderby for a stable order) until a short page comes back. Returns the same
-// {status, text} shape as fetch() so call sites don't change.
+// {status, text} shape as fetch() so call sites don't change, plus `complete`:
+// true only when every page arrived. A list cut short by a later page failing
+// is still usable for adding meetings, never as proof that one is gone.
 async function fetchCivicClerkAll(url) {
   const all = [];
   let pageSize = 0;
+  let complete = false;
   for (let page = 0; page < 20; page++) {
     const r = await fetch(url + (url.includes('$orderby') ? '' : '&$orderby=startDateTime') + '&$skip=' + all.length);
-    if (r.status !== 200) return page === 0 ? r : { status: 200, text: JSON.stringify({ value: all }) };
+    if (r.status !== 200) return page === 0 ? r : { status: 200, text: JSON.stringify({ value: all }), complete: false };
     let v;
-    try { v = JSON.parse(r.text).value || []; } catch (e) { return page === 0 ? r : { status: 200, text: JSON.stringify({ value: all }) }; }
+    try { v = JSON.parse(r.text).value || []; } catch (e) { return page === 0 ? r : { status: 200, text: JSON.stringify({ value: all }), complete: false }; }
     all.push(...v);
     if (page === 0) pageSize = v.length;
-    if (!v.length || v.length < pageSize) break;
+    if (!v.length || v.length < pageSize) { complete = true; break; }
   }
-  return { status: 200, text: JSON.stringify({ value: all }) };
+  return { status: 200, text: JSON.stringify({ value: all }), complete };
 }
 
 /**
@@ -3416,7 +3419,7 @@ const { extractJsArray, extractJsObject } = require('./lib/extract.js');
 // JS→JSON migration (Phase 1): dual-write mirrored arrays to data/<name>.json.
 const { mirrorAll } = require('./lib/json-mirror.js');
 const {
-  countyRowsFromEvents, mergeCountyRows, pickAgendaFile, describePublishedFiles, wallParts,
+  countyRowsFromEvents, mergeCountyRows, staleCountyKeys, pickAgendaFile, describePublishedFiles, wallParts,
 } = require('./lib/civicclerk-events.js');
 const { stripDescPreamble } = require('./lib/clean-text.js');
 
@@ -5775,9 +5778,9 @@ async function rebuildTellurideHarcMeetings(existing, now = new Date()) {
 
 // Rebuild COUNTY_CACHED_DATA from the CivicClerk event calendar.
 //
-// syncCountyAgendas() below has queried this same API for months, but only to
-// patch agendaUrl onto rows a human hand-typed into gov-data.js. The last one
-// was typed 2026-03-25, so by 2026-08-09 the array held ZERO upcoming meetings
+// This file had queried the same API for months, but only to patch agendaUrl
+// onto rows a human hand-typed into gov-data.js. The last one was typed
+// 2026-03-25, so by 2026-08-09 the array held ZERO upcoming meetings
 // while the API returned eleven. The page didn't go blank only because
 // getCountyCachedMeetings() falls back to MANUAL_SUMMARIES — the primary path
 // had failed silently and the backup was carrying San Miguel County.
@@ -5785,11 +5788,20 @@ async function rebuildTellurideHarcMeetings(existing, now = new Date()) {
 // The merge preserves hand-curated rows the API doesn't know about (the SSR
 // Housing Code Update roundtables live in DocumentCenter, not CivicClerk), so
 // this ADDS automation without taking away the ability to hand-add a meeting.
+//
+// The fetch starts 21 days BACK, not today, so a meeting the county moved to an
+// earlier date is still seen after that date passes (2026-12-27: event 1060 went
+// from Dec 28 to Dec 14, and a today-forward query could no longer see it).
+//
+// Agenda links are set here per event. They used to be patched in afterwards by
+// date, which gave two meetings on one day the same agenda.
+const _countyDropped = [];   // rows removed this run; main() clears their summaries
 async function rebuildCountyMeetings(existing, now = new Date()) {
   console.log('\n🏛  Rebuilding San Miguel County meetings from CivicClerk...');
   const horizon = new Date(now.getTime() + 90 * 86400000);
+  const from = new Date(now.getTime() - 21 * 86400000);
   const toIso = (d) => d.toISOString().split('.')[0] + 'Z';
-  const filter = `startDateTime ge ${toIso(now)} and startDateTime le ${toIso(horizon)}`;
+  const filter = `startDateTime ge ${toIso(from)} and startDateTime le ${toIso(horizon)}`;
   const url = `${AGENDA_SOURCES.county.apiBase}/Events?` +
     `$filter=${encodeURIComponent(filter)}&$orderby=startDateTime&$top=100`;
 
@@ -5808,8 +5820,20 @@ async function rebuildCountyMeetings(existing, now = new Date()) {
   // that is the silent-wipe shape this whole area keeps producing.
   if (!events.length) { console.warn('  CivicClerk returned 0 events — preserving existing COUNTY_CACHED_DATA'); return null; }
 
-  const rows = countyRowsFromEvents(events);
-  const merged = mergeCountyRows(existing, rows, { now });
+  const byId = new Map(events.map((e) => [e.id, e]));
+  const rows = countyRowsFromEvents(events).map((r) => {
+    const ev = byId.get(r.civicClerkId);
+    if (!ev || (ev.isPublished && String(ev.isPublished).toLowerCase() !== 'published')) return r;
+    const { url: agendaUrl } = countyAgendaFor(ev, 'CivicClerk rebuild');
+    return agendaUrl ? { ...r, agendaUrl } : r;
+  });
+  const merged = mergeCountyRows(existing, rows, {
+    now, through: horizon, complete: resp.complete === true,
+    onDrop: (row, reason, to) => {
+      _countyDropped.push(row);
+      console.log(`  County: ${reason} — "${row.title}" (event ${row.civicClerkId}) off ${row.date}${to && to.date !== row.date ? `, now ${to.date}` : ''}`);
+    },
+  });
   console.log(`  ${events.length} CivicClerk event(s) → ${merged.length} row(s) after merge`);
   return merged.length ? merged : null;
 }
@@ -6192,78 +6216,6 @@ async function syncTMVOAAgendas() {
   stubs.sort((a, b) => new Date(a.date) - new Date(b.date));
   console.log(`  TMVOA: rebuilt ${stubs.length} stub(s) (${stubs.filter(s => s.agendaUrl).length} with agenda)`);
   return stubs;
-}
-
-// San Miguel County — queries CivicClerk OData for upcoming events whose
-// names match BOCC / Planning Commission / Open Space / etc., and returns
-// a {dateKey: agendaUrl} map keyed by the gov-data.js date format
-// ("Mon D, YYYY"). patchAgendaUrls() then folds the URLs into
-// COUNTY_CACHED_DATA entries — both updating existing `agendaUrl:` fields
-// and inserting new ones for entries that don't have the field yet (e.g.
-// future BOCC stubs created with just `civicClerkId: null`).
-//
-// Why this exists: hand-curated entries in COUNTY_CACHED_DATA often lag
-// the actual CivicClerk events. Special meetings or schedule changes
-// would leave the "View Agenda" button on the gov-hub card pointing at
-// the CivicClerk portal home page instead of the real PDF. This fixes
-// that automatically for any upcoming event that's been published.
-async function syncCountyAgendas() {
-  console.log('\n🏛  Syncing San Miguel County agenda URLs from CivicClerk...');
-  const now = new Date();
-  const horizon = new Date(now.getTime() + 45 * 86400000);
-  const toIso = (d) => d.toISOString().split('.')[0] + 'Z';
-  const filter = `startDateTime ge ${toIso(now)} and startDateTime le ${toIso(horizon)}`;
-  const url = `${AGENDA_SOURCES.county.apiBase}/Events?` +
-    `$filter=${encodeURIComponent(filter)}` +
-    `&$orderby=startDateTime` +
-    `&$top=100`;
-
-  const map = {};
-  let resp;
-  try {
-    resp = await fetchCivicClerkAll(url);
-  } catch (e) {
-    console.warn(`  CivicClerk fetch error: ${e.message}`);
-    return map;
-  }
-  if (resp.status !== 200) {
-    console.warn(`  CivicClerk API returned HTTP ${resp.status}`);
-    return map;
-  }
-  let parsed;
-  try { parsed = JSON.parse(resp.text); }
-  catch (e) {
-    console.warn(`  CivicClerk JSON parse error: ${e.message}`);
-    return map;
-  }
-  const events = Array.isArray(parsed.value) ? parsed.value : [];
-  const months = ['January','February','March','April','May','June',
-                  'July','August','September','October','November','December'];
-  for (const ev of events) {
-    if (!ev || ev.isDeleted) continue;
-    if (ev.isPublished && String(ev.isPublished).toLowerCase() !== 'published') continue;
-    // Limit to BOCC / Open Space / Planning to avoid stomping on unrelated
-    // CACHED entries with the same date.
-    if (!/board of county commissioners|planning commission|open space/i.test(ev.eventName || '')) continue;
-    const { url: agendaUrl } = countyAgendaFor(ev, 'CivicClerk agenda sync');
-    if (!agendaUrl) continue;
-    const start = new Date(ev.startDateTime || ev.eventDate);
-    if (isNaN(start)) continue;
-    // gov-data.js dates are in MT local calendar terms ("May 27, 2026"),
-    // not UTC. CivicClerk timestamps come back in UTC but the date portion
-    // is reliable for events scheduled in MT — so use the UTC date here,
-    // matching how `localDate('May 27, 2026')` reads the gov-data string.
-    const dateKey = `${months[start.getUTCMonth()]} ${start.getUTCDate()}, ${start.getUTCFullYear()}`;
-    // First-write wins. If the same date has multiple matching events
-    // (e.g. a regular BOCC + a special session), the hand-curated entry's
-    // title should govern which one the card displays — but we can't know
-    // that from here. Take the first; if it's wrong, the entry's
-    // `agendaUrl:` can be set by hand and it won't be overwritten (the
-    // updater only fires when the URL would actually change).
-    if (!map[dateKey]) map[dateKey] = agendaUrl;
-  }
-  console.log(`  Found ${Object.keys(map).length} County agenda URL(s) on CivicClerk`);
-  return map;
 }
 
 // Town of Telluride — queries the CivicWeb MeetingsService for upcoming HARC
@@ -7931,7 +7883,6 @@ async function main() {
   } catch (e) { console.warn(`  Fire rebuild error: ${e.message}`); }
 
   for (const [arrName, syncFn] of [
-    ['COUNTY_CACHED_DATA',    syncCountyAgendas],
     ['TELLURIDE_CACHED_DATA', syncTellurideAgendas]
   ]) {
     try {
@@ -8142,6 +8093,17 @@ async function main() {
   const existingSummaries = extractJsObject(govHubSrc, 'MANUAL_SUMMARIES') || {};
   const existingMeta      = extractJsObject(govHubSrc, 'MEETING_AGENDA_META') || {};
   const { summaries: newSummaries, agendaMeta: newMeta } = await refreshSummaries(existingSummaries, existingMeta);
+  // A county meeting that moved leaves a summary under its old date, which would
+  // put the old date back on the site (see staleCountyKeys).
+  const countyRowsNow = extractJsArray(govDataSrc, 'COUNTY_CACHED_DATA') || [];
+  const clearStaleCounty = (obj) => {
+    for (const key of staleCountyKeys(Object.keys(obj), _countyDropped, countyRowsNow)) {
+      delete obj[key];
+      console.log(`  County: cleared leftover entry ${key}`);
+    }
+  };
+  clearStaleCounty(newSummaries);
+  clearStaleCounty(newMeta);
   if (JSON.stringify(newSummaries) !== JSON.stringify(existingSummaries)) {
     govHubSrc = replaceJsValue(govHubSrc, 'MANUAL_SUMMARIES', newSummaries, true);
     govHubSrc = replaceConstString(govHubSrc, 'MANUAL_SUMMARIES_CACHE_DATE', today());
@@ -8171,6 +8133,7 @@ async function main() {
   // ── 1b. Meeting Previews (from legal notices + agendas) ──
   const existingPreviews = extractJsObject(govHubSrc, 'MEETING_PREVIEWS') || {};
   const newPreviews = await refreshMeetingPreviews(existingPreviews, govHubSrc);
+  clearStaleCounty(newPreviews);
   if (JSON.stringify(newPreviews) !== JSON.stringify(existingPreviews)) {
     govHubSrc = replaceJsValue(govHubSrc, 'MEETING_PREVIEWS', newPreviews, true);
     changed = true;

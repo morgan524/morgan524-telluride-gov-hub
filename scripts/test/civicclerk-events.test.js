@@ -5,7 +5,7 @@ const test = require('node:test');
 const assert = require('node:assert');
 const {
   wallParts, fmtMeetingDate, fmtMeetingTime, countyTypeOf, formatEventLocation,
-  countyRowsFromEvents, mergeCountyRows, pickAgendaFile, describePublishedFiles,
+  countyRowsFromEvents, mergeCountyRows, staleCountyKeys, pickAgendaFile, describePublishedFiles,
 } = require('../lib/civicclerk-events.js');
 const { serializeArray } = require('../lib/serialize.js');
 
@@ -231,4 +231,161 @@ test('countyRowsFromEvents sets packetUrl only from a real packet file', () => {
   ]);
   assert.equal(rows[0].packetUrl, 'https://sanmiguelcoco.portal.civicclerk.com/event/1073/files/agenda/2019');
   assert.equal(rows[1].packetUrl, undefined);
+});
+
+// ── Moved, replaced and removed meetings ──────────────────────────────────
+// The real case (2026-12-27): the county moved the Open Space Commission's
+// December meeting, event 1060, from Dec 28 to Dec 14. The site kept Dec 28.
+
+const DEC27 = new Date('2026-12-27T18:00:00Z');
+const FULL = { now: DEC27, complete: true, through: new Date('2027-03-27T18:00:00Z') };
+const ev = (id, eventName, startDateTime, categoryName = 'General', extra = {}) =>
+  ({ id, eventName, startDateTime, categoryName, ...extra });
+const row = (civicClerkId, date, title, type = 'other', extra = {}) =>
+  ({ date, time: '4:00 PM', title, type, location: '', civicClerkId, note: null, ...extra });
+const agenda = (id, file) => `https://sanmiguelcoco.portal.civicclerk.com/event/${id}/files/agenda/${file}`;
+const merge = (existing, events, opts = FULL) => {
+  const dropped = [];
+  const rows = mergeCountyRows(existing, countyRowsFromEvents(events),
+    { ...opts, onDrop: (r, why, to) => dropped.push([r.civicClerkId, r.date, why, to && to.date]) });
+  return { rows, dropped, list: rows.map((r) => `${r.date} ${r.title}`) };
+};
+const OPEN_SPACE_JAN = ev(1061, 'Open Space Commission Meeting', '2027-01-25T16:00:00Z');
+
+test('a meeting moved to an EARLIER date that has already passed leaves its old date', () => {
+  const { list, dropped } = merge(
+    [row(1060, 'December 28, 2026', 'Open Space Commission Meeting'), row(1061, 'January 25, 2027', 'Open Space Commission Meeting')],
+    [ev(1060, 'Open Space Commission Meeting', '2026-12-14T16:00:00Z'), OPEN_SPACE_JAN]);
+  assert.deepEqual(list, ['December 14, 2026 Open Space Commission Meeting', 'January 25, 2027 Open Space Commission Meeting']);
+  assert.deepEqual(dropped, [[1060, 'December 28, 2026', 'moved', 'December 14, 2026']]);
+});
+
+test('a meeting moved to a LATER date leaves its old date, and keeps its own agenda', () => {
+  const { rows, list } = merge(
+    [row(1061, 'January 25, 2027', 'Open Space Commission Meeting', 'other', { agendaUrl: agenda(1061, 5), note: 'Moved to room B on the 25th' })],
+    [ev(1061, 'Open Space Commission Meeting', '2027-02-01T16:00:00Z')]);
+  assert.deepEqual(list, ['February 1, 2027 Open Space Commission Meeting']);
+  assert.equal(rows[0].agendaUrl, agenda(1061, 5));
+  assert.equal(rows[0].note, null, 'a note typed for the old date does not follow the meeting');
+});
+
+test('a move is honored even when the fetch was cut short', () => {
+  // Seeing the event on its new date is proof enough; completeness only matters
+  // for concluding that an event is GONE.
+  const { list } = merge(
+    [row(1060, 'December 28, 2026', 'Open Space Commission Meeting'), row(1122, 'January 6, 2027', 'Board of County Commissioners Meeting', 'bocc')],
+    [ev(1060, 'Open Space Commission Meeting', '2026-12-30T16:00:00Z')], { now: DEC27, complete: false });
+  assert.deepEqual(list, ['December 30, 2026 Open Space Commission Meeting', 'January 6, 2027 Board of County Commissioners Meeting']);
+});
+
+test('two different boards on one day are two meetings, each with its own agenda', () => {
+  // Dec 14: the Fair Board overwrote Open Space and kept Open Space's agenda.
+  const { rows } = merge(
+    [row(1187, 'December 14, 2026', 'San Miguel Basin Fair Board', 'other', { agendaUrl: agenda(1060, 2097) })],
+    [ev(1060, 'Open Space Commission Meeting', '2026-12-14T16:00:00Z'), ev(1187, 'San Miguel Basin Fair Board', '2026-12-14T19:00:00Z')]);
+  assert.deepEqual(rows.map((r) => [r.time, r.title, r.agendaUrl]), [
+    ['4:00 PM', 'Open Space Commission Meeting', undefined],
+    ['7:00 PM', 'San Miguel Basin Fair Board', undefined],
+  ]);
+});
+
+test('swapping two meetings between dates moves both', () => {
+  const { list } = merge(
+    [row(1, 'January 6, 2027', 'A Board'), row(2, 'January 13, 2027', 'B Board')],
+    [ev(1, 'A Board', '2027-01-13T16:00:00Z'), ev(2, 'B Board', '2027-01-06T16:00:00Z')]);
+  assert.deepEqual(list, ['January 6, 2027 B Board', 'January 13, 2027 A Board']);
+});
+
+test('deleted and re-entered under a new event number shows once', () => {
+  const { rows, dropped } = merge(
+    [row(1122, 'January 6, 2027', 'Board of County Commissioners Meeting', 'bocc')],
+    [ev(1200, 'BOCC Special Meeting', '2027-01-06T09:30:00Z', 'Board of County Commissioners')]);
+  assert.deepEqual(rows.map((r) => r.civicClerkId), [1200]);
+  assert.equal(dropped[0][2], 'replaced');
+});
+
+test('the same meeting entered twice under two event numbers is one card', () => {
+  const { rows } = merge([], [OPEN_SPACE_JAN, { ...OPEN_SPACE_JAN, id: 9999 }]);
+  assert.equal(rows.length, 1);
+});
+
+test('an upcoming meeting the county took off its calendar comes off the site', () => {
+  const { list, dropped } = merge(
+    [row(1075, 'January 7, 2027', 'Lodging Tax Panel Meeting'), row(1061, 'January 25, 2027', 'Open Space Commission Meeting')],
+    [OPEN_SPACE_JAN]);
+  assert.deepEqual(list, ['January 25, 2027 Open Space Commission Meeting']);
+  assert.deepEqual(dropped, [[1075, 'January 7, 2027', 'removed', null]]);
+});
+
+// The opposite mistake: nothing below may remove a meeting.
+
+test('a cancelled meeting still on the county calendar stays listed', () => {
+  const { list } = merge(
+    [row(1075, 'January 7, 2027', 'Lodging Tax Panel Meeting')],
+    [ev(1075, 'CANCELLED - Lodging Tax Panel Meeting', '2027-01-07T13:00:00Z')]);
+  assert.deepEqual(list, ['January 7, 2027 CANCELLED - Lodging Tax Panel Meeting']);
+});
+
+test('a past meeting stays even if its event later disappears', () => {
+  const { list } = merge([row(1107, 'December 18, 2026', 'Board of County Commissioners Special Meeting', 'bocc')], [OPEN_SPACE_JAN]);
+  assert.ok(list.includes('December 18, 2026 Board of County Commissioners Special Meeting'));
+});
+
+test('an empty or cut-short feed removes nothing', () => {
+  const existing = [row(1075, 'January 7, 2027', 'Lodging Tax Panel Meeting'), row(1061, 'January 25, 2027', 'Open Space Commission Meeting')];
+  assert.equal(merge(existing, [], { now: DEC27, complete: false }).rows.length, 2);
+  assert.equal(merge(existing, [OPEN_SPACE_JAN], { ...FULL, complete: false }).rows.length, 2);
+});
+
+test('a "complete" feed missing a large share of meetings is not believed', () => {
+  const existing = Array.from({ length: 9 }, (_, i) => row(100 + i, `January ${10 + i}, 2027`, `Board ${i}`));
+  const events = existing.slice(0, 4).map((r, i) => ev(r.civicClerkId, r.title, `2027-01-${10 + i}T16:00:00Z`));
+  const { rows, dropped } = merge(existing, events);
+  assert.equal(rows.length, 9);
+  assert.deepEqual(dropped, []);
+});
+
+test('a meeting past the end of the fetched range is not treated as gone', () => {
+  const { rows } = merge([row(1200, 'April 7, 2027', 'Board of County Commissioners Meeting', 'bocc')], [OPEN_SPACE_JAN]);
+  assert.equal(rows.length, 2);
+});
+
+test('hand-typed meetings without an event number are never removed as gone', () => {
+  const { list } = merge([{ date: 'January 12, 2027', type: 'ssr', title: 'Housing Code Update -- SSR Meeting #9' }], [OPEN_SPACE_JAN]);
+  assert.ok(list.includes('January 12, 2027 Housing Code Update -- SSR Meeting #9'));
+});
+
+test('a hand-typed row merges with its own board, not another one that day', () => {
+  const { rows } = merge(
+    [{ date: 'January 25, 2027', type: 'other', title: 'Open Space Commission Meeting', note: 'Bring boots.' }],
+    [ev(5, 'San Miguel Basin Fair Board', '2027-01-25T19:00:00Z'), OPEN_SPACE_JAN]);
+  assert.equal(rows.length, 2);
+  assert.equal(rows.find((r) => r.civicClerkId === 1061).note, 'Bring boots.');
+  assert.equal(rows.find((r) => r.civicClerkId === 5).note, null);
+});
+
+test('merging the same feed twice changes nothing', () => {
+  const events = [ev(1060, 'Open Space Commission Meeting', '2026-12-14T16:00:00Z'), ev(1187, 'San Miguel Basin Fair Board', '2026-12-14T19:00:00Z'), OPEN_SPACE_JAN];
+  const once = merge([row(1060, 'December 28, 2026', 'Open Space Commission Meeting')], events).rows;
+  const twice = merge(once, events);
+  assert.deepEqual(twice.rows, once);
+  assert.deepEqual(twice.dropped, []);
+});
+
+test('a moved meeting takes its old summary with it, so the old date cannot come back', () => {
+  // getCountyCachedMeetings() makes a card from any upcoming county summary
+  // that has no row.
+  const keys = [
+    'county|2026-12-28|Open Space Commission Meeting',
+    'county|2026-12-14|Open Space Commission Meeting',
+    'county|2027-01-12|Housing Code Update -- SSR Meeting #9',
+    'telluride|2026-12-28|Open Space Commission Meeting',
+  ];
+  const rows = [row(1060, 'December 14, 2026', 'Open Space Commission Meeting')];
+  assert.deepEqual(
+    staleCountyKeys(keys, [row(1060, 'December 28, 2026', 'Open Space Commission Meeting')], rows),
+    ['county|2026-12-28|Open Space Commission Meeting']);
+  assert.deepEqual(staleCountyKeys(keys, [], rows), [], 'nothing dropped, nothing cleared');
+  // Re-entered under a new number on the same day: the summary is still right.
+  assert.deepEqual(staleCountyKeys(keys, [row(1, 'December 14, 2026', 'Open Space Commission Meeting')], rows), []);
 });
