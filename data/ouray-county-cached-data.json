@@ -187,5 +187,23 @@
     "civicClerkId": 2203,
     "note": null,
     "board": "bocc"
+  },
+  {
+    "date": "April 27, 2027",
+    "time": "9:00 AM",
+    "title": "Board of County Commissioners",
+    "location": "Ouray County 4-H Event Center, 22739 Highway 550, Ridgway, CO 81432",
+    "civicClerkId": 2167,
+    "note": null,
+    "board": "bocc"
+  },
+  {
+    "date": "April 27, 2027",
+    "time": "1:30 PM",
+    "title": "Board of County Commissioners Work Session - 4H Event Center",
+    "location": "Ouray County 4-H Event Center, 22739 Highway 550, Ridgway, CO 81432",
+    "civicClerkId": 2191,
+    "note": null,
+    "board": "bocc"
   }
 ]

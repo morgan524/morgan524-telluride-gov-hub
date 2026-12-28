@@ -1,16 +1,5 @@
 [
   {
-    "title": "Tea and Tarot",
-    "link": "https://koto.org/event/tea-and-tarot/2026-12-27/",
-    "description": "Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective in the Telluride Room. Seating is limited; please sign up at telluridelibrary.org in advance.",
-    "pubDate": "2026-12-27T13:30:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Wilkinson Public Library, Telluride",
-    "imageUrl": "https://koto.org/wp-content/uploads/2025/04/tea-1.jpg"
-  },
-  {
     "title": "Mind Blown Telluride",
     "link": "https://koto.org/event/mind-blown-telluride-2/2026-12-27/1/",
     "description": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
@@ -57,7 +46,7 @@
   {
     "title": "Brain Health Fitness and Connection",
     "link": "https://koto.org/event/brain-health-fitness-and-connection/2026-12-29/",
-    "description": "Move your body. Ignite your brain. Connect. Have fun! Ageless Grace® is a playful brain and body fitness program based on the science of neuroplasticity: the brain’s ability to change and grow at any age. Using 21 simple and fun exercises, performed seated in a chair, participants activate all five brain functions through lively, everyday movements. Perfect for all ages and abilities, Ageless Grace helps improve: Joint mobility & flexibility Balance & coordination Memory, focus & cognitive agility You’ll learn to respond, react, and recover with ease, while having a great time! We will also enjoy some refreshments and connecting after the class. Registration is recommended, walk-ins are accepted if there is space",
+    "description": "A brain and body fitness program at Wilkinson Public Library, Ageless Grace® uses 21 chair-based exercises drawn from the science of neuroplasticity to support cognitive and physical wellbeing at any age. The program is designed to be playful and accessible, combining movement, mental engagement, and community connection.",
     "pubDate": "2026-12-29T10:00:00-07:00",
     "source": "koto",
     "sourceLabel": "KOTO",
@@ -156,7 +145,7 @@
   {
     "title": "Drop in Tech Time w/Oliver",
     "link": "https://koto.org/event/drop-in-tech-time-w-oliver/2027-01-03/",
-    "description": "Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! Pásate por el 2º piso para Tech Time con Oliver (habla español) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnología (teléfonos, tabletas, computadoras portátiles, correo electrónico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras portátiles que nuestros usuarios pueden rentar, así como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electrónicos, audiolibros, películas, música, revistas y más",
+    "description": "A free drop-in program at Wilkinson Public Library where Oliver is available on the second floor to answer questions about everyday technology such as phones, tablets, laptops, and email. Visitors can also learn about special library collections available to check out, including Kindles, iPads, and laptops.",
     "pubDate": "2027-01-03T13:00:00-07:00",
     "source": "koto",
     "sourceLabel": "KOTO",
@@ -343,7 +332,7 @@
   {
     "title": "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
     "link": "https://koto.org/event/reel-talk-sustainable-seafood-and-healthy-oceans-with-chef-jordan-rubin/",
-    "description": "Join Telluride Foundation & Telluride Science for an evening with Chef Jordan Rubin of Portland, Maine. He is the chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai. He was named one of Food & Wine’s 2025 Best New Chefs and was a 2025 James Beard Foundation semifinalist for Best Chef Northeast. Chef Rubin will talk about how important it is to know where your fish comes from, how climate change is reshaping fishing, the differences in fish farming, and how to make the responsible choice when buying seafood. This event is free but please register at https://reeltalktelluride.eventbrite.com",
+    "description": "Chef Jordan Rubin — chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai in Portland, Maine, and a Food & Wine 2025 Best New Chef and James Beard Foundation semifinalist — joins Telluride Foundation and Telluride Science for an evening exploring sustainable seafood and ocean health. The event takes place at the Telluride Innovation Center.",
     "pubDate": "2027-01-07T18:00:00-07:00",
     "source": "koto",
     "sourceLabel": "KOTO",
@@ -453,7 +442,7 @@
   {
     "title": "Drop in Tech Time w/Oliver",
     "link": "https://koto.org/event/drop-in-tech-time-w-oliver/2027-01-10/",
-    "description": "Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! Pásate por el 2º piso para Tech Time con Oliver (habla español) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnología (teléfonos, tabletas, computadoras portátiles, correo electrónico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras portátiles que nuestros usuarios pueden rentar, así como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electrónicos, audiolibros, películas, música, revistas y más",
+    "description": "A free drop-in program at Wilkinson Public Library where Oliver is available at the second-floor desk to help patrons with technology questions covering phones, tablets, laptops, email, and more. Visitors can also learn about the library's special collections, including Kindles, iPads, and laptops available for checkout.",
     "pubDate": "2027-01-10T13:00:00-07:00",
     "source": "koto",
     "sourceLabel": "KOTO",
@@ -526,5 +515,27 @@
     "category": "Community Event",
     "location": "Wilkinson Public Library, Telluride",
     "imageUrl": "https://koto.org/wp-content/uploads/2026/12/brain-1.png"
+  },
+  {
+    "title": "Humanities for Humans-Lunch and Learn",
+    "link": "https://koto.org/event/humanities-for-humans-lunch-and-learn/2027-01-12/",
+    "description": "Humanities for Humans Connect with the ideas, stories, and history that shape our world. Ever felt like academic discussions are trapped in a tower? Humanities for Humans brings big ideas back to earth. Join us at the library for an approachable, thought-provoking journey through philosophy, literature, and history. Led by passionate local educators, this multi-disciplinary course breaks down complex topics into engaging, real-world conversations for everyone—no prior background required. Course Lineup & Instructors Philosophy with Andy Konigsmark- January Dive into the big questions of existence, ethics, and everyday logic. Andy makes deep thinking practical and accessible. Literature with David Lavender-February Explore timeless stories and hidden themes. David guides you through powerful texts to uncover what they teach us about ourselves. History with Daniel Zemke-March Travel through the pivotal moments and cultural shifts that built our modern world. Daniel brings the past to life with vivid storytelling.",
+    "pubDate": "2027-01-12T12:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/humanities.png"
+  },
+  {
+    "title": "The Sherbino Presents: 2026 Sundance Short Film Tour",
+    "link": "https://koto.org/event/the-sherbino-presents-2026-sundance-short-film-tour/",
+    "description": "January 12, 2027 @ 6:00 pm – 7:30 pm Doors: 5:30 PM || Films: 6:00 PM || $15 General Admission / $9 Senior ***AUDIENCE ADVISORY: This production contains adult language and mature subject matter that may not be suitable for all audiences. ** The 2026 Sundance Film Festival Short Film Tour, presented by Ketel One Vodka, is a curated collection of six standout short films from this year’s Festival, including three Festival Award–winning titles. This 99-minute program offers a mix of stories that highlight bold perspectives and next-gen storytellers. The 2026 Sundance Film Festival Short Film Tour provides a curated glimpse into the Festival’s selections, highlighting the depth of narrative possibilities explored in the short film format. …",
+    "pubDate": "2027-01-12T18:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "The Sherbino, Ridgway",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/Sundance-Shorts-banner-jan-12.png"
   }
 ]

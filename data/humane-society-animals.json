@@ -11,7 +11,7 @@
     "summary": "Senior • Bengal • Female",
     "firstSeen": "2026-12-05",
     "revealDate": "2026-12-05",
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
   },
   {
     "id": "TEL-A-220",
@@ -25,7 +25,7 @@
     "summary": "Young Puppy • Husky / Shepherd • Male",
     "firstSeen": "2026-12-19",
     "revealDate": "2026-12-23",
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
   },
   {
     "id": "TEL-A-209",
@@ -39,6 +39,34 @@
     "summary": "Young Dog • Collie, Border / Cattle Dog, Australian (Red Heeler) • Female",
     "firstSeen": "2026-12-22",
     "revealDate": "2026-12-27",
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
+  },
+  {
+    "id": "TEL-A-222",
+    "name": "4 Lab Mix Puppies",
+    "species": "Dog",
+    "breed": "Retriever, Black Labrador",
+    "ageGroup": "Young Puppy",
+    "sex": "Unknown",
+    "photo": "https://new-s3.shelterluv.com/profile-pictures/4d391fea95b61170b21f2f824e9729a2/9e122472d129dfc3811230f8e3ae4328.png",
+    "profileUrl": "https://www.shelterluv.com/embed/animal/215295421",
+    "summary": "Young Puppy • Retriever, Black Labrador • Unknown",
+    "firstSeen": "2026-12-28",
+    "revealDate": "2026-12-28",
+    "lastSeen": "2026-12-28"
+  },
+  {
+    "id": "TEL-A-223",
+    "name": "Arriving Jan 1st!",
+    "species": "Dog",
+    "breed": "Shepherd, Australian",
+    "ageGroup": "Young Dog",
+    "sex": "Male",
+    "photo": "https://new-s3.shelterluv.com/profile-pictures/0a91011730366388d6825ece185ee66c/0509d4d4195f022c80e9fd9cba84d568.png",
+    "profileUrl": "https://www.shelterluv.com/embed/animal/215295424",
+    "summary": "Young Dog • Shepherd, Australian • Male",
+    "firstSeen": "2026-12-28",
+    "revealDate": "2026-12-30",
+    "lastSeen": "2026-12-28"
   }
 ]
