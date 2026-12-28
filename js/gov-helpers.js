@@ -4197,6 +4197,16 @@ const TELLURIDE_SCIENCE_EVENTS = [
     sourceLabel: "Telluride Science"
   },
   {
+    title: "Best Day Ever Special Screening",
+    date: "2027-02-02",
+    time: "5:30 PM – 6:30 PM",
+    location: "Telluride Innovation Center, Telluride",
+    description: "What does it take to make the outdoors inclusive for everyone? Join us for a special screening of Best Day Ever, a documentary film that follows adaptive mountain bikders as they navigate the daily challenges of disability and find joy and belonging in Vermont's mountain biking community. It also tells the story of the volunteers who came together to build the world's first fully adaptive mountain bike trail network. Honest, funny and deeply moving, it shows what can happen when a community builds for everyone.\nStay after the screening for a virtual Q&A with filmmaker Ben Knight, who co-directed the film with Berne Broudy.\nPresented by Telluride Science, RW Horizon Fund and Telluride Adaptive Sports Program. This event is free and open to the public.",
+    link: "https://telluridescience.org/event/best-day-ever-special-screening/",
+    imageUrl: "https://telluridescience.org/wp-content/uploads/2026/12/1080-X1080-Best-Day-Ever.png",
+    sourceLabel: "Telluride Science"
+  },
+  {
     title: "Science of Resilience: Life Changes. We Adapt. Science Explains How",
     date: "2027-02-03",
     time: "5:30 PM – 6:30 PM",
@@ -4249,28 +4259,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 })();
 
 const KOTO_COMMUNITY_EVENTS = [
-  {
-    title: "Mind Blown Telluride",
-    link: "https://koto.org/event/mind-blown-telluride-2/2026-12-27/1/",
-    description: "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
-    pubDate: "2026-12-27T17:30:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Mountain Lodge Telluride, Mountain Village",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
-  },
-  {
-    title: "Mind Blown Telluride",
-    link: "https://koto.org/event/mind-blown-telluride-2/2026-12-27/2/",
-    description: "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
-    pubDate: "2026-12-27T19:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Mountain Lodge Telluride, Mountain Village",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
-  },
   {
     title: "Monday Movie Matinee: Dial M For Murder",
     link: "https://koto.org/event/monday-movie-matinee-dial-m-for-murder/",
@@ -5281,6 +5269,18 @@ const ALIBI_EVENTS = [
     category: "Live Music",
     location: "The Alibi • Telluride, CO",
     imageUrl: "https://1v09t9hszk.ucarecd.net/0f101cff-b089-44d6-9dd1-0fca16fec3a2/"
+  },
+  {
+    title: "The Sweet Lillies",
+    link: "https://www.alibitelluride.com/calendar#eca-event=the-sweet-lillies",
+    description: "The Sweet Lillies bring their heartfelt, collaborative sound to The Alibi for a live music performance. The band is known for music that emphasizes genuine feeling and group creative spirit.",
+    pubDate: "2027-02-25",
+    time: "9:00 PM",
+    source: "alibi",
+    sourceLabel: "The Alibi",
+    category: "Live Music",
+    location: "The Alibi • Telluride, CO",
+    imageUrl: "https://1v09t9hszk.ucarecd.net/903bdb6e-b1bb-4ef4-a756-38cafb23014d/"
   }
 ];
 
@@ -5346,9 +5346,9 @@ const SHERBINO_EVENTS = [
   },
   {
     title: "The Sherbino Presents: \"Roots So Deep (You Can See the Devil Down There)\" Documentary Film",
-    href: "https://sherbino.org/event/the-sherbino-presents-roots-so-deep-you-can-see-the-devil-down-there-documentary-film/",
+    href: "https://sherbino.org/event/roots-so-deep-documentary-sherbino/",
     date: "2027-01-19 18:00:00",
-    endDate: "2027-01-19 20:00:00",
+    endDate: "2027-01-19 20:30:00",
     location: "The Sherbino, Ridgway",
     copy: "A documentary film screening at The Sherbino in Ridgway, featuring \"Roots So Deep (You Can See the Devil Down There),\" a four-part series directed by Peter Byck that explores adaptive cattle farming and its relationship to the natural world. The film examines the work of farmers and scientists engaged with regenerative land practices.",
     imageUrl: "https://sherbino.org/wp-content/uploads/2026/12/Roots-So-Deep-banner-Jan-19-1.png",
@@ -6045,7 +6045,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/steps-tavern-presents-karaoke-night-6356",
     description: "Steps Tavern Presents Karaoke Night. Doors Open at 8:00 PM every Thursday Night.",
     pubDate: "2027-01-01T03:00:00.000Z",
-    endDate: "2027-02-19",
+    endDate: "2027-02-26",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6311,7 +6311,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/community-meditation-1981",
     description: "Join us for a peer-led meditation series at the Decker Community Room. We will focus on practices for navigating Ridgway's quiet winter solitude! Free and open to the public! NOTE: The February 11, 2026 meditation will take place in the Space to Create gallery.",
     pubDate: "2027-01-15T01:30:00.000Z",
-    endDate: "2027-02-12",
+    endDate: "2027-02-26",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",

@@ -66,19 +66,6 @@
     "type": "Talks & Classes"
   },
   {
-    "title": "Mind Blown Telluride",
-    "href": "https://koto.org/event/mind-blown-telluride-2/2026-12-27/1/",
-    "date": "2026-12-27",
-    "time": "5:30 PM",
-    "location": "Mountain Lodge Telluride, Mountain Village",
-    "town": "Mountain Village",
-    "img": "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing…",
-    "type": "Community"
-  },
-  {
     "title": "Around the World: Bubbles",
     "href": "https://telluridelibrary.libcal.com/event/18095631?hs=a",
     "date": "2026-12-27",
@@ -542,7 +529,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Steps Tavern Presents Karaoke Night. Doors Open at 8:00 PM every Thursday Night.",
     "type": "Community",
-    "endDate": "2027-02-19"
+    "endDate": "2027-02-26"
   },
   {
     "title": "Mascolo - NYE DJ Set",
@@ -1686,7 +1673,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Join us for a peer-led meditation series at the Decker Community Room. We will focus on practices for navigating Ridgway's quiet winter solitude! Free and open to the public! NOTE: The February 11, 2026 meditation will take place in the…",
     "type": "Wellness",
-    "endDate": "2027-02-12"
+    "endDate": "2027-02-26"
   },
   {
     "title": "Ouray County MAC Group Meeting",
@@ -1902,7 +1889,7 @@
   },
   {
     "title": "The Sherbino Presents: \"Roots So Deep (You Can See the Devil Down There)\" Documentary Film",
-    "href": "https://sherbino.org/event/the-sherbino-presents-roots-so-deep-you-can-see-the-devil-down-there-documentary-film/",
+    "href": "https://sherbino.org/event/roots-so-deep-documentary-sherbino/",
     "date": "2027-01-19",
     "time": "",
     "location": "The Sherbino, Ridgway",
@@ -2436,6 +2423,19 @@
     "source": "The Alibi",
     "desc": "Jammy Buffet returns to The Alibi for a second night of live music in Telluride. The show begins at 9:00 PM.",
     "type": "Music"
+  },
+  {
+    "title": "Best Day Ever Special Screening",
+    "href": "https://telluridescience.org/event/best-day-ever-special-screening/",
+    "date": "2027-02-02",
+    "time": "5:30 PM – 6:30 PM",
+    "location": "Telluride Innovation Center, Telluride",
+    "town": "Telluride",
+    "img": "https://telluridescience.org/wp-content/uploads/2026/12/1080-X1080-Best-Day-Ever.png",
+    "category": "",
+    "source": "Telluride Science",
+    "desc": "What does it take to make the outdoors inclusive for everyone? Join us for a special screening of Best Day Ever, a documentary film that follows adaptive mountain bikders as they navigate the daily challenges of disability and find joy and…",
+    "type": "Arts & Film"
   },
   {
     "title": "Brainstory",
@@ -2974,6 +2974,19 @@
     "desc": "The TAB Annual Fashion Show is a show as unique as Telluride itself. It is not your average fashion show — the event …",
     "type": "Community",
     "endDate": "2027-02-28"
+  },
+  {
+    "title": "The Sweet Lillies",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=the-sweet-lillies",
+    "date": "2027-02-25",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/903bdb6e-b1bb-4ef4-a756-38cafb23014d/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "The Sweet Lillies bring their heartfelt, collaborative sound to The Alibi for a live music performance. The band is known for music that emphasizes genuine feeling and group creative spirit.",
+    "type": "Music"
   },
   {
     "title": "An Evening with BOND Wines: A Rare Journey Through the Grand Crus of Napa Valley",

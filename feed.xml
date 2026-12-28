@@ -6,14 +6,14 @@
     <atom:link href="https://livabletelluride.org/feed.xml" rel="self" type="application/rss+xml" />
     <description>This week&apos;s upcoming Gov-Hub meetings and community events across the Telluride region (Town of Telluride, Mountain Village, San Miguel County, the Sheridan Opera House, The Alibi, Wilkinson Library, KOTO, telluride.com, and more).</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:49:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:11:08 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>📅 The Week Ahead — Dec 28–3</title>
       <link>https://livabletelluride.org/events.html</link>
       <guid isPermaLink="false">https://livabletelluride.org/week-ahead/2026-51</guid>
-      <pubDate>Mon, 28 Dec 2026 00:49:54 GMT</pubDate>
-      <description><![CDATA[New Year's Eve is the centerpiece of this week — the Torchlight Parade and Fireworks on Thursday the 31st anchor a stretch of live music and celebrations running through the holiday, including Karl Denson's Afro Sonic on Tuesday, a Beastie Boys tribute Wednesday, and NYE DJ sets at The Alibi. The week winds down gently into the new year with yoga, a Jerry Garcia tribute Saturday, and the usual ping pong and library happenings for those keeping it low-key.]]></description>
+      <pubDate>Mon, 28 Dec 2026 05:11:08 GMT</pubDate>
+      <description><![CDATA[New Year's Eve is the main event this week — the Torchlight Parade and Fireworks on December 31st is the valley's signature way to close out the year, with a DJ set from Mascolo at The Alibi and other countdowns rounding out the night. Leading up to it, there's live music nearly every evening, from Karl Denson's Afro Sonic on Tuesday to a Beastie Boys tribute on Wednesday. No government meetings are on the calendar this stretch, so it's a rare week to just be in the valley and enjoy it.]]></description>
       <category>The Week Ahead</category>
     </item>
     <item>
@@ -54,19 +54,6 @@ A library program hosted at The Wine Mine in which participants blind taste a se
       <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_24_14_35_24.png" medium="image" />
       <category>Community Event</category>
       <category>Wilkinson Public Library</category>
-    </item>
-    <item>
-      <title>[Mon, Dec 28] Mind Blown Telluride</title>
-      <link>https://koto.org/event/mind-blown-telluride-2/2026-12-27/1/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/mind%20blown%20telluride%7C2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:30:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
-📍 Mountain Lodge Telluride, Mountain Village
-
-Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a "Must See!" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.]]></description>
-      <media:content url="https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg" medium="image" />
-      <category>Community Event</category>
-      <category>KOTO</category>
     </item>
     <item>
       <title>[Mon, Dec 28] Monday Movie Matinee: Dial M For Murder</title>
@@ -340,6 +327,19 @@ Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays f
 
 A free drop-in program at Wilkinson Public Library where Oliver is available on the second floor to answer questions about everyday technology such as phones, tablets, laptops, and email. Visitors can also learn about special library collections available to check out, including Kindles, iPads, and laptops.]]></description>
       <media:content url="https://koto.org/wp-content/uploads/2026/12/tech-time-2.png" medium="image" />
+      <category>Community Event</category>
+      <category>KOTO</category>
+    </item>
+    <item>
+      <title>[Sun, Jan 3] Tea and Tarot</title>
+      <link>https://koto.org/event/tea-and-tarot/2027-01-03/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/tea%20and%20tarot%7C2027-01-03</guid>
+      <pubDate>Sun, 03 Jan 2027 20:30:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2025/04/tea-1.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
+📍 Wilkinson Public Library, Telluride
+
+Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective in the Telluride Room. Seating is limited; please sign up at telluridelibrary.org in advance.]]></description>
+      <media:content url="https://koto.org/wp-content/uploads/2025/04/tea-1.jpg" medium="image" />
       <category>Community Event</category>
       <category>KOTO</category>
     </item>
