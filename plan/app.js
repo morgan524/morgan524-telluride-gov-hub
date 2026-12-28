@@ -3,7 +3,7 @@ const page=document.body.dataset.page||"our";
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const ttl=(t,kind)=>{const e=esc(t),T="Town Design Plan",O="Livable Telluride Design",R="Town Design – Render by Livable Telluride";if(e.startsWith(R))return `<strong>Town Design</strong><span class="ttl-rest">${e.slice(11)}</span>`;if(e.startsWith(T))return `<strong>${T}</strong><span class="ttl-rest">${e.slice(T.length)}</span>`;if(e.startsWith("Existing Shandoka"))return e;const L=kind==="our"?O:kind==="town"?T:"";return L?`<strong>${L}</strong><span class="ttl-rest">: ${e}</span>`:e};
-const asset=name=>"assets/"+name+".jpg?v=16";
+const asset=name=>"assets/"+name+".jpg?v=17";
 // Title badge on every design picture: Livable Telluride top left, Town top right (Morgan, 2026-12-26). Sun studies add the date and time.
 const sunDate=f=>/render-5-sun$/.test(f)?"Dec. 20, 3:40 pm":/^(carhenge-(south-court|garden-north)|town-lt-render-[689]|town-lotl-lt-render-[67]|shandoka-river|town-lotl-lt-river)-dec$/.test(f)?"Dec. 20, 1:00 pm":/^(carhenge-(south-court|garden-north)-sept|shandoka-river-sept|town-lotl-lt-river-sept|town-lt-render-[689]|town-lotl-lt-render-7)$/.test(f)?"Sept. 30, 1:00 pm":"";
 const badge=(kind,date="",id="")=>`<span class="design-badge badge-${kind}"><span>${/west-turnaround/.test(id)?"Existing Neighbors":kind==="our"?"Livable Telluride Design":"Town Design"}${date?":":""}</span>${date?` <span>${date}</span>`:""}</span>`;
@@ -80,7 +80,7 @@ function currentImages(kind){
  return chosenGroup==="featured"?g.featured[kind].map(id=>catalogue(kind,id)).filter(Boolean):g[kind].filter(im=>(im.category===chosenGroup||(im.also||[]).includes(chosenGroup))&&!(currentSite==="shandoka"&&sunPairs.shandoka[kind].flat().includes(im.file)));
 }
 function galleryTile(im,kind,dated=true){
- return `<button class="render-tile ${im.sheet?"sheet-tile":""}" data-gallery-open="${im.file}" data-kind="${kind}" data-group="${chosenGroup}" aria-label="Enlarge ${esc(im.title)}"><div class="render-image${mapSide(im.file)}"><img src="assets/thumbs/${im.file}.jpg?v=16" loading="lazy" alt="${esc(im.title)}">${badge(kind,dated?sunDate(im.file):"",im.file)}<span class="render-expand" aria-hidden="true">⤢</span></div><div class="render-title"><b>${ttl(im.title,kind)}</b>${im.credit?`<small>${esc(im.credit)}</small>`:""}</div></button>`;
+ return `<button class="render-tile ${im.sheet?"sheet-tile":""}" data-gallery-open="${im.file}" data-kind="${kind}" data-group="${chosenGroup}" aria-label="Enlarge ${esc(im.title)}"><div class="render-image${mapSide(im.file)}"><img src="assets/thumbs/${im.file}.jpg?v=17" loading="lazy" alt="${esc(im.title)}">${badge(kind,dated?sunDate(im.file):"",im.file)}<span class="render-expand" aria-hidden="true">⤢</span></div><div class="render-title"><b>${ttl(im.title,kind)}</b>${im.credit?`<small>${esc(im.credit)}</small>`:""}</div></button>`;
 }
 function pairUp(list){
  const out=list.slice(),base=f=>f.replace(/-(sept|dec|sun)$/,""),pair=(a,b)=>a&&b&&a.file!==b.file&&/-(dec|sun)$/.test(b.file)&&base(a.file)===base(b.file);
