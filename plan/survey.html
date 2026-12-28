@@ -113,7 +113,7 @@ dialog::backdrop{background:rgba(10,20,25,.7)}
 <h2>Carhenge</h2><p>Carhenge is the Town-owned parking lot at the base of Chair 7. It has about 288 surface spaces today. For more information <a href="carhenge.html" target="_blank" rel="noopener">click here</a>. All images are only approximations of the actual designs and are quite accurate as to mass, scale and spacing.</p>
 <div class="q" id="car-reveal"><b>What each design contains</b>
 <table class="facts"><thead><tr><th></th><th data-who="car-A"></th><th data-who="car-B"></th></tr></thead><tbody id="car-facts"></tbody></table></div>
-<div class="q"><b>How well does each design fit Telluride?</b><p class="note">On each small map, the red arrow shows where the view is from and which way it looks.</p><div id="car-designs"></div></div>
+<div class="q"><b>How well does each design fit Telluride?</b><div id="car-designs"></div></div>
 <div class="q"><b>What should happen at Carhenge? <span class="req">(required)</span></b><div class="opts" data-radio="car_choice" data-req data-shuffle>Leave it as a surface parking lot|Build something smaller than either design|Build around 150 homes in three-story buildings|Build about 220 homes in buildings up to four floors|Not sure</div></div>
 <div class="q"><b>Which of these matter to you at Carhenge?</b><p class="note">Choose any. Benefits and concerns are mixed together on purpose.</p><div class="opts two" data-check="car_factors" data-shuffle>Residential housing for people who work in Town|Fewer workers commuting up the valley|Commercial shops or services near Chair 7|A better connection to the river trail and the lift|Building height and blocked views|More traffic and noise in the neighborhood|Residential housing for people who work for Telski|The cost of the project|Years of construction next to homes|Building in groundwater and the flood zone</div></div>
 </section>
@@ -166,7 +166,7 @@ dialog::backdrop{background:rgba(10,20,25,.7)}
 <div class="nav"><button type="button" class="back" id="back">Back</button><button type="button" id="next" data-dyn>Next</button></div>
 </form></main>
 <dialog id="zoom"><img alt=""></dialog>
-<script src="survey-es.js?v=1"></script>
+<script src="survey-es.js?v=2"></script>
 <script>
 // Spanish button: only the text on screen changes. Saved answers stay in English, so both languages count together.
 const q=new URLSearchParams(location.search),ES=window.SURVEY_ES||{};let lang="en";
@@ -185,8 +185,8 @@ $$("[data-scale]").forEach(el=>{const labels=(el.dataset.labels||"Strongly agree
 // the two sites: designs are named; Livable Telluride is always left, the Town right
 const ab=["lt","town"];
 const sites={car:{
- town:{eye:[["town-carhenge-river-view","From across the river, looking south"],["town-lt-render-east","Walkway between buildings, looking east"]],who:"The Town's design (220 units)",facts:["220","Nine, up to four floors","225, below grade","63 fewer spaces","About 10,000 sq ft"]},
- lt:{eye:[["carhenge-river-view","From above the river, looking south"],["carhenge-plaza-east","South courtyard, looking east"]],who:"Livable Telluride's design (147 units)",facts:["147","Six, three floors","253 marked (94 are tandem), 5 ft below grade","35 fewer spaces","None"]},
+ town:{eye:[["town-carhenge-river-view","From across the river, looking south"]],who:"The Town's design (220 units)",facts:["220","Nine, up to four floors","225, below grade","63 fewer spaces","About 10,000 sq ft"]},
+ lt:{eye:[["carhenge-river-view","From above the river, looking south"]],who:"Livable Telluride's design (147 units)",facts:["147","Six, three floors","253 marked (94 are tandem), 5 ft below grade","35 fewer spaces","None"]},
  rows:["Homes","Buildings","Parking spaces","Change from today (288 spaces)","Shops and services"]},
 sh:{
  town:{eye:[["town-lotl-lt-render-1","From above"],["town-lotl-corner","Mahoney Drive and Black Bear Road corner"]],who:"The Town's design (Dec. 2026)",facts:["890","560 more spaces","53, at least 80% deed-restricted","Transit center, childcare, food bank, café","About 32 ft below grade","1,115 spaces, 497 more than today"]},
