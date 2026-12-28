@@ -1,12 +1,23 @@
 [
   {
-    "title": "Planning And Zoning Commission 12 21 2026 P Z Boa Metting Cancelled Meeting",
-    "link": "https://www.norwoodtown.com/2026-12-21-planning-and-zoning-commission-12-21-2026-p-z-boa-metting-cancelled",
-    "description": "The Town of Norwood Planning and Zoning Commission and Board of Adjustment meeting originally scheduled for December 21, 2026, has been cancelled. No meeting will be held on this date.",
-    "pubDate": "2026-12-21T12:00:00.000Z",
+    "title": "Town Hall Closed For The Holiday",
+    "link": "https://www.norwoodtown.com/2026-12-23-town-hall-closed-for-the-holiday",
+    "description": "Town Hall in Norwood will be closed in observance of the holiday. Normal operations will resume following the closure period.",
+    "pubDate": "2026-12-23T12:00:00.000Z",
     "source": "norwood",
     "sourceLabel": "Town of Norwood",
-    "category": "Government Meeting",
+    "category": "Town Closure",
+    "location": "Norwood, CO",
+    "imageUrl": ""
+  },
+  {
+    "title": "Town Hall Closed For The Holiday",
+    "link": "https://www.norwoodtown.com/2026-12-24-town-hall-closed-for-the-holiday",
+    "description": "Telluride's Town Hall will be closed in observance of the holiday on December 24. Normal operations will resume following the holiday period.",
+    "pubDate": "2026-12-24T12:00:00.000Z",
+    "source": "norwood",
+    "sourceLabel": "Town of Norwood",
+    "category": "Town Closure",
     "location": "Norwood, CO",
     "imageUrl": ""
   },
@@ -22,6 +33,17 @@
     "imageUrl": ""
   },
   {
+    "title": "Town Hall Closed For The Holiday",
+    "link": "https://www.norwoodtown.com/2026-12-31-town-hall-closed-for-the-holiday",
+    "description": "Norwood Town Hall will be closed in observance of the holiday. Normal operations will resume following the closure.",
+    "pubDate": "2026-12-31T12:00:00.000Z",
+    "source": "norwood",
+    "sourceLabel": "Town of Norwood",
+    "category": "Town Closure",
+    "location": "Norwood, CO",
+    "imageUrl": ""
+  },
+  {
     "title": "Norwood Water Commission Work Session",
     "link": "https://www.norwoodtown.com/2027-01-04-nwc-work-session",
     "description": "The Norwood Water Commission will hold a work session in Norwood, CO, hosted by the Town of Norwood. This government meeting provides an opportunity for commission members to review and discuss water-related matters affecting the community.",
@@ -29,6 +51,28 @@
     "source": "norwood",
     "sourceLabel": "Town of Norwood",
     "category": "Government Meeting",
+    "location": "Norwood, CO",
+    "imageUrl": ""
+  },
+  {
+    "title": "Town Hall Closed Holiday Mlk Jr Day",
+    "link": "https://www.norwoodtown.com/2027-01-18-town-hall-closed-holiday-mlk-jr-day",
+    "description": "Telluride Town Hall will be closed in observance of Martin Luther King Jr. Day, a federal holiday. Normal business operations will resume the following business day.",
+    "pubDate": "2027-01-18T12:00:00.000Z",
+    "source": "norwood",
+    "sourceLabel": "Town of Norwood",
+    "category": "Town Closure",
+    "location": "Norwood, CO",
+    "imageUrl": ""
+  },
+  {
+    "title": "Town Hall Closed Holiday President S Day",
+    "link": "https://www.norwoodtown.com/2027-02-15-town-hall-closed-holiday-president-s-day",
+    "description": "Telluride Town Hall will be closed in observance of Presidents' Day on February 15. Regular town services will resume the following business day.",
+    "pubDate": "2027-02-15T12:00:00.000Z",
+    "source": "norwood",
+    "sourceLabel": "Town of Norwood",
+    "category": "Town Closure",
     "location": "Norwood, CO",
     "imageUrl": ""
   }

@@ -759,15 +759,6 @@ const NORWOOD_CACHE_DATE = '2026-12-28';
 
 const NORWOOD_CACHED_DATA = [
   {
-    date: "December 21, 2026",
-    time: null,
-    title: "Planning and Zoning Commission 12.21.2026 P&amp;Z BOA Metting Cancelled Meeting",
-    agendaUrl: "https://www.norwoodtown.com/files/bfe769a7e/12.17.2026+P%26Z+BOA+Agenda+-+Cancel.docx",
-    packetUrl: null,
-    special: false,
-    board: "pz"
-  },
-  {
     date: "January 12, 2027",
     time: null,
     title: "Norwood Water Commission Meeting",

@@ -93,6 +93,19 @@
     "endDate": "2027-01-21"
   },
   {
+    "title": "Snow Castle Dance Party",
+    "href": "https://www.telluride.com/event/snow-castle-dance-party/",
+    "date": "2026-12-28",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/65089/img_0313.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Head to the Snow Castle in Mountain Village for a dance party with DJ 3R3B. This is a family-friendly pop-up event.",
+    "type": "Music"
+  },
+  {
     "title": "Roy Rivers: A John Denver Tribute",
     "href": "https://www.telluride.com/event/roy-rivers-a-john-denver-tribute/",
     "date": "2026-12-28",
@@ -144,7 +157,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours…",
     "type": "Community",
-    "endDate": "2027-02-25"
+    "endDate": "2027-02-26"
   },
   {
     "title": "Drop in Ping Pong at WPL",
@@ -465,6 +478,19 @@
     "type": "Community"
   },
   {
+    "title": "Ouray Ice Park,Coffee with a Ranger | Ask Me Anything with Matt Boone",
+    "href": "https://events.ourayridgwayevents.com/event/ouray-ice-parkcoffee-with-a-ranger-ask-me-anything-with-matt-boone",
+    "date": "2026-12-31",
+    "time": "7:00 AM",
+    "location": "Artisan Bakery",
+    "town": "Ouray",
+    "img": "https://localist-images.azureedge.net/photos/54896983100101/huge/77bcb83cb4ffddb82aac19d5c46e2538b93426eb.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Ever wonder what goes on behind the scenes at the Ouray Ice Park? Grab a cup of coffee and join Ouray Ice Park Ranger Matt Boone for an informal morning of conversation and questions. From climbing etiquette and park operations to ice…",
+    "type": "Arts & Film"
+  },
+  {
     "title": "New Years Eve Dance Party",
     "href": "https://koto.org/event/new-years-eve-dance-party/",
     "date": "2026-12-31",
@@ -568,6 +594,19 @@
     "source": "KOTO Community Calendar",
     "desc": "Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv…",
     "type": "Wellness"
+  },
+  {
+    "title": "Red Mountain Revival",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=red-mountain-revival-1",
+    "date": "2027-01-01",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-9.jpg",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "Red Mountain Revival, a Blues and Rock band based in the San Juan Range, takes the stage at The Alibi on New Year's night. The local outfit brings their regional roots to one of Telluride's favorite live music venues for a late evening…",
+    "type": "Music"
   },
   {
     "title": "Mind Blown Telluride: Magic with Ty Gallenbeck",
@@ -674,6 +713,19 @@
     "source": "KOTO Community Calendar",
     "desc": "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing…",
     "type": "Community"
+  },
+  {
+    "title": "ENNIO SKOTO - GATHR, Vinyl DJ Set",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=ennio-skoto-gathr-vinyl-dj-set",
+    "date": "2027-01-02",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/25da2e81-4afb-4cf6-ab84-dac107864207/-/crop/3072x768/0,3298/-/preview/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "Gathr is a Telluride-based music project, and this event brings their sounds to The Alibi alongside a vinyl DJ set from Ennio Skoto. The night offers an intimate live music experience rooted in the local creative community.",
+    "type": "Music"
   },
   {
     "title": "Sheridan Arts Foundation Holiday Rewind: A Tribute Concert Series: Falco and Book Play Jerry Garcia",
@@ -1069,6 +1121,20 @@
     "source": "KOTO Community Calendar",
     "desc": "Thursday, January 7th, Telluride R-1 School District hosts a Superintendent Search Consultant, Parent and Community Meeting in Spanish from 4:45-5:45 p.m. at TIS.",
     "type": "Community"
+  },
+  {
+    "title": "Dry January",
+    "href": "https://www.telluride.com/event/dry-january/",
+    "date": "2027-01-07",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/65081/logo-for-dry-january-at-the-show-bar-wordmark-e1796939125623.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "SHOW Bar and San Miguel Resource Center present DRY JANUARY! Join them at the Sheridan Show Bar for a series of Sober …",
+    "type": "Community",
+    "endDate": "2027-01-27"
   },
   {
     "title": "Hive Mind: Learn to Play Hive with Damon",
@@ -1583,6 +1649,19 @@
     "type": "Talks & Classes"
   },
   {
+    "title": "Ouray Chamber Business After Hours",
+    "href": "https://events.ourayridgwayevents.com/event/ouray-chamber-business-after-hours-4680",
+    "date": "2027-01-13",
+    "time": "5:00 PM",
+    "location": "Ouray Ice House Coffee",
+    "town": "Ouray",
+    "img": "https://localist-images.azureedge.net/photos/54658718782847/huge/6a4e68181205539e6b781b7b1f86cb3b88e68547.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Ouray Ice House has left the lights on! Enjoy what is often a dreary month of January in a fun place full of fun and cheer! There will food and drinks, good company, and another free drawing! Hosted by Ouray Ice House and Sponsored by the…",
+    "type": "Food & Drink"
+  },
+  {
     "title": "2nd Annual AI Summit for Rural Communities: The Agentic Era: From Chatbots to Coworkers",
     "href": "https://events.ourayridgwayevents.com/event/2nd-annual-ai-summit-for-rural-communities-the-agentic-era-from-chatbots-to-coworkers",
     "date": "2027-01-13",
@@ -1769,6 +1848,19 @@
     "type": "Music"
   },
   {
+    "title": "Paint & Sip with Nicole Greenfield: \"Winters Dawn\"",
+    "href": "https://events.ourayridgwayevents.com/event/paint-sip-with-nicole-greenfield-winters-dawn",
+    "date": "2027-01-16",
+    "time": "6:00 PM",
+    "location": "Weehawken Montrose",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54895859096886/huge/9bf97359c26ef03e9a82a08e4c6d270a48cbbc69.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Paint & Sip with Nicole Weehawken Montrose Studio, 6-8pm $49 incl. all supplies and an adult beverage Registration: www.weehawkenarts.org Fri, January 16th: Winters Dawn Fri, February 12th: Treeline Sunshine Fri, March 19th: Bubblegum…",
+    "type": "Talks & Classes"
+  },
+  {
     "title": "Easy Jim Residency Night 1",
     "href": "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-2",
     "date": "2027-01-16",
@@ -1897,8 +1989,8 @@
     "img": "https://townofmountainvillage.com/site/assets/files/50388/lone_bellow_1800_x_900_px.png",
     "category": "Community Event",
     "source": "Mountain Village",
-    "desc": "The Lone Bellow returns to Telluride on January 19, 2027, for their first performance at Club Red! Presented by Beyond the Groove Productions and TMVOA.",
-    "type": "Community"
+    "desc": "The Lone Bellow performs live at Club Red in Mountain Village on January 19, 2027, marking the band's first appearance at this venue. The event is presented by Beyond the Groove Productions.",
+    "type": "Music"
   },
   {
     "title": "Telluride Rotary Club Meeting",
@@ -2006,6 +2098,19 @@
     "type": "Music"
   },
   {
+    "title": "Watercolor & Wine with Katey Fetch: \"Wolf Moon and Mountains\"",
+    "href": "https://events.ourayridgwayevents.com/event/watercolor-wine-with-katey-fetch-wolf-moon-and-mountains",
+    "date": "2027-01-21",
+    "time": "6:00 PM",
+    "location": "The Annex on Cora",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54895901358230/huge/91aed65c233acb08b45142ec9575101f4163af94.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "",
+    "type": "Food & Drink"
+  },
+  {
     "title": "Flannel Feedback",
     "href": "https://www.alibitelluride.com/calendar#eca-event=flannel-feedback",
     "date": "2027-01-21",
@@ -2082,6 +2187,19 @@
     "source": "Mountain Village",
     "desc": "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 p.m.",
     "type": "Music"
+  },
+  {
+    "title": "Painted Paper Floral Collage with Sandra Dick",
+    "href": "https://events.ourayridgwayevents.com/event/painted-paper-floral-collage-with-sandra-dick",
+    "date": "2027-01-23",
+    "time": "10:00 AM",
+    "location": "Weehawken Montrose",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54895945923735/huge/d3eabe1e67a22852ff4ff30f4ead4a36aa935bf9.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "",
+    "type": "Community"
   },
   {
     "title": "Ridgway HS Boys Basketball vs. Dolores",
@@ -2384,6 +2502,19 @@
     "source": "The Alibi",
     "desc": "A live music night at The Alibi featuring a Jimmy Buffett tribute experience. The event is the first of a multi-night run, bringing Buffett-inspired sounds to Telluride's beloved local venue.",
     "type": "Music"
+  },
+  {
+    "title": "iPhone Photography with John Clark",
+    "href": "https://events.ourayridgwayevents.com/event/iphonephotography-with-john-clark",
+    "date": "2027-01-31",
+    "time": "12:00 PM",
+    "location": "The Annex on Cora",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54895981045760/huge/9388cc5f153a18b79a77f401260eec52f7c9e7a1.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "iPhone Photography with John Clark Learn the art of capturing truly compelling photos with your iPhone! January 31st | 12:00–4:00pm Cora Annex, Ridgway Class Tuition: $75 Minimum enrollment must be met by January 29th at 4:00 PM for the…",
+    "type": "Talks & Classes"
   },
   {
     "title": "Jammy Buffet - Night 2",

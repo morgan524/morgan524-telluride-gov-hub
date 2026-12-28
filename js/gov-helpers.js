@@ -752,6 +752,106 @@ const REGIONAL_NEWS_ARTICLES = [
     img: ""
   },
   {
+    title: "‘We just did what we had to do to make it happen’",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "community",
+    copy: "Taking a break from cleaning out her office, Pam Kraft allowed herself a moment to marvel at the intricate handwriting in Ridgway’s historic meeting minutes and founding documents — something she rarely had time to do during her 30 years as the town’s clerk and treasurer. When she took over the posi",
+    href: "https://www.ouraynews.com/2026/12/23/just-make-happen/?ta_paidstory",
+    img: ""
+  },
+  {
+    title: "Done deal: Ridgway Fire takes charge of EMS services",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "public-safety",
+    copy: "After a few last-minute delays, the Ridgway Fire Protection District board of directors signed an agreement Monday morning to take over Ouray County Emergency Medical Services starting Jan. 1. Ridgway Fire will continue providing fire response within the district, but will now provide EMS services c",
+    href: "https://www.ouraynews.com/2026/12/23/done-deal-ridgway-fire-takes-charge-ems-services/?ta_paidstory",
+    img: ""
+  },
+  {
+    title: "County manager, attorney score high on reviews",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "government",
+    copy: "Ouray County commissioners gave County Manager Antonio Mendez high marks in his first annual performance review as county manager, with some constructive feedback. Commissioners gave him a perfect 10 for initiative, integrity, analytic skills and problem assessment, and strategic leadership. They ga",
+    href: "https://www.ouraynews.com/2026/12/23/county-manager-attorney-score-high-reviews/?ta_paidstory",
+    img: ""
+  },
+  {
+    title: "County hikes various fees",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "land-use",
+    copy: "Ouray County commissioners increased various fees for county services last week, including a 29% hike for building permit fees to keep up with inflation. The changes were based on recommendations from Planning Director Mark Castrodale and the Land Use Department. Land use fees increased 6.4% to refl",
+    href: "https://www.ouraynews.com/2026/12/23/county-hikes-various-fees/?ta_paidstory",
+    img: ""
+  },
+  {
+    title: "City OKs regs for psychedelic mushroom businesses",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "government",
+    copy: "The city of Ouray will let natural medicine healing centers operate on Main Street and other specific areas, allowing licensed businesses to administer psychedelic mushrooms. The city council gave initial approval to the ordinance on Monday night, after receiving recommendations to OK it from the ci",
+    href: "https://www.ouraynews.com/2026/12/23/city-oks-regs-psychedelic-mushroom-businesses/?ta_paidstory",
+    img: ""
+  },
+  {
+    title: "Looking Back",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "infrastructure",
+    copy: "60 Years Ago December 22, 1966 Real estate for sale: Between 25 and 30 acres of land located four miles north of Ouray on Highway 550. $35,000; 29% down; balance over 5 years. Excellent water rights. Write Box 35, Ridgway, Colo. 50 Years Ago December 23, 1976 The election to approve the repayment co",
+    href: "https://www.ouraynews.com/2026/12/23/looking-back-20261224-0406-082665/",
+    img: ""
+  },
+  {
+    title: "After white Christmas, what will winter bring?",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "community",
+    copy: "It should be the proverbial white Christmas in the San Juans this Friday, thanks to three weeks of snowstorms and chilly days and nights. Ouray’s surrounding peaks and ridges are brilliantly white, giving hope for a normal winter season and drought-busting snowpack. Also spectacular is the Sneffels ",
+    href: "https://www.ouraynews.com/2026/12/23/white-christmas-will-winter-bring/",
+    img: ""
+  },
+  {
+    title: "Ouray County Peacejam",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "arts-culture",
+    copy: "Editor s note: The Ouray County Plaindealer is continuing its tradition of featuring nonprofit organizations based in Ouray County, serving Ouray County in a series of profiles called Season of Sharing. The purpose is to highlight the meaningful work these organizations perform and let the community",
+    href: "https://www.ouraynews.com/2026/12/23/ouray-county-peacejam-20261224-0408-531849/",
+    img: ""
+  },
+  {
+    title: "Fortuna Tierra Club",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "education",
+    copy: "Year established as a nonprofit: 1970 What does your organization do for Ouray County? Fortuna Tierra Club is a philanthropic women s organization that fundraises for scholarships and grants for teachers, which started in 1970 on north Log Hill Mesa. We hold the Log Hill Hustle on the Sunday before ",
+    href: "https://www.ouraynews.com/2026/12/23/fortuna-tierra-club-20261224-0409-050693/",
+    img: ""
+  },
+  {
+    title: "‘Everyone should have a coach Craig in their life’",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "education",
+    copy: "Four years ago, as the Supertramp song goes, Craig Kaminsky was “like a king without a castle” — essentially, a coach without a team. After seven consecutive seasons directing the Ouray High School girls’ basketball squad, he faced a deserted roster for the subsequent campaign that featured one lone",
+    href: "https://www.ouraynews.com/2026/12/23/everyone-coach-craig-life/?ta_paidstory",
+    img: ""
+  },
+  {
     title: "Parish Bulletin for December 20",
     source: "St. Patrick's Catholic Church",
     sourceKey: "stpatricks",
@@ -2682,14 +2782,26 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "Ring in the new year with a little bubbly",
+    source: "Telluride Times",
+    date: "December 28, 2026",
+    firstSeen: "2026-12-28",
+    newsTopic: "community",
+    copy: "Bryan and Felicity Thames own both Mountain Village Wine Merchant and the newly rebranded Telluride Wine Merchant. They're hosting a free champagne tasting Dec. 30, 4–6 p.m. at Mountain Village, and their top NYE pick is Bertrand-Delespierre. They also run a wine club and a new Burgundy Club.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/business/article_068c4705-2b0a-4886-bca6-92e5cbde5325.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/e8/0e82b802-fdf6-4e0c-b2af-b489638cee76/6b2fd1de59b89.image.png",
+    imgHiRes: true
+  },
+  {
     title: "'Raised on snow,' a ski instructor’s endless winter",
     source: "Telluride Times",
     date: "December 28, 2026",
     firstSeen: "2026-12-28",
-    newsTopic: "education",
-    copy: "Dylan Barr grew up skiing in Telluride — on the slopes at 17 months old — and after some hard years including an ACL tear and losing his father, found his footing as a ski instructor following his mom's example. He graduated high school in 2025, spent last summer teaching at Thredbo in Australia, and is now back full-time with Telluride's ski school working toward his PSIA Level 2 cert.",
+    newsTopic: "recreation",
+    copy: "Dylan Barr grew up skiing in Telluride — on the slopes at 17 months — and at 20 is now a full-time ski instructor splitting seasons between Telluride Ski & Snowboard School and Thredbo Resort in Australia. He's a third-generation instructor, earned his PSIA Level 1, and is working toward Level 2.",
     claudeSummary: true,
-    href: "https://www.telluridenews.com/arts_and_entertainment/article_bcdc27a6-983d-4979-803d-0ccd97bf58cf.html",
+    href: "https://www.telluridenews.com/sports/article_bcdc27a6-983d-4979-803d-0ccd97bf58cf.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/6/a8/6a85ec6a-cd0e-4104-8de2-f91ce02e07d4/6b2cfbc342fcb.image.jpg",
     imgHiRes: true
   },
@@ -3278,6 +3390,18 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
+    title: "'Raised on snow,' a ski instructor’s endless winter",
+    source: "Telluride Times",
+    date: "December 28, 2026",
+    firstSeen: "2026-12-28",
+    newsTopic: "education",
+    copy: "Dylan Barr grew up skiing in Telluride — on the slopes at 17 months old — and after some hard years including an ACL tear and losing his father, found his footing as a ski instructor following his mom's example. He graduated high school in 2025, spent last summer teaching at Thredbo in Australia, and is now back full-time with Telluride's ski school working toward his PSIA Level 2 cert.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/arts_and_entertainment/article_bcdc27a6-983d-4979-803d-0ccd97bf58cf.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/6/a8/6a85ec6a-cd0e-4104-8de2-f91ce02e07d4/6b2cfbc342fcb.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "Dan Gates, Watergate and North American Model of Wildlife Conservation",
     source: "Telluride Times",
     date: "December 17, 2026",
@@ -3423,6 +3547,24 @@ const TELLURIDE_TIMES_ARTICLES = [
     href: "https://www.telluridenews.com/news/article_9cee4b8c-2d86-4c90-ba3d-93ec8375a00e.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/33/03395be4-d662-481e-a2cf-d4e0b5a31c25/6b1c350dc7a83.image.jpg",
     imgHiRes: true
+  },
+  {
+    title: "Notice of Swearing-In Ceremony for San Miguel County Elected Officals",
+    source: "San Miguel County",
+    date: "December 28, 2026",
+    newsTopic: "community",
+    copy: "",
+    href: "https://www.sanmiguelcountyco.gov/CivicAlerts.aspx?aid=1428",
+    img: "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=15057"
+  },
+  {
+    title: "You're Invited: Farewell Open House for Lance Waring and Dan Covault!",
+    source: "San Miguel County",
+    date: "December 28, 2026",
+    newsTopic: "community",
+    copy: "",
+    href: "https://www.sanmiguelcountyco.gov/CivicAlerts.aspx?aid=1426",
+    img: "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=9590"
   },
   {
     title: "Notice of Public Hearing for Town of Ridgway Wastewater Treatment Plant Renovation Project - January 13, 2027 (Notice dated December 2, 2026)",
@@ -4875,6 +5017,30 @@ const ALIBI_EVENTS = [
     imageUrl: "https://1v09t9hszk.ucarecd.net/c5b3912c-a04e-4a42-b283-66695bb266a4/-/crop/2922x1168/0,1910/-/preview/"
   },
   {
+    title: "Red Mountain Revival",
+    link: "https://www.alibitelluride.com/calendar#eca-event=red-mountain-revival-1",
+    description: "Red Mountain Revival, a Blues and Rock band based in the San Juan Range, takes the stage at The Alibi on New Year's night. The local outfit brings their regional roots to one of Telluride's favorite live music venues for a late evening performance.",
+    pubDate: "2027-01-01",
+    time: "9:00 PM",
+    source: "alibi",
+    sourceLabel: "The Alibi",
+    category: "Live Music",
+    location: "The Alibi • Telluride, CO",
+    imageUrl: ""
+  },
+  {
+    title: "ENNIO SKOTO - GATHR, Vinyl DJ Set",
+    link: "https://www.alibitelluride.com/calendar#eca-event=ennio-skoto-gathr-vinyl-dj-set",
+    description: "Gathr is a Telluride-based music project, and this event brings their sounds to The Alibi alongside a vinyl DJ set from Ennio Skoto. The night offers an intimate live music experience rooted in the local creative community.",
+    pubDate: "2027-01-02",
+    time: "9:00 PM",
+    source: "alibi",
+    sourceLabel: "The Alibi",
+    category: "Live Music",
+    location: "The Alibi • Telluride, CO",
+    imageUrl: "https://1v09t9hszk.ucarecd.net/25da2e81-4afb-4cf6-ab84-dac107864207/-/crop/3072x768/0,3298/-/preview/"
+  },
+  {
     title: "Augment Music Series - Jack Haight",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-2",
     description: "A recurring local music series at The Alibi, Augment Music Series features Jack Haight in a free Wednesday night performance. The show is part of The Alibi's ongoing collaboration with Augment to spotlight live music in Telluride.",
@@ -5868,7 +6034,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
     description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
     pubDate: "2026-12-29T20:30:00.000Z",
-    endDate: "2027-02-25",
+    endDate: "2027-02-26",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -5935,6 +6101,17 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54329351687325/huge/1e81b72abc42fb73374205a2bd7143bee62a33ef.jpg"
   },
   {
+    title: "Ouray Ice Park,Coffee with a Ranger | Ask Me Anything with Matt Boone",
+    link: "https://events.ourayridgwayevents.com/event/ouray-ice-parkcoffee-with-a-ranger-ask-me-anything-with-matt-boone",
+    description: "Ever wonder what goes on behind the scenes at the Ouray Ice Park? Grab a cup of coffee and join Ouray Ice Park Ranger Matt Boone for an informal morning of conversation and questions. From climbing etiquette and park operations to ice conditions and what a day in the life of an Ice Park Ranger looks like, this is your opportunity to ask away! Whether you're a seasoned ice climber, a first-time visitor, or a curious local, everyone is welcome. Stop by, pull up a chair, and get to know one of the people who helps keep the Park running throughout the winter. Bring your curiosity and your questions!",
+    pubDate: "2026-12-31T14:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Artisan Bakery",
+    imageUrl: "https://localist-images.azureedge.net/photos/54896983100101/huge/77bcb83cb4ffddb82aac19d5c46e2538b93426eb.jpg"
+  },
+  {
     title: "New Years Eve at Alpenglow Treat Co",
     link: "https://events.ourayridgwayevents.com/event/new-years-eve-at-alpenglow-treat-co",
     description: "A family-friendly New Year's Eve celebration at Alpenglow Treat Co featuring an early countdown, a firework-themed art station for kids, complimentary sparkling apple cider toasts, and adult hot chocolate available for purchase. The event runs from 3–6pm, offering a festive way for families to ring in the new year together before the late-night festivities begin.",
@@ -5955,6 +6132,17 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray Elks Lodge #492",
     imageUrl: "https://localist-images.azureedge.net/photos/54790288844954/huge/da98a55ad4553b9c74d64ea13c24f315ddfe5678.jpg"
+  },
+  {
+    title: "New Year's Eve Dance Party",
+    link: "https://events.ourayridgwayevents.com/event/new-years-eve-dance-party",
+    description: "Ring in the New Year at the Adobe Inn. DJ Blanch and Friends on the decks, surrealist art installation, tarot card readings, late night snacks, light show and more!",
+    pubDate: "2027-01-01T03:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "The Adobe Inn",
+    imageUrl: "https://localist-images.azureedge.net/photos/54879520250017/huge/d1be4b22671f19ca9ac346d2f03f53240e8bab90.jpg"
   },
   {
     title: "Steps Tavern Presents Karaoke Night",
@@ -6189,6 +6377,17 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54729457505590/huge/03c0fc835349fc5adcacb6fe4e6d207f85be6df4.jpg"
   },
   {
+    title: "Ouray Chamber Business After Hours",
+    link: "https://events.ourayridgwayevents.com/event/ouray-chamber-business-after-hours-4680",
+    description: "Ouray Ice House has left the lights on! Enjoy what is often a dreary month of January in a fun place full of fun and cheer! There will food and drinks, good company, and another free drawing! Hosted by Ouray Ice House and Sponsored by the Ouray Chamber, the Business After After Hours is open to all in the community. So come out and join in the camaraderie!",
+    pubDate: "2027-01-14T00:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray Ice House Coffee",
+    imageUrl: "https://localist-images.azureedge.net/photos/54658718782847/huge/6a4e68181205539e6b781b7b1f86cb3b88e68547.jpg"
+  },
+  {
     title: "2nd Annual AI Summit for Rural Communities: The Agentic Era: From Chatbots to Coworkers",
     link: "https://events.ourayridgwayevents.com/event/2nd-annual-ai-summit-for-rural-communities-the-agentic-era-from-chatbots-to-coworkers",
     description: "AI has entered the agentic era. Tools that once answered questions can now plan, act, and complete multi-step work. The Telluride Foundation and Telluride Science invite local leaders, business owners, nonprofits, and residents to explore what this shift means for how we live and work. AI strategist Tom Miaskiewicz, Katz Endowed Professor at Fort Lewis College, returns to lead the program. Day 1: The Agentic Era: From Chatbots to Coworkers Wednesday, January 13, 5:30 PM – 7:00 PM Learn how AI agents differ from chatbots, what today's tools can actually do, and which tasks to hand off at work and at home. Free and open to the public. Day 2: AI Business Sprint (Limited Space Available) Thursday, January 14, 10:00 AM – 4 PM A hands-on session where business owners use AI to tackle real problems. Interested in this Learning Cohort? Contact annemarie@telluridefoundation.org . …",
@@ -6258,6 +6457,17 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54729548836404/huge/92ad409d196f43754992f04d39c02b5e57290752.jpg"
   },
   {
+    title: "Paint & Sip with Nicole Greenfield: \"Winters Dawn\"",
+    link: "https://events.ourayridgwayevents.com/event/paint-sip-with-nicole-greenfield-winters-dawn",
+    description: "Paint & Sip with Nicole Weehawken Montrose Studio, 6-8pm $49 incl. all supplies and an adult beverage Registration: www.weehawkenarts.org Fri, January 16th: Winters Dawn Fri, February 12th: Treeline Sunshine Fri, March 19th: Bubblegum Skies Unwind, sip, and create! Join us for a relaxed painting session designed for all skill levels—no experience needed. Nicole will guide you through the featured painting while you enjoy a beverage of your choice! All art supplies and one adult beverage are included; just bring your creativity! About Nicole Greenfield: Nicole Greenfield is a painter based in Ridgway, Colorado. Working primarily in acrylic and oil, she creates expressive portraits and atmospheric landscapes that explore the quiet intimacy found in observing people and the natural world. Nicole is a self-taught artist who has developed her skills through years of dedicated practice and online learning. …",
+    pubDate: "2027-01-17T01:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Weehawken Montrose",
+    imageUrl: "https://localist-images.azureedge.net/photos/54895859096886/huge/9bf97359c26ef03e9a82a08e4c6d270a48cbbc69.jpg"
+  },
+  {
     title: "Comedy Night @ The Wright",
     link: "https://events.ourayridgwayevents.com/event/comedy-night-the-wright",
     description: "WHEN? Sunday, January 17th, 2027 Doors at 6:00 pm• Show at 7:00 pm WHERE? Wright Opera House 472 Main St. Ouray, Colorado Tickets Here ABOUT THE COMEDIAN Max Meisel spent more than ten years in New York City as an actor. He took every acting class he could find, did improv, made sketches with friends, and did stand-up here and there. He auditioned constantly and booked very little. In 2020 he moved to Los Angeles hoping for a fresh start, and then the 2023 writers' strike brought everything to a stop. Once again he was an out-of-work actor waiting for the industry to give him permission. So he stopped waiting. Max was teaching group fitness classes in Santa Monica and helping run a monthly happy hour at a local bar, and one month he decided to put on a comedy show there instead. …",
@@ -6313,6 +6523,28 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray Public Library",
     imageUrl: "https://localist-images.azureedge.net/photos/54753932020434/huge/066d0372ae94884c34753916b06825492699d94f.jpg"
+  },
+  {
+    title: "Watercolor & Wine with Katey Fetch: \"Wolf Moon and Mountains\"",
+    link: "https://events.ourayridgwayevents.com/event/watercolor-wine-with-katey-fetch-wolf-moon-and-mountains",
+    description: "Watercolor & Wine with Katey Fetch: \"Wolf Moon and Mountains\" Date: Thursday, January 21, 2027 Time: 6:00–8:00 PM Location: Cora Annex, Ridgway Tuition: $49 incl. all supplies and a beverage Registration: www.weehawkenarts.org Unwind, get creative, and discover the joy of watercolor in this relaxed paint-and-sip class! Designed for beginners but welcoming to artists of all experience levels, this class will guide you step by step through creating a beautiful watercolor painting in a fun, supportive environment. A beverage and all supplies are included. About the Instructor: Katey Fetch Katey Fetch hails from a small town in Colorado, where she continues to learn how to be an artist. Though she went to art school, she took a long hiatus from art and is in the midst of rediscovering what art means to her. Her favorite mediums are graphite pencil and watercolor. …",
+    pubDate: "2027-01-22T01:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "The Annex on Cora",
+    imageUrl: "https://localist-images.azureedge.net/photos/54895901358230/huge/91aed65c233acb08b45142ec9575101f4163af94.jpg"
+  },
+  {
+    title: "Painted Paper Floral Collage with Sandra Dick",
+    link: "https://events.ourayridgwayevents.com/event/painted-paper-floral-collage-with-sandra-dick",
+    description: "Painted Paper Floral Collage with Sandra Dick January 23rd, 10:00am -2:00pm Montrose Studio $75 incl. all supplies Registration closes January 21 at 4 PM! www.weehawkenarts.org Explore the art of paper collage in this relaxed, hands-on class. No previous experience is necessary! You'll create a floral collage on an 8 x 8 inch wood cradle board using a variety of papers, including old book pages, sheet music, and papers painted in colors of your choosing. The papers will be torn or cut, combined, and layered to create your own colorful floral design. You'll leave with a one-of-a-kind piece of artwork to enjoy at home. All supplies are provided. …",
+    pubDate: "2027-01-23T17:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Weehawken Montrose",
+    imageUrl: "https://localist-images.azureedge.net/photos/54895945923735/huge/d3eabe1e67a22852ff4ff30f4ead4a36aa935bf9.jpg"
   },
   {
     title: "Ridgway HS Boys Basketball vs. Dolores",
@@ -6417,6 +6649,17 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54471156063889/huge/6a5a2462bf08a166cd2ccfe4b121a051706d226b.jpg"
   },
   {
+    title: "iPhone Photography with John Clark",
+    link: "https://events.ourayridgwayevents.com/event/iphonephotography-with-john-clark",
+    description: "iPhone Photography with John Clark Learn the art of capturing truly compelling photos with your iPhone! January 31st | 12:00–4:00pm Cora Annex, Ridgway Class Tuition: $75 Minimum enrollment must be met by January 29th at 4:00 PM for the class to run. www.weehawkenarts.org Are you a recent iPhone convert, or do you simply struggle to take decent photos with your “iDevice”? As photographers have been discovering for years now, the best camera is the one you have with you. Every year, the quality of the cameras in smartphones like the iPhone keeps getting better, so you always have an amazingly capable camera in your pocket! Things like multiple lenses, adjustable apertures (a first in the 18 Pro!), and low light mode, continue to broaden the creative possibilities. This class will help you learn the art of capturing truly great photos using your iPhone. …",
+    pubDate: "2027-01-31T19:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "The Annex on Cora",
+    imageUrl: "https://localist-images.azureedge.net/photos/54895981045760/huge/9388cc5f153a18b79a77f401260eec52f7c9e7a1.jpg"
+  },
+  {
     title: "The Science of Resilience",
     link: "https://events.ourayridgwayevents.com/event/the-science-of-resilience",
     description: "A talk at the Telluride Innovation Center featuring Dr. Haley Perlus exploring the science behind resilience — what it is, how it works in the brain and body, and how to cultivate it. The presentation addresses how people adapt to setbacks, surprises, and unexpected change.",
@@ -6509,13 +6752,24 @@ const OURAY_RIDGWAY_EVENTS = [
 
 const NORWOOD_EVENTS = [
   {
-    title: "Planning And Zoning Commission 12 21 2026 P Z Boa Metting Cancelled Meeting",
-    link: "https://www.norwoodtown.com/2026-12-21-planning-and-zoning-commission-12-21-2026-p-z-boa-metting-cancelled",
-    description: "The Town of Norwood Planning and Zoning Commission and Board of Adjustment meeting originally scheduled for December 21, 2026, has been cancelled. No meeting will be held on this date.",
-    pubDate: "2026-12-21T12:00:00.000Z",
+    title: "Town Hall Closed For The Holiday",
+    link: "https://www.norwoodtown.com/2026-12-23-town-hall-closed-for-the-holiday",
+    description: "Town Hall in Norwood will be closed in observance of the holiday. Normal operations will resume following the closure period.",
+    pubDate: "2026-12-23T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
-    category: "Government Meeting",
+    category: "Town Closure",
+    location: "Norwood, CO",
+    imageUrl: ""
+  },
+  {
+    title: "Town Hall Closed For The Holiday",
+    link: "https://www.norwoodtown.com/2026-12-24-town-hall-closed-for-the-holiday",
+    description: "Telluride's Town Hall will be closed in observance of the holiday on December 24. Normal operations will resume following the holiday period.",
+    pubDate: "2026-12-24T12:00:00.000Z",
+    source: "norwood",
+    sourceLabel: "Town of Norwood",
+    category: "Town Closure",
     location: "Norwood, CO",
     imageUrl: ""
   },
@@ -6531,6 +6785,17 @@ const NORWOOD_EVENTS = [
     imageUrl: ""
   },
   {
+    title: "Town Hall Closed For The Holiday",
+    link: "https://www.norwoodtown.com/2026-12-31-town-hall-closed-for-the-holiday",
+    description: "Norwood Town Hall will be closed in observance of the holiday. Normal operations will resume following the closure.",
+    pubDate: "2026-12-31T12:00:00.000Z",
+    source: "norwood",
+    sourceLabel: "Town of Norwood",
+    category: "Town Closure",
+    location: "Norwood, CO",
+    imageUrl: ""
+  },
+  {
     title: "Norwood Water Commission Work Session",
     link: "https://www.norwoodtown.com/2027-01-04-nwc-work-session",
     description: "The Norwood Water Commission will hold a work session in Norwood, CO, hosted by the Town of Norwood. This government meeting provides an opportunity for commission members to review and discuss water-related matters affecting the community.",
@@ -6538,6 +6803,28 @@ const NORWOOD_EVENTS = [
     source: "norwood",
     sourceLabel: "Town of Norwood",
     category: "Government Meeting",
+    location: "Norwood, CO",
+    imageUrl: ""
+  },
+  {
+    title: "Town Hall Closed Holiday Mlk Jr Day",
+    link: "https://www.norwoodtown.com/2027-01-18-town-hall-closed-holiday-mlk-jr-day",
+    description: "Telluride Town Hall will be closed in observance of Martin Luther King Jr. Day, a federal holiday. Normal business operations will resume the following business day.",
+    pubDate: "2027-01-18T12:00:00.000Z",
+    source: "norwood",
+    sourceLabel: "Town of Norwood",
+    category: "Town Closure",
+    location: "Norwood, CO",
+    imageUrl: ""
+  },
+  {
+    title: "Town Hall Closed Holiday President S Day",
+    link: "https://www.norwoodtown.com/2027-02-15-town-hall-closed-holiday-president-s-day",
+    description: "Telluride Town Hall will be closed in observance of Presidents' Day on February 15. Regular town services will resume the following business day.",
+    pubDate: "2027-02-15T12:00:00.000Z",
+    source: "norwood",
+    sourceLabel: "Town of Norwood",
+    category: "Town Closure",
     location: "Norwood, CO",
     imageUrl: ""
   }
@@ -6679,7 +6966,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "The Lone Bellow Live at Club Red",
     link: "https://townofmountainvillage.com/explore/events/all-events/the-lone-bellow-live-at-club-red/",
-    description: "The Lone Bellow returns to Telluride on January 19, 2027, for their first performance at Club Red! Presented by Beyond the Groove Productions and TMVOA.",
+    description: "The Lone Bellow performs live at Club Red in Mountain Village on January 19, 2027, marking the band's first appearance at this venue. The event is presented by Beyond the Groove Productions.",
     pubDate: "2027-01-19T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6891,6 +7178,17 @@ const TELLURIDE_COM_EVENTS = [
     imageUrl: "https://www.telluride.com/site/assets/files/55819/holidayburlesque2025_hero_1920x1080-min.800x533.webp"
   },
   {
+    title: "Snow Castle Dance Party",
+    link: "https://www.telluride.com/event/snow-castle-dance-party/",
+    description: "Head to the Snow Castle in Mountain Village for a dance party with DJ 3R3B. This is a family-friendly pop-up event.",
+    pubDate: "2026-12-28",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/65089/img_0313.800x533.webp"
+  },
+  {
     title: "Roy Rivers: A John Denver Tribute",
     link: "https://www.telluride.com/event/roy-rivers-a-john-denver-tribute/",
     description: "Roy Rivers has spent a lifetime following the thread that first drew him to music: songs with heart, melody, and a …",
@@ -7023,6 +7321,18 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/64771/tuna0107_2200x1237.800x533.webp"
+  },
+  {
+    title: "Dry January",
+    link: "https://www.telluride.com/event/dry-january/",
+    description: "SHOW Bar and San Miguel Resource Center present DRY JANUARY! Join them at the Sheridan Show Bar for a series of Sober …",
+    pubDate: "2027-01-07",
+    endDate: "2027-01-27",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/65081/logo-for-dry-january-at-the-show-bar-wordmark-e1796939125623.800x533.webp"
   },
   {
     title: "Teton Gravity Research&#039;s \"Actually, It Is Rocket Science\"",

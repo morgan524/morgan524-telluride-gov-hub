@@ -6,7 +6,7 @@
     <atom:link href="https://livabletelluride.org/feed-arts.xml" rel="self" type="application/rss+xml" />
     <description>Concerts, film, theater, gallery openings, and festivals — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:04:23 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:14:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>[Mon, Dec 28] Roy Rivers: A John Denver Tribute</title>
@@ -89,6 +89,19 @@ Mascolo, a French-American vocalist, multi-instrumentalist, and producer, takes 
       <category>The Alibi</category>
     </item>
     <item>
+      <title>[Fri, Jan 1] Red Mountain Revival</title>
+      <link>https://www.alibitelluride.com/calendar#eca-event=red-mountain-revival-1</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/red%20mountain%20revival%7C2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎫 The Alibi
+📍 The Alibi • Telluride, CO
+🕒 9:00 PM
+
+Red Mountain Revival, a Blues and Rock band based in the San Juan Range, takes the stage at The Alibi on New Year's night. The local outfit brings their regional roots to one of Telluride's favorite live music venues for a late evening performance.]]></description>
+      <category>Community Event</category>
+      <category>The Alibi</category>
+    </item>
+    <item>
       <title>[Fri, Jan 1] New Years Eve Dance Party</title>
       <link>https://koto.org/event/new-years-eve-dance-party/</link>
       <guid isPermaLink="false">https://livabletelluride.org/event/new%20years%20eve%20dance%7C2027-01-01</guid>
@@ -102,6 +115,20 @@ RING IN THE NEW YEAR AT THE ADOBE INN. DJ BLANCH AND FRIENDS ON THE DECKS, SURRE
       <category>KOTO</category>
     </item>
     <item>
+      <title>[Sat, Jan 2] ENNIO SKOTO - GATHR, Vinyl DJ Set</title>
+      <link>https://www.alibitelluride.com/calendar#eca-event=ennio-skoto-gathr-vinyl-dj-set</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/ennio%20skoto%20gathr%20vinyl%7C2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://1v09t9hszk.ucarecd.net/25da2e81-4afb-4cf6-ab84-dac107864207/-/crop/3072x768/0,3298/-/preview/" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 The Alibi
+📍 The Alibi • Telluride, CO
+🕒 9:00 PM
+
+Gathr is a Telluride-based music project, and this event brings their sounds to The Alibi alongside a vinyl DJ set from Ennio Skoto. The night offers an intimate live music experience rooted in the local creative community.]]></description>
+      <media:content url="https://1v09t9hszk.ucarecd.net/25da2e81-4afb-4cf6-ab84-dac107864207/-/crop/3072x768/0,3298/-/preview/" medium="image" />
+      <category>Community Event</category>
+      <category>The Alibi</category>
+    </item>
+    <item>
       <title>[Sat, Jan 2] Falco &amp; Book Play Jerry Garcia</title>
       <link>https://www.telluride.com/event/falco-book-play-jerry-garcia/</link>
       <guid isPermaLink="false">https://livabletelluride.org/event/falco%20and%20book%20play%7C2027-01-02</guid>
@@ -113,19 +140,6 @@ Rewind to the ’60s! Break out the mod dresses, go-go boots, velvet sport coats
       <media:content url="https://www.telluride.com/site/assets/files/63702/falcobookportwashington-19.800x533.webp" medium="image" />
       <category>Community Event</category>
       <category>Telluride.com</category>
-    </item>
-    <item>
-      <title>[Sat, Jan 2] Yoga With/con Lauren</title>
-      <link>https://koto.org/event/yoga-with-con-lauren/2027-01-02/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/yoga%20with%20con%20lauren%7C2027-01-02</guid>
-      <pubDate>Sat, 02 Jan 2027 17:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/wellness-lineup-21.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
-📍 Wilkinson Public Library, Telluride
-
-Move, breathe, and energize in this dynamic bilingual class, led by Lauren Norton, designed to uplift your body and mind! Blending the strength and flow of Pilates, the rhythm and energy of dance, and the grounding presence of yoga and breathwork, this session will leave you feeling strong, balanced, and revitalized. Open to all levels, this fun and fast-paced class welcomes everyone looking to build strength, flexibility, and mindfulness in a supportive community space. This class is free, but donations for the instructor are welcome. Muévase, respire y llénese de energía en esta dinámica clase bilingüe, dirigido por Lauren Norton, diseñada para fortalecer su cuerpo y mente. Combinando la fuerza y fluidez del pilates, el ritmo y la energía de la danza, y la presencia equilibrante del yoga y la respiración, esta sesión le dejará sintiéndose fuerte, en armonía y revitalizado/a. …]]></description>
-      <media:content url="https://koto.org/wp-content/uploads/2026/12/wellness-lineup-21.png" medium="image" />
-      <category>Community Event</category>
-      <category>KOTO</category>
     </item>
   </channel>
 </rss>

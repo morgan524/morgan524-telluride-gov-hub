@@ -156,6 +156,17 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/55819/holidayburlesque2025_hero_1920x1080-min.800x533.webp"
   },
   {
+    "title": "Snow Castle Dance Party",
+    "link": "https://www.telluride.com/event/snow-castle-dance-party/",
+    "description": "Head to the Snow Castle in Mountain Village for a dance party with DJ 3R3B. This is a family-friendly pop-up event.",
+    "pubDate": "2026-12-28",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65089/img_0313.800x533.webp"
+  },
+  {
     "title": "Roy Rivers: A John Denver Tribute",
     "link": "https://www.telluride.com/event/roy-rivers-a-john-denver-tribute/",
     "description": "Roy Rivers has spent a lifetime following the thread that first drew him to music: songs with heart, melody, and a …",
@@ -288,6 +299,18 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/64771/tuna0107_2200x1237.800x533.webp"
+  },
+  {
+    "title": "Dry January",
+    "link": "https://www.telluride.com/event/dry-january/",
+    "description": "SHOW Bar and San Miguel Resource Center present DRY JANUARY! Join them at the Sheridan Show Bar for a series of Sober …",
+    "pubDate": "2027-01-07",
+    "endDate": "2027-01-27",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65081/logo-for-dry-january-at-the-show-bar-wordmark-e1796939125623.800x533.webp"
   },
   {
     "title": "Teton Gravity Research&#039;s \"Actually, It Is Rocket Science\"",

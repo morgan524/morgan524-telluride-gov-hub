@@ -6,8 +6,21 @@
     <atom:link href="https://livabletelluride.org/feed-family.xml" rel="self" type="application/rss+xml" />
     <description>Storytime, youth programs, and all-ages activities — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:04:23 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:14:24 GMT</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>[Mon, Dec 28] Snow Castle Dance Party</title>
+      <link>https://www.telluride.com/event/snow-castle-dance-party/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/snow%20castle%20dance%20party%7C2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/65089/img_0313.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
+📍 Telluride, CO
+
+Head to the Snow Castle in Mountain Village for a dance party with DJ 3R3B. This is a family-friendly pop-up event.]]></description>
+      <media:content url="https://www.telluride.com/site/assets/files/65089/img_0313.800x533.webp" medium="image" />
+      <category>Community Event</category>
+      <category>Telluride.com</category>
+    </item>
     <item>
       <title>[Mon, Dec 28] Piano with Oliver</title>
       <link>https://telluridelibrary.libcal.com/event/18011332?hs=a</link>
