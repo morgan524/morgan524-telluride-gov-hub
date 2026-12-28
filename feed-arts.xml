@@ -6,21 +6,8 @@
     <atom:link href="https://livabletelluride.org/feed-arts.xml" rel="self" type="application/rss+xml" />
     <description>Concerts, film, theater, gallery openings, and festivals — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:11:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:04:23 GMT</lastBuildDate>
     <ttl>360</ttl>
-    <item>
-      <title>[Mon, Dec 28] The Real Book Club: Jazz Standards</title>
-      <link>https://telluridelibrary.libcal.com/event/18273348?hs=a</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/the%20real%20book%20club%7C2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_10_13_52_37.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
-📍 Program Room
-
-5:00 PM – 7:00 PM · Join us for The Real Book Club, a monthly jazz jam session for musicians of all levels who want to dive into classic jazz standards together! Whether you&#39;re a seasoned improviser or just starting out, this is a welcoming space to play, practice, and connect with fellow jazz enthusiasts. Each month, we'll focus on three jazz standards selected from The Real Book. You'll receive PDFs of the tunes in advance so you can shed at home and come ready to jam. Lead sheets will also be available on the day of the event. The songs we will play at this jam are: Bring your instrument and amplification (if necessary), and your love for jazz. Let's swing, comp, and solo our way through the standards.]]></description>
-      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_10_13_52_37.jpg" medium="image" />
-      <category>Community Event</category>
-      <category>Wilkinson Public Library</category>
-    </item>
     <item>
       <title>[Mon, Dec 28] Roy Rivers: A John Denver Tribute</title>
       <link>https://www.telluride.com/event/roy-rivers-a-john-denver-tribute/</link>
@@ -33,6 +20,19 @@ Roy Rivers has spent a lifetime following the thread that first drew him to musi
       <media:content url="https://www.telluride.com/site/assets/files/63690/screenshot_2026-10-01_at_12_48_31_pm.800x533.webp" medium="image" />
       <category>Community Event</category>
       <category>Telluride.com</category>
+    </item>
+    <item>
+      <title>[Mon, Dec 28] Monday Movie Matinee</title>
+      <link>https://telluridelibrary.libcal.com/event/17857329?hs=a</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/monday%20movie%20matinee%7C2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 20:30:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_12_29_17.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
+📍 Program Room
+
+1:30 PM – 3:30 PM · Join us on the last Monday of each month for a Classic Movie Afternoon! Bring a dessert to share if you'd like, then sit back, relax, and enjoy a classic film from Kanopy. This December, we'll be showing Dial M for Murder ! This program is free and open to the public. Everyone is welcome!]]></description>
+      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_12_29_17.png" medium="image" />
+      <category>Community Event</category>
+      <category>Wilkinson Public Library</category>
     </item>
     <item>
       <title>[Mon, Dec 28] Monday Movie Matinee: Dial M For Murder</title>

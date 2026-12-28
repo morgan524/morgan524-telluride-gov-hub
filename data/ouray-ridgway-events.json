@@ -2,26 +2,14 @@
   {
     "title": "Winter Break - Ridgway Schools",
     "link": "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
-    "description": "Winter break for Ridgway Schools, with students out of class during this period of the holiday season. This community calendar entry marks the ongoing school closure around the last days of December 2026.",
-    "pubDate": "2026-12-27T07:00:00.000Z",
+    "description": "Winter break for Ridgway Schools is underway, with students out of class during this period of the holiday season. The break falls between the fall and spring semesters of the 2026–27 school year.",
+    "pubDate": "2026-12-28T07:00:00.000Z",
     "endDate": "2027-01-01",
     "source": "oray",
     "sourceLabel": "Ouray Ridgway Calendar",
     "category": "Community Event",
     "location": "",
     "imageUrl": "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg"
-  },
-  {
-    "title": "Live Jazz at Chloe's: Standard Alchemy Jazz",
-    "link": "https://events.ourayridgwayevents.com/event/live-music-in-the-garden-zan-waller-stefan-davenport-1540",
-    "description": "Standard Alchemy, featuring Zan Waller on trumpet and Stefan Davenport on guitar, performs swing, cocktail jazz, and Great American Songbook standards at Chloe's Charcuterie & Wine. The duo occasionally welcomes special guest vocalists, making for a relaxed Sunday evening of live music paired with wine and charcuterie.",
-    "pubDate": "2026-12-27T23:00:00.000Z",
-    "endDate": "2027-02-21",
-    "source": "oray",
-    "sourceLabel": "Ouray Ridgway Calendar",
-    "category": "Community Event",
-    "location": "Chloe's Charcuterie & Wine",
-    "imageUrl": "https://localist-images.azureedge.net/photos/53950055817938/huge/4924d3606a12c233af2b47a380c304869dfaf267.jpg"
   },
   {
     "title": "Senior Lunch by Neighbor to Neighbor",
@@ -220,6 +208,18 @@
     "category": "Community Event",
     "location": "Orvis Hot Springs",
     "imageUrl": "https://localist-images.azureedge.net/photos/54329446861527/huge/5ff492866a14a5e49ce0e515c6d714c1010eeea6.jpg"
+  },
+  {
+    "title": "Live Jazz at Chloe's: Standard Alchemy Jazz",
+    "link": "https://events.ourayridgwayevents.com/event/live-music-in-the-garden-zan-waller-stefan-davenport-1540",
+    "description": "Standard Alchemy, featuring Zan Waller on trumpet and Stefan Davenport on guitar, performs swing, cocktail jazz, and Great American Songbook standards every Sunday from 4:00–7:00 p.m. at Chloe's Charcuterie & Wine in Ouray. The duo occasionally welcomes special guest vocalists, with the music complemented by wine and charcuterie.",
+    "pubDate": "2027-01-03T23:00:00.000Z",
+    "endDate": "2027-02-21",
+    "source": "oray",
+    "sourceLabel": "Ouray Ridgway Calendar",
+    "category": "Community Event",
+    "location": "Chloe's Charcuterie & Wine",
+    "imageUrl": "https://localist-images.azureedge.net/photos/53950055817938/huge/4924d3606a12c233af2b47a380c304869dfaf267.jpg"
   },
   {
     "title": "Cimarron Gathering Place",

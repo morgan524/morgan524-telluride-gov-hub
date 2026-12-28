@@ -6,8 +6,47 @@
     <atom:link href="https://livabletelluride.org/feed-family.xml" rel="self" type="application/rss+xml" />
     <description>Storytime, youth programs, and all-ages activities — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:11:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:04:23 GMT</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>[Mon, Dec 28] Piano with Oliver</title>
+      <link>https://telluridelibrary.libcal.com/event/18011332?hs=a</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/piano%20with%20oliver%7C2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_11_13_45_33.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
+📍 Lobby
+
+12:00 PM – 1:00 PM · Unwind at the library with live piano music from violinist Oliver Henry of Apr&egrave;s Nova. Perfect for reading, relaxing, or simply listening. Free and open to the public. All ages are welcome.]]></description>
+      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_11_13_45_33.jpg" medium="image" />
+      <category>Community Event</category>
+      <category>Wilkinson Public Library</category>
+    </item>
+    <item>
+      <title>[Mon, Dec 28] Clay Play</title>
+      <link>https://telluridelibrary.libcal.com/event/18004966?hs=a</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/clay%20play%7C2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 21:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_11_11_59_00.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
+📍 Kids Area
+
+2:00 PM – 4:00 PM · Create with air dry clay in the Youth Programming Space! &iexcl;Crea con arcilla de secado al aire en la sala de ni&ntilde;os!]]></description>
+      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_11_11_59_00.png" medium="image" />
+      <category>Community Event</category>
+      <category>Wilkinson Public Library</category>
+    </item>
+    <item>
+      <title>[Mon, Dec 28] Crafts &amp; Cocoa / Manualidades Y Chocolate Caliente</title>
+      <link>https://telluridelibrary.libcal.com/event/18068249?hs=a</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/crafts%20and%20cocoa%20manualidades%7C2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 23:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_12_37_54.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
+📍 Wilkinson Public Library
+
+A weekly drop-in program at Wilkinson Public Library inviting teens to spend an afternoon making crafts and enjoying hot cocoa, with all supplies and cocoa provided. The program is offered in both English and Spanish.]]></description>
+      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_12_37_54.png" medium="image" />
+      <category>Community Event</category>
+      <category>Wilkinson Public Library</category>
+    </item>
     <item>
       <title>[Tue, Dec 29] Drop in Ping Pong at WPL</title>
       <link>https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-29/</link>

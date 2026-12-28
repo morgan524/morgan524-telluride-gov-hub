@@ -501,5 +501,18 @@
   "county|2027-01-25|Open Space Commission Meeting": {
     "sv": 4,
     "ph": "1ff606174e68cca5"
+  },
+  "telluride|2027-01-27|Historic & Architectural Review Commission - Jan 27 2027": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8395",
+    "sv": 4,
+    "ph": "ce3faa0af71a7497"
+  },
+  "telluride|2027-01-27|Historic & Architectural Review Commission Chair - Jan 27 2027": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8394",
+    "sv": 4,
+    "ph": "d0f2dddc44c20c92"
+  },
+  "county|2027-01-27|Board of County Commissioners Meeting": {
+    "sv": 4
   }
 }

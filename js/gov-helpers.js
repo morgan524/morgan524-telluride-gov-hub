@@ -420,7 +420,16 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "county|2027-01-25|Open Space Commission Meeting":
-    {"sv":4,"ph":"1ff606174e68cca5"}
+    {"sv":4,"ph":"1ff606174e68cca5"},
+
+  "telluride|2027-01-27|Historic & Architectural Review Commission - Jan 27 2027":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8395","sv":4,"ph":"ce3faa0af71a7497"},
+
+  "telluride|2027-01-27|Historic & Architectural Review Commission Chair - Jan 27 2027":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8394","sv":4,"ph":"d0f2dddc44c20c92"},
+
+  "county|2027-01-27|Board of County Commissioners Meeting":
+    {"sv":4}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -434,6 +443,14 @@ const DEEP_DIVE_UPDATES = [];
 //   sourceUrl, topics: [] }. Rendered by hub-bub.html from the JSON mirror
 // (data/daily-questions.json); votes live in Firestore daily_questions/{date}.
 const DAILY_QUESTIONS = [
+  {
+    date: "2026-12-28",
+    title: "A telescope for the school — and the town",
+    body: "The Kennedy family donated a high-end Tele Vue 101mm refractor telescope to Ridgway Secondary School. During the school year it supports science classes; summers, it goes public for stargazing at Top of the Pines. That dual-use piece is where the conversation splits. Some will see a private gift that stretches public benefit as far as it'll go. Others will wonder whether a donated asset should anchor a school's curriculum or whether \"public access\" means it ends up serving neither mission particularly well.\n\nWhen a private donation comes with built-in community strings, does that make it a better gift — or a more complicated one?",
+    choices: ["Complicated — pick one mission", "Depends on how it's managed"],
+    sourceUrl: "https://www.telluridenews.com/arts_and_entertainment/article_12d1211d-5de5-4a5f-91d5-febc9fa0e710.html",
+    topics: ["education"]
+  },
   {
     date: "2026-12-27",
     title: "Open space money, on pause",
@@ -665,14 +682,6 @@ const DAILY_QUESTIONS = [
     choices: ["Fresh eyes are worth it", "We already know the issues", "Depends what they're asked", "It's complicated"],
     sourceUrl: "/gov-hub.html",
     topics: ["meeting"]
-  },
-  {
-    date: "2026-11-28",
-    title: "Should someone outside town hall review how housing gets handed out?",
-    body: "The Housing Authority Subcommittee is weighing a request for proposals to bring in outside consultants for a comprehensive review of the town's employee rental housing policies. On one hand, an independent look might surface blind spots that insiders miss — who gets a unit, how long they keep it, what the rules actually say versus what happens in practice. On the other hand, some will wonder whether hiring consultants is just a way to delay hard decisions the town already has the authority to make. Is outside expertise the right call here, or is this one the town should work out itself?",
-    choices: ["Bring in outside eyes", "Town can figure this out", "Depends on the scope"],
-    sourceUrl: "/gov-hub.html",
-    topics: ["meeting"]
   }
 ];
 
@@ -720,7 +729,16 @@ const MEETING_PREVIEWS = {
     "Board will consider procurement matters including bids for material hauling, a connector trail project, fuel island canopy construction, and jail painting. Related notices include a certificate of substantial completion for a Telluride road project and a quiet title civil action filed in San Miguel County District Court.",
 
   "county|2027-01-25|Open Space Commission Meeting":
-    "The Open Space Commission is expected to discuss matters related to open space management, including potential procurement activity such as material hauling and the Lawson Hill Connector Trail Project, which may involve trail development or maintenance within San Miguel County's open space system."
+    "The Open Space Commission is expected to discuss matters related to open space management, including potential procurement activity such as material hauling and the Lawson Hill Connector Trail Project, which may involve trail development or maintenance within San Miguel County's open space system.",
+
+  "telluride|2027-01-27|Historic & Architectural Review Commission - Jan 27 2027":
+    "The Historic and Architectural Review Commission is expected to review applications for Certificates of Appropriateness related to proposed construction, renovation, alteration, or demolition of structures within Telluride. The commission may also consider matters related to historic designation and preservation standards under its standard regulatory responsibilities.",
+
+  "telluride|2027-01-27|Historic & Architectural Review Commission Chair - Jan 27 2027":
+    "The Historic & Architectural Review Commission is expected to convene its January 2027 meeting, likely reviewing local historic preservation and architectural matters. Related ordinances recently passed by Town Council include updates to the Telluride Energy Mitigation Program and a suspension of the Open Space Fund dedication from real estate transfer tax revenues.",
+
+  "county|2027-01-27|Board of County Commissioners Meeting":
+    "Board will consider procurement matters including material hauling, trail construction, fuel island canopy building, and jail painting contracts. Related legal notices include a certificate of substantial completion for a Telluride road project and a quiet title civil action filed in San Miguel County District Court."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -731,106 +749,6 @@ const REGIONAL_NEWS_ARTICLES = [
     newsTopic: "community",
     copy: "Merry Christmas! May the joy of this season fill your hearts! As we finish the calendar year of 2026 and begin the Year of Grace 2027, we are thankful to our Heavenly Father for all blessings and graces he bestowed upon us, our loved ones, and our...",
     href: "https://stpatrickstelluride.com/2026/parish-news/parish-bulletin-for-december-27/",
-    img: ""
-  },
-  {
-    title: "‘We just did what we had to do to make it happen’",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "community",
-    copy: "Taking a break from cleaning out her office, Pam Kraft allowed herself a moment to marvel at the intricate handwriting in Ridgway’s historic meeting minutes and founding documents — something she rarely had time to do during her 30 years as the town’s clerk and treasurer. When she took over the posi",
-    href: "https://www.ouraynews.com/2026/12/23/just-make-happen/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "Done deal: Ridgway Fire takes charge of EMS services",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "public-safety",
-    copy: "After a few last-minute delays, the Ridgway Fire Protection District board of directors signed an agreement Monday morning to take over Ouray County Emergency Medical Services starting Jan. 1. Ridgway Fire will continue providing fire response within the district, but will now provide EMS services c",
-    href: "https://www.ouraynews.com/2026/12/23/done-deal-ridgway-fire-takes-charge-ems-services/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "County manager, attorney score high on reviews",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "government",
-    copy: "Ouray County commissioners gave County Manager Antonio Mendez high marks in his first annual performance review as county manager, with some constructive feedback. Commissioners gave him a perfect 10 for initiative, integrity, analytic skills and problem assessment, and strategic leadership. They ga",
-    href: "https://www.ouraynews.com/2026/12/23/county-manager-attorney-score-high-reviews/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "County hikes various fees",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "land-use",
-    copy: "Ouray County commissioners increased various fees for county services last week, including a 29% hike for building permit fees to keep up with inflation. The changes were based on recommendations from Planning Director Mark Castrodale and the Land Use Department. Land use fees increased 6.4% to refl",
-    href: "https://www.ouraynews.com/2026/12/23/county-hikes-various-fees/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "City OKs regs for psychedelic mushroom businesses",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "government",
-    copy: "The city of Ouray will let natural medicine healing centers operate on Main Street and other specific areas, allowing licensed businesses to administer psychedelic mushrooms. The city council gave initial approval to the ordinance on Monday night, after receiving recommendations to OK it from the ci",
-    href: "https://www.ouraynews.com/2026/12/23/city-oks-regs-psychedelic-mushroom-businesses/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "Looking Back",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "infrastructure",
-    copy: "60 Years Ago December 22, 1966 Real estate for sale: Between 25 and 30 acres of land located four miles north of Ouray on Highway 550. $35,000; 29% down; balance over 5 years. Excellent water rights. Write Box 35, Ridgway, Colo. 50 Years Ago December 23, 1976 The election to approve the repayment co",
-    href: "https://www.ouraynews.com/2026/12/23/looking-back-20261224-0406-082665/",
-    img: ""
-  },
-  {
-    title: "After white Christmas, what will winter bring?",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "community",
-    copy: "It should be the proverbial white Christmas in the San Juans this Friday, thanks to three weeks of snowstorms and chilly days and nights. Ouray’s surrounding peaks and ridges are brilliantly white, giving hope for a normal winter season and drought-busting snowpack. Also spectacular is the Sneffels ",
-    href: "https://www.ouraynews.com/2026/12/23/white-christmas-will-winter-bring/",
-    img: ""
-  },
-  {
-    title: "Ouray County Peacejam",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "arts-culture",
-    copy: "Editor s note: The Ouray County Plaindealer is continuing its tradition of featuring nonprofit organizations based in Ouray County, serving Ouray County in a series of profiles called Season of Sharing. The purpose is to highlight the meaningful work these organizations perform and let the community",
-    href: "https://www.ouraynews.com/2026/12/23/ouray-county-peacejam-20261224-0408-531849/",
-    img: ""
-  },
-  {
-    title: "Fortuna Tierra Club",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "education",
-    copy: "Year established as a nonprofit: 1970 What does your organization do for Ouray County? Fortuna Tierra Club is a philanthropic women s organization that fundraises for scholarships and grants for teachers, which started in 1970 on north Log Hill Mesa. We hold the Log Hill Hustle on the Sunday before ",
-    href: "https://www.ouraynews.com/2026/12/23/fortuna-tierra-club-20261224-0409-050693/",
-    img: ""
-  },
-  {
-    title: "‘Everyone should have a coach Craig in their life’",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "education",
-    copy: "Four years ago, as the Supertramp song goes, Craig Kaminsky was “like a king without a castle” — essentially, a coach without a team. After seven consecutive seasons directing the Ouray High School girls’ basketball squad, he faced a deserted roster for the subsequent campaign that featured one lone",
-    href: "https://www.ouraynews.com/2026/12/23/everyone-coach-craig-life/?ta_paidstory",
     img: ""
   },
   {
@@ -867,7 +785,7 @@ const ENGAGE_MEETINGS = [
     dateUrl: "https://engagetelluride.org/wayfinding-project/widgets/79287/key_dates#43459"
   }
 ];         // Engage Telluride project key dates
-const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-27';
+const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-28';
 const LEGAL_NOTICES_CACHE_DATE = '2026-12-27';
 
 const MANUAL_SUMMARIES = {
@@ -1145,7 +1063,16 @@ const MANUAL_SUMMARIES = {
     "The January 21 Telluride Regional Airport Authority Board of Commissioners Meeting agenda hasn't been posted yet.",
 
   "county|2027-01-25|Open Space Commission Meeting":
-    "The January 25 Open Space Commission agenda hasn't been posted yet."
+    "The January 25 Open Space Commission agenda hasn't been posted yet.",
+
+  "telluride|2027-01-27|Historic & Architectural Review Commission - Jan 27 2027":
+    "The January 27 Historic and Architectural Review Commission (HARC) agenda hasn't been posted yet.",
+
+  "telluride|2027-01-27|Historic & Architectural Review Commission Chair - Jan 27 2027":
+    "The January 27 Historic and Architectural Review Commission Chair agenda hasn't been posted yet.",
+
+  "county|2027-01-27|Board of County Commissioners Meeting":
+    "The posted agenda lists this as a work session, but no substantive items have been published yet."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -2754,6 +2681,18 @@ const MEETING_RECAPS = [
 ];
 
 const TELLURIDE_TIMES_ARTICLES = [
+  {
+    title: "'Raised on snow,' a ski instructor’s endless winter",
+    source: "Telluride Times",
+    date: "December 28, 2026",
+    firstSeen: "2026-12-28",
+    newsTopic: "education",
+    copy: "Dylan Barr grew up skiing in Telluride — on the slopes at 17 months old — and after some hard years including an ACL tear and losing his father, found his footing as a ski instructor following his mom's example. He graduated high school in 2025, spent last summer teaching at Thredbo in Australia, and is now back full-time with Telluride's ski school working toward his PSIA Level 2 cert.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/arts_and_entertainment/article_bcdc27a6-983d-4979-803d-0ccd97bf58cf.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/6/a8/6a85ec6a-cd0e-4104-8de2-f91ce02e07d4/6b2cfbc342fcb.image.jpg",
+    imgHiRes: true
+  },
   {
     title: "Enchanted Forest Toy Shoppe is now on main street",
     source: "Telluride Times",
@@ -4780,59 +4719,48 @@ const KOTO_COMMUNITY_EVENTS = [
 
 const WILKINSON_EVENTS = [
   {
-    title: "Gentle Yoga with Kristen Milord",
-    link: "https://telluridelibrary.libcal.com/event/16536477?hs=a",
-    description: "11:00 AM – 12:00 PM · Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also has mats, bolsters, blocks and blankets available to use. This class if free, but donations to support the instructor are welcome.",
-    pubDate: "2026-12-27T18:00:00.000Z",
+    title: "Piano with Oliver",
+    link: "https://telluridelibrary.libcal.com/event/18011332?hs=a",
+    description: "12:00 PM – 1:00 PM · Unwind at the library with live piano music from violinist Oliver Henry of Apr&egrave;s Nova. Perfect for reading, relaxing, or simply listening. Free and open to the public. All ages are welcome.",
+    pubDate: "2026-12-28T19:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Lobby",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_11_13_45_33.jpg"
+  },
+  {
+    title: "Monday Movie Matinee",
+    link: "https://telluridelibrary.libcal.com/event/17857329?hs=a",
+    description: "1:30 PM – 3:30 PM · Join us on the last Monday of each month for a Classic Movie Afternoon! Bring a dessert to share if you'd like, then sit back, relax, and enjoy a classic film from Kanopy. This December, we'll be showing Dial M for Murder ! This program is free and open to the public. Everyone is welcome!",
+    pubDate: "2026-12-28T20:30:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_03_03_14_50_39.jpg"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_12_29_17.png"
   },
   {
-    title: "Drop-In Tech Time with Oliver",
-    link: "https://telluridelibrary.libcal.com/event/15970406?hs=a",
-    description: "1:00 PM – 3:00 PM · Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! P&aacute;sate por el 2&ordm; piso para Tech Time con Oliver (habla espa&ntilde;ol) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnolog&iacute;a (tel&eacute;fonos, tabletas, computadoras port&aacute;tiles, correo electr&oacute;nico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras port&aacute;tiles que nuestros usuarios pueden rentar, as&iacute; como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electr&oacute;nicos, audiolibros, pel&iacute;culas, m&uacute;sica, revistas y m&aacute;s.",
-    pubDate: "2026-12-27T20:00:00.000Z",
+    title: "Clay Play",
+    link: "https://telluridelibrary.libcal.com/event/18004966?hs=a",
+    description: "2:00 PM – 4:00 PM · Create with air dry clay in the Youth Programming Space! &iexcl;Crea con arcilla de secado al aire en la sala de ni&ntilde;os!",
+    pubDate: "2026-12-28T21:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
-    location: "2nd Floor Desk",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714410099.jpg"
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_11_11_59_00.png"
   },
   {
-    title: "Tea and Tarot",
-    link: "https://telluridelibrary.libcal.com/event/17347294?hs=a",
-    description: "2:30 PM – 4:30 PM · Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective Seating is limited; please sign up here in advance.   Tea Ceremony is a perfect elemental art. Silently, we drink tea from ancient trees grown in reverence. In this special space we give the water, fire and tea leaves a chance to communicate with us in their subtle and silent tongue. Old growth trees have been taking in sunlight, rainwater and starlight for hundreds of years. Drinking tea from their leaves in a ceremonial space allows us access parts of our heart which we usually cannot reach.",
-    pubDate: "2026-12-27T21:30:00.000Z",
+    title: "Crafts & Cocoa / Manualidades Y Chocolate Caliente",
+    link: "https://telluridelibrary.libcal.com/event/18068249?hs=a",
+    description: "A weekly drop-in program at Wilkinson Public Library inviting teens to spend an afternoon making crafts and enjoying hot cocoa, with all supplies and cocoa provided. The program is offered in both English and Spanish.",
+    pubDate: "2026-12-28T23:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
-    location: "Telluride Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_15_13_40_00.jpg"
-  },
-  {
-    title: "The Real Book Club: Jazz Standards",
-    link: "https://telluridelibrary.libcal.com/event/18273348?hs=a",
-    description: "5:00 PM – 7:00 PM · Join us for The Real Book Club, a monthly jazz jam session for musicians of all levels who want to dive into classic jazz standards together! Whether you&#39;re a seasoned improviser or just starting out, this is a welcoming space to play, practice, and connect with fellow jazz enthusiasts. Each month, we'll focus on three jazz standards selected from The Real Book. You'll receive PDFs of the tunes in advance so you can shed at home and come ready to jam. Lead sheets will also be available on the day of the event. The songs we will play at this jam are: Bring your instrument and amplification (if necessary), and your love for jazz. Let's swing, comp, and solo our way through the standards.",
-    pubDate: "2026-12-28T00:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_10_13_52_37.jpg"
-  },
-  {
-    title: "Around the World: Bubbles",
-    link: "https://telluridelibrary.libcal.com/event/18095631?hs=a",
-    description: "A library program hosted at The Wine Mine in which participants blind taste a selection of sparkling wines from various regions around the world. Attendees must be 21 or older to participate.",
-    pubDate: "2026-12-28T00:30:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Wine Mine",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_24_14_35_24.png"
+    location: "Wilkinson Public Library",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_12_37_54.png"
   }
 ];
 
@@ -5878,26 +5806,14 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Winter Break - Ridgway Schools",
     link: "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
-    description: "Winter break for Ridgway Schools, with students out of class during this period of the holiday season. This community calendar entry marks the ongoing school closure around the last days of December 2026.",
-    pubDate: "2026-12-27T07:00:00.000Z",
+    description: "Winter break for Ridgway Schools is underway, with students out of class during this period of the holiday season. The break falls between the fall and spring semesters of the 2026–27 school year.",
+    pubDate: "2026-12-28T07:00:00.000Z",
     endDate: "2027-01-01",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
     location: "",
     imageUrl: "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg"
-  },
-  {
-    title: "Live Jazz at Chloe's: Standard Alchemy Jazz",
-    link: "https://events.ourayridgwayevents.com/event/live-music-in-the-garden-zan-waller-stefan-davenport-1540",
-    description: "Standard Alchemy, featuring Zan Waller on trumpet and Stefan Davenport on guitar, performs swing, cocktail jazz, and Great American Songbook standards at Chloe's Charcuterie & Wine. The duo occasionally welcomes special guest vocalists, making for a relaxed Sunday evening of live music paired with wine and charcuterie.",
-    pubDate: "2026-12-27T23:00:00.000Z",
-    endDate: "2027-02-21",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Chloe's Charcuterie & Wine",
-    imageUrl: "https://localist-images.azureedge.net/photos/53950055817938/huge/4924d3606a12c233af2b47a380c304869dfaf267.jpg"
   },
   {
     title: "Senior Lunch by Neighbor to Neighbor",
@@ -6096,6 +6012,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Orvis Hot Springs",
     imageUrl: "https://localist-images.azureedge.net/photos/54329446861527/huge/5ff492866a14a5e49ce0e515c6d714c1010eeea6.jpg"
+  },
+  {
+    title: "Live Jazz at Chloe's: Standard Alchemy Jazz",
+    link: "https://events.ourayridgwayevents.com/event/live-music-in-the-garden-zan-waller-stefan-davenport-1540",
+    description: "Standard Alchemy, featuring Zan Waller on trumpet and Stefan Davenport on guitar, performs swing, cocktail jazz, and Great American Songbook standards every Sunday from 4:00–7:00 p.m. at Chloe's Charcuterie & Wine in Ouray. The duo occasionally welcomes special guest vocalists, with the music complemented by wine and charcuterie.",
+    pubDate: "2027-01-03T23:00:00.000Z",
+    endDate: "2027-02-21",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Chloe's Charcuterie & Wine",
+    imageUrl: "https://localist-images.azureedge.net/photos/53950055817938/huge/4924d3606a12c233af2b47a380c304869dfaf267.jpg"
   },
   {
     title: "Cimarron Gathering Place",
