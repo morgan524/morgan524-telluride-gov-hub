@@ -58,17 +58,20 @@ async function upload(inFile, outFile) {
   const b = JSON.parse(unseal(fs.readFileSync(inFile), key));
 
   let html = b.html;
+  const have = (await call('GET', '/v1/assets?limit=10000')).assets || [];
   const images = await Promise.all(b.images.map(async (im, i) => {
     const f = new FormData();
     f.append('file', new Blob([Buffer.from(im.b64, 'base64')], { type: im.type }), im.name);
     f.append('name', im.name);
-    const a = (await call('POST', '/v1/assets/files', f)).asset;
+    // A rerun meets its own earlier upload: reuse it when name and size match.
+    const a = have.find(h => h.name === im.name && h.size === Buffer.from(im.b64, 'base64').length)
+      || (await call('POST', '/v1/assets/files', f)).asset;
     if (!/^https:\/\//.test(a.path || '')) throw new Error('image ' + i + ' came back without a web address');
     return a;
   }));
   images.forEach((a, i) => { html = html.split(`{{IMG:${i}}}`).join(a.path); });
   if (html.includes('{{IMG:')) throw new Error('an image placeholder was left unfilled');
-  console.log(`uploaded ${images.length} images`);
+  console.log(`${images.length} new images in place`);
 
   const ids = (await call('GET', '/v1/sender_identities')).sender_identities || [];
   const from = ids.find(s => /news@news\.livabletelluride\.org/i.test(s.email || s.address || ''));
