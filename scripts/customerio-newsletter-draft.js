@@ -43,7 +43,7 @@ async function call(method, path, body) {
   // Only reads are retried: repeating a create could leave duplicate drafts.
   for (let n = 1; ; n++) {
     const r = await fetch(API + path, { method, headers, body: form ? body : body && JSON.stringify(body), signal: AbortSignal.timeout(30000) });
-    if (r.ok) return r.json();
+    if (r.ok) { const t = await r.text(); return t ? JSON.parse(t) : {}; } // updates reply with nothing
     if (method === 'GET' && r.status >= 500 && n < 3) { await new Promise(s => setTimeout(s, 10000)); continue; }
     const t = await r.text();
     let detail = ''; try { detail = (JSON.parse(t).errors || []).map(e => e.detail).join('; '); } catch (e) { /* not JSON */ }
@@ -84,12 +84,11 @@ async function upload(inFile, outFile) {
   if (b.update) {
     const cur = (await call('GET', '/v1/design_studio/emails/' + b.update.id)).email;
     const sha = crypto.createHash('sha256').update(cur.content.html).digest('hex');
-    if (sha === b.update.sha && !cur.is_linked) old = cur;
+    if ((sha === b.update.sha || cur.content.html === html) && !cur.is_linked) old = cur;
     else console.log('earlier draft was edited or is in use: leaving it alone');
   }
-  const email = old
-    ? (await call('PUT', '/v1/design_studio/emails/' + old.id, draft)).email
-    : (await call('POST', '/v1/design_studio/emails', draft)).email;
+  if (old) await call('PUT', '/v1/design_studio/emails/' + old.id, draft);
+  const email = old || (await call('POST', '/v1/design_studio/emails', draft)).email;
   console.log(old ? 'updated draft' : 'created draft', email.id, 'sender set:', !!from);
 
   const get = p => call('GET', `/v1/design_studio/emails/${email.id}${p}`).catch(e => ({ error: e.message }));
