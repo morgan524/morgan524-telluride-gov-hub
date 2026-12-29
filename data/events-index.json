@@ -11,33 +11,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours…",
     "type": "Community",
-    "endDate": "2027-02-26"
-  },
-  {
-    "title": "Drop in Ping Pong at WPL",
-    "href": "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-29/",
-    "date": "2026-12-29",
-    "time": "10:00 AM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/dec-7.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and…",
-    "type": "Outdoors & Sports"
-  },
-  {
-    "title": "Brain Health Fitness and Connection",
-    "href": "https://koto.org/event/brain-health-fitness-and-connection/2026-12-29/",
-    "date": "2026-12-29",
-    "time": "10:00 AM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/brain.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "A brain and body fitness program at Wilkinson Public Library, Ageless Grace® uses 21 chair-based exercises drawn from the science of neuroplasticity to support cognitive and physical wellbeing at any age. The program is designed to be…",
-    "type": "Talks & Classes"
+    "endDate": "2027-02-27"
   },
   {
     "title": "Drop-In Ping Pong",
@@ -51,6 +25,19 @@
     "source": "Wilkinson Public Library",
     "desc": "10:00 AM – 2:00 PM · Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you re a first-timer or a seasoned player, come enjoy this classic…",
     "type": "Outdoors & Sports"
+  },
+  {
+    "title": "Brain Health Fitness and Connection",
+    "href": "https://telluridelibrary.libcal.com/event/18008371?hs=a",
+    "date": "2026-12-29",
+    "time": "10:30 AM",
+    "location": "Magazine Room",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_15_05_56.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "10:30 AM – 11:30 AM · Move your body. Ignite your brain. Connect. Have fun! Ageless Grace is a playful brain and body fitness program based on the science of neuroplasticity: the brain's ability to change and grow at any age. Using 21…",
+    "type": "Talks & Classes"
   },
   {
     "title": "Storytime / Hora De Cuentos",
@@ -214,7 +201,7 @@
     "type": "Talks & Classes"
   },
   {
-    "title": "Weds Floating Sound Bath",
+    "title": "Floating Sound Bath",
     "href": "https://events.ourayridgwayevents.com/event/floating-sound-bath",
     "date": "2026-12-30",
     "time": "1:30 PM",
@@ -267,6 +254,20 @@
     "desc": "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an…",
     "type": "Arts & Film",
     "endDate": "2027-01-21"
+  },
+  {
+    "title": "New Year&#039;s Trunk Show Featuring MooRER",
+    "href": "https://www.telluride.com/event/new-years-trunk-show-featuring-moorer-at-cashmerered/",
+    "date": "2026-12-30",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/65115/cashmerered_new_years_trunk_show_moorer.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Ring in the New Year in Italian style! Join CashmereRED for an exclusive two-day trunk show featuring MooRER of Verona, …",
+    "type": "Community",
+    "endDate": "2027-01-01"
   },
   {
     "title": "Sabotage: A Beastie Boys Tribute",
@@ -356,8 +357,34 @@
     "img": "https://www.telluride.com/site/assets/files/43841/torch2-2100x1400-0321debd-b521-4a85-89e7-ae7e6aba206f.800x533.webp",
     "category": "Community Event",
     "source": "Telluride.com",
-    "desc": "The 2026 torchlight parade will be on the Telluride side of the mountain down Telluride Trail. Watch as Telluride …",
+    "desc": "Watch as Telluride Ski and Snowboard School instructors meander down the mountain with torches to light up the …",
     "type": "Festivals"
+  },
+  {
+    "title": "Neal&#039;s New Years Eve Blowout Sale Party",
+    "href": "https://www.telluride.com/event/neals-final-winter-blowout-sale-party/",
+    "date": "2026-12-31",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/65072/download_5.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Elinoff Gallery is having a blowout party and sale! Come dressed to impress in your best festive outfit and enjoy a big …",
+    "type": "Arts & Film"
+  },
+  {
+    "title": "New Year&#039;s Eve Party",
+    "href": "https://www.telluride.com/event/mew-year/",
+    "date": "2026-12-31",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/65123/screenshot_2026-12-29_at_4_11_38_pm.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Head to Van Atta for a New Year's Eve party with YAK and Dynamic. Tickets are $50 in advance and include one …",
+    "type": "Community"
   },
   {
     "title": "Countdown to 2027",
@@ -371,6 +398,32 @@
     "source": "Telluride.com",
     "desc": "The Town of Telluride invites residents and visitors to celebrate New Year's Eve with a community-wide celebration on …",
     "type": "Community"
+  },
+  {
+    "title": "New Year&#039;s Eve at the Last Dollar Saloon",
+    "href": "https://www.telluride.com/event/new-years-eve-at-the-last-dollar-saloon/",
+    "date": "2026-12-31",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/51182/screenshot_2026-12-29_at_4_14_55_pm.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Celebrate New Year's Eve at the Last Dollar Saloon with DJ Ryan Smith! Tickets are on sale now at the bar and are $40. …",
+    "type": "Music"
+  },
+  {
+    "title": "New Year&#039;s Eve Launchpad Dinner",
+    "href": "https://www.telluride.com/event/new-years-eve-launchpad-dinner/",
+    "date": "2026-12-31",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/56695/fa8558877cba52b45751543daf53864f.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Ah Haa’s 2026 NYE Launchpad Dinner features the talented Mavis-Jay Sanders, a James Beard Award-winning chef and …",
+    "type": "Food & Drink"
   },
   {
     "title": "Mascolo",
@@ -606,20 +659,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "A weekly group experience at Orvis Hot Springs combining floating in warm water with live sound therapy, including vocals and singing bowls. Offered on a sliding scale, with spots reserved in advance by contacting the organizer directly.",
     "type": "Wellness",
-    "endDate": "2027-02-20"
-  },
-  {
-    "title": "Neal&#039;s Final Winter Blowout Sale Party",
-    "href": "https://www.telluride.com/event/neals-final-winter-blowout-sale-party/",
-    "date": "2027-01-02",
-    "time": "5:00 PM",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/65072/neals_elegant_retirement_new_years_party.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "As some of you may know, Neal is retiring from the business and this is his last winter. We want to celebrate him as he …",
-    "type": "Community"
+    "endDate": "2027-02-27"
   },
   {
     "title": "Falco & Book Play Jerry Garcia",
@@ -871,6 +911,19 @@
     "source": "Telluride.com",
     "desc": "TMVOA is bringing even more live music to Mountain Village this winter with three special Tips Up bonus shows! The …",
     "type": "Music"
+  },
+  {
+    "title": "Reading the Mountain",
+    "href": "https://telluridescience.org/event/reading-the-mountain/",
+    "date": "2027-01-05",
+    "time": "5:30 PM – 6:30 PM",
+    "location": "Telluride Innovation Center, Telluride",
+    "town": "Telluride",
+    "img": "https://telluridescience.org/wp-content/uploads/2026/12/RWH-Reading-the-Mountain-Final.png",
+    "category": "",
+    "source": "Telluride Science",
+    "desc": "THE SCIENCE OF RISK, INSTINCT, AND DECISION MAKING Through film footage, personal experiences, and performance psychology, discover how preparation, experience, and environmental awareness build confidence and shape decisions, both on and…",
+    "type": "Talks & Classes"
   },
   {
     "title": "Weekly Young Adult Gathering",
@@ -1148,6 +1201,19 @@
     "source": "Mountain Village",
     "desc": "The Mountain Village Design Review Board meets for its monthly meeting. Meeting material is typically posted on the Friday before a scheduled meeting.",
     "type": "Community"
+  },
+  {
+    "title": "Dry January: Trivia Night",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/dry-january-trivia-night/",
+    "date": "2027-01-07",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/50493/mountain_village_event_images_copy.jpg",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "A free sober social event presented by SHOW Bar and San Miguel Resource Center, held at the Sheridan Opera House SHOW Bar as part of a series of Dry January programming. This edition features a trivia night, offering a fun, alcohol-free…",
+    "type": "Arts & Film"
   },
   {
     "title": "Mamas & Caregivers Connect w/Bright Futures",
@@ -2046,19 +2112,6 @@
     "endDate": "2027-03-25"
   },
   {
-    "title": "Local Rock Night With Sister Sabbath & Chrome Velvet",
-    "href": "https://www.telluride.com/event/local-rock-night-with-sister-sabbath-chrome-velvet/",
-    "date": "2027-01-21",
-    "time": "5:00 PM",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/64378/local_rock_night.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "Get ready for a night of pure, unapologetic rock and roll! Two local bands, one stage, and an evening dedicated to the …",
-    "type": "Community"
-  },
-  {
     "title": "Telluride Community Concert - January",
     "href": "https://telluridechambermusic.org/concert/telluride-community-concert--september",
     "date": "2027-01-21",
@@ -2096,6 +2149,19 @@
     "source": "The Alibi",
     "desc": "Flannel Feedback is a four-piece rock band performing live at The Alibi in Telluride. The late-night show begins at 9:00 PM.",
     "type": "Music"
+  },
+  {
+    "title": "Local Rock Night with Sister Sabbath & Chrome Velvet",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/local-rock-night-with-sister-sabbath-chrome-velvet/",
+    "date": "2027-01-21",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/50491/mountain_village_event_images.jpg",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "Local Rock Night brings two Telluride-area rock bands, Sister Sabbath and Chrome Velvet, to a stage in Mountain Village for an evening dedicated to live, original rock music. The event celebrates the local music scene with back-to-back…",
+    "type": "Community"
   },
   {
     "title": "Ski and Board Days",
@@ -2907,6 +2973,19 @@
     "source": "The Alibi",
     "desc": "Easy Jim continues their residency at The Alibi with a second night of live music. The show gets underway at 9:00 PM at the beloved Telluride bar and venue.",
     "type": "Music"
+  },
+  {
+    "title": "Mountainfilm Annual Fundraiser: Adventure Shorts",
+    "href": "https://www.telluride.com/event/mountainfilm-annual-fundraiser-adventure-shorts/",
+    "date": "2027-02-15",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/65102/mf27_fundraiser_visittelluride_2200x1237.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Join Mountainfilm for their Annual Fundraiser at the Sheridan Opera House. Enjoy a night of adventure films, plus a …",
+    "type": "Arts & Film"
   },
   {
     "title": "Mid-Winter Break - Ridgway Schools",

@@ -1,5 +1,17 @@
 [
   {
+    "title": "'A beautiful spectacle'",
+    "source": "Telluride Times",
+    "date": "December 29, 2026",
+    "firstSeen": "2026-12-29",
+    "newsTopic": "arts-culture",
+    "copy": "Telluride rings in 2027 with a full slate: ski instructors carrying torches down the mountain around 6:30 p.m., fireworks to follow, a James Beard chef dinner at Ah Haa, live music at the Sheridan and The Alibi, and O'Bannon's Irish Pub hosting one last party before closing its doors for good.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news/article_41e9c88b-a400-4249-8f46-39bebf739358.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/46/b460f194-c80d-48e9-b8c1-49805ee0cad9/6b2b121cd7729.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "P&Z approves prelim PUD for Shandoka",
     "source": "Telluride Times",
     "date": "December 29, 2026",
@@ -753,6 +765,15 @@
     "letterAuthor": "Neonila Martyniuk Montrose",
     "isLetter": true,
     "imgHiRes": true
+  },
+  {
+    "title": "Christmas Tree Recycling",
+    "source": "San Miguel County",
+    "date": "December 29, 2026",
+    "newsTopic": "community",
+    "copy": "",
+    "href": "https://www.sanmiguelcountyco.gov/CivicAlerts.aspx?aid=1429",
+    "img": "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=15062"
   },
   {
     "title": "Notice of Swearing-In Ceremony for San Miguel County Elected Officals",

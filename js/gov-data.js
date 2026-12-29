@@ -60,17 +60,6 @@ const COUNTY_CACHE_DATE = '2026-12-29';
 
 const COUNTY_CACHED_DATA = [
   {
-    date: "December 8, 2026",
-    time: "5:30 PM",
-    title: "Historical Commission",
-    type: "other",
-    location: "333 West Colorado Ave 2nd Floor, Telluride, CO 81435",
-    civicClerkId: 1121,
-    packetUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1121/files/agenda/2093",
-    agendaUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1121/files/agenda/2090",
-    note: null
-  },
-  {
     date: "December 9, 2026",
     time: "9:30 AM",
     title: "Board of County Commissioners Regular Meeting",

@@ -6,14 +6,14 @@
     <atom:link href="https://livabletelluride.org/feed.xml" rel="self" type="application/rss+xml" />
     <description>This week&apos;s upcoming Gov-Hub meetings and community events across the Telluride region (Town of Telluride, Mountain Village, San Miguel County, the Sheridan Opera House, The Alibi, Wilkinson Library, KOTO, telluride.com, and more).</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:04:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:19:55 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>📅 The Week Ahead — Dec 29–4</title>
       <link>https://livabletelluride.org/events.html</link>
       <guid isPermaLink="false">https://livabletelluride.org/week-ahead/2026-51</guid>
-      <pubDate>Tue, 29 Dec 2026 17:04:18 GMT</pubDate>
-      <description><![CDATA[New Year's Eve is the main event this week — the Torchlight Parade and Fireworks are happening Thursday the 31st, with the Countdown to 2027 and several live acts rounding out the night. Earlier in the week Karl Denson's Afro Sonic plays Tuesday and a Beastie Boys tribute hits Wednesday, so there's plenty to do before the ball drops. On the government side, it's a quiet week — no agendas with live decisions in front of us.]]></description>
+      <pubDate>Tue, 29 Dec 2026 23:19:55 GMT</pubDate>
+      <description><![CDATA[New Year's Eve is the main event this week, with the Torchlight Parade and Fireworks on Thursday the 31st anchoring the holiday stretch — plus live music, countdowns, and parties running through the night. The library has been holding it down all week for families and kids with storytime, art, movies, and ping pong. Karl Denson's Afro Sonic kicks things off Tuesday, and if you're easing into 2027, there's yoga and live music carrying through the weekend.]]></description>
       <category>The Week Ahead</category>
     </item>
     <item>
@@ -109,6 +109,19 @@ A free Wednesday night live music show at The Alibi, presented as part of the on
       <category>The Alibi</category>
     </item>
     <item>
+      <title>[Wed, Dec 30] New Year&amp;#039;s Trunk Show Featuring MooRER</title>
+      <link>https://www.telluride.com/event/new-years-trunk-show-featuring-moorer-at-cashmerered/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/new%20year%20and%20039%7C2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/65115/cashmerered_new_years_trunk_show_moorer.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
+📍 Telluride, CO
+
+Ring in the New Year in Italian style! Join CashmereRED for an exclusive two-day trunk show featuring MooRER of Verona, …]]></description>
+      <media:content url="https://www.telluride.com/site/assets/files/65115/cashmerered_new_years_trunk_show_moorer.800x533.webp" medium="image" />
+      <category>Community Event</category>
+      <category>Telluride.com</category>
+    </item>
+    <item>
       <title>[Wed, Dec 30] Sabotage: A Beastie Boys Tribute</title>
       <link>https://www.telluride.com/event/sabotage-a-beastie-boys-tribute/</link>
       <guid isPermaLink="false">https://livabletelluride.org/event/sabotage%20a%20beastie%20boys%7C2026-12-30</guid>
@@ -156,8 +169,21 @@ Mascolo, a French-American vocalist, multi-instrumentalist, and producer, takes 
       <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/43841/torch2-2100x1400-0321debd-b521-4a85-89e7-ae7e6aba206f.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
 📍 Telluride, CO
 
-The 2026 torchlight parade will be on the Telluride side of the mountain down Telluride Trail. Watch as Telluride …]]></description>
+Watch as Telluride Ski and Snowboard School instructors meander down the mountain with torches to light up the …]]></description>
       <media:content url="https://www.telluride.com/site/assets/files/43841/torch2-2100x1400-0321debd-b521-4a85-89e7-ae7e6aba206f.800x533.webp" medium="image" />
+      <category>Community Event</category>
+      <category>Telluride.com</category>
+    </item>
+    <item>
+      <title>[Thu, Dec 31] Neal&amp;#039;s New Years Eve Blowout Sale Party</title>
+      <link>https://www.telluride.com/event/neals-final-winter-blowout-sale-party/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/neal%20and%20039%20s%7C2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/65072/download_5.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
+📍 Telluride, CO
+
+Elinoff Gallery is having a blowout party and sale! Come dressed to impress in your best festive outfit and enjoy a big …]]></description>
+      <media:content url="https://www.telluride.com/site/assets/files/65072/download_5.800x533.webp" medium="image" />
       <category>Community Event</category>
       <category>Telluride.com</category>
     </item>
@@ -267,19 +293,6 @@ Gathr is a Telluride-based music project, and this event brings their sounds to 
       <category>The Alibi</category>
     </item>
     <item>
-      <title>[Sat, Jan 2] Neal&amp;#039;s Final Winter Blowout Sale Party</title>
-      <link>https://www.telluride.com/event/neals-final-winter-blowout-sale-party/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/neal%20and%20039%20s%7C2027-01-02</guid>
-      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/65072/neals_elegant_retirement_new_years_party.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
-📍 Telluride, CO
-
-As some of you may know, Neal is retiring from the business and this is his last winter. We want to celebrate him as he …]]></description>
-      <media:content url="https://www.telluride.com/site/assets/files/65072/neals_elegant_retirement_new_years_party.800x533.webp" medium="image" />
-      <category>Community Event</category>
-      <category>Telluride.com</category>
-    </item>
-    <item>
       <title>[Sat, Jan 2] Falco &amp; Book Play Jerry Garcia</title>
       <link>https://www.telluride.com/event/falco-book-play-jerry-garcia/</link>
       <guid isPermaLink="false">https://livabletelluride.org/event/falco%20and%20book%20play%7C2027-01-02</guid>
@@ -328,19 +341,6 @@ Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a "Must 
 
 Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also has mats, bolsters, blocks and blankets available to use. This class if free, but donations to support the instructor are welcome.]]></description>
       <media:content url="https://koto.org/wp-content/uploads/2026/12/gentle-yoga-kristen.png" medium="image" />
-      <category>Community Event</category>
-      <category>KOTO</category>
-    </item>
-    <item>
-      <title>[Sun, Jan 3] Drop in Tech Time w/Oliver</title>
-      <link>https://koto.org/event/drop-in-tech-time-w-oliver/2027-01-03/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/drop%20in%20tech%20time%7C2027-01-03</guid>
-      <pubDate>Sun, 03 Jan 2027 20:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/tech-time-2.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
-📍 Wilkinson Public Library, Telluride
-
-A free drop-in program at Wilkinson Public Library where Oliver is available on the second floor to answer questions about everyday technology such as phones, tablets, laptops, and email. Visitors can also learn about special library collections available to check out, including Kindles, iPads, and laptops.]]></description>
-      <media:content url="https://koto.org/wp-content/uploads/2026/12/tech-time-2.png" medium="image" />
       <category>Community Event</category>
       <category>KOTO</category>
     </item>

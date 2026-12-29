@@ -20,26 +20,6 @@
     "hook": ""
   },
   {
-    "source": "telluride",
-    "sourceLabel": "Town of Telluride",
-    "title": "Telluride Housing Authority Subcommittee",
-    "date": "2027-01-06",
-    "time": "9:00 AM",
-    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8434",
-    "packetUrl": "",
-    "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8434",
-    "hasAgenda": false,
-    "summary": "The January 6 Telluride Housing Authority Subcommittee agenda hasn't been posted yet.",
-    "zoomLink": "",
-    "zoomMeetingId": "",
-    "zoomPasscode": "",
-    "zoomPhone": "",
-    "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams",
-    "commentEmail": "townclerk@telluride.gov",
-    "hook": ""
-  },
-  {
     "source": "county",
     "sourceLabel": "San Miguel County",
     "title": "Board of County Commissioners Meeting",

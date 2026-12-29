@@ -6,7 +6,7 @@
     <atom:link href="https://livabletelluride.org/feed-arts.xml" rel="self" type="application/rss+xml" />
     <description>Concerts, film, theater, gallery openings, and festivals — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:04:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:19:55 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>[Tue, Dec 29] Karl Denson&amp;#039;s Afro Sonic</title>
@@ -48,6 +48,19 @@ Mascolo, a French-American vocalist, multi-instrumentalist, and producer, takes 
       <media:content url="https://1v09t9hszk.ucarecd.net/c5b3912c-a04e-4a42-b283-66695bb266a4/-/crop/2922x1168/0,1910/-/preview/" medium="image" />
       <category>Community Event</category>
       <category>The Alibi</category>
+    </item>
+    <item>
+      <title>[Thu, Dec 31] Neal&amp;#039;s New Years Eve Blowout Sale Party</title>
+      <link>https://www.telluride.com/event/neals-final-winter-blowout-sale-party/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/neal%20and%20039%20s%7C2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/65072/download_5.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
+📍 Telluride, CO
+
+Elinoff Gallery is having a blowout party and sale! Come dressed to impress in your best festive outfit and enjoy a big …]]></description>
+      <media:content url="https://www.telluride.com/site/assets/files/65072/download_5.800x533.webp" medium="image" />
+      <category>Community Event</category>
+      <category>Telluride.com</category>
     </item>
     <item>
       <title>[Fri, Jan 1] Red Mountain Revival</title>

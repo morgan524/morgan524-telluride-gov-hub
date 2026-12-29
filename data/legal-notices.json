@@ -319,5 +319,22 @@
     "address": "Lot 7, Telluride Ski Ranches Filing No. 4, Phase A, Telluride, CO 81435",
     "noticeKey": "2026CV030027-sheriffs-sale-26-147",
     "caseNumber": "2026CV030027"
+  },
+  {
+    "title": "Request for Proposal -- Consulting Services for a Review, Benchmarking, and Streamlining of the Rental Housing Policies",
+    "entity": "Town of Telluride",
+    "entityClass": "ent-county",
+    "entityLogo": "telluride",
+    "icon": "🏛️",
+    "iconClass": "type-rfp",
+    "type": "Request for Proposal",
+    "filterTag": "public-entity",
+    "summary": "Town of Telluride is seeking qualified respondents for: Consulting Services for a Review, Benchmarking, and Streamlining of the Rental Housing Policies.",
+    "deadline": "Closes 2/2/2027",
+    "expires": "2027-02-02",
+    "dates": "12/29",
+    "url": "https://www.telluride.gov/bids.aspx?bidID=134",
+    "address": "",
+    "totBidID": "134"
   }
 ]

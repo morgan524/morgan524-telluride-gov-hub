@@ -189,6 +189,18 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/63693/karl-denson-pic-2026.800x533.webp"
   },
   {
+    "title": "New Year&#039;s Trunk Show Featuring MooRER",
+    "link": "https://www.telluride.com/event/new-years-trunk-show-featuring-moorer-at-cashmerered/",
+    "description": "Ring in the New Year in Italian style! Join CashmereRED for an exclusive two-day trunk show featuring MooRER of Verona, …",
+    "pubDate": "2026-12-30",
+    "endDate": "2027-01-01",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65115/cashmerered_new_years_trunk_show_moorer.800x533.webp"
+  },
+  {
     "title": "Sabotage: A Beastie Boys Tribute",
     "link": "https://www.telluride.com/event/sabotage-a-beastie-boys-tribute/",
     "description": "Get ready to fight for your right to party. Sabotage brings the legendary sound, attitude, and high-energy chaos of …",
@@ -202,13 +214,35 @@
   {
     "title": "New Year&#039;s Eve Torchlight Parade & Fireworks",
     "link": "https://www.telluride.com/event/new-years-eve-torchlight-parade-fireworks/",
-    "description": "The 2026 torchlight parade will be on the Telluride side of the mountain down Telluride Trail. \n\nWatch as Telluride …",
+    "description": "Watch as Telluride Ski and Snowboard School instructors meander down the mountain with torches to light up the …",
     "pubDate": "2026-12-31",
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/43841/torch2-2100x1400-0321debd-b521-4a85-89e7-ae7e6aba206f.800x533.webp"
+  },
+  {
+    "title": "Neal&#039;s New Years Eve Blowout Sale Party",
+    "link": "https://www.telluride.com/event/neals-final-winter-blowout-sale-party/",
+    "description": "Elinoff Gallery is having a blowout party and sale! Come dressed to impress in your best festive outfit and enjoy a big …",
+    "pubDate": "2026-12-31",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65072/download_5.800x533.webp"
+  },
+  {
+    "title": "New Year&#039;s Eve Party",
+    "link": "https://www.telluride.com/event/mew-year/",
+    "description": "Head to Van Atta for a New Year's Eve party with YAK and Dynamic. Tickets are $50 in advance and include one …",
+    "pubDate": "2026-12-31",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65123/screenshot_2026-12-29_at_4_11_38_pm.800x533.webp"
   },
   {
     "title": "Countdown to 2027",
@@ -220,6 +254,28 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/51024/elisha-terada-_b4ppn1ssgw-unsplash.800x533.webp"
+  },
+  {
+    "title": "New Year&#039;s Eve at the Last Dollar Saloon",
+    "link": "https://www.telluride.com/event/new-years-eve-at-the-last-dollar-saloon/",
+    "description": "Celebrate New Year's Eve at the Last Dollar Saloon with DJ Ryan Smith! Tickets are on sale now at the bar and are $40. …",
+    "pubDate": "2026-12-31",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/51182/screenshot_2026-12-29_at_4_14_55_pm.800x533.webp"
+  },
+  {
+    "title": "New Year&#039;s Eve Launchpad Dinner",
+    "link": "https://www.telluride.com/event/new-years-eve-launchpad-dinner/",
+    "description": "Ah Haa’s 2026 NYE Launchpad Dinner features the talented Mavis-Jay Sanders, a James Beard Award-winning chef and …",
+    "pubDate": "2026-12-31",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/56695/fa8558877cba52b45751543daf53864f.800x533.webp"
   },
   {
     "title": "Mascolo",
@@ -242,17 +298,6 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/63699/soh_photo_1.800x533.webp"
-  },
-  {
-    "title": "Neal&#039;s Final Winter Blowout Sale Party",
-    "link": "https://www.telluride.com/event/neals-final-winter-blowout-sale-party/",
-    "description": "As some of you may know, Neal is retiring from the business and this is his last winter. We want to celebrate him as he …",
-    "pubDate": "2027-01-02",
-    "source": "telluride-com",
-    "sourceLabel": "Telluride.com",
-    "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/65072/neals_elegant_retirement_new_years_party.800x533.webp"
   },
   {
     "title": "Falco & Book Play Jerry Garcia",
@@ -558,6 +603,17 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/64753/robert-earl-keen-2200px-1237px.800x533.webp"
+  },
+  {
+    "title": "Mountainfilm Annual Fundraiser: Adventure Shorts",
+    "link": "https://www.telluride.com/event/mountainfilm-annual-fundraiser-adventure-shorts/",
+    "description": "Join Mountainfilm for their Annual Fundraiser at the Sheridan Opera House. Enjoy a night of adventure films, plus a …",
+    "pubDate": "2027-02-15",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65102/mf27_fundraiser_visittelluride_2200x1237.800x533.webp"
   },
   {
     "title": "TAB Student Fashion Show",

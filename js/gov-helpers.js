@@ -904,7 +904,7 @@ const ENGAGE_MEETINGS = [
   }
 ];         // Engage Telluride project key dates
 const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-29';
-const LEGAL_NOTICES_CACHE_DATE = '2026-12-27';
+const LEGAL_NOTICES_CACHE_DATE = '2026-12-29';
 
 const MANUAL_SUMMARIES = {
   "telluride|2026-12-02|Commission for Community Assistance, Arts & Special Events - Dec 02 2026":
@@ -2812,6 +2812,18 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "'A beautiful spectacle'",
+    source: "Telluride Times",
+    date: "December 29, 2026",
+    firstSeen: "2026-12-29",
+    newsTopic: "arts-culture",
+    copy: "Telluride rings in 2027 with a full slate: ski instructors carrying torches down the mountain around 6:30 p.m., fireworks to follow, a James Beard chef dinner at Ah Haa, live music at the Sheridan and The Alibi, and O'Bannon's Irish Pub hosting one last party before closing its doors for good.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_41e9c88b-a400-4249-8f46-39bebf739358.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/46/b460f194-c80d-48e9-b8c1-49805ee0cad9/6b2b121cd7729.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "P&Z approves prelim PUD for Shandoka",
     source: "Telluride Times",
     date: "December 29, 2026",
@@ -3567,6 +3579,15 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
+    title: "Christmas Tree Recycling",
+    source: "San Miguel County",
+    date: "December 29, 2026",
+    newsTopic: "community",
+    copy: "",
+    href: "https://www.sanmiguelcountyco.gov/CivicAlerts.aspx?aid=1429",
+    img: "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=15062"
+  },
+  {
     title: "Notice of Swearing-In Ceremony for San Miguel County Elected Officals",
     source: "San Miguel County",
     date: "December 28, 2026",
@@ -4266,6 +4287,16 @@ const TELLURIDE_FARMERS_MARKET = (function () {
 // out-of-season entries simply don't render until they approach.
 const TELLURIDE_SCIENCE_EVENTS = [
   {
+    title: "Reading the Mountain",
+    date: "2027-01-05",
+    time: "5:30 PM – 6:30 PM",
+    location: "Telluride Innovation Center, Telluride",
+    description: "THE SCIENCE OF RISK, INSTINCT, AND DECISION MAKING\nThrough film footage, personal experiences, and performance psychology, discover how preparation, experience, and environmental awareness build confidence and shape decisions, both on and off the mountain, from multiple athletes in different stages of their careers.",
+    link: "https://telluridescience.org/event/reading-the-mountain/",
+    imageUrl: "https://telluridescience.org/wp-content/uploads/2026/12/RWH-Reading-the-Mountain-Final.png",
+    sourceLabel: "Telluride Science"
+  },
+  {
     title: "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
     date: "2027-01-07",
     time: "6:00 PM – 7:00 PM",
@@ -4358,28 +4389,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 })();
 
 const KOTO_COMMUNITY_EVENTS = [
-  {
-    title: "Drop in Ping Pong at WPL",
-    link: "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-29/",
-    description: "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed – just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estará instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego clásico con familia y amigos. No necesita registrarse – ¡simplemente venga!",
-    pubDate: "2026-12-29T10:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/dec-7.png"
-  },
-  {
-    title: "Brain Health Fitness and Connection",
-    link: "https://koto.org/event/brain-health-fitness-and-connection/2026-12-29/",
-    description: "A brain and body fitness program at Wilkinson Public Library, Ageless Grace® uses 21 chair-based exercises drawn from the science of neuroplasticity to support cognitive and physical wellbeing at any age. The program is designed to be playful and accessible, combining movement, mental engagement, and community connection.",
-    pubDate: "2026-12-29T10:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/brain.png"
-  },
   {
     title: "Drop in Ping Pong at WPL",
     link: "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-30/",
@@ -6061,7 +6070,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
     description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
     pubDate: "2026-12-29T20:30:00.000Z",
-    endDate: "2027-02-26",
+    endDate: "2027-02-27",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6116,7 +6125,7 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/53887699628224/huge/262efc04b203189edcde410b9973aac1ca778195.jpg"
   },
   {
-    title: "Weds Floating Sound Bath",
+    title: "Floating Sound Bath",
     link: "https://events.ourayridgwayevents.com/event/floating-sound-bath",
     description: "Group Float in warm healing waters every Wednesday @ 1:30pm. Receive gentle aquatic massage while listening to live sound therapy, vocals, bowls and more. Contact Christian 303-807-1039 to reserve your spot in advance. Please pay in advance. Sliding scale: $35-$85/person.Pay Cash at indoor pool or Venmo to @GOLDENTHREADSTHERAPY. *Orvis entry fee pay seperately.",
     pubDate: "2026-12-30T20:30:00.000Z",
@@ -6233,7 +6242,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/floating-sound-bath-4324",
     description: "A weekly group experience at Orvis Hot Springs combining floating in warm water with live sound therapy, including vocals and singing bowls. Offered on a sliding scale, with spots reserved in advance by contacting the organizer directly.",
     pubDate: "2027-01-02T22:00:00.000Z",
-    endDate: "2027-02-20",
+    endDate: "2027-02-27",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6960,6 +6969,28 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     imageUrl: "https://townofmountainvillage.com/site/assets/files/31709/drb-event-new.png"
   },
   {
+    title: "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
+    link: "https://townofmountainvillage.com/explore/events/all-events/reel-talk-sustainable-seafood-and-healthy-oceans-with-chef-jordan-rubin/",
+    description: "Chef Jordan Rubin, chef and owner of Mr. Tuna in Portland, Maine, joins Telluride Foundation and Telluride Science for a community conversation about sustainable seafood and the health of our oceans. The event takes place in Mountain Village.",
+    pubDate: "2027-01-07T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50397/tunatomv1800x900.jpg"
+  },
+  {
+    title: "Dry January: Trivia Night",
+    link: "https://townofmountainvillage.com/explore/events/all-events/dry-january-trivia-night/",
+    description: "A free sober social event presented by SHOW Bar and San Miguel Resource Center, held at the Sheridan Opera House SHOW Bar as part of a series of Dry January programming. This edition features a trivia night, offering a fun, alcohol-free way to connect with the community.",
+    pubDate: "2027-01-07T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50493/mountain_village_event_images_copy.jpg"
+  },
+  {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
     link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
     description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Performances run most Friday and Saturday nights.",
@@ -7046,6 +7077,17 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/50375/rainmaker_tomv.jpg"
+  },
+  {
+    title: "Local Rock Night with Sister Sabbath & Chrome Velvet",
+    link: "https://townofmountainvillage.com/explore/events/all-events/local-rock-night-with-sister-sabbath-chrome-velvet/",
+    description: "Local Rock Night brings two Telluride-area rock bands, Sister Sabbath and Chrome Velvet, to a stage in Mountain Village for an evening dedicated to live, original rock music. The event celebrates the local music scene with back-to-back performances from both acts.",
+    pubDate: "2027-01-21T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50491/mountain_village_event_images.jpg"
   },
   {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
@@ -7273,6 +7315,18 @@ const TELLURIDE_COM_EVENTS = [
     imageUrl: "https://www.telluride.com/site/assets/files/63693/karl-denson-pic-2026.800x533.webp"
   },
   {
+    title: "New Year&#039;s Trunk Show Featuring MooRER",
+    link: "https://www.telluride.com/event/new-years-trunk-show-featuring-moorer-at-cashmerered/",
+    description: "Ring in the New Year in Italian style! Join CashmereRED for an exclusive two-day trunk show featuring MooRER of Verona, …",
+    pubDate: "2026-12-30",
+    endDate: "2027-01-01",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/65115/cashmerered_new_years_trunk_show_moorer.800x533.webp"
+  },
+  {
     title: "Sabotage: A Beastie Boys Tribute",
     link: "https://www.telluride.com/event/sabotage-a-beastie-boys-tribute/",
     description: "Get ready to fight for your right to party. Sabotage brings the legendary sound, attitude, and high-energy chaos of …",
@@ -7286,13 +7340,35 @@ const TELLURIDE_COM_EVENTS = [
   {
     title: "New Year&#039;s Eve Torchlight Parade & Fireworks",
     link: "https://www.telluride.com/event/new-years-eve-torchlight-parade-fireworks/",
-    description: "The 2026 torchlight parade will be on the Telluride side of the mountain down Telluride Trail. \n\nWatch as Telluride …",
+    description: "Watch as Telluride Ski and Snowboard School instructors meander down the mountain with torches to light up the …",
     pubDate: "2026-12-31",
     source: "telluride-com",
     sourceLabel: "Telluride.com",
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/43841/torch2-2100x1400-0321debd-b521-4a85-89e7-ae7e6aba206f.800x533.webp"
+  },
+  {
+    title: "Neal&#039;s New Years Eve Blowout Sale Party",
+    link: "https://www.telluride.com/event/neals-final-winter-blowout-sale-party/",
+    description: "Elinoff Gallery is having a blowout party and sale! Come dressed to impress in your best festive outfit and enjoy a big …",
+    pubDate: "2026-12-31",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/65072/download_5.800x533.webp"
+  },
+  {
+    title: "New Year&#039;s Eve Party",
+    link: "https://www.telluride.com/event/mew-year/",
+    description: "Head to Van Atta for a New Year's Eve party with YAK and Dynamic. Tickets are $50 in advance and include one …",
+    pubDate: "2026-12-31",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/65123/screenshot_2026-12-29_at_4_11_38_pm.800x533.webp"
   },
   {
     title: "Countdown to 2027",
@@ -7304,6 +7380,28 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/51024/elisha-terada-_b4ppn1ssgw-unsplash.800x533.webp"
+  },
+  {
+    title: "New Year&#039;s Eve at the Last Dollar Saloon",
+    link: "https://www.telluride.com/event/new-years-eve-at-the-last-dollar-saloon/",
+    description: "Celebrate New Year's Eve at the Last Dollar Saloon with DJ Ryan Smith! Tickets are on sale now at the bar and are $40. …",
+    pubDate: "2026-12-31",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/51182/screenshot_2026-12-29_at_4_14_55_pm.800x533.webp"
+  },
+  {
+    title: "New Year&#039;s Eve Launchpad Dinner",
+    link: "https://www.telluride.com/event/new-years-eve-launchpad-dinner/",
+    description: "Ah Haa’s 2026 NYE Launchpad Dinner features the talented Mavis-Jay Sanders, a James Beard Award-winning chef and …",
+    pubDate: "2026-12-31",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/56695/fa8558877cba52b45751543daf53864f.800x533.webp"
   },
   {
     title: "Mascolo",
@@ -7326,17 +7424,6 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/63699/soh_photo_1.800x533.webp"
-  },
-  {
-    title: "Neal&#039;s Final Winter Blowout Sale Party",
-    link: "https://www.telluride.com/event/neals-final-winter-blowout-sale-party/",
-    description: "As some of you may know, Neal is retiring from the business and this is his last winter. We want to celebrate him as he …",
-    pubDate: "2027-01-02",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/65072/neals_elegant_retirement_new_years_party.800x533.webp"
   },
   {
     title: "Falco & Book Play Jerry Garcia",
@@ -7642,6 +7729,17 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/64753/robert-earl-keen-2200px-1237px.800x533.webp"
+  },
+  {
+    title: "Mountainfilm Annual Fundraiser: Adventure Shorts",
+    link: "https://www.telluride.com/event/mountainfilm-annual-fundraiser-adventure-shorts/",
+    description: "Join Mountainfilm for their Annual Fundraiser at the Sheridan Opera House. Enjoy a night of adventure films, plus a …",
+    pubDate: "2027-02-15",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/65102/mf27_fundraiser_visittelluride_2200x1237.800x533.webp"
   },
   {
     title: "TAB Student Fashion Show",
@@ -8089,6 +8187,23 @@ const LEGAL_NOTICES = [
     address: "Lot 7, Telluride Ski Ranches Filing No. 4, Phase A, Telluride, CO 81435",
     noticeKey: "2026CV030027-sheriffs-sale-26-147",
     caseNumber: "2026CV030027"
+  },
+  {
+    title: "Request for Proposal -- Consulting Services for a Review, Benchmarking, and Streamlining of the Rental Housing Policies",
+    entity: "Town of Telluride",
+    entityClass: "ent-county",
+    entityLogo: "telluride",
+    icon: "🏛️",
+    iconClass: "type-rfp",
+    type: "Request for Proposal",
+    filterTag: "public-entity",
+    summary: "Town of Telluride is seeking qualified respondents for: Consulting Services for a Review, Benchmarking, and Streamlining of the Rental Housing Policies.",
+    deadline: "Closes 2/2/2027",
+    expires: "2027-02-02",
+    dates: "12/29",
+    url: "https://www.telluride.gov/bids.aspx?bidID=134",
+    address: "",
+    totBidID: "134"
   }
 ];
 
@@ -9624,15 +9739,6 @@ function getTownAgendaLink(title, eventDate) {
 // MeetingsService (HARC stays in TELLURIDE_CACHED_DATA above). Empty until the
 // next content-refresh run. Each entry: {date,title,agendaUrl,hasAgenda,location,time}.
 const TELLURIDE_BOARD_MEETINGS = [
-  {
-    date: "January 6, 2027",
-    title: "Telluride Housing Authority Subcommittee",
-    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8434",
-    hasAgenda: false,
-    location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
-    time: "9:00 AM",
-    civicwebId: 8434
-  },
   {
     date: "January 12, 2027",
     title: "Telluride Housing Authority",
