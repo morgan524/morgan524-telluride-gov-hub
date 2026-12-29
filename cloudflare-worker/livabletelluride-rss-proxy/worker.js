@@ -1574,6 +1574,12 @@ const CC_COLLECTION = "council_emails";
 const CC_PAGE = "https://livabletelluride.org/ask-council.html";
 const CC_ADDR = "news@news.livabletelluride.org";
 const CC_BODY_MAX = 4000;
+// Customer.io template "Site email - no unsubscribe link". Without it, Customer.io's default
+// layout adds an Unsubscribe link and a mailing-list header to every message.
+const CC_TEMPLATE = 2;
+// The Town's copy is filed under this record, never the writer's, so nothing a recipient
+// clicks can change a reader's own subscription.
+const CC_PERSON = { id: "council-email-sender" };
 const ccSign = (env, id, exp) => modSign(env, "council-email|" + id + "|" + exp);
 // Customer.io runs Liquid over what we send, so braces from a visitor must never reach it as braces.
 const ccEsc = (s) => pcEsc(s).replace(/\{/g, "&#123;").replace(/\}/g, "&#125;");
@@ -1585,7 +1591,7 @@ async function ccSend(env, msg) {
   if (!appKey) throw Object.assign(new Error("email not configured"), { rejected: true });
   const r = await fetch("https://api.customer.io/v1/send/email", {
     method: "POST", headers: { Authorization: "Bearer " + appKey, "Content-Type": "application/json" },
-    body: JSON.stringify({ send_to_unsubscribed: true, tracked: false, disable_message_retention: true, ...msg }),
+    body: JSON.stringify({ transactional_message_id: CC_TEMPLATE, send_to_unsubscribed: true, tracked: false, disable_message_retention: true, fake_bcc: false, ...msg }),
   });
   // rejected = Customer.io answered no, so nothing went out and it is safe to try again.
   if (!r.ok) throw Object.assign(new Error("customer.io " + r.status), { rejected: r.status < 500 });
@@ -1680,7 +1686,7 @@ async function handleCouncilEmailConfirm(request, env) {
   catch (e) { return ccPage("Already being sent", "<p>Your email is being sent. A copy will come to you.</p>"); }
   try {
     await ccSend(env, {
-      to: (CC_LIVE ? CC_TO : [CC_TEST_TO]).join(","), ...(CC_LIVE || m.email !== CC_TEST_TO ? { bcc: m.email } : {}), identifiers: { email: m.email },
+      to: (CC_LIVE ? CC_TO : [CC_TEST_TO]).join(","), ...(CC_LIVE || m.email !== CC_TEST_TO ? { bcc: m.email } : {}), identifiers: CC_PERSON,
       from: "\"" + ccLine(m.name, 60).replace(/[,;:@()\[\]]/g, " ") + " via Livable Telluride\" <" + CC_ADDR + ">", reply_to: m.email,
       subject: (CC_LIVE ? "" : "[TEST] ") + ccLine(m.subject, 150),
       body: ccWrap(`<div>${ccEsc(m.body).replace(/\n/g, "<br>")}</div>

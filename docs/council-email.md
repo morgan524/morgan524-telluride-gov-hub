@@ -20,3 +20,7 @@ goes to the Town only after they open it and press "Send my email".
 - Daily caps (KV): 4 per address, 20 per connection, 500 in all.
 - If a send ends in doubt (dropped connection), the record stays `sending` and
   is not sent again. Check Customer.io before setting it back to `pending`.
+- Both emails use Customer.io transactional template 2, "Site email - no
+  unsubscribe link" (layout "Digest - no footer"). The default layout adds an
+  Unsubscribe link. The Town's copy is filed under the neutral record
+  `council-email-sender`, so a click there can never unsubscribe the writer.
