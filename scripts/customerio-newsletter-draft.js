@@ -17,6 +17,10 @@
  *
  * bundle.json: { name, subject, preheader, html, images: [{ name, type, b64 }] }
  * In html, {{IMG:0}} is replaced by the uploaded URL of images[0].
+ *
+ * To replace an earlier draft add { update: { id, sha } }, where sha is the
+ * SHA-256 of the html Customer.io last returned for it. If the draft has changed
+ * since (someone edited it), it is left alone and a new draft is made instead.
  */
 const fs = require('fs'), crypto = require('crypto');
 const API = 'https://api.customer.io';
@@ -68,12 +72,22 @@ async function upload(inFile, outFile) {
 
   const ids = (await call('GET', '/v1/sender_identities')).sender_identities || [];
   const from = ids.find(s => /news@news\.livabletelluride\.org/i.test(s.email || s.address || ''));
-  const email = (await call('POST', '/v1/design_studio/emails', {
+  const draft = {
     name: b.name,
     content: { subject: b.subject, preheader_text: b.preheader, html },
     ...(from ? { envelope: { from_id: from.id } } : {}),
-  })).email;
-  console.log('created draft', email.id, 'sender set:', !!from);
+  };
+  let old = null;
+  if (b.update) {
+    const cur = (await call('GET', '/v1/design_studio/emails/' + b.update.id)).email;
+    const sha = crypto.createHash('sha256').update(cur.content.html).digest('hex');
+    if (sha === b.update.sha && !cur.is_linked) old = cur;
+    else console.log('earlier draft was edited or is in use: leaving it alone');
+  }
+  const email = old
+    ? (await call('PUT', '/v1/design_studio/emails/' + old.id, draft)).email
+    : (await call('POST', '/v1/design_studio/emails', draft)).email;
+  console.log(old ? 'updated draft' : 'created draft', email.id, 'sender set:', !!from);
 
   const get = p => call('GET', `/v1/design_studio/emails/${email.id}${p}`).catch(e => ({ error: e.message }));
   const [saved, render, review] = await Promise.all([get(''), get('/render'), get('/review')]);
