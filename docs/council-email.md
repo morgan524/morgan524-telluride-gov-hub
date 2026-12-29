@@ -7,6 +7,7 @@ goes to the Town only after they open it and press "Send my email".
 - `POST /council-email` saves the message as `pending` in Firestore
   `council_emails/{id}` and emails the link. `GET /council-email-confirm` shows
   it and sends nothing (mail scanners open links). `POST` sends it, once.
+- **Live since 2026-12-29** (`CC_LIVE = true`).
 - **Test mode:** while `CC_LIVE` is `false` in the Worker, the final email goes
   only to info@livabletelluride.org (`CC_TEST_TO`). A message written in test
   mode can never be sent after launch.

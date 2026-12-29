@@ -1565,7 +1565,7 @@ async function handlePlanSurveyResults(request, env) {
 //   POST /council-email-confirm  the button: sends it to the Town, once.
 // CC_LIVE = false is TEST MODE: the final email goes only to CC_TEST_TO.
 // ════════════════════════════════════════════════════════════════════════════
-const CC_LIVE = false;
+const CC_LIVE = true;
 const CC_TEST_TO = "info@livabletelluride.org";
 // Also listed in ask-council.html; change both together.
 const CC_TO = ["terrico@telluride.gov", "elevin@telluride.gov", "ashleyvons@telluride.gov", "cdalton@telluride.gov",
