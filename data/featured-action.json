@@ -1,3 +1,27 @@
 {
- "generated": "2026-12-29T06:36:36.358Z"
+ "generated": "2026-12-29T17:04:13.727Z",
+ "pinned": false,
+ "topic": "norwoodwater",
+ "topicLabel": "Norwood Water",
+ "headline": "Norwood Water goes before Norwood Water Commission Meeting on Tuesday, January 12",
+ "blurb": "The January 12 Norwood Water Commission agenda hasn't been posted yet.",
+ "images": [],
+ "deepDive": {
+  "label": "Norwood Water",
+  "href": "/deep-dive-norwoodwater.html"
+ },
+ "meeting": {
+  "title": "Norwood Water Commission Meeting",
+  "sourceLabel": "Town of Norwood",
+  "date": "2027-01-12",
+  "humanDate": "Tuesday, January 12",
+  "time": "",
+  "location": "1670 Naturita St, Norwood CO 81423",
+  "agendaUrl": "",
+  "hasAgenda": false,
+  "packetUrl": "",
+  "link": "https://www.norwoodtown.com/nwc-meetings",
+  "zoomLink": "",
+  "livestream": ""
+ }
 }

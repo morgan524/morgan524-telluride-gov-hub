@@ -6,7 +6,7 @@
     <atom:link href="https://livabletelluride.org/feed-arts.xml" rel="self" type="application/rss+xml" />
     <description>Concerts, film, theater, gallery openings, and festivals — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:36:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:04:18 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>[Tue, Dec 29] Karl Denson&amp;#039;s Afro Sonic</title>
@@ -125,19 +125,6 @@ Move, breathe, and energize in this dynamic bilingual class, led by Lauren Norto
 Regular meeting on the City of Ouray's published schedule. The agenda is usually posted on BoardBook about a week ahead.]]></description>
       <category>Meeting</category>
       <category>City of Ouray</category>
-    </item>
-    <item>
-      <title>[Mon, Jan 4] Savvy Seniors</title>
-      <link>https://koto.org/event/savvy-seniors/2027-01-04/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/savvy%20seniors%7C2027-01-04</guid>
-      <pubDate>Mon, 04 Jan 2027 20:30:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/JAN-SAVVY-2.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
-📍 Wilkinson Public Library, Telluride
-
-Join us every Monday for "Savvy Seniors," an exciting and interactive class designed for senior citizens who are curious about the world around them! This unique program goes beyond basic tech lessons to explore a wide range of engaging topics, including science, technology, environmental awareness, art, and music. Each session features a guest expert who will guide participants through fun, hands-on activities—from planting your own herbs to creating art, experimenting with science, and even exploring the therapeutic power of music. Whether you’re looking to enhance your tech skills, discover new hobbies, or simply enjoy stimulating conversations with peers, this class has something for everyone.]]></description>
-      <media:content url="https://koto.org/wp-content/uploads/2026/12/JAN-SAVVY-2.png" medium="image" />
-      <category>Community Event</category>
-      <category>KOTO</category>
     </item>
   </channel>
 </rss>

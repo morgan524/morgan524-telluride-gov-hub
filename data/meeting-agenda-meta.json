@@ -522,5 +522,15 @@
   "tmvoa|2027-01-28|TMVOA Board of Directors Meeting": {
     "sv": 4,
     "ph": "b858cb282617fb09"
+  },
+  "telluride|2027-01-28|Planning & Zoning Commission - Jan 28 2027": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8371",
+    "sv": 4,
+    "ph": "c204a9686aeec586"
+  },
+  "telluride|2027-01-28|Planning & Zoning Commission Chair - Jan 28 2027": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8370",
+    "sv": 4,
+    "ph": "ebb3bd39a23cee8a"
   }
 }

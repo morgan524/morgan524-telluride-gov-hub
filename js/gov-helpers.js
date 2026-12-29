@@ -435,7 +435,13 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "tmvoa|2027-01-28|TMVOA Board of Directors Meeting":
-    {"sv":4,"ph":"b858cb282617fb09"}
+    {"sv":4,"ph":"b858cb282617fb09"},
+
+  "telluride|2027-01-28|Planning & Zoning Commission - Jan 28 2027":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8371","sv":4,"ph":"c204a9686aeec586"},
+
+  "telluride|2027-01-28|Planning & Zoning Commission Chair - Jan 28 2027":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8370","sv":4,"ph":"ebb3bd39a23cee8a"}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -449,6 +455,14 @@ const DEEP_DIVE_UPDATES = [];
 //   sourceUrl, topics: [] }. Rendered by hub-bub.html from the JSON mirror
 // (data/daily-questions.json); votes live in Firestore daily_questions/{date}.
 const DAILY_QUESTIONS = [
+  {
+    date: "2026-12-29",
+    title: "Shandoka gets a green light — from P&Z, anyway",
+    body: "Planning and Zoning gave preliminary PUD approval December 17 for the Shandoka redevelopment at 860 Black Bear Road. The proposal puts 55 housing units on the site — 80% deed-restricted — alongside childcare, a food bank, and commercial space. That's a lot of boxes checked for a town that desperately needs workforce housing. Neighbors, though, raised concerns about traffic and building scale. And the affordability details aren't set yet; Town Council still decides those.\n\nSo where do you land: is a project this size, in that spot, the right call?",
+    choices: ["No — scale and traffic are real problems", "It's complicated"],
+    sourceUrl: "https://www.telluridenews.com/news/article_53bbd5b1-f0df-48ad-8fcb-d0b174d89438.html",
+    topics: ["housing"]
+  },
   {
     date: "2026-12-28",
     title: "A telescope for the school — and the town",
@@ -680,14 +694,6 @@ const DAILY_QUESTIONS = [
     choices: ["Hazard mitigation first", "Housing plan is more urgent", "Do them together — it makes sense", "It's complicated"],
     sourceUrl: "/gov-hub.html",
     topics: ["meeting"]
-  },
-  {
-    date: "2026-11-29",
-    title: "Calling in a consultant — good idea or just more process?",
-    body: "The town is seeking outside consulting services to do a comprehensive review of Telluride's employee rental housing policies. Planning & Zoning held a special meeting just to talk about the scope of that review. Nothing's been decided yet — this is still at the shape-of-the-question stage.\n\nSome folks will say independent eyes are overdue — these policies affect who can live here, and a fresh look is healthy. Others will wonder whether bringing in a consultant adds time and cost when the town already knows what the problems are.\n\nSo — does hiring outside help move things forward, or slow them down?",
-    choices: ["Fresh eyes are worth it", "We already know the issues", "Depends what they're asked", "It's complicated"],
-    sourceUrl: "/gov-hub.html",
-    topics: ["meeting"]
   }
 ];
 
@@ -744,7 +750,13 @@ const MEETING_PREVIEWS = {
     "The Historic & Architectural Review Commission is expected to convene its January 2027 meeting, likely reviewing local historic preservation and architectural matters. Related ordinances recently passed by Town Council include updates to the Telluride Energy Mitigation Program and a suspension of the Open Space Fund dedication from real estate transfer tax revenues.",
 
   "county|2027-01-27|Board of County Commissioners Meeting":
-    "Board will consider procurement matters including material hauling, trail construction, fuel island canopy building, and jail painting contracts. Related legal notices include a certificate of substantial completion for a Telluride road project and a quiet title civil action filed in San Miguel County District Court."
+    "Board will consider procurement matters including material hauling, trail construction, fuel island canopy building, and jail painting contracts. Related legal notices include a certificate of substantial completion for a Telluride road project and a quiet title civil action filed in San Miguel County District Court.",
+
+  "telluride|2027-01-28|Planning & Zoning Commission - Jan 28 2027":
+    "The Planning & Zoning Commission is expected to discuss updates to the Telluride Energy Mitigation Program, including a new outdoor energy use cap, and a suspension of the Open Space Fund dedication from real estate transfer tax revenues for the 2027 budget year.",
+
+  "telluride|2027-01-28|Planning & Zoning Commission Chair - Jan 28 2027":
+    "The Planning & Zoning Commission Chair is expected to review matters related to two recently passed ordinances: an update to the Telluride Energy Mitigation Program including an outdoor energy use cap, and a suspension of the Open Space Fund dedication from real estate transfer tax revenues for the 2027 budget year."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -1184,7 +1196,13 @@ const MANUAL_SUMMARIES = {
     "The January 28 Regular Board Meeting agenda hasn't been posted yet.",
 
   "tmvoa|2027-01-28|TMVOA Board of Directors Meeting":
-    "The January 28 TMVOA Board of Directors Meeting agenda hasn't been posted yet."
+    "The January 28 TMVOA Board of Directors Meeting agenda hasn't been posted yet.",
+
+  "telluride|2027-01-28|Planning & Zoning Commission - Jan 28 2027":
+    "The January 28 Planning & Zoning Commission agenda hasn't been posted yet.",
+
+  "telluride|2027-01-28|Planning & Zoning Commission Chair - Jan 28 2027":
+    "The January 28 Planning & Zoning Commission Chair agenda hasn't been posted yet."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -2793,6 +2811,18 @@ const MEETING_RECAPS = [
 ];
 
 const TELLURIDE_TIMES_ARTICLES = [
+  {
+    title: "P&Z approves prelim PUD for Shandoka",
+    source: "Telluride Times",
+    date: "December 29, 2026",
+    firstSeen: "2026-12-29",
+    newsTopic: "housing",
+    copy: "P&Z gave preliminary PUD approval Dec. 17 for the Shandoka redevelopment at 860 Black Bear Road — a mixed-use project proposing 55 housing units (80% deed-restricted), childcare, a food bank, commercial space, and a restructured parking plan. Town Council still sets the affordability details; HARC handles design review. Neighbors raised concerns about traffic and building scale.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_53bbd5b1-f0df-48ad-8fcb-d0b174d89438.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/7/b3/7b3d20c5-660a-4a3b-8cb0-c6a8e0ffa94b/6b2eb786b6986.image.jpg",
+    imgHiRes: true
+  },
   {
     title: "Ring in the new year with a little bubbly",
     source: "Telluride Times",
@@ -4871,48 +4901,59 @@ const KOTO_COMMUNITY_EVENTS = [
 
 const WILKINSON_EVENTS = [
   {
-    title: "Piano with Oliver",
-    link: "https://telluridelibrary.libcal.com/event/18011332?hs=a",
-    description: "12:00 PM – 1:00 PM · Unwind at the library with live piano music from violinist Oliver Henry of Apr&egrave;s Nova. Perfect for reading, relaxing, or simply listening. Free and open to the public. All ages are welcome.",
-    pubDate: "2026-12-28T19:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Lobby",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_11_13_45_33.jpg"
-  },
-  {
-    title: "Monday Movie Matinee",
-    link: "https://telluridelibrary.libcal.com/event/17857329?hs=a",
-    description: "1:30 PM – 3:30 PM · Join us on the last Monday of each month for a Classic Movie Afternoon! Bring a dessert to share if you'd like, then sit back, relax, and enjoy a classic film from Kanopy. This December, we'll be showing Dial M for Murder ! This program is free and open to the public. Everyone is welcome!",
-    pubDate: "2026-12-28T20:30:00.000Z",
+    title: "Drop-In Ping Pong",
+    link: "https://telluridelibrary.libcal.com/event/18175026?hs=a",
+    description: "10:00 AM – 2:00 PM · Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you&#39;re a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed - just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estar&aacute; instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego cl&aacute;sico con familia y amigos. No necesita registrarse - &iexcl;simplemente venga!",
+    pubDate: "2026-12-29T17:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_12_29_17.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_07_11_51_10.jpg"
   },
   {
-    title: "Clay Play",
-    link: "https://telluridelibrary.libcal.com/event/18004966?hs=a",
-    description: "2:00 PM – 4:00 PM · Create with air dry clay in the Youth Programming Space! &iexcl;Crea con arcilla de secado al aire en la sala de ni&ntilde;os!",
-    pubDate: "2026-12-28T21:00:00.000Z",
+    title: "Brain Health Fitness and Connection",
+    link: "https://telluridelibrary.libcal.com/event/18008371?hs=a",
+    description: "10:30 AM – 11:30 AM · Move your body. Ignite your brain. Connect.  Have fun!  Ageless Grace&reg; is a playful brain and body fitness program based on the science of neuroplasticity: the brain's ability to change and grow at any age. Using 21 simple and fun exercises, performed seated in a chair, participants activate all five brain functions through lively, everyday movements. Perfect for all ages and abilities, Ageless Grace helps improve: Joint mobility & flexibility Balance & coordination Memory, focus & cognitive agility You'll learn to respond, react, and recover with ease, while having a great time! We will also enjoy some refreshments and connecting after the class. Registration is recommended, walk-ins are accepted if there is space.",
+    pubDate: "2026-12-29T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_15_05_56.jpg"
+  },
+  {
+    title: "Storytime / Hora De Cuentos",
+    link: "https://telluridelibrary.libcal.com/event/18240437?hs=a",
+    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
+    pubDate: "2026-12-29T17:30:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Kids Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_11_11_59_00.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
   },
   {
-    title: "Crafts & Cocoa / Manualidades Y Chocolate Caliente",
-    link: "https://telluridelibrary.libcal.com/event/18068249?hs=a",
-    description: "A weekly drop-in program at Wilkinson Public Library inviting teens to spend an afternoon making crafts and enjoying hot cocoa, with all supplies and cocoa provided. The program is offered in both English and Spanish.",
-    pubDate: "2026-12-28T23:00:00.000Z",
+    title: "Teen Movie & Cocoa",
+    link: "https://telluridelibrary.libcal.com/event/18062059?hs=a",
+    description: "2:00 PM – 4:00 PM · Join us this winter break for a Teen movie afternoon with Hot Cocoa! On Tuesday Dec 22 we will watch Elf, on Tuesday Dec 29 we will watch The Muppets Christmas Carol. These will both begin at 2pm, in the teen area.",
+    pubDate: "2026-12-29T21:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
-    location: "Wilkinson Public Library",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_12_37_54.png"
+    location: "Teen Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_17_04_52.png"
+  },
+  {
+    title: "I Heart Art",
+    link: "https://telluridelibrary.libcal.com/event/18004965?hs=a",
+    description: "2:30 PM – 3:30 PM · Looking for a fun and enriching way to spend your afternoons? Join us Tuesdays for I Heart Art, designed especially for kids aged 5-12!  &iquest;Buscas una manera divertida de pasar tus tardes? &iexcl;Unete a nuestro programa extracurricular, dise&ntilde;ado especialmente para ni&ntilde;os de 5 a 12 a&ntilde;os!",
+    pubDate: "2026-12-29T21:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_13_37_28.png"
   }
 ];
 
@@ -5982,38 +6023,14 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Winter Break - Ridgway Schools",
     link: "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
-    description: "Winter break for Ridgway Schools is underway, with students out of class during this period of the holiday season. The break falls between the fall and spring semesters of the 2026–27 school year.",
-    pubDate: "2026-12-28T07:00:00.000Z",
+    description: "Winter break for Ridgway Schools is underway, with students and staff off for the holiday period. This community calendar listing marks the continuation of the scheduled school recess through the final days of December.",
+    pubDate: "2026-12-29T07:00:00.000Z",
     endDate: "2027-01-01",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
     location: "",
     imageUrl: "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg"
-  },
-  {
-    title: "Senior Lunch by Neighbor to Neighbor",
-    link: "https://events.ourayridgwayevents.com/event/senior-lunch-by-neighbor-to-neighbor",
-    description: "Senior Lunch Every Monday Seniors meet to share a wonderful lunch, have a chance to socialize and enjoy an entertaining program. Transportation is provided. Neighbor to Neighbor, 970-325-4586.",
-    pubDate: "2026-12-28T19:00:00.000Z",
-    endDate: "2027-02-22",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "",
-    imageUrl: "https://localist-images.azureedge.net/photos/51631061496012/huge/ef9e5facb2d933bc015ffe261fc1ecd0508088c8.jpg"
-  },
-  {
-    title: "Undercurrents - Carmella Wilson and Ron Hoeksama",
-    link: "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
-    description: "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an interest in the forces that exist beneath the visible. Through movement and the internal arts, Carmella Wilson explores the relationship between the body, energy, and creative expression. Ron Hoeksema explores color, light, and abstraction, inviting new ways of seeing and experiencing the world. Together, their work offers an opportunity to discover what moves beneath the surface. Opening night is December 4 at Noel Night, from 5 to 8 PM. Come meet the artists and enjoy an evening of art and community.",
-    pubDate: "2026-12-29T00:00:00.000Z",
-    endDate: "2027-01-21",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Space to Create Gallery",
-    imageUrl: "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg"
   },
   {
     title: "Functional Fitness - Strength & Mobility Training For Women",
@@ -6109,6 +6126,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Orvis Hot Springs",
     imageUrl: "https://localist-images.azureedge.net/photos/54329351687325/huge/1e81b72abc42fb73374205a2bd7143bee62a33ef.jpg"
+  },
+  {
+    title: "Undercurrents - Carmella Wilson and Ron Hoeksama",
+    link: "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
+    description: "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an interest in the forces that exist beneath the visible. Through movement and the internal arts, Carmella Wilson explores the relationship between the body, energy, and creative expression. Ron Hoeksema explores color, light, and abstraction, inviting new ways of seeing and experiencing the world. Together, their work offers an opportunity to discover what moves beneath the surface. Opening night is December 4 at Noel Night, from 5 to 8 PM. Come meet the artists and enjoy an evening of art and community.",
+    pubDate: "2026-12-31T00:00:00.000Z",
+    endDate: "2027-01-21",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Space to Create Gallery",
+    imageUrl: "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg"
   },
   {
     title: "Ouray Ice Park,Coffee with a Ranger | Ask Me Anything with Matt Boone",
@@ -6222,6 +6251,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Chloe's Charcuterie & Wine",
     imageUrl: "https://localist-images.azureedge.net/photos/53950055817938/huge/4924d3606a12c233af2b47a380c304869dfaf267.jpg"
+  },
+  {
+    title: "Senior Lunch by Neighbor to Neighbor",
+    link: "https://events.ourayridgwayevents.com/event/senior-lunch-by-neighbor-to-neighbor",
+    description: "Senior Lunch Every Monday Seniors meet to share a wonderful lunch, have a chance to socialize and enjoy an entertaining program. Transportation is provided. Neighbor to Neighbor, 970-325-4586.",
+    pubDate: "2027-01-04T19:00:00.000Z",
+    endDate: "2027-02-22",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "",
+    imageUrl: "https://localist-images.azureedge.net/photos/51631061496012/huge/ef9e5facb2d933bc015ffe261fc1ecd0508088c8.jpg"
   },
   {
     title: "Cimarron Gathering Place",
