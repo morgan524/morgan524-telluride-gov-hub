@@ -1,0 +1,38 @@
+name: Customer.io — Create Editable Newsletter Draft
+
+# Manual-only. Creates a DRAFT in Customer.io's Design Studio from an encrypted
+# bundle (see scripts/customerio-newsletter-draft.js). It cannot send: nothing
+# here links the email to a broadcast or an audience.
+#
+# Do not reference the `key` input with an expression: it would be printed in
+# this public log. The script reads it from the event file and masks it.
+on:
+  workflow_dispatch:
+    inputs:
+      key:
+        description: One-time key for the encrypted bundle
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - name: Get the encrypted bundle
+        run: git fetch -q --depth 1 origin newsletter-bundle && git show FETCH_HEAD:bundle.enc > /tmp/bundle.enc
+      - name: Create the draft
+        env:
+          CUSTOMERIO_APP_API_KEY: ${{ secrets.CUSTOMERIO_APP_API_KEY }}
+        run: node scripts/customerio-newsletter-draft.js upload /tmp/bundle.enc /tmp/result.enc
+      - uses: actions/upload-artifact@v4
+        with:
+          name: result
+          path: /tmp/result.enc
+          retention-days: 1
