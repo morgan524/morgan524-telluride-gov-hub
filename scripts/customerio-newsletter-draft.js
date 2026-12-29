@@ -21,6 +21,7 @@
  * To replace an earlier draft add { update: { id, sha } }, where sha is the
  * SHA-256 of the html Customer.io last returned for it. If the draft has changed
  * since (someone edited it), it is left alone and a new draft is made instead.
+ * { read: id } changes nothing and returns the draft as it stands now.
  */
 const fs = require('fs'), crypto = require('crypto');
 const API = 'https://api.customer.io';
@@ -56,6 +57,12 @@ async function upload(inFile, outFile) {
   console.log('::add-mask::' + input);
   const key = Buffer.from(input, 'hex');
   const b = JSON.parse(unseal(fs.readFileSync(inFile), key));
+
+  if (b.read) {
+    const saved = await call('GET', '/v1/design_studio/emails/' + b.read);
+    fs.writeFileSync(outFile, seal(Buffer.from(JSON.stringify({ id: b.read, saved })), key));
+    return console.log('read the draft, nothing changed');
+  }
 
   let html = b.html;
   const have = (await call('GET', '/v1/assets?limit=10000')).assets || [];
