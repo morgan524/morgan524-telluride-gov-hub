@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Email the Telluride Town Council · Livable Telluride</title>
+<script src="js/site-config.js"></script>
 <meta name="description" content="Ask the Telluride Town Council to hold a public hearing on the Carhenge and Shandoka projects. Send our short email or write your own.">
 <style>
 :root{--green:#21443c;--green-2:#2a5347;--ink:#1a2e29;--muted:#4f5a54;--line:#d6ddd8;--bg:#f6f8f6}
@@ -25,36 +26,39 @@ h1{margin:0 0 8px;font:700 32px/1.2 Georgia,"Times New Roman",serif;color:var(--
 .modes input:checked+span{background:var(--green);color:#fff}
 .modes input:focus-visible+span,button:focus-visible,.btn:focus-visible{outline:3px solid #c98a2b;outline-offset:2px}
 label{display:block;margin:0 0 6px;font-weight:700}
-input[type=text],textarea{display:block;width:100%;margin:0 0 18px;padding:11px 12px;border:1px solid #8d9a93;border-radius:9px;background:#fff;color:inherit;font:inherit}
+input[type=text],input[type=email],select,textarea{display:block;width:100%;margin:0 0 18px;padding:11px 12px;border:1px solid #8d9a93;border-radius:9px;background:#fff;color:inherit;font:inherit}
 textarea{min-height:220px;resize:vertical}
-input:focus,textarea:focus{outline:2px solid var(--green);outline-offset:0}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-offset:0}
 .btn,button{display:block;width:100%;padding:13px 18px;border:1px solid var(--green);border-radius:999px;background:#fff;color:var(--green);font:inherit;font-weight:700;line-height:1.3;text-align:center;text-decoration:none;cursor:pointer}
 .main{background:var(--green);color:#fff}.main:hover{background:var(--green-2)}
-.more{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.send{display:grid;grid-template-columns:2fr 1fr;gap:8px}button:disabled{opacity:.6;cursor:default}.hp{position:absolute;left:-9999px}
 #msg{margin:12px 0 0;font-weight:700;min-height:1.55em}#msg.err{color:#a3271b}
 .small{margin:6px 0 0;font-size:16px;color:var(--muted)}
 details{margin-top:20px;font-size:16px}summary{cursor:pointer;font-weight:700;color:var(--green)}
 details ul{margin:8px 0 0;padding-left:20px}
 footer{padding:22px 20px;background:var(--green);color:#fff;text-align:center;font-size:16px}footer a{color:#fff}
-@media(max-width:560px){h1{font-size:28px}.card{padding:18px 16px}.more{grid-template-columns:1fr}}
+@media(max-width:560px){h1{font-size:28px}.card{padding:18px 16px}.two{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header class="topbar"><a href="/"><img src="/logo/Livable%20Telluride%20Logo.png" alt="">Livable Telluride</a></header>
 <main>
 <h1>Ask Town Council for a hearing</h1>
-<p class="intro">Send this short email to all seven Town Council members and the Town Manager. Change anything you like, or write your own. It goes from your own email account.</p>
+<p class="intro">Send this short email to all seven Town Council members and the Town Manager. Change anything you like, or write your own.</p>
 <div class="card">
 <fieldset class="modes"><legend>Which email?</legend>
 <label><input type="radio" name="mode" value="ready" checked><span>Use this email</span></label>
 <label><input type="radio" name="mode" value="own"><span>Write my own</span></label></fieldset>
-<label for="name">Your name</label><input id="name" type="text" autocomplete="name" aria-describedby="msg">
-<label for="subject">Subject</label><input id="subject" type="text">
-<label for="body">Email</label><textarea id="body"></textarea>
-<a class="btn main" id="mail" href="#">Open in my email</a>
-<div class="more"><a class="btn desk" id="gmail" href="#" target="_blank" rel="noopener">Gmail</a><a class="btn desk" id="outlook" href="#" target="_blank" rel="noopener">Outlook.com</a><button type="button" id="copy">Copy</button></div>
+<div class="two"><div><label for="name">Your name</label><input id="name" type="text" autocomplete="name" maxlength="60"></div>
+<div><label for="email">Your email</label><input id="email" type="email" autocomplete="email" maxlength="200"></div></div>
+<label for="lives">Where you live</label><select id="lives"><option value="">Choose one</option><option>Telluride</option><option>Mountain Village</option><option>Lawson Hill</option><option>Deep Creek and Down Valley</option><option>San Miguel County</option><option>Other</option></select>
+<div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" type="text" tabindex="-1" autocomplete="off"></div>
+<label for="subject">Subject</label><input id="subject" type="text" maxlength="150">
+<label for="body">Email</label><textarea id="body" maxlength="4000"></textarea>
+<div class="send"><button type="button" class="main" id="send">Send</button><button type="button" id="copy">Copy</button></div>
 <p id="msg" role="status"></p>
-<p class="small">Your email opens with everything filled in. <b>You still need to press Send.</b> Livable Telluride does not see or keep what you write. Emails to the Town are generally public records.</p>
+<p class="small"><b>We will email you a link to confirm. Your message goes to the Town after you click it.</b> The Town will see your name, email address and where you live, and can reply to you. We keep a copy, and we won't add you to our newsletter. Emails to the Town are generally public records.</p>
+<p class="small"><a id="mail" href="#">Send it from my own email instead</a></p>
 <details><summary>Who will get it</summary><ul id="who"></ul></details>
 </div>
 </main>
@@ -78,28 +82,38 @@ footer{padding:22px 20px;background:var(--green);color:#fff;text-align:center;fo
   function fit(){var b=$('body');b.style.height='auto';b.style.height=b.scrollHeight+4+'px'}
   function text(){return $('body').value.replace(/\s+$/,'')+'\n'+(mode==='own'?'\n':'')+$('name').value.trim()}
   function say(t,err){$('msg').textContent=t;$('msg').className=err?'err':''}
-  function ready(){
-    if(!$('name').value.trim()){say('Please add your name first.',true);$('name').focus();return false}
-    if(mode==='own'&&$('body').value.trim()===HI.trim()){say('Please write your email first.',true);$('body').focus();return false}
+  function need(id,t){say(t,true);$(id).focus();return false}
+  function ready(full){
+    if(!$('name').value.trim())return need('name','Please add your name.');
+    if(full&&!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test($('email').value.trim()))return need('email','Please enter a valid email address.');
+    if(full&&!$('lives').value)return need('lives','Please choose where you live.');
+    if(!$('subject').value.trim())return need('subject','Please add a subject.');
+    var b=$('body').value.trim();
+    if(!b||(mode==='own'&&b===HI.trim()))return need('body','Please write your email first.');
     return true}
   document.querySelectorAll('[name=mode]').forEach(function(r){
     if(r.value===mode)r.checked=true;
     r.addEventListener('change',function(){drafts[mode]={s:$('subject').value,b:$('body').value};mode=r.value;show();say('')})});
   $('body').addEventListener('input',fit);window.addEventListener('resize',fit);
   var to=TO.map(function(p){return p[1]}),e=encodeURIComponent;
-  var links={
-    mail:function(){return 'mailto:'+to.join(',')+'?subject='+e($('subject').value)+'&body='+e(text().replace(/\n/g,'\r\n'))},
-    gmail:function(){return 'https://mail.google.com/mail/?view=cm&fs=1&to='+e(to.join(','))+'&su='+e($('subject').value)+'&body='+e(text())},
-    outlook:function(){return 'https://outlook.live.com/mail/0/deeplink/compose?to='+e(to.join(','))+'&subject='+e($('subject').value)+'&body='+e(text())}};
-  Object.keys(links).forEach(function(k){$(k).addEventListener('click',function(ev){
+  $('mail').addEventListener('click',function(ev){
     if(!ready()){ev.preventDefault();return}
-    this.href=links[k]();say(k==='mail'?'Check your email app, then press Send. Nothing opened? Use Copy.':'Check the new tab, then press Send.')})});
+    this.href='mailto:'+to.join(',')+'?subject='+e($('subject').value)+'&body='+e(text().replace(/\n/g,'\r\n'));
+    say('Check your email app, then press Send there. Nothing opened? Use Copy.')});
+  $('send').addEventListener('click',function(){
+    if(!ready(true))return;
+    var b=this;b.disabled=true;b.textContent='Sending…';say('');
+    fetch(window.SITE_CONFIG.RSS_PROXY_BASE+'/council-email',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+      name:$('name').value,email:$('email').value,lives:$('lives').value,subject:$('subject').value,body:text(),website:$('website').value})})
+    .then(function(r){return r.json()}).then(function(r){
+      if(!r.ok){b.disabled=false;b.textContent='Send';if(r.field&&$(r.field))$(r.field).focus();say(r.msg||'Something went wrong. Please try again, or use Copy.',true);return}
+      b.textContent='Check your email';say('Almost done. We sent a link to '+$('email').value.trim()+'. Click it to send your message to the Town. Not there? Check your spam folder.')})
+    .catch(function(){b.disabled=false;b.textContent='Send';say('We could not connect. Please try again, or use Copy.',true)})});
+  ['name','email','lives','subject','body'].forEach(function(i){$(i).addEventListener('input',function(){if($('send').textContent==='Check your email'){$('send').disabled=false;$('send').textContent='Send'}})});
   $('copy').addEventListener('click',function(){
     if(!ready())return;
     var all='To: '+to.join(', ')+'\nSubject: '+$('subject').value+'\n\n'+text();
     (navigator.clipboard?navigator.clipboard.writeText(all):Promise.reject()).then(function(){say('Copied. Paste it into a new email.')},function(){say('Could not copy. Please select the text above and copy it.',true)})});
-  // Gmail and Outlook web compose links are unreliable on phones; the mail app is the right route there.
-  if(/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent))document.querySelectorAll('.desk').forEach(function(b){b.hidden=true;b.style.display='none'});
   TO.forEach(function(p){var li=document.createElement('li');li.textContent=p[0]+' · '+p[1];$('who').appendChild(li)});
   show();
 })();
