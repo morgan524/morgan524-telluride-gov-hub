@@ -6,7 +6,7 @@
     <atom:link href="https://livabletelluride.org/feed-outdoors.xml" rel="self" type="application/rss+xml" />
     <description>Hikes, races, ski events, and stewardship days — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:14:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:36:41 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>[Thu, Dec 31] New Year&amp;#039;s Eve Torchlight Parade &amp; Fireworks</title>
@@ -20,6 +20,17 @@ The 2026 torchlight parade will be on the Telluride side of the mountain down Te
       <media:content url="https://www.telluride.com/site/assets/files/43841/torch2-2100x1400-0321debd-b521-4a85-89e7-ae7e6aba206f.800x533.webp" medium="image" />
       <category>Community Event</category>
       <category>Telluride.com</category>
+    </item>
+    <item>
+      <title>[Meeting] Ouray City Council Regular Meeting — 2027-01-04</title>
+      <link>https://meetings.boardbook.org/Public/Organization/2503</link>
+      <guid isPermaLink="false">https://livabletelluride.org/meeting/ouraycity%7C2027-01-04%7COuray%20City%20Council%20Regular%20Meeting</guid>
+      <pubDate>Mon, 04 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[City of Ouray • 2027-01-04
+
+Regular meeting on the City of Ouray's published schedule. The agenda is usually posted on BoardBook about a week ahead.]]></description>
+      <category>Meeting</category>
+      <category>City of Ouray</category>
     </item>
   </channel>
 </rss>

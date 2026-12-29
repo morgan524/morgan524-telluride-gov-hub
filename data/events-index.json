@@ -1,18 +1,5 @@
 [
   {
-    "title": "Monday Movie Matinee: Dial M For Murder",
-    "href": "https://koto.org/event/monday-movie-matinee-dial-m-for-murder/",
-    "date": "2026-12-28",
-    "time": "1:30 PM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/monday-movie.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Join us on the last Monday of each month for a Classic Movie Afternoon! Bring a dessert to share if you’d like, then sit back, relax, and enjoy a classic film from Kanopy. This December, we’ll be showing Dial M for Murder! This program is…",
-    "type": "Arts & Film"
-  },
-  {
     "title": "Monday Movie Matinee",
     "href": "https://telluridelibrary.libcal.com/event/17857329?hs=a",
     "date": "2026-12-28",
@@ -1649,6 +1636,19 @@
     "type": "Talks & Classes"
   },
   {
+    "title": "Written in the Stars: An Introduction to Astrology",
+    "href": "https://koto.org/event/written-in-the-stars-an-introduction-to-astrology/2027-01-13/",
+    "date": "2027-01-13",
+    "time": "5:00 PM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-3.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "PLEASE NOTE: This is a four-week progressive workshop, so we kindly ask that you plan to attend all four sessions. You only need to register for the first class, and you'll automatically be enrolled in the entire series. Curious about…",
+    "type": "Talks & Classes"
+  },
+  {
     "title": "Ouray Chamber Business After Hours",
     "href": "https://events.ourayridgwayevents.com/event/ouray-chamber-business-after-hours-4680",
     "date": "2027-01-13",
@@ -1663,14 +1663,14 @@
   },
   {
     "title": "2nd Annual AI Summit for Rural Communities: The Agentic Era: From Chatbots to Coworkers",
-    "href": "https://events.ourayridgwayevents.com/event/2nd-annual-ai-summit-for-rural-communities-the-agentic-era-from-chatbots-to-coworkers",
+    "href": "https://koto.org/event/2nd-annual-ai-summit-for-rural-communities-the-agentic-era-from-chatbots-to-coworkers/",
     "date": "2027-01-13",
     "time": "5:30 PM",
     "location": "Telluride Innovation Center",
     "town": "Telluride",
-    "img": "https://localist-images.azureedge.net/photos/54666436224123/huge/8d9846577e2d270c90f8fe492802a102ef4f928e.jpg",
+    "img": "https://koto.org/wp-content/uploads/2026/12/AI_Telluride.com_-scaled.png",
     "category": "Community Event",
-    "source": "Ouray Ridgway Calendar",
+    "source": "KOTO Community Calendar",
     "desc": "AI has entered the agentic era. Tools that once answered questions can now plan, act, and complete multi-step work. The Telluride Foundation and Telluride Science invite local leaders, business owners, nonprofits, and residents to explore…",
     "type": "Outdoors & Sports"
   },
@@ -1699,6 +1699,19 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "A free drop-in program at the Ouray Public Library where children can come in and work on a craft. It's an open, informal session welcoming kids to get creative after school.",
     "type": "Family & Kids"
+  },
+  {
+    "title": "The Creative Exchange at Telluride Arts HQ",
+    "href": "https://koto.org/event/the-creative-exchange-at-telluride-arts-hq-2/2027-01-14/",
+    "date": "2027-01-14",
+    "time": "5:30 PM",
+    "location": "Telluride Arts HQ, TELLURIDE",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2025/12/Screenshot-2025-12-17-at-4.42.32-PM.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "The Creative Exchange is a brand-new monthly series by Telluride Arts designed for the artists and creatives who call Telluride home. It’s a space where emerging and established artists gather to share the knowledge, skills, and stories…",
+    "type": "Community"
   },
   {
     "title": "Ping Pong (21+)",
@@ -2530,6 +2543,19 @@
     "type": "Music"
   },
   {
+    "title": "Special Screening of Best Day Ever",
+    "href": "https://www.telluride.com/event/special-screening-of-best-day-ever/",
+    "date": "2027-02-02",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/65095/screenshot_2026-12-28_at_3_19_07_pm.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "What does it take to make the outdoors inclusive for everyone? Join Telluride Science for a special screening of Best …",
+    "type": "Arts & Film"
+  },
+  {
     "title": "Best Day Ever Special Screening",
     "href": "https://telluridescience.org/event/best-day-ever-special-screening/",
     "date": "2027-02-02",
@@ -2988,6 +3014,19 @@
     "type": "Community"
   },
   {
+    "title": "Rado",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=rado",
+    "date": "2027-02-18",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/b5f4189c-7d08-4a54-b165-e9b471a1c416/-/crop/3869x3866/62,0/-/preview/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "A live music performance by Rado at The Alibi in Telluride, starting at 9:00 PM. The band is rooted in Denver's jam scene and will be taking the stage for an evening show at this local venue.",
+    "type": "Music"
+  },
+  {
     "title": "Bi-Weekly Friday Feast",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-02-19",
@@ -3145,5 +3184,19 @@
     "desc": "Chris Smith is a Traverse City, MI based musician, multi-instrumentalist and songwriter who has been performing …",
     "type": "Music",
     "endDate": "2027-03-01"
+  },
+  {
+    "title": "Telluride Gay Ski Week",
+    "href": "https://www.telluride.com/event/telluride-gay-ski-week/",
+    "date": "2027-02-27",
+    "time": "5:00 PM",
+    "location": "Telluride, CO",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/43688/gus.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Telluride Gay Ski Week was originally founded in 2002. Since then, it has been a week to look forward to for …",
+    "type": "Community",
+    "endDate": "2027-03-07"
   }
 ]

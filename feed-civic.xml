@@ -6,8 +6,18 @@
     <atom:link href="https://livabletelluride.org/feed-civic.xml" rel="self" type="application/rss+xml" />
     <description>Upcoming council, commission, and board meetings across the region — with comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:14:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:36:41 GMT</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>[Meeting] Ouray City Council Regular Meeting — 2027-01-04</title>
+      <link>https://meetings.boardbook.org/Public/Organization/2503</link>
+      <guid isPermaLink="false">https://livabletelluride.org/meeting/ouraycity%7C2027-01-04%7COuray%20City%20Council%20Regular%20Meeting</guid>
+      <pubDate>Mon, 04 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[City of Ouray • 2027-01-04
 
+Regular meeting on the City of Ouray's published schedule. The agenda is usually posted on BoardBook about a week ahead.]]></description>
+      <category>Meeting</category>
+      <category>City of Ouray</category>
+    </item>
   </channel>
 </rss>

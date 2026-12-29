@@ -1,16 +1,5 @@
 [
   {
-    "title": "Monday Movie Matinee: Dial M For Murder",
-    "link": "https://koto.org/event/monday-movie-matinee-dial-m-for-murder/",
-    "description": "Join us on the last Monday of each month for a Classic Movie Afternoon! Bring a dessert to share if you’d like, then sit back, relax, and enjoy a classic film from Kanopy. This December, we’ll be showing Dial M for Murder! This program is free and open to the public. Everyone is welcome!",
-    "pubDate": "2026-12-28T13:30:00-07:00",
-    "source": "koto",
-    "sourceLabel": "KOTO",
-    "category": "Community Event",
-    "location": "Wilkinson Public Library, Telluride",
-    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/monday-movie.png"
-  },
-  {
     "title": "Drop in Ping Pong at WPL",
     "link": "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-29/",
     "description": "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed – just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estará instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego clásico con familia y amigos. No necesita registrarse – ¡simplemente venga!",
@@ -515,5 +504,38 @@
     "category": "Community Event",
     "location": "The Sherbino, Ridgway",
     "imageUrl": "https://koto.org/wp-content/uploads/2026/12/Sundance-Shorts-banner-jan-12.png"
+  },
+  {
+    "title": "Written in the Stars: An Introduction to Astrology",
+    "link": "https://koto.org/event/written-in-the-stars-an-introduction-to-astrology/2027-01-13/",
+    "description": "PLEASE NOTE: This is a four-week progressive workshop, so we kindly ask that you plan to attend all four sessions. You only need to register for the first class, and you'll automatically be enrolled in the entire series. Curious about astrology and what lies beyond your zodiac sign? Join Jay Holt of Luvlight Acupuncture for a four-week introductory workshop exploring the fascinating world of astrology. Discover the significance of zodiac signs, planets, houses, and birth charts while exploring astrology as a tool for self-reflection and personal discovery. Whether you're completely new to astrology or looking to deepen your understanding, this series offers a welcoming space to explore the language of the stars.",
+    "pubDate": "2027-01-13T17:00:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": ""
+  },
+  {
+    "title": "2nd Annual AI Summit for Rural Communities: The Agentic Era: From Chatbots to Coworkers",
+    "link": "https://koto.org/event/2nd-annual-ai-summit-for-rural-communities-the-agentic-era-from-chatbots-to-coworkers/",
+    "description": "AI has entered the agentic era. Tools that once answered questions can now plan, act, and complete multi-step work. The Telluride Foundation and Telluride Science invite local leaders, business owners, nonprofits, and residents to explore what this shift means for how we live and work. AI strategist Tom Miaskiewicz, Katz Endowed Professor at Fort Lewis College, returns to lead the program. Day 1: The Agentic Era: From Chatbots to Coworkers Wednesday, January 13, 5:30 PM – 7:00 PM Learn how AI agents differ from chatbots, what today's tools can actually do, and which tasks to hand off at work and at home. Free and open to the public. Day 2: AI Business Sprint (Limited Space Available) Thursday, January 14, 10:00 AM – 4 PM A hands-on session where business owners use AI to tackle real problems. Interested in this Learning Cohort? Contact annemarie@telluridefoundation.org. …",
+    "pubDate": "2027-01-13T17:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Telluride Innovation Center",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/AI_Telluride.com_-scaled.png"
+  },
+  {
+    "title": "The Creative Exchange at Telluride Arts HQ",
+    "link": "https://koto.org/event/the-creative-exchange-at-telluride-arts-hq-2/2027-01-14/",
+    "description": "The Creative Exchange is a brand-new monthly series by Telluride Arts designed for the artists and creatives who call Telluride home. It’s a space where emerging and established artists gather to share the knowledge, skills, and stories that fuel their work. Think of it as an open source model for creativity—where we learn from each other, swap ideas, and help strengthen one another’s practice. Each session is hosted by local artists and creative leaders who bring their own perspectives, techniques, and creative journeys into the room. Topics may span everything from the business of art and professional development, to creative process, storytelling, collaboration, and the philosophical underpinnings of making art. Whether you’re a full-time working artist, an educator, a student, a maker, or simply someone curious about creative expression, the Creative Exchange is open to you. …",
+    "pubDate": "2027-01-14T17:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Telluride Arts HQ, TELLURIDE",
+    "imageUrl": "https://koto.org/wp-content/uploads/2025/12/Screenshot-2025-12-17-at-4.42.32-PM.png"
   }
 ]

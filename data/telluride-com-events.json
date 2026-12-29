@@ -459,6 +459,17 @@
     "imageUrl": "https://www.telluride.com/site/assets/files/64867/screenshot_2026-12-17_at_9_24_25_am.800x533.webp"
   },
   {
+    "title": "Special Screening of Best Day Ever",
+    "link": "https://www.telluride.com/event/special-screening-of-best-day-ever/",
+    "description": "What does it take to make the outdoors inclusive for everyone? Join Telluride Science for a special screening of Best …",
+    "pubDate": "2027-02-02",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65095/screenshot_2026-12-28_at_3_19_07_pm.800x533.webp"
+  },
+  {
     "title": "Brainstory",
     "link": "https://www.telluride.com/event/brainstory/",
     "description": "Based in L.A. but hailing from the Inland Empire's own Rialto, CA, two-thirds of Brainstory, Kevin and Tony Martin are …",
@@ -627,5 +638,17 @@
     "category": "Community Event",
     "location": "Telluride, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/64036/1s8a2088.800x533.webp"
+  },
+  {
+    "title": "Telluride Gay Ski Week",
+    "link": "https://www.telluride.com/event/telluride-gay-ski-week/",
+    "description": "Telluride Gay Ski Week was originally founded in 2002. Since then, it has been a week to look forward to for …",
+    "pubDate": "2027-02-27",
+    "endDate": "2027-03-07",
+    "source": "telluride-com",
+    "sourceLabel": "Telluride.com",
+    "category": "Community Event",
+    "location": "Telluride, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/43688/gus.800x533.webp"
   }
 ]

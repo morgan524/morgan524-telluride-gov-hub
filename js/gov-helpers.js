@@ -429,7 +429,13 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8394","sv":4,"ph":"d0f2dddc44c20c92"},
 
   "county|2027-01-27|Board of County Commissioners Meeting":
-    {"sv":4}
+    {"sv":4},
+
+  "med|2027-01-28|Regular Board Meeting":
+    {"sv":4,"ph":"b858cb282617fb09"},
+
+  "tmvoa|2027-01-28|TMVOA Board of Directors Meeting":
+    {"sv":4,"ph":"b858cb282617fb09"}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -885,7 +891,7 @@ const ENGAGE_MEETINGS = [
     dateUrl: "https://engagetelluride.org/wayfinding-project/widgets/79287/key_dates#43459"
   }
 ];         // Engage Telluride project key dates
-const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-28';
+const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-29';
 const LEGAL_NOTICES_CACHE_DATE = '2026-12-27';
 
 const MANUAL_SUMMARIES = {
@@ -1172,7 +1178,13 @@ const MANUAL_SUMMARIES = {
     "The January 27 Historic and Architectural Review Commission Chair agenda hasn't been posted yet.",
 
   "county|2027-01-27|Board of County Commissioners Meeting":
-    "The posted agenda lists this as a work session, but no substantive items have been published yet."
+    "The posted agenda lists this as a work session, but no substantive items have been published yet.",
+
+  "med|2027-01-28|Regular Board Meeting":
+    "The January 28 Regular Board Meeting agenda hasn't been posted yet.",
+
+  "tmvoa|2027-01-28|TMVOA Board of Directors Meeting":
+    "The January 28 TMVOA Board of Directors Meeting agenda hasn't been posted yet."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -3525,30 +3537,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "Aplin-led THS girls’ basketball team swamps Lake County",
-    source: "Telluride Times",
-    date: "December 15, 2026",
-    firstSeen: "2026-12-16",
-    newsTopic: "community",
-    copy: "Telluride's girls basketball team picked up their first win of the season, beating 3A Lake County 43-25 at the Grand Mesa Classic in Collbran. Senior Ella-Rose Aplin finished with 25 points, 16 rebounds, 9 steals, and 5 assists. The Lady Miners (1-2) head to Dove Creek's Bulldog Classic on Dec. 18.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/sports/article_d3d3ba32-6b36-441e-9b98-4cdd31adc705.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/8/66/866d64e9-2c36-4dfe-89c4-0aa92b50fe30/6b205f92a2823.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "SMC Commissioners Gleason and Brown meet with U.S. Rep. Jeff Hurd",
-    source: "Telluride Times",
-    date: "December 15, 2026",
-    firstSeen: "2026-12-15",
-    newsTopic: "government",
-    copy: "Commissioners Gleason and Brown drove to Grand Junction in a blizzard to meet with Rep. Jeff Hurd, spending over two hours discussing public lands, the Southern Dolores NCA, SNAP cuts, and rural health care. Hurd's voting record on public lands drew criticism, though both sides found some common ground on the NCA and SNAP concerns.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_9cee4b8c-2d86-4c90-ba3d-93ec8375a00e.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/33/03395be4-d662-481e-a2cf-d4e0b5a31c25/6b1c350dc7a83.image.jpg",
-    imgHiRes: true
-  },
-  {
     title: "Notice of Swearing-In Ceremony for San Miguel County Elected Officals",
     source: "San Miguel County",
     date: "December 28, 2026",
@@ -3569,7 +3557,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Notice of Public Hearing for Town of Ridgway Wastewater Treatment Plant Renovation Project - January 13, 2027 (Notice dated December 2, 2026)",
     source: "Town of Ridgway",
-    date: "December 28, 2026",
+    date: "December 29, 2026",
     firstSeen: "2026-12-22",
     newsTopic: "infrastructure",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3580,7 +3568,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     source: "Town of Ridgway",
-    date: "December 28, 2026",
+    date: "December 29, 2026",
     firstSeen: "2026-12-09",
     newsTopic: "housing",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3602,6 +3590,14 @@ const TELLURIDE_TIMES_ARTICLES = [
 ];
 
 const KOTO_NEWSCASTS = [
+  {
+    title: "Newscast 12-28-26",
+    source: "KOTO Community Radio",
+    date: "December 29, 2026",
+    newsTopic: "infrastructure",
+    copy: "Local Governments Vote to Create Sewer Authority; A Look Back: New Bike Track Gets the West End Rolling",
+    href: "https://koto.org/news/newscast-12-28-26/"
+  },
   {
     title: "Newscast 12-23-26",
     source: "KOTO Community Radio",
@@ -3641,14 +3637,6 @@ const KOTO_NEWSCASTS = [
     newsTopic: "public-safety",
     copy: "So Long Signs; New Technology Helps SMPA Prevent Fires; Elf Brings Community Connection and Christmas Cheer",
     href: "https://koto.org/news/newscast-12-16-26/"
-  },
-  {
-    title: "Newscast 12-14-26",
-    source: "KOTO Community Radio",
-    date: "December 15, 2026",
-    newsTopic: "community",
-    copy: "Coming up Next, Telluride; The Dam Beavers are Back",
-    href: "https://koto.org/news/newscast-12-14-26/"
   }
 ];
 
@@ -4341,17 +4329,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 
 const KOTO_COMMUNITY_EVENTS = [
   {
-    title: "Monday Movie Matinee: Dial M For Murder",
-    link: "https://koto.org/event/monday-movie-matinee-dial-m-for-murder/",
-    description: "Join us on the last Monday of each month for a Classic Movie Afternoon! Bring a dessert to share if you’d like, then sit back, relax, and enjoy a classic film from Kanopy. This December, we’ll be showing Dial M for Murder! This program is free and open to the public. Everyone is welcome!",
-    pubDate: "2026-12-28T13:30:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/monday-movie.png"
-  },
-  {
     title: "Drop in Ping Pong at WPL",
     link: "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-29/",
     description: "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed – just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estará instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego clásico con familia y amigos. No necesita registrarse – ¡simplemente venga!",
@@ -4856,6 +4833,39 @@ const KOTO_COMMUNITY_EVENTS = [
     category: "Community Event",
     location: "The Sherbino, Ridgway",
     imageUrl: "https://koto.org/wp-content/uploads/2026/12/Sundance-Shorts-banner-jan-12.png"
+  },
+  {
+    title: "Written in the Stars: An Introduction to Astrology",
+    link: "https://koto.org/event/written-in-the-stars-an-introduction-to-astrology/2027-01-13/",
+    description: "PLEASE NOTE: This is a four-week progressive workshop, so we kindly ask that you plan to attend all four sessions. You only need to register for the first class, and you'll automatically be enrolled in the entire series. Curious about astrology and what lies beyond your zodiac sign? Join Jay Holt of Luvlight Acupuncture for a four-week introductory workshop exploring the fascinating world of astrology. Discover the significance of zodiac signs, planets, houses, and birth charts while exploring astrology as a tool for self-reflection and personal discovery. Whether you're completely new to astrology or looking to deepen your understanding, this series offers a welcoming space to explore the language of the stars.",
+    pubDate: "2027-01-13T17:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Wilkinson Public Library, Telluride",
+    imageUrl: ""
+  },
+  {
+    title: "2nd Annual AI Summit for Rural Communities: The Agentic Era: From Chatbots to Coworkers",
+    link: "https://koto.org/event/2nd-annual-ai-summit-for-rural-communities-the-agentic-era-from-chatbots-to-coworkers/",
+    description: "AI has entered the agentic era. Tools that once answered questions can now plan, act, and complete multi-step work. The Telluride Foundation and Telluride Science invite local leaders, business owners, nonprofits, and residents to explore what this shift means for how we live and work. AI strategist Tom Miaskiewicz, Katz Endowed Professor at Fort Lewis College, returns to lead the program. Day 1: The Agentic Era: From Chatbots to Coworkers Wednesday, January 13, 5:30 PM – 7:00 PM Learn how AI agents differ from chatbots, what today's tools can actually do, and which tasks to hand off at work and at home. Free and open to the public. Day 2: AI Business Sprint (Limited Space Available) Thursday, January 14, 10:00 AM – 4 PM A hands-on session where business owners use AI to tackle real problems. Interested in this Learning Cohort? Contact annemarie@telluridefoundation.org. …",
+    pubDate: "2027-01-13T17:30:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Telluride Innovation Center",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/12/AI_Telluride.com_-scaled.png"
+  },
+  {
+    title: "The Creative Exchange at Telluride Arts HQ",
+    link: "https://koto.org/event/the-creative-exchange-at-telluride-arts-hq-2/2027-01-14/",
+    description: "The Creative Exchange is a brand-new monthly series by Telluride Arts designed for the artists and creatives who call Telluride home. It’s a space where emerging and established artists gather to share the knowledge, skills, and stories that fuel their work. Think of it as an open source model for creativity—where we learn from each other, swap ideas, and help strengthen one another’s practice. Each session is hosted by local artists and creative leaders who bring their own perspectives, techniques, and creative journeys into the room. Topics may span everything from the business of art and professional development, to creative process, storytelling, collaboration, and the philosophical underpinnings of making art. Whether you’re a full-time working artist, an educator, a student, a maker, or simply someone curious about creative expression, the Creative Exchange is open to you. …",
+    pubDate: "2027-01-14T17:30:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Telluride Arts HQ, TELLURIDE",
+    imageUrl: "https://koto.org/wp-content/uploads/2025/12/Screenshot-2025-12-17-at-4.42.32-PM.png"
   }
 ];
 
@@ -4924,7 +4934,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Senior • Bengal • Female",
     firstSeen: "2026-12-05",
     revealDate: "2026-12-05",
-    lastSeen: "2026-12-28"
+    lastSeen: "2026-12-29"
   },
   {
     id: "TEL-A-220",
@@ -4938,7 +4948,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Husky / Shepherd • Male",
     firstSeen: "2026-12-19",
     revealDate: "2026-12-23",
-    lastSeen: "2026-12-28"
+    lastSeen: "2026-12-29"
   },
   {
     id: "TEL-A-209",
@@ -4952,7 +4962,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Dog • Collie, Border / Cattle Dog, Australian (Red Heeler) • Female",
     firstSeen: "2026-12-22",
     revealDate: "2026-12-27",
-    lastSeen: "2026-12-28"
+    lastSeen: "2026-12-29"
   },
   {
     id: "TEL-A-222",
@@ -4966,7 +4976,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Retriever, Black Labrador • Unknown",
     firstSeen: "2026-12-28",
     revealDate: "2026-12-28",
-    lastSeen: "2026-12-28"
+    lastSeen: "2026-12-29"
   },
   {
     id: "TEL-A-223",
@@ -4980,7 +4990,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Dog • Shepherd, Australian • Male",
     firstSeen: "2026-12-28",
     revealDate: "2026-12-30",
-    lastSeen: "2026-12-28"
+    lastSeen: "2026-12-29"
   }
 ];
 
@@ -5303,6 +5313,18 @@ const ALIBI_EVENTS = [
     category: "Live Music",
     location: "The Alibi • Telluride, CO",
     imageUrl: "https://1v09t9hszk.ucarecd.net/1622cd13-b873-4038-8607-c4ad1c4f1810/"
+  },
+  {
+    title: "Rado",
+    link: "https://www.alibitelluride.com/calendar#eca-event=rado",
+    description: "A live music performance by Rado at The Alibi in Telluride, starting at 9:00 PM. The band is rooted in Denver's jam scene and will be taking the stage for an evening show at this local venue.",
+    pubDate: "2027-02-18",
+    time: "9:00 PM",
+    source: "alibi",
+    sourceLabel: "The Alibi",
+    category: "Live Music",
+    location: "The Alibi • Telluride, CO",
+    imageUrl: "https://1v09t9hszk.ucarecd.net/b5f4189c-7d08-4a54-b165-e9b471a1c416/-/crop/3869x3866/62,0/-/preview/"
   },
   {
     title: "Desiderata",
@@ -6502,6 +6524,17 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54694082876987/huge/50afbdf77bb9a579fa7106a08b0c5f9222024905.jpg"
   },
   {
+    title: "The Sherbino Presents: “Roots So Deep (You Can See the Devil Down There)” Documentary Film",
+    link: "https://events.ourayridgwayevents.com/event/the-sherbino-presents-roots-so-deep-you-can-see-the-devil-down-there-documentary-film",
+    description: "January 19, 2027 @ 6:00 pm – 8:30 pm Doors at 5:30 pm || Film at 6:00 pm || $15 General Admission || $9 Student & Seniors (18-\\65+) Guided by director and wrangler of scientists Peter Byck, Roots So Deep (you can see the devil down there) is a four-part documentary series that explores the world of adaptive cattle farmers and their conventional farming neighbors. We’ll screen Episode 1 “Mavericks & Meadowlarks” and Episode 4 “One Lane Road Ahead” Run time is 1 hour per episode. There will be an intermission. Alongside this journey, a team of pioneering scientists conduct groundbreaking research, investigating the costs and benefits of grazing practices in harmony with nature versus those in conflict with it. …",
+    pubDate: "2027-01-20T01:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "The Sherbino",
+    imageUrl: "https://localist-images.azureedge.net/photos/54906186361810/huge/853c50fad2a967e42ab2672806830cb14c9496e6.jpg"
+  },
+  {
     title: "OPL After School Story Time",
     link: "https://events.ourayridgwayevents.com/event/opl-after-school-story-time",
     description: "The Ouray Public Library will be hosting an after school book reading for children.",
@@ -7469,6 +7502,17 @@ const TELLURIDE_COM_EVENTS = [
     imageUrl: "https://www.telluride.com/site/assets/files/64867/screenshot_2026-12-17_at_9_24_25_am.800x533.webp"
   },
   {
+    title: "Special Screening of Best Day Ever",
+    link: "https://www.telluride.com/event/special-screening-of-best-day-ever/",
+    description: "What does it take to make the outdoors inclusive for everyone? Join Telluride Science for a special screening of Best …",
+    pubDate: "2027-02-02",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/65095/screenshot_2026-12-28_at_3_19_07_pm.800x533.webp"
+  },
+  {
     title: "Brainstory",
     link: "https://www.telluride.com/event/brainstory/",
     description: "Based in L.A. but hailing from the Inland Empire's own Rialto, CA, two-thirds of Brainstory, Kevin and Tony Martin are …",
@@ -7637,6 +7681,18 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/64036/1s8a2088.800x533.webp"
+  },
+  {
+    title: "Telluride Gay Ski Week",
+    link: "https://www.telluride.com/event/telluride-gay-ski-week/",
+    description: "Telluride Gay Ski Week was originally founded in 2002. Since then, it has been a week to look forward to for …",
+    pubDate: "2027-02-27",
+    endDate: "2027-03-07",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/43688/gus.800x533.webp"
   }
 ];
 
