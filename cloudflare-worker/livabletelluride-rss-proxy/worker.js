@@ -1556,6 +1556,148 @@ async function handlePlanSurveyResults(request, env) {
   } catch (e) { return json({ ok: false, msg: "Couldn't load the answers. Try again." }, 502); }
 }
 
+// ════════════════════════════════════════════════════════════════════════════
+// Email the Town Council (ask-council.html), 2026-12-29. See docs/council-email.md
+//   POST /council-email          {name, email, lives, subject, body}. Saved as
+//                                pending; the writer is emailed a link.
+//   GET  /council-email-confirm  the emailed link: shows the message and one
+//                                button. Sends nothing (mail scanners open links).
+//   POST /council-email-confirm  the button: sends it to the Town, once.
+// CC_LIVE = false is TEST MODE: the final email goes only to CC_TEST_TO.
+// ════════════════════════════════════════════════════════════════════════════
+const CC_LIVE = false;
+const CC_TEST_TO = "info@livabletelluride.org";
+// Also listed in ask-council.html; change both together.
+const CC_TO = ["terrico@telluride.gov", "elevin@telluride.gov", "ashleyvons@telluride.gov", "cdalton@telluride.gov",
+  "denright@telluride.gov", "mstark@telluride.gov", "kpermakoff@telluride.gov", "zdohnal@telluride.gov"];
+const CC_COLLECTION = "council_emails";
+const CC_PAGE = "https://livabletelluride.org/ask-council.html";
+const CC_ADDR = "news@news.livabletelluride.org";
+const CC_BODY_MAX = 4000;
+const ccSign = (env, id, exp) => modSign(env, "council-email|" + id + "|" + exp);
+// Customer.io runs Liquid over what we send, so braces from a visitor must never reach it as braces.
+const ccEsc = (s) => pcEsc(s).replace(/\{/g, "&#123;").replace(/\}/g, "&#125;");
+const ccLine = (s, max) => String(s == null ? "" : s).replace(/[\u0000-\u001f\u007f\u2028\u2029<>{}"\\]/g, " ").replace(/\s+/g, " ").trim().slice(0, max);
+const ccWrap = (inner) => `<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:620px;color:#1a2e29;font-size:17px;line-height:1.55">${inner}</div>`;
+
+async function ccSend(env, msg) {
+  const appKey = (env.CUSTOMERIO_APP_API_KEY || "").trim();
+  if (!appKey) throw Object.assign(new Error("email not configured"), { rejected: true });
+  const r = await fetch("https://api.customer.io/v1/send/email", {
+    method: "POST", headers: { Authorization: "Bearer " + appKey, "Content-Type": "application/json" },
+    body: JSON.stringify({ send_to_unsubscribed: true, tracked: false, disable_message_retention: true, ...msg }),
+  });
+  // rejected = Customer.io answered no, so nothing went out and it is safe to try again.
+  if (!r.ok) throw Object.assign(new Error("customer.io " + r.status), { rejected: r.status < 500 });
+}
+
+function ccPage(title, inner, status) {
+  return new Response("<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>" +
+    "<meta name=robots content=noindex><title>" + pcEsc(title) + " | Livable Telluride</title>" +
+    "<body style='font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:620px;margin:40px auto;padding:0 20px;color:#1a2e29;font-size:17px;line-height:1.6'>" +
+    "<p style='color:#21443c;font-weight:700;margin:0'>Livable Telluride</p><h1 style='color:#21443c;font:700 30px/1.2 Georgia,serif;margin:6px 0 18px'>" + pcEsc(title) + "</h1>" + inner + "</body></html>",
+    { status: status || 200, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "Referrer-Policy": "no-referrer", "X-Frame-Options": "DENY" } });
+}
+
+async function handleCouncilEmail(request, env) {
+  const cors = profileCorsHeaders(request.headers.get("Origin") || "");
+  const json = (obj, status) => new Response(JSON.stringify(obj), { status: status || 200, headers: cors });
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+  if (request.method !== "POST") return json({ ok: false }, 405);
+  if (!env.FIREBASE_SERVICE_ACCOUNT) return json({ ok: false, msg: "Sending is not set up yet. Use Copy instead." }, 503);
+  const raw = await request.text().catch(() => "");
+  let d; try { d = raw.length < 20000 ? JSON.parse(raw) : null; } catch { d = null; }
+  if (!d || typeof d !== "object") return json({ ok: false, msg: "We couldn't read that. Please try again." }, 400);
+  if (d.website) return json({ ok: true }); // honeypot field: bots fill it, people never see it
+  const name = ccLine(d.name, 60), email = String(d.email || "").trim().toLowerCase(), subject = ccLine(d.subject, 150);
+  const body = String(d.body || "").replace(/\r\n?/g, "\n").replace(/[\u0000-\u0009\u000b-\u001f\u007f]/g, " ").trim();
+  const lives = PC_LIVES.includes(d.lives) ? d.lives : "";
+  if (!name) return json({ ok: false, field: "name", msg: "Please add your name." }, 400);
+  if (email.length > 200 || !/^[a-z0-9.!#$%&'*+\/=?^_`|~-]+@[a-z0-9.-]+\.[a-z]{2,}$/.test(email)) return json({ ok: false, field: "email", msg: "Please enter a valid email address." }, 400);
+  if (!lives) return json({ ok: false, field: "lives", msg: "Please choose where you live." }, 400);
+  if (!subject) return json({ ok: false, field: "subject", msg: "Please add a subject." }, 400);
+  if (!body) return json({ ok: false, field: "body", msg: "Please write your email first." }, 400);
+  if (body.length > CC_BODY_MAX) return json({ ok: false, field: "body", msg: "Please keep your email under " + CC_BODY_MAX + " characters." }, 400);
+
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  if (await pcOverLimit(env, "ci:" + (await pcHash("council|" + ip)), 20) || await pcOverLimit(env, "ce:" + (await pcHash("council|" + email)), 4) || await pcOverLimit(env, "call", 500)) {
+    return json({ ok: false, msg: "That is the limit for today. Use Copy to send it from your own email, or try again tomorrow." }, 429);
+  }
+  const id = crypto.randomUUID().replace(/-/g, ""), now = Date.now(), exp = now + PC_TTL_MS;
+  try {
+    await pcFs(env, "/" + CC_COLLECTION + "/" + id, { method: "PATCH", body: JSON.stringify({ fields: pcEncode({ status: "pending", name, email, lives, subject, body, createdAt: now, test: !CC_LIVE }) }) });
+    // Writing to the Council is not a newsletter sign-up: a NEW address is created unsubscribed, anyone already known is left alone.
+    try {
+      const s = await fetch("https://api.customer.io/v1/customers?email=" + encodeURIComponent(email), { headers: { Authorization: "Bearer " + (env.CUSTOMERIO_APP_API_KEY || "").trim() } });
+      const hits = s.ok ? ((await s.json()).results || []) : null;
+      if (hits && !hits.length) await cioIdentify(env, email, { unsubscribed: true, source: "council-email" });
+    } catch (e) { /* lookup is best-effort */ }
+    const link = new URL(request.url).origin + "/council-email-confirm?id=" + id + "&exp=" + exp + "&sig=" + (await ccSign(env, id, exp));
+    await ccSend(env, { to: email, identifiers: { email }, from: "Livable Telluride <" + CC_ADDR + ">", subject: "One more step: confirm your email to Town Council",
+      body: ccWrap(`<p>Hello ${ccEsc(name)},</p><p>Your email to the Telluride Town Council and Town Manager is ready. <b>It has not been sent yet.</b></p>
+<p style="margin:24px 0"><a href="${pcEsc(link)}" style="display:inline-block;background:#21443c;color:#ffffff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:999px">Review and send</a></p>
+<p>If you did not write this, ignore this message and nothing will be sent. The link works for seven days.</p>`) });
+  } catch (e) {
+    console.log("council-email", String(e && e.message).slice(0, 200));
+    return json({ ok: false, msg: "We couldn't send the confirmation email just now. Please try again in a minute, or use Copy." }, 502);
+  }
+  return json({ ok: true });
+}
+
+async function handleCouncilEmailConfirm(request, env) {
+  const url = new URL(request.url);
+  let id = url.searchParams.get("id") || "", exp = url.searchParams.get("exp") || "", sig = url.searchParams.get("sig") || "";
+  if (request.method === "POST") {
+    const f = await request.formData().catch(() => null);
+    if (f) { id = String(f.get("id") || ""); exp = String(f.get("exp") || ""); sig = String(f.get("sig") || ""); }
+  } else if (request.method === "HEAD") return new Response(null, { status: 200 });
+  else if (request.method !== "GET") return new Response("Method Not Allowed", { status: 405 });
+  const back = "<p><a href='" + CC_PAGE + "' style='color:#21443c'>Write a new email</a></p>";
+  if (!/^[a-f0-9]{32}$/.test(id) || !/^\d{13}$/.test(exp) || !sig || (await ccSign(env, id, exp)) !== sig) {
+    return ccPage("This link didn't work", "<p>The link is incomplete or has been changed. Open the confirmation email again and use its button.</p>", 400);
+  }
+  const path = "/" + CC_COLLECTION + "/" + id;
+  const set = (data, pre) => pcFs(env, path + "?" + Object.keys(data).map(k => "updateMask.fieldPaths=" + k).join("&") + (pre || ""), { method: "PATCH", body: JSON.stringify({ fields: pcEncode(data) }) });
+  let doc, m;
+  try { doc = await pcFs(env, path); } catch (e) { return ccPage("Something went wrong", "<p>We couldn't load your email. Please try the link again in a few minutes.</p>", 502); }
+  if (!doc) return ccPage("Email not found", "<p>This email is no longer waiting to be sent.</p>" + back, 404);
+  m = pcDecode(doc);
+  if (m.status === "sent") return ccPage("Already sent", "<p>Your email has been sent. There is nothing more to do.</p>");
+  if (m.status !== "pending") return ccPage("Already being sent", "<p>We are already handling this email. If no copy reaches you within an hour, please write to info@livabletelluride.org.</p>");
+  // Written during testing and confirmed after launch (or the reverse): never send it.
+  if (m.test !== !CC_LIVE) return ccPage("This link has expired", back, 410);
+  if (Date.now() > Number(exp)) return ccPage("This link has expired", "<p>Confirmation links work for seven days.</p>" + back, 410);
+  if (request.method !== "POST") {
+    return ccPage("Send this email?", (CC_LIVE ? "" : "<p style='background:#fff3d6;padding:10px 14px'><b>Test mode.</b> This will go only to Livable Telluride, not to the Town.</p>") +
+      "<p>To all seven Town Council members and the Town Manager.<br>From: <b>" + pcEsc(m.name) + "</b> (" + pcEsc(m.email) + "), " + pcEsc(m.lives) + "<br>Subject: <b>" + pcEsc(m.subject) + "</b></p>" +
+      "<div style='border:1px solid #d6ddd8;background:#f6f8f6;padding:16px 18px;margin:0 0 20px;white-space:pre-wrap;overflow-wrap:anywhere'>" + pcEsc(m.body) + "</div>" +
+      "<form method=post action='/council-email-confirm'><input type=hidden name=id value='" + id + "'><input type=hidden name=exp value='" + exp + "'><input type=hidden name=sig value='" + pcEsc(sig) + "'>" +
+      "<button style='font:inherit;font-weight:700;cursor:pointer;padding:13px 28px;border-radius:999px;background:#21443c;color:#fff;border:0'>Send my email</button></form>" +
+      "<p>The Town can reply to you directly. Emails to the Town are generally public records.</p>");
+  }
+  // Claim it first, only if nobody has touched it since we read it, so a double click cannot send twice.
+  try { await set({ status: "sending" }, "&currentDocument.updateTime=" + encodeURIComponent(doc.updateTime)); }
+  catch (e) { return ccPage("Already being sent", "<p>Your email is being sent. A copy will come to you.</p>"); }
+  try {
+    await ccSend(env, {
+      to: (CC_LIVE ? CC_TO : [CC_TEST_TO]).join(","), ...(CC_LIVE || m.email !== CC_TEST_TO ? { bcc: m.email } : {}), identifiers: { email: m.email },
+      from: "\"" + ccLine(m.name, 60).replace(/[,;:@()\[\]]/g, " ") + " via Livable Telluride\" <" + CC_ADDR + ">", reply_to: m.email,
+      subject: (CC_LIVE ? "" : "[TEST] ") + ccLine(m.subject, 150),
+      body: ccWrap(`<div>${ccEsc(m.body).replace(/\n/g, "<br>")}</div>
+<p style="margin-top:28px;padding-top:14px;border-top:1px solid #d6ddd8;font-size:16px;color:#4f5a54">From ${ccEsc(m.name)}, ${ccEsc(m.email)}. Lives in: ${ccEsc(m.lives)}.<br>Sent through livabletelluride.org after the writer confirmed this email address. Replies go to the writer.</p>`),
+    });
+  } catch (e) {
+    console.log("council-email send", String(e && e.message).slice(0, 200));
+    if (e && e.rejected) {
+      try { await set({ status: "pending" }); } catch (_) { /* stays "sending"; the page then says to write to us */ }
+      return ccPage("Not sent yet", "<p>We couldn't send your email just now. Please use the link in your confirmation email again in a few minutes.</p>", 502);
+    }
+    return ccPage("We're not sure it went", "<p>The connection dropped while we were sending. If no copy reaches you within an hour, please write to info@livabletelluride.org.</p>", 502);
+  }
+  try { await set({ status: "sent", sentAt: Date.now() }); } catch (e) { /* it went out; "sending" still blocks a second send */ }
+  return ccPage(CC_LIVE ? "Sent. Thank you." : "Test sent", CC_LIVE ? "<p>Your email is on its way to all seven Town Council members and the Town Manager. A copy is coming to you.</p>" : "<p>The test went only to Livable Telluride, with a copy to you.</p>");
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -1597,6 +1739,12 @@ export default {
     }
     if (url.pathname === "/plan-comment-agree") {
       return handlePlanCommentAgree(request, env);
+    }
+    if (url.pathname === "/council-email") {
+      return handleCouncilEmail(request, env);
+    }
+    if (url.pathname === "/council-email-confirm") {
+      return handleCouncilEmailConfirm(request, env);
     }
     if (url.pathname === "/plan-survey") {
       return handlePlanSurvey(request, env);

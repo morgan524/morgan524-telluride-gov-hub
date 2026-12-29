@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Email the Telluride Town Council · Livable Telluride</title>
+<script src="js/site-config.js"></script>
+<meta name="robots" content="noindex">
+<meta name="description" content="Ask the Telluride Town Council to hold a public hearing on the Carhenge and Shandoka projects. Send our short email or write your own.">
+<style>
+:root{--green:#21443c;--green-2:#2a5347;--ink:#1a2e29;--muted:#4f5a54;--line:#d6ddd8;--bg:#f6f8f6}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--green)}
+.topbar{padding:10px 20px;background:#fff;border-bottom:1px solid var(--line)}
+.topbar a{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:700}
+.topbar img{height:54px}
+main{max-width:660px;margin:0 auto;padding:28px 20px 56px}
+h1{margin:0 0 8px;font:700 32px/1.2 Georgia,"Times New Roman",serif;color:var(--green)}
+.intro{margin:0 0 22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 20px;padding:0;border:0}
+.modes legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.modes label{margin:0;cursor:pointer}
+.modes input{position:absolute;opacity:0}
+.modes span{display:flex;align-items:center;justify-content:center;height:100%;text-align:center;padding:11px 8px;border:1px solid var(--green);border-radius:9px;color:var(--green)}
+.modes input:checked+span{background:var(--green);color:#fff}
+.modes input:focus-visible+span,button:focus-visible,.btn:focus-visible{outline:3px solid #c98a2b;outline-offset:2px}
+label{display:block;margin:0 0 6px;font-weight:700}
+input[type=text],input[type=email],select,textarea{display:block;width:100%;margin:0 0 18px;padding:11px 12px;border:1px solid #8d9a93;border-radius:9px;background:#fff;color:inherit;font:inherit}
+textarea{min-height:220px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-offset:0}
+.btn,button{display:block;width:100%;padding:13px 18px;border:1px solid var(--green);border-radius:999px;background:#fff;color:var(--green);font:inherit;font-weight:700;line-height:1.3;text-align:center;text-decoration:none;cursor:pointer}
+.main{background:var(--green);color:#fff}.main:hover{background:var(--green-2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.send{display:grid;grid-template-columns:2fr 1fr;gap:8px}button:disabled{opacity:.6;cursor:default}.hp{position:absolute;left:-9999px}
+#msg{margin:12px 0 0;font-weight:700;min-height:1.55em}#msg.err{color:#a3271b}
+.small{margin:6px 0 0;font-size:16px;color:var(--muted)}
+details{margin-top:20px;font-size:16px}summary{cursor:pointer;font-weight:700;color:var(--green)}
+details ul{margin:8px 0 0;padding-left:20px}
+footer{padding:22px 20px;background:var(--green);color:#fff;text-align:center;font-size:16px}footer a{color:#fff}
+@media(max-width:560px){h1{font-size:28px}.card{padding:18px 16px}.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="topbar"><a href="/"><img src="/logo/Livable%20Telluride%20Logo.png" alt="">Livable Telluride</a></header>
+<main>
+<h1>Ask Town Council for a hearing</h1>
+<p class="intro">Send this short email to all seven Town Council members and the Town Manager. Change anything you like, or write your own.</p>
+<div class="card">
+<fieldset class="modes"><legend>Which email?</legend>
+<label><input type="radio" name="mode" value="ready" checked><span>Use this email</span></label>
+<label><input type="radio" name="mode" value="own"><span>Write my own</span></label></fieldset>
+<div class="two"><div><label for="name">Your name</label><input id="name" type="text" autocomplete="name" maxlength="60"></div>
+<div><label for="email">Your email</label><input id="email" type="email" autocomplete="email" maxlength="200"></div></div>
+<label for="lives">Where you live</label><select id="lives"><option value="">Choose one</option><option>Telluride</option><option>Mountain Village</option><option>Lawson Hill</option><option>Deep Creek and Down Valley</option><option>San Miguel County</option><option>Other</option></select>
+<div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" type="text" tabindex="-1" autocomplete="off"></div>
+<label for="subject">Subject</label><input id="subject" type="text" maxlength="150">
+<label for="body">Email</label><textarea id="body" maxlength="4000"></textarea>
+<div class="send"><button type="button" class="main" id="send">Send</button><button type="button" id="copy">Copy</button></div>
+<p id="msg" role="status"></p>
+<p class="small"><b>We will email you a link to confirm. Your message goes to the Town after you click it.</b> The Town will see your name, email address and where you live, and can reply to you. We keep a copy, and we won't add you to our newsletter. Emails to the Town are generally public records.</p>
+<p class="small"><a id="mail" href="#">Send it from my own email instead</a></p>
+<details><summary>Who will get it</summary><ul id="who"></ul></details>
+</div>
+</main>
+<footer><a href="/">livabletelluride.org</a> · Independent · ad-free · source-linked</footer>
+<script>
+(function(){
+  // Addresses: telluride.gov/89/Mayor-Town-Council and the staff directory, checked 2026-12-29.
+  var TO=[['Mayor Teddy Errico','terrico@telluride.gov'],['Mayor Pro Tem Elena Levin','elevin@telluride.gov'],
+    ['Ashley Story Von Spreecken','ashleyvons@telluride.gov'],['Charles Dalton','cdalton@telluride.gov'],
+    ['Dan Enright','denright@telluride.gov'],['Marya Stark','mstark@telluride.gov'],
+    ['Kristen Permakoff','kpermakoff@telluride.gov'],['Town Manager Zoe Dohnal','zdohnal@telluride.gov']];
+  var HI='Dear Town Council,\n\n';
+  var drafts={
+    ready:{s:'Please put Carhenge and Shandoka on a Town Council agenda',b:HI+
+      'Please schedule a public hearing on the Carhenge and Shandoka projects, considered together, before any vote on bonds.\n\n'+
+      'Please ensure sufficient time to discuss the appropriate density for these projects and the necessary parking requirements, along with preliminary cost estimates, so the Council can make an informed decision on the overall cost vs. public benefit. The discussion should include a presentation by town staff on smaller alternatives considered during the development process for these parcels.\n\n'+
+      'At the end of this agenda item, I ask that the Town Council vote on whether to (1) move forward with these projects at their current size and cost, (2) reduce or increase them to a specific density, or (3) place all continued development on hold for a specific period of time.\n\nThank you,'},
+    own:{s:'Carhenge and Shandoka',b:HI}};
+  var $=function(i){return document.getElementById(i)},mode='ready';
+  function show(){$('subject').value=drafts[mode].s;$('body').value=drafts[mode].b;fit()}
+  function fit(){var b=$('body');b.style.height='auto';b.style.height=b.scrollHeight+4+'px'}
+  function text(){return $('body').value.replace(/\s+$/,'')+'\n'+(mode==='own'?'\n':'')+$('name').value.trim()}
+  function say(t,err){$('msg').textContent=t;$('msg').className=err?'err':''}
+  function need(id,t){say(t,true);$(id).focus();return false}
+  function ready(full){
+    if(!$('name').value.trim())return need('name','Please add your name.');
+    if(full&&!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test($('email').value.trim()))return need('email','Please enter a valid email address.');
+    if(full&&!$('lives').value)return need('lives','Please choose where you live.');
+    if(!$('subject').value.trim())return need('subject','Please add a subject.');
+    var b=$('body').value.trim();
+    if(!b||(mode==='own'&&b===HI.trim()))return need('body','Please write your email first.');
+    return true}
+  document.querySelectorAll('[name=mode]').forEach(function(r){
+    if(r.value===mode)r.checked=true;
+    r.addEventListener('change',function(){drafts[mode]={s:$('subject').value,b:$('body').value};mode=r.value;show();say('')})});
+  $('body').addEventListener('input',fit);window.addEventListener('resize',fit);
+  var to=TO.map(function(p){return p[1]}),e=encodeURIComponent;
+  $('mail').addEventListener('click',function(ev){
+    if(!ready()){ev.preventDefault();return}
+    this.href='mailto:'+to.join(',')+'?subject='+e($('subject').value)+'&body='+e(text().replace(/\n/g,'\r\n'));
+    say('Check your email app, then press Send there. Nothing opened? Use Copy.')});
+  $('send').addEventListener('click',function(){
+    if(!ready(true))return;
+    var b=this;b.disabled=true;b.textContent='Sending…';say('');
+    fetch(window.SITE_CONFIG.RSS_PROXY_BASE+'/council-email',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+      name:$('name').value,email:$('email').value,lives:$('lives').value,subject:$('subject').value,body:text(),website:$('website').value})})
+    .then(function(r){return r.json()}).then(function(r){
+      if(!r.ok){b.disabled=false;b.textContent='Send';if(r.field&&$(r.field))$(r.field).focus();say(r.msg||'Something went wrong. Please try again, or use Copy.',true);return}
+      b.textContent='Check your email';say('Almost done. We sent a link to '+$('email').value.trim()+'. Click it to send your message to the Town. Not there? Check your spam folder.')})
+    .catch(function(){b.disabled=false;b.textContent='Send';say('We could not connect. Please try again, or use Copy.',true)})});
+  ['name','email','lives','subject','body'].forEach(function(i){$(i).addEventListener('input',function(){if($('send').textContent==='Check your email'){$('send').disabled=false;$('send').textContent='Send'}})});
+  $('copy').addEventListener('click',function(){
+    if(!ready())return;
+    var all='To: '+to.join(', ')+'\nSubject: '+$('subject').value+'\n\n'+text();
+    (navigator.clipboard?navigator.clipboard.writeText(all):Promise.reject()).then(function(){say('Copied. Paste it into a new email.')},function(){say('Could not copy. Please select the text above and copy it.',true)})});
+  TO.forEach(function(p){var li=document.createElement('li');li.textContent=p[0]+' · '+p[1];$('who').appendChild(li)});
+  show();
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6500d02421bc4da1bebfad6099e6027c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
