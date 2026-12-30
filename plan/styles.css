@@ -272,3 +272,21 @@ small.req{font-size:15.5px;font-weight:400;color:var(--muted)}
 .dn-key .dn-home:before{background:var(--pine)}
 @media(max-width:720px){.navlinks{display:grid;grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.dn-key{display:flex}.dn-stack i{display:none}.dn-figure{display:none}.dn-phone{display:block;margin-bottom:14px}.dn-plan figcaption{display:block}.dn-stack span{padding-left:7px;font-size:15.5px}}
+
+/* Site aerials (Carhenge, Shandoka): three pictures cross-fade in a 15 s loop; reduced motion shows them stacked. */
+#site-views{margin-top:0;padding-top:14px;margin-bottom:28px}.aerial-fig{margin:0}.aerial-fade{position:relative;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+#site-views{scroll-margin-top:40px}@media(max-width:760px){#site-views{scroll-margin-top:200px}}
+.aerial-frame{position:relative;z-index:0}.aerial-frame img{display:block;width:100%;height:auto}
+.aerial-2,.aerial-3{position:absolute;inset:0}
+.aerial-fig figcaption{margin-top:12px;font-size:1rem}
+.aerial-fade .design-badge{left:12px;right:auto}
+@media(prefers-reduced-motion:no-preference){
+.aerial-2{animation:aerial2 15s linear infinite}.aerial-3{animation:aerial3 15s linear infinite}
+.aerial-1 .design-badge{animation:aerialb1 15s linear infinite}.aerial-2 .design-badge{animation:aerialb2 15s linear infinite}.aerial-3 .design-badge{animation:aerialb3 15s linear infinite}
+@keyframes aerialb1{0%,23%{opacity:1}26%,94%{opacity:0}97%,100%{opacity:1}}
+@keyframes aerialb2{0%,26%{opacity:0}29%,56%{opacity:1}59%,100%{opacity:0}}
+@keyframes aerialb3{0%,59%{opacity:0}62%,90%{opacity:1}94%,100%{opacity:0}}
+@keyframes aerial2{0%,20%{opacity:0}33.3%,86.6%{opacity:1}86.7%,100%{opacity:0}}
+@keyframes aerial3{0%,53.3%{opacity:0}66.6%,86.7%{opacity:1}100%{opacity:0}}
+}
+@media(prefers-reduced-motion:reduce){.aerial-fade{display:grid;gap:12px;border:0;border-radius:0}.aerial-2,.aerial-3{position:relative;inset:auto}}
