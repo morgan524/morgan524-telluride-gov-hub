@@ -255,6 +255,9 @@ small.req{font-size:15.5px;font-weight:400;color:var(--muted)}
 .dn-stack .dn-home{background:var(--pine)}
 .dn-stack .dn-park{background:#f3bf5f;color:var(--ink)}
 .dn-stack i{font-style:normal}
+.dn-lot small{display:block;font-size:15.5px;color:var(--muted);margin-bottom:5px}
+.dn-range{gap:0}
+.dn-range span{height:26px;padding:0;border-radius:0}
 .dn-key{display:none;gap:20px;font-size:15.5px;font-weight:650}
 .dn-key span:before{content:"";display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:7px;background:var(--navy)}
 .dn-key .dn-home:before{background:var(--pine)}
