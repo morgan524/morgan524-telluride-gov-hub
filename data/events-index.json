@@ -1741,6 +1741,19 @@
     "type": "Community"
   },
   {
+    "title": "Talking Gourds' West End Stories & Poems",
+    "href": "https://koto.org/event/talking-gourds-west-end-stories-poems/",
+    "date": "2027-01-14",
+    "time": "6:00 PM",
+    "location": "Naturita Community Library",
+    "town": "West End",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-5.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Leslie Ament of Naturita and Art Goodtimes of Wrights Mesa will be hosting 5 th generation Western Slope storyteller Gary Lee Duncan on Jan. 14 th at 6 pm MT for West End Stories & Poems at the Naturita Community Library. “Gary was head of…",
+    "type": "Community"
+  },
+  {
     "title": "Ping Pong (21+)",
     "href": "https://events.ourayridgwayevents.com/event/ping-pong",
     "date": "2027-01-14",
@@ -3238,5 +3251,31 @@
     "desc": "Telluride Gay Ski Week was originally founded in 2002. Since then, it has been a week to look forward to for …",
     "type": "Community",
     "endDate": "2027-03-07"
+  },
+  {
+    "title": "Young & Dead - Live at The Sherbino",
+    "href": "https://events.ourayridgwayevents.com/event/young-dead-live-at-the-sherbino-4292",
+    "date": "2027-02-27",
+    "time": "7:30 PM",
+    "location": "The Sherbino",
+    "town": "Ridgway",
+    "img": "https://localist-images.azureedge.net/photos/54736889262139/huge/c66215b0c1bc4e80dfafbe375e7a19afda3c81b7.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Doors at 7:00 PM || Show at 7:30 PM || Dancehall-style show with limited seating || Tickets: $25 advance / $28 day of show A limited number of reserved tables are available. General Admission tickets can be found below the venue diagram,…",
+    "type": "Community"
+  },
+  {
+    "title": "Polar Bears (DJ SET)",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=polar-bears-dj-set",
+    "date": "2027-02-27",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/69fc8782-5179-4a57-a605-e5d426592eda/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "A DJ set by Polar Bears takes the stage at The Alibi on a Saturday night in late February. Expect an evening of DJ-driven music at one of Telluride's favorite live music venues.",
+    "type": "Music"
   }
 ]

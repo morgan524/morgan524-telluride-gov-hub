@@ -1,33 +1,5 @@
 [
   {
-    "id": "TEL-A-217",
-    "name": "Wednesday",
-    "species": "Cat",
-    "breed": "Bengal",
-    "ageGroup": "Senior",
-    "sex": "Female",
-    "photo": "https://new-s3.shelterluv.com/profile-pictures/907a2a58b0dda3678980380a5859cadc/335c9298fad97d493e3dbc72b7d92a65.JPG",
-    "profileUrl": "https://www.shelterluv.com/embed/animal/215165884",
-    "summary": "Senior • Bengal • Female",
-    "firstSeen": "2026-12-05",
-    "revealDate": "2026-12-05",
-    "lastSeen": "2026-12-29"
-  },
-  {
-    "id": "TEL-A-220",
-    "name": "Hershey Kisses",
-    "species": "Dog",
-    "breed": "Husky / Shepherd",
-    "ageGroup": "Young Puppy",
-    "sex": "Male",
-    "photo": "https://new-s3.shelterluv.com/profile-pictures/b06c7d09d5673b6141aa388cf27f2d94/c42a6c2e3d52d7367a3c5fcd5d200348.PNG",
-    "profileUrl": "https://www.shelterluv.com/embed/animal/215269201",
-    "summary": "Young Puppy • Husky / Shepherd • Male",
-    "firstSeen": "2026-12-19",
-    "revealDate": "2026-12-23",
-    "lastSeen": "2026-12-29"
-  },
-  {
     "id": "TEL-A-209",
     "name": "Arriving 12/26/26 -Callie",
     "species": "Dog",
@@ -39,7 +11,7 @@
     "summary": "Young Dog • Collie, Border / Cattle Dog, Australian (Red Heeler) • Female",
     "firstSeen": "2026-12-22",
     "revealDate": "2026-12-27",
-    "lastSeen": "2026-12-29"
+    "lastSeen": "2026-12-30"
   },
   {
     "id": "TEL-A-222",
@@ -53,7 +25,7 @@
     "summary": "Young Puppy • Retriever, Black Labrador • Unknown",
     "firstSeen": "2026-12-28",
     "revealDate": "2026-12-28",
-    "lastSeen": "2026-12-29"
+    "lastSeen": "2026-12-30"
   },
   {
     "id": "TEL-A-223",
@@ -67,6 +39,6 @@
     "summary": "Young Dog • Shepherd, Australian • Male",
     "firstSeen": "2026-12-28",
     "revealDate": "2026-12-30",
-    "lastSeen": "2026-12-29"
+    "lastSeen": "2026-12-30"
   }
 ]

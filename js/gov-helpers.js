@@ -3529,56 +3529,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "Updated: Hospital district board vote on CommonSpirit moved to Dec. 18",
-    source: "Telluride Times",
-    date: "December 16, 2026",
-    firstSeen: "2026-12-16",
-    newsTopic: "health",
-    copy: "The Telluride Hospital District board moved its CommonSpirit vote to Dec. 18. Chair Tom Crabtree said personally he can't see a path forward, while board members Brown and Reich appear ready to end the partnership. Community opposition centered on reproductive and LGBTQ+ care concerns under Catholic health directives.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_b8303db9-dc53-4189-9181-377ade3bb549.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/6/55/655e3908-80a3-457f-abc1-ccd7d6c6ebac/6b2318c073100.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Telluride Rewind",
-    source: "Telluride Times",
-    date: "December 16, 2026",
-    firstSeen: "2026-12-16",
-    newsTopic: "government",
-    copy: "In 1966, the Telluride Times ran its first color edition for Christmas. A decade later, Skyline Ranch was protected from subdivision through a Nature Conservancy easement. By 1981, Deep Creek Mesa was under review as an airport site, and in 1986, Town Council voted 3-3 against allowing a snowmobile to carry Santa through town.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_cc4c0269-ad30-4937-a024-821f029adfe4.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/a/4a/a4aca072-905f-437a-a690-09769ae16f7a/6b1fc850308e2.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "A ‘Sparklejollytwinklejingley’ kind of show",
-    source: "Telluride Times",
-    date: "December 16, 2026",
-    firstSeen: "2026-12-16",
-    newsTopic: "arts-culture",
-    copy: "Telluride Theatre runs \"Elf the Musical\" at the Sheridan Opera House Dec. 17–24, with 18 local actors ranging from veterans to first-timers. The production is directed by artistic director Sasha Cucciniello, with choreography by Cat Lee Covert and music direction by Tagen Kaestner.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/arts_and_entertainment/article_bde54c72-9781-42a6-be4a-be7c6e20a507.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/7/c2/7c281715-45b6-4028-bb74-92c6454db60a/6b2112bea5686.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Letters to the Editor",
-    source: "Telluride Times",
-    date: "December 16, 2026",
-    firstSeen: "2026-12-16",
-    newsTopic: "health",
-    copy: "The Telluride Hospital District board signed a letter of intent to explore handing management of the medical center to CommonSpirit Health, a $40B Catholic system. A community letter raises concerns about restricted services and CommonSpirit's regulatory and staffing record. A public board meeting is scheduled for Dec. 23 at 8:30 a.m.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/opinion/letters_to_editor/article_1cd63e56-0803-436b-a6c0-3adc5a2565ea.html",
-    img: "",
-    letterAuthor: "Neonila Martyniuk Montrose",
-    isLetter: true,
-    imgHiRes: true
-  },
-  {
     title: "Christmas Tree Recycling",
     source: "San Miguel County",
     date: "December 29, 2026",
@@ -3608,7 +3558,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Notice of Public Hearing for Town of Ridgway Wastewater Treatment Plant Renovation Project - January 13, 2027 (Notice dated December 2, 2026)",
     source: "Town of Ridgway",
-    date: "December 29, 2026",
+    date: "December 30, 2026",
     firstSeen: "2026-12-22",
     newsTopic: "infrastructure",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3619,7 +3569,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     source: "Town of Ridgway",
-    date: "December 29, 2026",
+    date: "December 30, 2026",
     firstSeen: "2026-12-09",
     newsTopic: "housing",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3729,6 +3679,19 @@ const KOTO_FEATURED_STORIES = [
 // page over the coming weeks, the bot will add them with firstSeen=today
 // and the array will naturally shed the sentinels via the same logic.
 const SMB_FORUM_ARTICLES = [
+  {
+    title: "West End Community Land Trust completes workshop for local needs",
+    source: "San Miguel Basin Forum",
+    sourceKey: "smb",
+    date: "December 30, 2026",
+    firstSeen: "2026-12-30",
+    dateSource: "article",
+    newsTopic: "housing",
+    copy: "The West End Community Land Trust board completed a two-day affordable housing workshop with Colorado DOLA, gaining insight into grant stacking, project costs, and land trust financing. The group is exploring modular construction, planning a housing market study, and targeting a 2027 Proposition 123 Land Banking application. Federal nonprofit status is pending.",
+    claudeSummary: true,
+    href: "https://www.sanmiguelbasinforum.com/stories/west-end-community-land-trust-completes-workshop-for-local-needs,140248",
+    img: ""
+  },
   {
     title: "Drought worsens prairie dog issue for landowners",
     source: "San Miguel Basin Forum",
@@ -4905,6 +4868,17 @@ const KOTO_COMMUNITY_EVENTS = [
     category: "Community Event",
     location: "Telluride Arts HQ, TELLURIDE",
     imageUrl: "https://koto.org/wp-content/uploads/2025/12/Screenshot-2025-12-17-at-4.42.32-PM.png"
+  },
+  {
+    title: "Talking Gourds' West End Stories & Poems",
+    link: "https://koto.org/event/talking-gourds-west-end-stories-poems/",
+    description: "Leslie Ament of Naturita and Art Goodtimes of Wrights Mesa will be hosting 5 th generation Western Slope storyteller Gary Lee Duncan on Jan. 14 th at 6 pm MT for West End Stories &amp; Poems at the Naturita Community Library. “Gary was head of the Telluride Writers Guild when I came to Telluride in the ‘80s,” explained Talking Gourds director Goodtimes. “He recently told a great story of his grandfather, Capt. Duncan, who helped escort the Tabeguache Utes under Colorow to Utah back in 1881. We asked him to come back and give us a full evening of stories.” Duncan has a treasure trove of stories to share. His original name for the session was “San Juan Matriarchs of the Depression Era: Marie Scott, Rita Garbardi, Grace Estep and the Notorious Mary Jane. …",
+    pubDate: "2027-01-14T18:00:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Naturita Community Library",
+    imageUrl: ""
   }
 ];
 
@@ -4973,34 +4947,6 @@ const WILKINSON_EVENTS = [
 // this repopulates automatically when THS posts genuinely-available pets.
 const HUMANE_SOCIETY_ANIMALS = [
   {
-    id: "TEL-A-217",
-    name: "Wednesday",
-    species: "Cat",
-    breed: "Bengal",
-    ageGroup: "Senior",
-    sex: "Female",
-    photo: "https://new-s3.shelterluv.com/profile-pictures/907a2a58b0dda3678980380a5859cadc/335c9298fad97d493e3dbc72b7d92a65.JPG",
-    profileUrl: "https://www.shelterluv.com/embed/animal/215165884",
-    summary: "Senior • Bengal • Female",
-    firstSeen: "2026-12-05",
-    revealDate: "2026-12-05",
-    lastSeen: "2026-12-29"
-  },
-  {
-    id: "TEL-A-220",
-    name: "Hershey Kisses",
-    species: "Dog",
-    breed: "Husky / Shepherd",
-    ageGroup: "Young Puppy",
-    sex: "Male",
-    photo: "https://new-s3.shelterluv.com/profile-pictures/b06c7d09d5673b6141aa388cf27f2d94/c42a6c2e3d52d7367a3c5fcd5d200348.PNG",
-    profileUrl: "https://www.shelterluv.com/embed/animal/215269201",
-    summary: "Young Puppy • Husky / Shepherd • Male",
-    firstSeen: "2026-12-19",
-    revealDate: "2026-12-23",
-    lastSeen: "2026-12-29"
-  },
-  {
     id: "TEL-A-209",
     name: "Arriving 12/26/26 -Callie",
     species: "Dog",
@@ -5012,7 +4958,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Dog • Collie, Border / Cattle Dog, Australian (Red Heeler) • Female",
     firstSeen: "2026-12-22",
     revealDate: "2026-12-27",
-    lastSeen: "2026-12-29"
+    lastSeen: "2026-12-30"
   },
   {
     id: "TEL-A-222",
@@ -5026,7 +4972,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Retriever, Black Labrador • Unknown",
     firstSeen: "2026-12-28",
     revealDate: "2026-12-28",
-    lastSeen: "2026-12-29"
+    lastSeen: "2026-12-30"
   },
   {
     id: "TEL-A-223",
@@ -5040,7 +4986,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Dog • Shepherd, Australian • Male",
     firstSeen: "2026-12-28",
     revealDate: "2026-12-30",
-    lastSeen: "2026-12-29"
+    lastSeen: "2026-12-30"
   }
 ];
 
@@ -5447,6 +5393,18 @@ const ALIBI_EVENTS = [
     category: "Live Music",
     location: "The Alibi • Telluride, CO",
     imageUrl: "https://1v09t9hszk.ucarecd.net/903bdb6e-b1bb-4ef4-a756-38cafb23014d/"
+  },
+  {
+    title: "Polar Bears (DJ SET)",
+    link: "https://www.alibitelluride.com/calendar#eca-event=polar-bears-dj-set",
+    description: "A DJ set by Polar Bears takes the stage at The Alibi on a Saturday night in late February. Expect an evening of DJ-driven music at one of Telluride's favorite live music venues.",
+    pubDate: "2027-02-27",
+    time: "9:00 PM",
+    source: "alibi",
+    sourceLabel: "The Alibi",
+    category: "Live Music",
+    location: "The Alibi • Telluride, CO",
+    imageUrl: "https://1v09t9hszk.ucarecd.net/69fc8782-5179-4a57-a605-e5d426592eda/"
   }
 ];
 
@@ -6818,6 +6776,17 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "",
     imageUrl: "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg"
+  },
+  {
+    title: "Young & Dead - Live at The Sherbino",
+    link: "https://events.ourayridgwayevents.com/event/young-dead-live-at-the-sherbino-4292",
+    description: "Doors at 7:00 PM || Show at 7:30 PM || Dancehall-style show with limited seating || Tickets: $25 advance / $28 day of show A limited number of reserved tables are available. General Admission tickets can be found below the venue diagram, while reserved tables can be selected by hovering over the diagram. Limited GA seating is available in the bar area. They’re back by popular demand! After absolutely knocking it out of the park during their September appearance at The Sherbino, Young & Dead returns to Ridgway on Saturday, February 27, 2027 — and we couldn’t be more excited to welcome them back! If you were here in September, you know exactly why we’re bringing them back. The energy was incredible, the musicianship was nothing short of impressive, and the audience was already asking when they’d return before the night was even over. …",
+    pubDate: "2027-02-28T02:30:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "The Sherbino",
+    imageUrl: "https://localist-images.azureedge.net/photos/54736889262139/huge/c66215b0c1bc4e80dfafbe375e7a19afda3c81b7.jpg"
   }
 ];
 
@@ -7268,40 +7237,6 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/49719/sheridan-opera-house.800x533.webp"
-  },
-  {
-    title: "Tease the Season: A Holiday Burlesque",
-    link: "https://www.telluride.com/event/tease-the-season-a-holiday-burlesque/",
-    description: "Join the Telluride Theatre at the Sheridan Opera House for Tease the Season, a Holiday Burlesque. It's a special night …",
-    pubDate: "2026-12-26",
-    endDate: "2026-12-28",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/55819/holidayburlesque2025_hero_1920x1080-min.800x533.webp"
-  },
-  {
-    title: "Snow Castle Dance Party",
-    link: "https://www.telluride.com/event/snow-castle-dance-party/",
-    description: "Head to the Snow Castle in Mountain Village for a dance party with DJ 3R3B. This is a family-friendly pop-up event.",
-    pubDate: "2026-12-28",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/65089/img_0313.800x533.webp"
-  },
-  {
-    title: "Roy Rivers: A John Denver Tribute",
-    link: "https://www.telluride.com/event/roy-rivers-a-john-denver-tribute/",
-    description: "Roy Rivers has spent a lifetime following the thread that first drew him to music: songs with heart, melody, and a …",
-    pubDate: "2026-12-28",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/63690/screenshot_2026-10-01_at_12_48_31_pm.800x533.webp"
   },
   {
     title: "Karl Denson&#039;s Afro Sonic",
@@ -9855,6 +9790,15 @@ const TELLURIDE_BOARD_MEETINGS = [
     location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
     time: "5:30 PM",
     civicwebId: 8375
+  },
+  {
+    date: "March 30, 2027",
+    title: "Town Council",
+    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8334",
+    hasAgenda: false,
+    location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+    time: "10:00 AM",
+    civicwebId: 8334
   }
 ];
 
