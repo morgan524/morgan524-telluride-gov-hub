@@ -260,6 +260,8 @@ small.req{font-size:15.5px;font-weight:400;color:var(--muted)}
 .dn-stack .dn-home{background:var(--pine)}
 .dn-stack .dn-park{background:#f3bf5f;color:var(--ink)}
 .dn-stack .dn-new{background:#d98e3a}
+.dn-stack .dn-lotl{background:#386981}
+.dn-stack .dn-added{background:#a65e0c}
 .dn-stack span:empty{padding:0}
 .dn-stack i{font-style:normal}
 .dn-lot small{display:block;font-size:15.5px;color:var(--muted);margin-bottom:5px}
