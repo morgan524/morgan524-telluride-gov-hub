@@ -6,7 +6,7 @@
     <atom:link href="https://livabletelluride.org/feed-arts.xml" rel="self" type="application/rss+xml" />
     <description>Concerts, film, theater, gallery openings, and festivals — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:42:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:56:45 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>[Wed, Dec 30] Augment Music Series - Corey Hooker</title>
@@ -138,32 +138,6 @@ Join us every Monday for "Savvy Seniors," an exciting and interactive class desi
       <media:content url="https://koto.org/wp-content/uploads/2026/12/JAN-SAVVY-2.png" medium="image" />
       <category>Community Event</category>
       <category>KOTO</category>
-    </item>
-    <item>
-      <title>[Tue, Jan 5] The Stews</title>
-      <link>https://www.telluride.com/event/the-stews/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/the%20stews%7C2027-01-05</guid>
-      <pubDate>Tue, 05 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/64588/screenshot_2026-12-03_at_11_44_38_am.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
-📍 Telluride, CO
-
-TMVOA is bringing even more live music to Mountain Village this winter with three special Tips Up bonus shows! The …]]></description>
-      <media:content url="https://www.telluride.com/site/assets/files/64588/screenshot_2026-12-03_at_11_44_38_am.800x533.webp" medium="image" />
-      <category>Community Event</category>
-      <category>Telluride.com</category>
-    </item>
-    <item>
-      <title>[Tue, Jan 5] Augment Music at the SHOW Bar</title>
-      <link>https://www.telluride.com/event/augment-music-at-the-show-bar/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/augment%20music%20at%20the%7C2027-01-05</guid>
-      <pubDate>Tue, 05 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/64385/3.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
-📍 Telluride, CO
-
-The Sheridan Arts Foundation is teaming up with Augment Music to present four free evenings of live music at SHOW Bar …]]></description>
-      <media:content url="https://www.telluride.com/site/assets/files/64385/3.800x533.webp" medium="image" />
-      <category>Community Event</category>
-      <category>Telluride.com</category>
     </item>
   </channel>
 </rss>

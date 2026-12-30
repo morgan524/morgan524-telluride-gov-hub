@@ -423,7 +423,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"1ff606174e68cca5"},
 
   "telluride|2027-01-27|Historic & Architectural Review Commission - Jan 27 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8395","sv":4,"ph":"ce3faa0af71a7497"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8395","sv":4,"ph":"ed607848ccfef7c3"},
 
   "telluride|2027-01-27|Historic & Architectural Review Commission Chair - Jan 27 2027":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8394","sv":4,"ph":"d0f2dddc44c20c92"},
@@ -455,6 +455,14 @@ const DEEP_DIVE_UPDATES = [];
 //   sourceUrl, topics: [] }. Rendered by hub-bub.html from the JSON mirror
 // (data/daily-questions.json); votes live in Firestore daily_questions/{date}.
 const DAILY_QUESTIONS = [
+  {
+    date: "2026-12-30",
+    title: "Arts money, open space money — same pot, new rules",
+    body: "The Commission for Community Assistance, Arts & Special Events is heading into 2027 grant season while a recently passed ordinance suspends the Open Space Fund dedication from real estate transfer taxes for the year. That means the pool these groups draw on is shifting — and not everyone will feel it equally.\n\nSome will say community organizations and arts groups need stable funding, and pausing a dedicated revenue stream mid-cycle puts real programs at risk. Others will argue the suspension was a reasonable call and that priorities can be rebalanced for one year without lasting harm.\n\nWhich matters more to you right now — keeping arts and community funding whole, or the flexibility that comes from suspending the open space dedication?",
+    choices: ["Protect arts and community funding", "The suspension makes sense for now", "Both concerns are valid", "Need more details"],
+    sourceUrl: "/gov-hub.html",
+    topics: ["meeting"]
+  },
   {
     date: "2026-12-29",
     title: "Shandoka gets a green light — from P&Z, anyway",
@@ -684,14 +692,6 @@ const DAILY_QUESTIONS = [
     title: "Another look at the housing rulebook",
     body: "The Planning & Zoning Commission is holding a special meeting to weigh in on the scope of a consulting review of Telluride's employee rental housing policies. That's the question underneath the question: what should the review even cover?\n\nSome folks will say the existing policies have blind spots that need outside eyes — fresh scrutiny, no sacred cows. Others will wonder whether layering consultants and commissions onto housing policy just slows things down while real people wait for real units.\n\nWhat do you think the review should actually be looking at?",
     choices: ["The whole policy — start fresh", "Fine-tune what's already there", "Skip the review, just act", "It's complicated"],
-    sourceUrl: "/gov-hub.html",
-    topics: ["meeting"]
-  },
-  {
-    date: "2026-11-30",
-    title: "The county wants a hazard mitigation plan — and a housing plan — at the same time",
-    body: "San Miguel County is moving to procure two things at once: an update to its multi-jurisdictional hazard mitigation plan and a housing action plan. That pairing will strike some people as smart — land use and risk go hand in hand up here, and doing them together might mean fewer contradictions down the road. Others will wonder whether bundling big-picture planning stretches attention and resources thin, or lets one priority quietly drive the other. Neither plan is final; the county is still at the proposal stage.\n\nWhich of these two should the county be treating as the more urgent priority right now?",
-    choices: ["Hazard mitigation first", "Housing plan is more urgent", "Do them together — it makes sense", "It's complicated"],
     sourceUrl: "/gov-hub.html",
     topics: ["meeting"]
   }
@@ -2812,6 +2812,18 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "Table for 10 at 11,300 feet",
+    source: "Telluride Times",
+    date: "December 30, 2026",
+    firstSeen: "2026-12-30",
+    newsTopic: "community",
+    copy: "Telluride Outfitters is running snowcat dinner trips this winter to the Observatory at Alta Lakes — a hand-built stone cabin at 11,300 feet above the old Alta mining camp. Trips run Monday–Thursday, departing at 4:50 p.m. with a private chef, and cost $395 per person. A midday snowmobile lunch tour to the same spot also runs for $395 and up.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/business/article_d7e42136-01e6-43cb-b101-632fa6f7e773.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/b4/fb44f559-6946-421f-8423-2dd50dc34305/6b2cf5fe2253f.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "'A beautiful spectacle'",
     source: "Telluride Times",
     date: "December 29, 2026",
@@ -4885,9 +4897,9 @@ const KOTO_COMMUNITY_EVENTS = [
 const WILKINSON_EVENTS = [
   {
     title: "Drop-In Ping Pong",
-    link: "https://telluridelibrary.libcal.com/event/18175026?hs=a",
+    link: "https://telluridelibrary.libcal.com/event/18175027?hs=a",
     description: "10:00 AM – 2:00 PM · Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you&#39;re a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed - just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estar&aacute; instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego cl&aacute;sico con familia y amigos. No necesita registrarse - &iexcl;simplemente venga!",
-    pubDate: "2026-12-29T17:00:00.000Z",
+    pubDate: "2026-12-30T17:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
@@ -4895,48 +4907,26 @@ const WILKINSON_EVENTS = [
     imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_07_11_51_10.jpg"
   },
   {
-    title: "Brain Health Fitness and Connection",
-    link: "https://telluridelibrary.libcal.com/event/18008371?hs=a",
-    description: "10:30 AM – 11:30 AM · Move your body. Ignite your brain. Connect.  Have fun!  Ageless Grace&reg; is a playful brain and body fitness program based on the science of neuroplasticity: the brain's ability to change and grow at any age. Using 21 simple and fun exercises, performed seated in a chair, participants activate all five brain functions through lively, everyday movements. Perfect for all ages and abilities, Ageless Grace helps improve: Joint mobility & flexibility Balance & coordination Memory, focus & cognitive agility You'll learn to respond, react, and recover with ease, while having a great time! We will also enjoy some refreshments and connecting after the class. Registration is recommended, walk-ins are accepted if there is space.",
-    pubDate: "2026-12-29T17:30:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Magazine Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_15_05_56.jpg"
-  },
-  {
-    title: "Storytime / Hora De Cuentos",
-    link: "https://telluridelibrary.libcal.com/event/18240437?hs=a",
-    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
-    pubDate: "2026-12-29T17:30:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Kids Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
-  },
-  {
-    title: "Teen Movie & Cocoa",
-    link: "https://telluridelibrary.libcal.com/event/18062059?hs=a",
-    description: "2:00 PM – 4:00 PM · Join us this winter break for a Teen movie afternoon with Hot Cocoa! On Tuesday Dec 22 we will watch Elf, on Tuesday Dec 29 we will watch The Muppets Christmas Carol. These will both begin at 2pm, in the teen area.",
-    pubDate: "2026-12-29T21:00:00.000Z",
+    title: "DIY New Year&#039;s Eve Headbands / DIY Diademas De Nochevieja",
+    link: "https://telluridelibrary.libcal.com/event/18061131?hs=a",
+    description: "1:00 PM – 3:00 PM · Get ready to sparkle! Teens, make your own New Year&#39;s Eve headband at the library. All supplies provided. This program is for teens in grades 6-12. &iexcl;Prep&aacute;rate para brillar! Adolescentes, hagan su propia diadema de Nochevieja en la biblioteca. Todos los materiales est&aacute;n incluidos. Este programa es para adolescentes en grados 6 a 12.",
+    pubDate: "2026-12-30T20:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Teen Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_17_04_52.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_14_42_17.png"
   },
   {
-    title: "I Heart Art",
-    link: "https://telluridelibrary.libcal.com/event/18004965?hs=a",
-    description: "2:30 PM – 3:30 PM · Looking for a fun and enriching way to spend your afternoons? Join us Tuesdays for I Heart Art, designed especially for kids aged 5-12!  &iquest;Buscas una manera divertida de pasar tus tardes? &iexcl;Unete a nuestro programa extracurricular, dise&ntilde;ado especialmente para ni&ntilde;os de 5 a 12 a&ntilde;os!",
-    pubDate: "2026-12-29T21:30:00.000Z",
+    title: "Watercolor Wednesday",
+    link: "https://telluridelibrary.libcal.com/event/18004968?hs=a",
+    description: "2:00 PM – 4:00 PM · Play with wintery watercolor painting in the Youth Programming Space! &iexcl;Divi&eacute;rtete pintando con acuarelas de invierno. Este programa ser&aacute; en la &aacute;rea de ni&ntilde;os.",
+    pubDate: "2026-12-30T21:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Kids Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_13_37_28.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_13_38_29.png"
   }
 ];
 
@@ -6793,17 +6783,6 @@ const OURAY_RIDGWAY_EVENTS = [
 const NORWOOD_EVENTS = [
   {
     title: "Town Hall Closed For The Holiday",
-    link: "https://www.norwoodtown.com/2026-12-23-town-hall-closed-for-the-holiday",
-    description: "Town Hall in Norwood will be closed in observance of the holiday. Normal operations will resume following the closure period.",
-    pubDate: "2026-12-23T12:00:00.000Z",
-    source: "norwood",
-    sourceLabel: "Town of Norwood",
-    category: "Town Closure",
-    location: "Norwood, CO",
-    imageUrl: ""
-  },
-  {
-    title: "Town Hall Closed For The Holiday",
     link: "https://www.norwoodtown.com/2026-12-24-town-hall-closed-for-the-holiday",
     description: "Telluride's Town Hall will be closed in observance of the holiday on December 24. Normal operations will resume following the holiday period.",
     pubDate: "2026-12-24T12:00:00.000Z",
@@ -7090,6 +7069,28 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
+  },
+  {
+    title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
+    link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
+    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. The Mind Blown Telluride show runs most Friday and Saturday nights, bringing an intimate magic experience to the Telluride area.",
+    pubDate: "2027-01-29T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50161/mind-blown-listing-2200x1100.jpg"
+  },
+  {
+    title: "Live Music at Mountain Lodge",
+    link: "https://townofmountainvillage.com/explore/events/all-events/live-music-at-mountain-lodge/",
+    description: "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 p.m.",
+    pubDate: "2027-01-29T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
   }
 ];
 
