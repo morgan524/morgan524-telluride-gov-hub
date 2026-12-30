@@ -242,7 +242,8 @@ small.req{font-size:15.5px;font-weight:400;color:var(--muted)}
 .hero-visual.map-fit img,.hero-visual.map-fit:hover img{object-fit:contain;transform:none}.hero-visual.map-left .enlarge-tag{left:auto;right:12px}
 
 /* Do Nothing Option */
-.dn-strip .cost-strip-item:first-child{border-left:6px solid var(--gold)}
+.dn-lead{max-width:800px;font-size:18px;line-height:1.65}
+.dn-lead p{margin:0 0 16px}
 .dn-figure{margin:0 0 14px}
 .dn-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
 .dn-phone{display:none}
@@ -258,6 +259,8 @@ small.req{font-size:15.5px;font-weight:400;color:var(--muted)}
 .dn-stack .dn-public{background:var(--navy)}
 .dn-stack .dn-home{background:var(--pine)}
 .dn-stack .dn-park{background:#f3bf5f;color:var(--ink)}
+.dn-stack .dn-new{background:#d98e3a}
+.dn-stack span:empty{padding:0}
 .dn-stack i{font-style:normal}
 .dn-lot small{display:block;font-size:15.5px;color:var(--muted);margin-bottom:5px}
 .dn-range{gap:0}
