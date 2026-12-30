@@ -505,7 +505,7 @@
   "telluride|2027-01-27|Historic & Architectural Review Commission - Jan 27 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8395",
     "sv": 4,
-    "ph": "ed607848ccfef7c3"
+    "ph": "ce3faa0af71a7497"
   },
   "telluride|2027-01-27|Historic & Architectural Review Commission Chair - Jan 27 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8394",
@@ -532,5 +532,11 @@
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8370",
     "sv": 4,
     "ph": "ebb3bd39a23cee8a"
+  },
+  "telluride|2027-01-06|Ecology Commission - Jan 06 2027": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8452",
+    "zoomUrl": "https://us06web.zoom.us/j/87646027957?pwd=fWFTQRmeFZ5gk83ydWEkdsfCXpz7H8.1",
+    "phone": "970-728-2496",
+    "sv": 4
   }
 }

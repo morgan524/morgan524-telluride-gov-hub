@@ -423,7 +423,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"1ff606174e68cca5"},
 
   "telluride|2027-01-27|Historic & Architectural Review Commission - Jan 27 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8395","sv":4,"ph":"ed607848ccfef7c3"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8395","sv":4,"ph":"ce3faa0af71a7497"},
 
   "telluride|2027-01-27|Historic & Architectural Review Commission Chair - Jan 27 2027":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8394","sv":4,"ph":"d0f2dddc44c20c92"},
@@ -441,7 +441,10 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8371","sv":4,"ph":"c204a9686aeec586"},
 
   "telluride|2027-01-28|Planning & Zoning Commission Chair - Jan 28 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8370","sv":4,"ph":"ebb3bd39a23cee8a"}
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8370","sv":4,"ph":"ebb3bd39a23cee8a"},
+
+  "telluride|2027-01-06|Ecology Commission - Jan 06 2027":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8452","zoomUrl":"https://us06web.zoom.us/j/87646027957?pwd=fWFTQRmeFZ5gk83ydWEkdsfCXpz7H8.1","phone":"970-728-2496","sv":4}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -756,7 +759,10 @@ const MEETING_PREVIEWS = {
     "The Planning & Zoning Commission is expected to discuss updates to the Telluride Energy Mitigation Program, including a new outdoor energy use cap, and a suspension of the Open Space Fund dedication from real estate transfer tax revenues for the 2027 budget year.",
 
   "telluride|2027-01-28|Planning & Zoning Commission Chair - Jan 28 2027":
-    "The Planning & Zoning Commission Chair is expected to review matters related to two recently passed ordinances: an update to the Telluride Energy Mitigation Program including an outdoor energy use cap, and a suspension of the Open Space Fund dedication from real estate transfer tax revenues for the 2027 budget year."
+    "The Planning & Zoning Commission Chair is expected to review matters related to two recently passed ordinances: an update to the Telluride Energy Mitigation Program including an outdoor energy use cap, and a suspension of the Open Space Fund dedication from real estate transfer tax revenues for the 2027 budget year.",
+
+  "telluride|2027-01-06|Ecology Commission - Jan 06 2027":
+    "The Ecology Commission is expected to review and discuss updates to Telluride's 2022 Climate Action Plan, including proposed action item recommendations for 2027. The commission will also select a new Chair and Vice Chair. Draft minutes from the December 14, 2026 work session will be considered for approval."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -767,106 +773,6 @@ const REGIONAL_NEWS_ARTICLES = [
     newsTopic: "community",
     copy: "Merry Christmas! May the joy of this season fill your hearts! As we finish the calendar year of 2026 and begin the Year of Grace 2027, we are thankful to our Heavenly Father for all blessings and graces he bestowed upon us, our loved ones, and our...",
     href: "https://stpatrickstelluride.com/2026/parish-news/parish-bulletin-for-december-27/",
-    img: ""
-  },
-  {
-    title: "‘We just did what we had to do to make it happen’",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "community",
-    copy: "Taking a break from cleaning out her office, Pam Kraft allowed herself a moment to marvel at the intricate handwriting in Ridgway’s historic meeting minutes and founding documents — something she rarely had time to do during her 30 years as the town’s clerk and treasurer. When she took over the posi",
-    href: "https://www.ouraynews.com/2026/12/23/just-make-happen/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "Done deal: Ridgway Fire takes charge of EMS services",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "public-safety",
-    copy: "After a few last-minute delays, the Ridgway Fire Protection District board of directors signed an agreement Monday morning to take over Ouray County Emergency Medical Services starting Jan. 1. Ridgway Fire will continue providing fire response within the district, but will now provide EMS services c",
-    href: "https://www.ouraynews.com/2026/12/23/done-deal-ridgway-fire-takes-charge-ems-services/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "County manager, attorney score high on reviews",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "government",
-    copy: "Ouray County commissioners gave County Manager Antonio Mendez high marks in his first annual performance review as county manager, with some constructive feedback. Commissioners gave him a perfect 10 for initiative, integrity, analytic skills and problem assessment, and strategic leadership. They ga",
-    href: "https://www.ouraynews.com/2026/12/23/county-manager-attorney-score-high-reviews/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "County hikes various fees",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "land-use",
-    copy: "Ouray County commissioners increased various fees for county services last week, including a 29% hike for building permit fees to keep up with inflation. The changes were based on recommendations from Planning Director Mark Castrodale and the Land Use Department. Land use fees increased 6.4% to refl",
-    href: "https://www.ouraynews.com/2026/12/23/county-hikes-various-fees/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "City OKs regs for psychedelic mushroom businesses",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "government",
-    copy: "The city of Ouray will let natural medicine healing centers operate on Main Street and other specific areas, allowing licensed businesses to administer psychedelic mushrooms. The city council gave initial approval to the ordinance on Monday night, after receiving recommendations to OK it from the ci",
-    href: "https://www.ouraynews.com/2026/12/23/city-oks-regs-psychedelic-mushroom-businesses/?ta_paidstory",
-    img: ""
-  },
-  {
-    title: "Looking Back",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "infrastructure",
-    copy: "60 Years Ago December 22, 1966 Real estate for sale: Between 25 and 30 acres of land located four miles north of Ouray on Highway 550. $35,000; 29% down; balance over 5 years. Excellent water rights. Write Box 35, Ridgway, Colo. 50 Years Ago December 23, 1976 The election to approve the repayment co",
-    href: "https://www.ouraynews.com/2026/12/23/looking-back-20261224-0406-082665/",
-    img: ""
-  },
-  {
-    title: "After white Christmas, what will winter bring?",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "community",
-    copy: "It should be the proverbial white Christmas in the San Juans this Friday, thanks to three weeks of snowstorms and chilly days and nights. Ouray’s surrounding peaks and ridges are brilliantly white, giving hope for a normal winter season and drought-busting snowpack. Also spectacular is the Sneffels ",
-    href: "https://www.ouraynews.com/2026/12/23/white-christmas-will-winter-bring/",
-    img: ""
-  },
-  {
-    title: "Ouray County Peacejam",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "arts-culture",
-    copy: "Editor s note: The Ouray County Plaindealer is continuing its tradition of featuring nonprofit organizations based in Ouray County, serving Ouray County in a series of profiles called Season of Sharing. The purpose is to highlight the meaningful work these organizations perform and let the community",
-    href: "https://www.ouraynews.com/2026/12/23/ouray-county-peacejam-20261224-0408-531849/",
-    img: ""
-  },
-  {
-    title: "Fortuna Tierra Club",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "education",
-    copy: "Year established as a nonprofit: 1970 What does your organization do for Ouray County? Fortuna Tierra Club is a philanthropic women s organization that fundraises for scholarships and grants for teachers, which started in 1970 on north Log Hill Mesa. We hold the Log Hill Hustle on the Sunday before ",
-    href: "https://www.ouraynews.com/2026/12/23/fortuna-tierra-club-20261224-0409-050693/",
-    img: ""
-  },
-  {
-    title: "‘Everyone should have a coach Craig in their life’",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "education",
-    copy: "Four years ago, as the Supertramp song goes, Craig Kaminsky was “like a king without a castle” — essentially, a coach without a team. After seven consecutive seasons directing the Ouray High School girls’ basketball squad, he faced a deserted roster for the subsequent campaign that featured one lone",
-    href: "https://www.ouraynews.com/2026/12/23/everyone-coach-craig-life/?ta_paidstory",
     img: ""
   },
   {
@@ -903,7 +809,7 @@ const ENGAGE_MEETINGS = [
     dateUrl: "https://engagetelluride.org/wayfinding-project/widgets/79287/key_dates#43459"
   }
 ];         // Engage Telluride project key dates
-const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-29';
+const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-30';
 const LEGAL_NOTICES_CACHE_DATE = '2026-12-29';
 
 const MANUAL_SUMMARIES = {
@@ -1184,7 +1090,7 @@ const MANUAL_SUMMARIES = {
     "The January 25 Open Space Commission agenda hasn't been posted yet.",
 
   "telluride|2027-01-27|Historic & Architectural Review Commission - Jan 27 2027":
-    "The January 27 Historic and Architectural Review Commission (HARC) agenda hasn't been posted yet.",
+    "The January 27 Historic and Architectural Review Commission agenda hasn't been posted yet.",
 
   "telluride|2027-01-27|Historic & Architectural Review Commission Chair - Jan 27 2027":
     "The January 27 Historic and Architectural Review Commission Chair agenda hasn't been posted yet.",
@@ -1202,7 +1108,10 @@ const MANUAL_SUMMARIES = {
     "The January 28 Planning & Zoning Commission agenda hasn't been posted yet.",
 
   "telluride|2027-01-28|Planning & Zoning Commission Chair - Jan 28 2027":
-    "The January 28 Planning & Zoning Commission Chair agenda hasn't been posted yet."
+    "The January 28 Planning & Zoning Commission Chair agenda hasn't been posted yet.",
+
+  "telluride|2027-01-06|Ecology Commission - Jan 06 2027":
+    "The Ecology Commission meets to review recommended updates to the town's 2022 Climate Action Plan (CAP), working toward a 2027 revision. The draft documents circulated before the meeting propose changes across six focus areas — municipal operations, buildings and energy, transportation and land use, materials and consumption, natural systems and water, and community resilience — with a goal of carbon neutrality by 2040. The commission will also select a new chair and vice chair for the coming year."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -3922,6 +3831,15 @@ const LOCAL_NEWS_FEATURED = [
 
 const BLOG_POSTS = [
   {
+    title: "Everyone in their lane, but nobody has the wheel",
+    date: "Dec 30, 2026",
+    href: "https://livabletelluride.org/digest/one-off/everyone-in-their-lane-but-nobody-has-the-2026-12-30.html",
+    image: "https://livabletelluride.org/assets/newsletters/everyone-in-their-lane-but-nobody-has-the-2026-12-30/image-1.jpg",
+    excerpt: "Livable Telluride Inform · Connect · Engage · Together Everyone in their lane, but nobody has the wheel The story of how 273 homes and 1,115 parking spaces at Shandoka and Carhenge are being greenlit for development without the Town Council ever voting to approve either project. By Morgan Smith - December 30, 2026 The pending development approval of Carhenge and Shandoka, which will dramatically c",
+    category: "Newsletter",
+    source: "one-off"
+  },
+  {
     title: "Keep CommonSpirit out of our Med Center",
     date: "Dec 15, 2026",
     href: "https://livabletelluride.org/digest/one-off/keep-commonspirit-out-of-our-med-center-2026-12-15.html",
@@ -4266,7 +4184,7 @@ const TELLURIDE_SCIENCE_EVENTS = [
     date: "2027-01-05",
     time: "5:30 PM – 6:30 PM",
     location: "Telluride Innovation Center, Telluride",
-    description: "THE SCIENCE OF RISK, INSTINCT, AND DECISION MAKING\nThrough film footage, personal experiences, and performance psychology, discover how preparation, experience, and environmental awareness build confidence and shape decisions, both on and off the mountain, from multiple athletes in different stages of their careers.",
+    description: "THE SCIENCE OF RISK, INSTINCT, AND DECISION MAKING\nThrough a panel discussion with Dr. Haley Perlus, Helitrax guide Maddie Crowell and professional skier Chloe Hehir,  discover how preparation, experience, and environmental awareness build confidence and shape decisions, both on and off the mountain.",
     link: "https://telluridescience.org/event/reading-the-mountain/",
     imageUrl: "https://telluridescience.org/wp-content/uploads/2026/12/RWH-Reading-the-Mountain-Final.png",
     sourceLabel: "Telluride Science"
@@ -4364,17 +4282,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 })();
 
 const KOTO_COMMUNITY_EVENTS = [
-  {
-    title: "Drop in Ping Pong at WPL",
-    link: "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-30/",
-    description: "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed – just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estará instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego clásico con familia y amigos. No necesita registrarse – ¡simplemente venga!",
-    pubDate: "2026-12-30T10:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/dec-7.png"
-  },
   {
     title: "Drop in Ping Pong at WPL",
     link: "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-31/",
@@ -5980,74 +5887,14 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Winter Break - Ridgway Schools",
     link: "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
-    description: "Winter break for Ridgway Schools is underway, with students and staff off for the holiday period. This community calendar listing marks the continuation of the scheduled school recess through the final days of December.",
-    pubDate: "2026-12-29T07:00:00.000Z",
+    description: "Winter break for Ridgway Schools continues on December 30, with students and staff off for the holiday recess. The break offers families in the Ridgway area time together during the winter season.",
+    pubDate: "2026-12-30T07:00:00.000Z",
     endDate: "2027-01-01",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
     location: "",
     imageUrl: "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg"
-  },
-  {
-    title: "Functional Fitness - Strength & Mobility Training For Women",
-    link: "https://events.ourayridgwayevents.com/event/functional-fitness-strength-mobility-training-for-women-8391",
-    description: "Welcome to Ridgway's functional strength and mobility training for women. Functional means we focus on movements that mimic everyday activities and improve overall mobility, strength and fitness. Exercises often work multiple muscle groups simultaneously, improving coordination and stability. I love the female group setting because we get a chance to really connect and not only get stronger physically but build real community. Come for a drop in and get a taste or commit long term to transformation, vitality and longevity. All levels are welcome. Let's do hard things together! Every Tuesday & Thursday 8:15-9:15 am / Please check the website for dates and sign up! Location: 1075 Sherman St, Suite 201 / Weehawken Dance Studio (RIGS Building on the corner of Sherman and Amelia) Parking and entrance to the building are on N. Amelia St. …",
-    pubDate: "2026-12-29T15:15:00.000Z",
-    endDate: "2026-12-31",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Weehawken Ridgway (Old Schoolhouse)",
-    imageUrl: "https://localist-images.azureedge.net/photos/54236057466628/huge/10f1882bcc97fe1b7ad4209e2431edd0781a413f.jpg"
-  },
-  {
-    title: "Cimarron Gathering Place: Tuesdays & Thursdays",
-    link: "https://events.ourayridgwayevents.com/event/cimarron-gathering-place-5106",
-    description: "To see the calendar for each day's detailed schedule of events go to www.gotorocc.org/cimarron-gathering-place . Scheduled activities include: tai chi, Qi Gong, games, crafts, discussion groups, talks and more. All are welcome!!",
-    pubDate: "2026-12-29T16:00:00.000Z",
-    endDate: "2026-12-31",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Ouray County Fairgrounds and 4H Events Center",
-    imageUrl: "https://localist-images.azureedge.net/photos/54648998656681/huge/71db3a4d90dfd3fe16017e677d6af366a282b9ab.jpg"
-  },
-  {
-    title: "Guided Tour: Historic Beaumont Hotel & Spa",
-    link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
-    description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
-    pubDate: "2026-12-29T20:30:00.000Z",
-    endDate: "2027-02-27",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Beaumont Hotel & Spa",
-    imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
-  },
-  {
-    title: "Singer Songwriter Night",
-    link: "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
-    description: "A recurring Singer Songwriter Night at The Adobe Inn brings together local and traveling artists for an evening of original music. The event celebrates the singer-songwriter format in an intimate setting.",
-    pubDate: "2026-12-30T00:00:00.000Z",
-    endDate: "2027-02-24",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "The Adobe Inn",
-    imageUrl: "https://localist-images.azureedge.net/photos/54598024244665/huge/700b24ef8a9d8d38ff0de4ff40a0b473ff7c7b12.jpg"
-  },
-  {
-    title: "Community Conversation",
-    link: "https://events.ourayridgwayevents.com/event/community-conversation",
-    description: "What's working well in Ouray? What could work better? Stop by the Community Center at City Hall and talk to resident and City Council member Dave Doherty to share your ideas. Dates: Dec. 29, 2026 from 5:30-7:30 PM Jan. 27, 2027 from 5:30-7:30 PM Feb. 24, 2027 from 5:30-7:30 PM If you have questions about this event/opportunity, feel free to reach out to Dave at ddoherty@cityofouray.com or 970-318-8342.",
-    pubDate: "2026-12-30T00:30:00.000Z",
-    endDate: "2027-02-25",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Ouray Community Center",
-    imageUrl: "https://localist-images.azureedge.net/photos/54603706241349/huge/7e6afe735d02217c66034b9b4fe23c45b7cae0a4.jpg"
   },
   {
     title: "Vinyasa Yoga",
@@ -6085,6 +5932,18 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54329351687325/huge/1e81b72abc42fb73374205a2bd7143bee62a33ef.jpg"
   },
   {
+    title: "Guided Tour: Historic Beaumont Hotel & Spa",
+    link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
+    description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
+    pubDate: "2026-12-30T20:30:00.000Z",
+    endDate: "2027-02-27",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Beaumont Hotel & Spa",
+    imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
+  },
+  {
     title: "Undercurrents - Carmella Wilson and Ron Hoeksama",
     link: "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
     description: "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an interest in the forces that exist beneath the visible. Through movement and the internal arts, Carmella Wilson explores the relationship between the body, energy, and creative expression. Ron Hoeksema explores color, light, and abstraction, inviting new ways of seeing and experiencing the world. Together, their work offers an opportunity to discover what moves beneath the surface. Opening night is December 4 at Noel Night, from 5 to 8 PM. Come meet the artists and enjoy an evening of art and community.",
@@ -6097,7 +5956,7 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg"
   },
   {
-    title: "Ouray Ice Park,Coffee with a Ranger | Ask Me Anything with Matt Boone",
+    title: "Coffee with an Ice Park Ranger | Ask Me Anything with Matt Boone",
     link: "https://events.ourayridgwayevents.com/event/ouray-ice-parkcoffee-with-a-ranger-ask-me-anything-with-matt-boone",
     description: "Ever wonder what goes on behind the scenes at the Ouray Ice Park? Grab a cup of coffee and join Ouray Ice Park Ranger Matt Boone for an informal morning of conversation and questions. From climbing etiquette and park operations to ice conditions and what a day in the life of an Ice Park Ranger looks like, this is your opportunity to ask away! Whether you're a seasoned ice climber, a first-time visitor, or a curious local, everyone is welcome. Stop by, pull up a chair, and get to know one of the people who helps keep the Park running throughout the winter. Bring your curiosity and your questions!",
     pubDate: "2026-12-31T14:00:00.000Z",
@@ -6106,6 +5965,28 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Artisan Bakery",
     imageUrl: "https://localist-images.azureedge.net/photos/54896983100101/huge/77bcb83cb4ffddb82aac19d5c46e2538b93426eb.jpg"
+  },
+  {
+    title: "Functional Fitness - Strength & Mobility Training For Women",
+    link: "https://events.ourayridgwayevents.com/event/functional-fitness-strength-mobility-training-for-women-8391",
+    description: "Welcome to Ridgway's functional strength and mobility training for women. Functional means we focus on movements that mimic everyday activities and improve overall mobility, strength and fitness. Exercises often work multiple muscle groups simultaneously, improving coordination and stability. I love the female group setting because we get a chance to really connect and not only get stronger physically but build real community. Come for a drop in and get a taste or commit long term to transformation, vitality and longevity. All levels are welcome. Let's do hard things together! Every Tuesday & Thursday 8:15-9:15 am / Please check the website for dates and sign up! Location: 1075 Sherman St, Suite 201 / Weehawken Dance Studio (RIGS Building on the corner of Sherman and Amelia) Parking and entrance to the building are on N. Amelia St. …",
+    pubDate: "2026-12-31T15:15:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Weehawken Ridgway (Old Schoolhouse)",
+    imageUrl: "https://localist-images.azureedge.net/photos/54236057466628/huge/10f1882bcc97fe1b7ad4209e2431edd0781a413f.jpg"
+  },
+  {
+    title: "Cimarron Gathering Place: Tuesdays & Thursdays",
+    link: "https://events.ourayridgwayevents.com/event/cimarron-gathering-place-5106",
+    description: "To see the calendar for each day's detailed schedule of events go to www.gotorocc.org/cimarron-gathering-place . Scheduled activities include: tai chi, Qi Gong, games, crafts, discussion groups, talks and more. All are welcome!!",
+    pubDate: "2026-12-31T16:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray County Fairgrounds and 4H Events Center",
+    imageUrl: "https://localist-images.azureedge.net/photos/54648998656681/huge/71db3a4d90dfd3fe16017e677d6af366a282b9ab.jpg"
   },
   {
     title: "New Years Eve at Alpenglow Treat Co",
@@ -6175,6 +6056,18 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54673953779137/huge/468bea6b210602771f722aa0c5e967a7499201de.jpg"
   },
   {
+    title: "Kids Climbing College",
+    link: "https://events.ourayridgwayevents.com/event/kids-climbing-college",
+    description: "The Kids Climbing College (KCC) is a free opportunity for kids ages 5 – 14 to try the exciting sport of ice climbing. Held on the first Saturday of each month that the Ouray Ice Park is open, the KCC is a super fun way for youths to get a taste of this great local winter sport. Location: The Kids Wall next to Dick's Chalet. The Kid's Wall is a specially-developed 40 ft high, 140 foot wide slab of ice located on top of the ice park with easy walking access. It features a dozen different routes with various levels of difficulty. Time: First-come-first-serve, 10am – 2pm. San Juan Mountain Guides provide harnesses, helmets, boots, crampons, and ice tools. …",
+    pubDate: "2027-01-02T17:00:00.000Z",
+    endDate: "2027-02-06",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray Ice Park",
+    imageUrl: "https://localist-images.azureedge.net/photos/54921941524763/huge/0d68ca410dfb9f652ef6be6daf0fa8e9c1f33436.jpg"
+  },
+  {
     title: "Family Skate Day",
     link: "https://events.ourayridgwayevents.com/event/family-skate-day",
     description: "Lace up for a day of ice skating! Join us Saturday, January 2 from noon to 5 PM at the Rotary Park Ice Rink in Ouray for skating, games, and learn-to-skate sessions for all ages. 12:30 to 1 PM: Learn to Skate (Pre-K-4th Grade) 1 to 2 PM: Family Free Skate 2 to 3 PM: Learn to Skate (5th-8th Grade) Plus Hockey skills after 3! Don't have skates? Borrow equipment for free! Then warm up at the fire pit with s'mores and hot cocoa. Bring the whole family and ring in the new year on the ice!",
@@ -6210,6 +6103,18 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/53950055817938/huge/4924d3606a12c233af2b47a380c304869dfaf267.jpg"
   },
   {
+    title: "Weehawken Dance: Winter/Spring 2027 Dance Classes Begin – Montrose & Ridgway",
+    link: "https://events.ourayridgwayevents.com/event/weehawken-dance-winterspring-2027-dance-classes-begin-montrose-ridgway",
+    description: "A NEW YEAR. A NEW SEMESTER. A NEW ADVENTURE IN DANCE! Weehawken Dance's Winter/Spring 2027 semester kicks off the week of January 4, with classes in both Ridgway and Montrose! Whether your child is taking their very first dance class, returning for another season with us, or ready to explore a new style of dance, we'd love to have them join us! Our program offers opportunities for dancers ages 3 and up, from beginners to experienced performers, with classes in: • Ballet • Tap • Jazz • Hip Hop • Acro • Aerial • And more! AND THIS SPRING, WE'RE HEADED TO NEVERLAND! Our spring semester will culminate in Weehawken Dance's production of Peter Pan, May 5–9, 2027, at the Montrose Pavilion. We're looking forward to another incredible opportunity for our dancers to bring a story to life on stage! TWO COMMUNITIES. ONE INCREDIBLE DANCE FAMILY. …",
+    pubDate: "2027-01-04T17:00:00.000Z",
+    endDate: "2027-01-14",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Weehawken Ridgway (Old Schoolhouse)",
+    imageUrl: "https://localist-images.azureedge.net/photos/54916714045395/huge/42ec1ff59b8251d31e331e70137ea8dba1054511.jpg"
+  },
+  {
     title: "Senior Lunch by Neighbor to Neighbor",
     link: "https://events.ourayridgwayevents.com/event/senior-lunch-by-neighbor-to-neighbor",
     description: "Senior Lunch Every Monday Seniors meet to share a wonderful lunch, have a chance to socialize and enjoy an entertaining program. Transportation is provided. Neighbor to Neighbor, 970-325-4586.",
@@ -6220,6 +6125,17 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "",
     imageUrl: "https://localist-images.azureedge.net/photos/51631061496012/huge/ef9e5facb2d933bc015ffe261fc1ecd0508088c8.jpg"
+  },
+  {
+    title: "Open Studio Figure Drawing (Clothed)",
+    link: "https://events.ourayridgwayevents.com/event/open-studio-figure-drawing-clothed",
+    description: "✍️ Open Studio Figure Drawing (Clothed) 🎨 ​​Level up your portraiture skills in 2027 by practicing form, gesture and anatomy! ​Join us for a relaxed, uninstructed open studio figure drawing session featuring a live, clothed model. Whether you're an experienced artist or just beginning to explore figure drawing, this is an opportunity to develop your skills, experiment with different mediums, and enjoy creating alongside others. ​We'll provide a live model, painting boards, newsprint, and charcoal (easels coming soon!) . You're welcome to work in the medium of your choice and bring any additional materials you'd like to use. All skill levels are welcome! ✧˖°🎨 ​This is a donation-based uninstructed class. There is no set admission price; contributions of any amount are welcome. Donations help compensate our live model, cover studio expenses, and build our shared collection of art equipment and supplies so we can continue offering these sessions. …",
+    pubDate: "2027-01-05T01:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Decker Community Room",
+    imageUrl: "https://localist-images.azureedge.net/photos/54914122207326/huge/a45b42d9736216f2c648d3a3dcb593f69cab45aa.jpg"
   },
   {
     title: "Cimarron Gathering Place",
@@ -6244,6 +6160,30 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ridgway Public Libary",
     imageUrl: "https://localist-images.azureedge.net/photos/54532606385088/huge/459531119ef8c0df8c5ec458451a30206ae6736e.jpg"
+  },
+  {
+    title: "Singer Songwriter Night",
+    link: "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
+    description: "A recurring singer-songwriter night at The Adobe Inn, bringing together local and traveling musicians for an evening of original music. The event is part of an ongoing winter series celebrating the art of songwriting.",
+    pubDate: "2027-01-06T00:00:00.000Z",
+    endDate: "2027-02-24",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "The Adobe Inn",
+    imageUrl: "https://localist-images.azureedge.net/photos/54598024244665/huge/700b24ef8a9d8d38ff0de4ff40a0b473ff7c7b12.jpg"
+  },
+  {
+    title: "Adult Ballet Ballet Ridgway - Tuesday Evenings",
+    link: "https://events.ourayridgwayevents.com/event/adult-ballet-ballet-ridgway-tuesday-evenings",
+    description: "Adult Ballet Ballet for Every Adult Our adult ballet classes welcome absolute beginners, experienced dancers, and adults returning to ballet after time away. Build strength, mobility, balance, coordination, confidence, and classical ballet technique in a supportive environment. New to Ballet? You Belong Here. You do not need previous ballet experience, a dancer’s body, or exceptional flexibility to begin. Instructors explain movements clearly and provide options so each student can work at an appropriate level. No performance commitment is required. Adult ballet is recreational, so you can participate simply for the movement, technique, creativity, and enjoyment of dancing. January 2027 Adult Ballet Schedule Classes return January 5 in Montrose and Ridgway, and January 7 for Thursday morning ballet. January Session Tuesday classes run January 5–February 2. Thursday morning ballet runs January 7–February 4. See the individual class links below. …",
+    pubDate: "2027-01-06T02:15:00.000Z",
+    endDate: "2027-02-24",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Weehawken Ridgway (Old Schoolhouse)",
+    imageUrl: "https://localist-images.azureedge.net/photos/54916766946093/huge/e9b3dd8c7158455c1d8002b77609fa23108b8c6c.jpg"
   },
   {
     title: "Beautification Committee (OBC)",
@@ -6302,6 +6242,39 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray County Fairgrounds and 4H Events Center",
     imageUrl: "https://localist-images.azureedge.net/photos/53322123681803/huge/097624e051a0d64ba11e239d678e52d038396e92.jpg"
+  },
+  {
+    title: "Ben Garcia",
+    link: "https://events.ourayridgwayevents.com/event/ben-garcia",
+    description: "Ben Garcia is performing a live music event at a venue on North Cora Street in Ridgway. The show is listed through the Ouray Ridgway community calendar and takes place in the evening.",
+    pubDate: "2027-01-08T23:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "687 N Cora Street, Ridgway, CO 81432",
+    imageUrl: "https://localist-images.azureedge.net/photos/52577810192311/huge/0773d8a866e30d9392f3bfb00a66acb1613d8a4b.jpg"
+  },
+  {
+    title: "Art Show Opening Reception - Ouray County Children's Art Show",
+    link: "https://events.ourayridgwayevents.com/event/art-show-opening-reception-ouray-county-childrens-art-show",
+    description: "The opening reception will be 4pm to 7pm on January 9th, with refreshments provided. This show will be up from January 9th through March 12th. Artists are Ouray County Artists between 1st and 5th grades.",
+    pubDate: "2027-01-09T23:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ridgway Public Library",
+    imageUrl: "https://localist-images.azureedge.net/photos/54922169001555/huge/c3c2cad13b1c38ca67a72f9823872f562a6d167c.jpg"
+  },
+  {
+    title: "Gregory Eagle & Friends",
+    link: "https://events.ourayridgwayevents.com/event/gregory-eagle-friends",
+    description: "Enjoy a free live performance by Gregory Eagle & Friends at Floating Lotus Brewery in Ridgway. The show runs Saturday, January 9, from 6 to 9 PM.",
+    pubDate: "2027-01-10T01:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Floating Lotus Brewery",
+    imageUrl: "https://localist-images.azureedge.net/photos/54907666529349/huge/d1727955eb849980056248ecdb876ac46ddf2ee8.jpg"
   },
   {
     title: "Ridgway Film Club - Film Screening and Discussion",
@@ -6454,6 +6427,17 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54631467293880/huge/1cc72a138254347665e87c2462345214a7784cfa.jpg"
   },
   {
+    title: "Jack Haight",
+    link: "https://events.ourayridgwayevents.com/event/jack-haight-9373",
+    description: "Jack Haight is performing live music at a venue on North Cora Street in Ridgway. The event is listed through the Ouray Ridgway community calendar, with additional details available at the Colorado Boy Depot website.",
+    pubDate: "2027-01-15T23:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "687 N Cora Street, Ridgway, CO 81432",
+    imageUrl: "https://localist-images.azureedge.net/photos/52577810192311/huge/0773d8a866e30d9392f3bfb00a66acb1613d8a4b.jpg"
+  },
+  {
     title: "An Evening with Emotional Rescue – A Rolling Stones Tribute Band",
     link: "https://events.ourayridgwayevents.com/event/an-evening-with-emotional-rescue-a-rolling-stones-tribute-band",
     description: "Doors at 7:00 PM || Show at 7:30 PM || Dancehall-style show with limited seating || Tickets: $28 advance / $32 day of show A limited number of reserved tables are available. General Admission tickets can be found below the venue diagram, while reserved tables can be selected by hovering over the diagram. Limited GA seating is available in the bar area. Let’s Get 2027 Rolling! We’re kicking off 2027 with a PARTY at the Sherbino! Join us on Friday, January 15, for Emotional Rescue, a high-energy Rolling Stones tribute band that brings the legendary music, swagger and spirit of the Stones to Ridgway, Colorado. Grab your friends, dust off your dancing shoes and get ready for an unforgettable night of rock ‘n’ roll! …",
@@ -6555,6 +6539,17 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54895901358230/huge/91aed65c233acb08b45142ec9575101f4163af94.jpg"
   },
   {
+    title: "The Poppletons",
+    link: "https://events.ourayridgwayevents.com/event/the-poppletons",
+    description: "The Poppletons are performing a live music event at a venue on North Cora Street in Ridgway. This community event is listed through the Ouray Ridgway Calendar and takes place in the evening on January 22nd.",
+    pubDate: "2027-01-22T23:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "687 N Cora Street, Ridgway, CO 81432",
+    imageUrl: "https://localist-images.azureedge.net/photos/52577810192311/huge/0773d8a866e30d9392f3bfb00a66acb1613d8a4b.jpg"
+  },
+  {
     title: "Painted Paper Floral Collage with Sandra Dick",
     link: "https://events.ourayridgwayevents.com/event/painted-paper-floral-collage-with-sandra-dick",
     description: "Painted Paper Floral Collage with Sandra Dick January 23rd, 10:00am -2:00pm Montrose Studio $75 incl. all supplies Registration closes January 21 at 4 PM! www.weehawkenarts.org Explore the art of paper collage in this relaxed, hands-on class. No previous experience is necessary! You'll create a floral collage on an 8 x 8 inch wood cradle board using a variety of papers, including old book pages, sheet music, and papers painted in colors of your choosing. The papers will be torn or cut, combined, and layered to create your own colorful floral design. You'll leave with a one-of-a-kind piece of artwork to enjoy at home. All supplies are provided. …",
@@ -6645,6 +6640,18 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/52092171660517/huge/0e628304026c92db25e8df01849c962ac902a3b4.jpg"
   },
   {
+    title: "Community Conversation",
+    link: "https://events.ourayridgwayevents.com/event/community-conversation",
+    description: "What's working well in Ouray? What could work better? Stop by the Community Center at City Hall and talk to resident and City Council member Dave Doherty to share your ideas. Dates: Dec. 29, 2026 from 5:30-7:30 PM Jan. 27, 2027 from 5:30-7:30 PM Feb. 24, 2027 from 5:30-7:30 PM If you have questions about this event/opportunity, feel free to reach out to Dave at ddoherty@cityofouray.com or 970-318-8342.",
+    pubDate: "2027-01-28T00:30:00.000Z",
+    endDate: "2027-02-25",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray Community Center",
+    imageUrl: "https://localist-images.azureedge.net/photos/54603706241349/huge/7e6afe735d02217c66034b9b4fe23c45b7cae0a4.jpg"
+  },
+  {
     title: "2027 Ouray Ice Festival",
     link: "https://events.ourayridgwayevents.com/event/2027-ouray-ice-festival",
     description: "Join us in Ouray, Colorado, for the 2027 Ouray Ice Festival from Jan. 28-31! Celebrate ice climbing and the community that makes it possible, with events at the Ouray Ice Park and around town. The festival includes climbing competitions, gear demos, and evening events, with plenty of time to climb and catch up with friends. Whether you’ve been coming for years or you’re joining us for the first time, we’d love to see you. Visit ourayicepark.com for festival updates, the schedule, and details about registration and ticketed events.",
@@ -6679,6 +6686,17 @@ const OURAY_RIDGWAY_EVENTS = [
     imageUrl: "https://localist-images.azureedge.net/photos/54895981045760/huge/9388cc5f153a18b79a77f401260eec52f7c9e7a1.jpg"
   },
   {
+    title: "Special Screening of Best Day Ever",
+    link: "https://events.ourayridgwayevents.com/event/special-screening-of-best-day-ever",
+    description: "What does it take to make the outdoors inclusive for everyone? Join us for a special screening of Best Day Ever, a Mountainfilm award-winning documentary that follows adaptive mountain bikers as they navigate the daily challenges of disability and find joy and belonging in Vermont’s mountain biking community. It also tells the story of the volunteers who came together to build the world’s first fully adaptive mountain bike trail network. Honest, funny and deeply moving, it shows what can happen when a community builds for everyone. Stay after the screening for a virtual Q&A with filmmaker Ben Knight, who co-directed the film with Berne Broudy. Presented by Telluride Science, RW Horizon Fund and Telluride Adaptive Sports Program. This event is free and open to the public.",
+    pubDate: "2027-02-03T00:30:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Telluride Innovation Center",
+    imageUrl: "https://localist-images.azureedge.net/photos/54906225219553/huge/ad4167628902edcda2e89cea867df9282d180d6d.jpg"
+  },
+  {
     title: "The Science of Resilience",
     link: "https://events.ourayridgwayevents.com/event/the-science-of-resilience",
     description: "A talk at the Telluride Innovation Center featuring Dr. Haley Perlus exploring the science behind resilience — what it is, how it works in the brain and body, and how to cultivate it. The presentation addresses how people adapt to setbacks, surprises, and unexpected change.",
@@ -6710,6 +6728,17 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ridgway Secondary School",
     imageUrl: "https://localist-images.azureedge.net/photos/54471176611639/huge/0c6b986117e853c750f71e4d972e50af373822fe.jpg"
+  },
+  {
+    title: "The Sherbino & ROCC Present: “Steal This Story, Please!” Documentary Film",
+    link: "https://events.ourayridgwayevents.com/event/the-sherbino-rocc-present-steal-this-story-please-documentary-film",
+    description: "February 10, 2027 @ 6:00 pm – 8:00 pm Doors at 5:30 PM, film at 6:00 PM entry by donation The Sherbino in partnership with the Ridgway Ouray Community Council (ROCC) bring you this timely and important film. Steal This Story, Please! is a 98-minute documentary directed by Carl Deal and Tia Lessin that profiles investigative journalist Amy Goodman and her three decades on Democracy Now! “Go where the silence is, and say something.” Amy Goodman Taking on politicians, CEOs and riot police, Amy Goodman has reported some of the most urgent and underreported stories of our time. Steal This Story, Please! is a gripping account of the trailblazing journalist whose unwavering commitment to truth-telling spans three decades of turbulent history. …",
+    pubDate: "2027-02-11T01:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "The Sherbino",
+    imageUrl: "https://localist-images.azureedge.net/photos/54906370291018/huge/7ddcf279643a0841edc169442ac209ed27203199.jpg"
   },
   {
     title: "PATT of Ouray School's Community Pasta Bar",
@@ -6766,6 +6795,17 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "",
     imageUrl: "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg"
+  },
+  {
+    title: "Jack Haight",
+    link: "https://events.ourayridgwayevents.com/event/jack-haight-8435",
+    description: "Jack Haight is performing live music at a venue on N Cora Street in Ridgway. The event is listed through the Ouray Ridgway community calendar, with additional details available via the Colorado Boy Depot website.",
+    pubDate: "2027-02-19T23:00:00.000Z",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "687 N Cora Street, Ridgway, CO 81432",
+    imageUrl: "https://localist-images.azureedge.net/photos/52577810192311/huge/0773d8a866e30d9392f3bfb00a66acb1613d8a4b.jpg"
   },
   {
     title: "Young & Dead - Live at The Sherbino",
@@ -7297,7 +7337,7 @@ const TELLURIDE_COM_EVENTS = [
   },
   {
     title: "New Year&#039;s Eve Party",
-    link: "https://www.telluride.com/event/mew-year/",
+    link: "https://www.telluride.com/event/new-year-van-atta/",
     description: "Head to Van Atta for a New Year's Eve party with YAK and Dynamic. Tickets are $50 in advance and include one …",
     pubDate: "2026-12-31",
     source: "telluride-com",
@@ -9675,6 +9715,16 @@ function getTownAgendaLink(title, eventDate) {
 // MeetingsService (HARC stays in TELLURIDE_CACHED_DATA above). Empty until the
 // next content-refresh run. Each entry: {date,title,agendaUrl,hasAgenda,location,time}.
 const TELLURIDE_BOARD_MEETINGS = [
+  {
+    date: "January 6, 2027",
+    title: "Ecology Commission",
+    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8452",
+    hasAgenda: true,
+    location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+    time: "4:00 PM",
+    civicwebId: 8452,
+    packetUrl: "https://telluride-co.civicweb.net/document/451111/"
+  },
   {
     date: "January 12, 2027",
     title: "Telluride Housing Authority",
