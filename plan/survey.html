@@ -166,7 +166,7 @@ dialog::backdrop{background:rgba(10,20,25,.7)}
 <div class="nav"><button type="button" class="back" id="back">Back</button><button type="button" id="next" data-dyn>Next</button></div>
 </form></main>
 <dialog id="zoom"><img alt=""></dialog>
-<script src="survey-es.js?v=2"></script>
+<script src="survey-es.js?v=3"></script>
 <script>
 // Spanish button: only the text on screen changes. Saved answers stay in English, so both languages count together.
 const q=new URLSearchParams(location.search),ES=window.SURVEY_ES||{};let lang="en";
@@ -186,14 +186,14 @@ $$("[data-scale]").forEach(el=>{const labels=(el.dataset.labels||"Strongly agree
 const ab=["lt","town"];
 const sites={car:{
  town:{eye:[["town-carhenge-river-view","From across the river, looking south"]],who:"The Town's design (220 units)",facts:["220","Nine, up to four floors","225, below grade","63 fewer spaces","About 10,000 sq ft"]},
- lt:{eye:[["carhenge-river-view","From above the river, looking south"]],who:"Livable Telluride's design (147 units)",facts:["147","Six, three floors","253 marked (94 are tandem), 5 ft below grade","35 fewer spaces","None"]},
+ lt:{eye:[["carhenge-river-view","From above the river, looking south"]],who:"Livable Telluride's design (134 units)",facts:["134","Six, three floors","244 marked (93 are tandem), 5 ft below grade","44 fewer spaces","None"]},
  rows:["Homes","Buildings","Parking spaces","Change from today (288 spaces)","Shops and services"]},
 sh:{
  town:{eye:[["town-lotl-lt-render-1","From above"],["town-lotl-corner","Mahoney Drive and Black Bear Road corner"]],who:"The Town's design (Dec. 2026)",facts:["890","560 more spaces","53, at least 80% deed-restricted","Transit center, childcare, food bank, café","About 32 ft below grade","1,115 spaces, 497 more than today"]},
- lt:{eye:[["shandoka-aerial","From above"],["shandoka-corner","Mahoney Drive and Black Bear Road corner"]],who:"Livable Telluride's design",facts:["390","60 more spaces","None","Rooftop park and field, pavilion, river walkway","5 ft below grade","643 spaces, 25 more than today"]},
+ lt:{eye:[["shandoka-aerial","From above"],["shandoka-corner","Mahoney Drive and Black Bear Road corner"]],who:"Livable Telluride's design",facts:["390","60 more spaces","None","Rooftop park and field, pavilion, river walkway","5 ft below grade","634 spaces, 16 more than today"]},
  rows:["Parking spaces","Change from today (330 spaces)","Homes","Other uses","Lowest parking level","Parking at both lots combined (618 spaces today)"]}};
 for(const [k,s] of Object.entries(sites)){order[k+"_designs"]={first:ab[0],second:ab[1]};
- const figs=d=>s[d].eye.map(([f,c])=>`<figure class="${k==="sh"?"wide":"court"}"><span class="badge">${d==="lt"?"Livable Telluride Design":"Town Design"}</span><img src="assets/survey/${f}.jpg?s=10" loading="lazy" alt="${s[d].who}: ${c}" data-alt="${s[d].who}|${c}"><figcaption>${c}</figcaption></figure>`).join("");
+ const figs=d=>s[d].eye.map(([f,c])=>`<figure class="${k==="sh"?"wide":"court"}"><span class="badge">${d==="lt"?"Livable Telluride Design":"Town Design"}</span><img src="assets/survey/${f}.jpg?s=11" loading="lazy" alt="${s[d].who}: ${c}" data-alt="${s[d].who}|${c}"><figcaption>${c}</figcaption></figure>`).join("");
  const fit=d=>`<div class="scale">${["Very well","Fairly well","Neutral","Poorly","Very poorly","Not sure"].map(l=>`<label><input type="radio" name="${k}_fit_${d}" value="${l}">${l}</label>`).join("")}</div>`;
  $("#"+k+"-designs").innerHTML=ab.map(d=>`<div class="col design ${d}"><h3>${s[d].who}</h3><div class="side">${figs(d)}</div><p class="ask">How well does this design fit Telluride?</p>${fit(d)}</div>`).join("");
  ab.forEach((d,i)=>$$(`[data-who="${k}-${"AB"[i]}"]`).forEach(h=>h.textContent=s[d].who));

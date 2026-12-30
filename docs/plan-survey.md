@@ -19,3 +19,7 @@ requires nothing and sends nothing.
   needs the same change to its key there** (then bump `survey-es.js?v=`), or that line
   shows in English. Saved answers stay in English; `lang` records the language used,
   and the confirmation email and page follow it (`PS_MSG` in the Worker).
+- **Design change on Dec. 30, 2026:** Livable Telluride's Carhenge card went from 147
+  homes / 253 spaces to 134 homes / 244 spaces, with a new picture. Answers sent before
+  then rated the earlier design; split by submission date when reporting `car_fit_lt`
+  and anything else that depends on it.
