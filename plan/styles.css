@@ -243,18 +243,9 @@ small.req{font-size:15.5px;font-weight:400;color:var(--muted)}
 
 /* Do Nothing Option */
 .dn-strip .cost-strip-item:first-child{border-left:6px solid var(--gold)}
-.dn-chart{margin:22px 0 8px}
-.dn-row{display:grid;grid-template-columns:minmax(210px,290px) minmax(0,1fr) 172px;gap:18px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
-.dn-name b{display:block;font-size:16px;line-height:1.3}
-.dn-name small{display:block;font-size:15.5px;line-height:1.35;color:var(--muted)}
-.dn-track{position:relative;height:34px;background:#f2f5f3;border-radius:4px}
-.dn-track span{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--pine)}
-.dn-park .dn-track span{background:var(--gold)}
-.dn-total .dn-track span{background:var(--navy)}
-.dn-val{font-size:16px;font-weight:650;text-align:right;white-space:nowrap}
-.dn-total{background:#f2f5f3;margin:0 -10px;padding-left:10px;padding-right:10px}
-.dn-total .dn-track{background:#fff}
-.dn-total .dn-val{font-size:20px;font-weight:750}
+.dn-figure{margin:0 0 14px}
+.dn-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
+.dn-phone{display:none}
 .dn-lots{margin:20px 0 14px}
 .dn-lot{margin-bottom:17px}
 .dn-lot>b{display:block;margin-bottom:5px}
@@ -262,9 +253,10 @@ small.req{font-size:15.5px;font-weight:400;color:var(--muted)}
 .dn-stack span{color:#fff;font-size:15.5px;font-weight:650;padding:9px 6px 9px 12px;border-radius:4px;white-space:nowrap}
 .dn-stack .dn-public{background:var(--navy)}
 .dn-stack .dn-home{background:var(--pine)}
+.dn-stack .dn-park{background:#f3bf5f;color:var(--ink)}
 .dn-stack i{font-style:normal}
 .dn-key{display:none;gap:20px;font-size:15.5px;font-weight:650}
 .dn-key span:before{content:"";display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:7px;background:var(--navy)}
 .dn-key .dn-home:before{background:var(--pine)}
 @media(max-width:720px){.navlinks{display:grid;grid-template-columns:1fr 1fr}}
-@media(max-width:760px){.dn-key{display:flex}.dn-stack i{display:none}.dn-row{grid-template-columns:minmax(0,1fr);gap:6px}.dn-val{text-align:left}.dn-stack span{padding-left:7px;font-size:15.5px}}
+@media(max-width:760px){.dn-key{display:flex}.dn-stack i{display:none}.dn-figure{display:none}.dn-phone{display:block;margin-bottom:14px}.dn-stack span{padding-left:7px;font-size:15.5px}}
