@@ -245,12 +245,13 @@ small.req{font-size:15.5px;font-weight:400;color:var(--muted)}
 .dn-sub{max-width:850px;margin:16px 0 0;font-size:22px;line-height:1.4;color:var(--muted)}
 @media(max-width:640px){.dn-sub{font-size:19px;margin-top:12px}}
 .dn-narrow{display:none}
-.dn-lead{max-width:800px;margin:0 auto;text-align:center;font-size:18px;line-height:1.65}
+.dn-lead{max-width:800px;margin:0 auto;font-size:18px;line-height:1.65}
 .dn-lead p{margin:0 0 16px}
 .dn-figure{margin:0 0 14px}
 .dn-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
 .dn-phone{display:none}
 .dn-next{margin-top:28px}
+.dn-lead.dn-next{margin-top:34px}
 .dn-plan{max-width:860px;margin:28px auto 0}
 .dn-plan img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
 .dn-plan figcaption{display:none;font-size:15.5px;line-height:1.5;color:var(--muted);margin-top:10px}
