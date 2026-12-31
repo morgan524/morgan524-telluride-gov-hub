@@ -21,7 +21,8 @@
  * data/customerio-newsletters.json records each newsletter id that is handled,
  * so a later edit to a subject or a hand-tweaked archive is never overwritten.
  * A send already on the blog (matched by title) or already archived by hand
- * (one-off file with the same send date) is recorded and skipped.
+ * (one-off file with a near send date that no other newsletter accounts for)
+ * is recorded and skipped. See lib/newsletter-match.js.
  *
  * Usage:  CUSTOMERIO_APP_API_KEY=... node scripts/archive-customerio-newsletters.js [--dry]
  * No key → logs and exits 0, so a missing secret never fails Content Refresh.
@@ -29,6 +30,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const { findExisting } = require('./lib/newsletter-match');
 
 const DRY = process.argv.includes('--dry');
 const ROOT = path.resolve(__dirname, '..');
@@ -128,7 +130,6 @@ async function main() {
   const manifest = readJson(MANIFEST, {});
   const blogTitles = new Set(readJson(BLOG_JSON, []).map((p) => norm(p && p.title)));
   const oneOffs = fs.existsSync(ONE_OFF_DIR) ? fs.readdirSync(ONE_OFF_DIR).filter((f) => f.endsWith('.html')) : [];
-  const oneOffDates = new Set(oneOffs.map((f) => (f.match(/(\d{4}-\d{2}-\d{2})\.html$/) || [])[1]).filter(Boolean));
 
   const sent = (await listNewsletters()).filter((n) => n.sent_at).sort((a, b) => a.sent_at - b.sent_at);
   let added = 0;
@@ -142,10 +143,13 @@ async function main() {
     const date = mtDate(n.sent_at);
 
     // ±1 day: hand-archived one-offs were sometimes dated the day before the send.
-    const near = [-1, 0, 1].map((d) => mtDate(n.sent_at + d * 86400));
-    if (blogTitles.has(norm(subject)) || near.some((d) => oneOffDates.has(d))) {
+    // A file another newsletter already accounts for does not count.
+    const nearDates = [0, -1, 1].map((d) => mtDate(n.sent_at + d * 86400));
+    const existing = findExisting({ titleListed: blogTitles.has(norm(subject)), nearDates, files: oneOffs, manifest });
+    if (existing) {
       console.log(`  #${n.id} "${subject}" (${date}): already on the blog — recording only`);
       manifest[n.id] = { subject, date, file: null, note: 'already listed before automation' };
+      if (existing.matched) manifest[n.id].matched = `digest/one-off/${existing.matched}`;
       continue;
     }
 

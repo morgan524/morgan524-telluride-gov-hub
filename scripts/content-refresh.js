@@ -3629,6 +3629,8 @@ function decodeCommonEntities(s) {
     .replace(/&#x([0-9a-f]{2,6});/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)));
 }
 
+const { claimedFiles } = require('./lib/newsletter-match');
+
 function syncOneOffBlog(posts) {
   const dir = path.join(REPO_ROOT, 'digest', 'one-off');
   let files = [];
@@ -3646,6 +3648,13 @@ function syncOneOffBlog(posts) {
     const m = String((p && p.href) || '').match(/(\d{4}-\d{2}-\d{2})/);
     if (m) haveDate.add(m[1]);
   }
+
+  // Files archive-customerio-newsletters.js wrote are newsletters in their own
+  // right, so sharing a date with another post does not make them a copy.
+  let archived = new Set();
+  try {
+    archived = claimedFiles(JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data', 'customerio-newsletters.json'), 'utf8')));
+  } catch (e) { /* no manifest: fall back to the date check for every file */ }
 
   const additions = [];
   for (const file of files.sort()) {          // oldest → newest; prepended below
@@ -3666,7 +3675,7 @@ function syncOneOffBlog(posts) {
     }
     if (!title) { console.log(`  Skipping untitled one-off: ${file}`); continue; }
     if (isDigestTitle(title)) { console.log(`  Skipping digest one-off: ${title}`); continue; }
-    if (haveTitle.has(norm(title)) || haveDate.has(iso)) continue;
+    if (haveTitle.has(norm(title)) || (haveDate.has(iso) && !archived.has(file))) continue;
 
     additions.push({
       title,
