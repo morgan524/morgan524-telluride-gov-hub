@@ -18,12 +18,13 @@ const galleries={
   headline:"Three Ideas for Carhenge",
   kicker:"Lift 7 · Lots 34 & 34B",
   intro:"Approaches to workforce housing, parking and a walkable neighborhood at the base of Chair 7.",
-  hero:["carhenge-overview","town-carhenge-lt-overview"],
+  hero:["carhenge-aerial-lt","carhenge-aerial-town"],
   featured:{our:["carhenge-overview","carhenge-promenade","carhenge-south-court-sept","carhenge-chair-terrace"],town:["town-carhenge-aerial-dec-2","town-carhenge-bridge"]},
   our:[
    photo("carhenge-north-arrival","North arrival, looking south","public",cNew+" · illustrative render","parking"),
    photo("carhenge-promenade","View 1 · Main promenade, looking south","public",cNew+" · illustrative render"),
    photo("carhenge-walkway","Middle / East garden walk, looking south","public",cNew+" · illustrative render"),
+   photo("carhenge-aerial-lt","Aerial view of the site","hero",cNew+" · illustrative render"),
    photo("carhenge-overview","Bird’s-eye from the river side, looking south","hero",cNew+" · illustrative render"),
   photo("carhenge-chair-terrace","View 3 · Chair 7 approach, looking east toward the plaza","public",cNew+" · illustrative render · camera location approximate","parking"),
    photo("carhenge-modular-hybrid","Hybrid modular construction · factory-built 13 × 27 ft modules with a panelized 6 ft field bay at the gables","architecture","Livable Telluride · hybrid modular study, December 21, 2026","housing",true),
@@ -51,6 +52,7 @@ const galleries={
    photo("carhenge-gable-detail","Typical gable and private porch","architecture",cOur+" · A-313R","housing",true)
   ],
   town:[
+   photo("carhenge-aerial-town","Town Design – Render by Livable Telluride · aerial view of the site","hero",""),
    photo("town-carhenge-lt-overview","Town Design – Render by Livable Telluride · bird’s-eye from the river side, looking south","hero",""),
    photo("town-carhenge-plaza","Community plaza and park","public",cTown+" · p. 17"),
    photo("town-lt-render-1","Town Design – Render by Livable Telluride · View 9 · D2 interior residential court, looking east","public","Livable Telluride render of the Town’s Dec. 16, 2026 design · illustrative, based on the applicant’s elevations · not a Town render or a surveyed camera match"),
