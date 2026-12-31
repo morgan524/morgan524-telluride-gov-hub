@@ -247,13 +247,13 @@ small.req{font-size:15.5px;font-weight:400;color:var(--muted)}
 .dn-narrow{display:none}
 .dn-lead{max-width:800px;margin:0 auto;font-size:18px;line-height:1.65}
 .dn-lead p{margin:0 0 16px}
-.dn-figure{margin:0 0 14px}
+.dn-figure{max-width:900px;margin:0 auto 14px}
 .dn-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
 .dn-phone{display:none}
 .dn-next{margin-top:28px}
 .dn-lead.dn-next{margin-top:34px}
 .dn-lead+.dn-figure,.dn-lead+.dn-figure+.dn-phone{margin-top:28px}
-.dn-plan{max-width:860px;margin:28px auto 0}
+.dn-plan{max-width:900px;margin:28px auto 0}
 .dn-plan img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
 .dn-plan figcaption{display:none;font-size:15.5px;line-height:1.5;color:var(--muted);margin-top:10px}
 .dn-lots{margin:20px 0 14px}
