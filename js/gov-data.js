@@ -60,17 +60,6 @@ const COUNTY_CACHE_DATE = '2026-12-31';
 
 const COUNTY_CACHED_DATA = [
   {
-    date: "December 10, 2026",
-    time: "9:00 AM",
-    title: "Planning Commission Meeting",
-    type: "planning",
-    location: "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
-    civicClerkId: 1079,
-    packetUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1079/files/agenda/2086",
-    agendaUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1079/files/agenda/2081",
-    note: null
-  },
-  {
     date: "December 14, 2026",
     time: "4:00 PM",
     title: "Open Space Commission Meeting",

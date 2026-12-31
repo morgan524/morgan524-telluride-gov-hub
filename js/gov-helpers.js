@@ -459,6 +459,14 @@ const DEEP_DIVE_UPDATES = [];
 // (data/daily-questions.json); votes live in Firestore daily_questions/{date}.
 const DAILY_QUESTIONS = [
   {
+    date: "2026-12-31",
+    title: "The strike, the resignations, the paywall — what sticks?",
+    body: "The longest ski patrol strike in history shut down the mountain through early January, hit the local economy hard, and set off a chain of political departures — Mountain Village Mayor Prohaska, Mayor Pro Tem Fee, and Town Manager Wisor all left. A senior patroller was seriously injured during avalanche mitigation on Gold Hill. Meanwhile, the Times introduced a paywall and went weekly, and online readership dropped 32%.\n\nSome will say accountability finally landed where it belonged. Others will argue the leadership losses leave the town worse off than the dispute itself. And the paywall question is its own argument up here — local journalism or a barrier to it?\n\nLooking back at 2026, what do you think did the most lasting damage to this community?",
+    choices: ["The strike and its fallout", "Losing experienced leadership", "The paywall cutting off local news", "It's complicated"],
+    sourceUrl: "https://www.telluridenews.com/news/article_c52a3067-9395-4b0f-94bb-533439459b8c.html",
+    topics: ["public-safety"]
+  },
+  {
     date: "2026-12-30",
     title: "Arts money, open space money — same pot, new rules",
     body: "The Commission for Community Assistance, Arts & Special Events is heading into 2027 grant season while a recently passed ordinance suspends the Open Space Fund dedication from real estate transfer taxes for the year. That means the pool these groups draw on is shifting — and not everyone will feel it equally.\n\nSome will say community organizations and arts groups need stable funding, and pausing a dedicated revenue stream mid-cycle puts real programs at risk. Others will argue the suspension was a reasonable call and that priorities can be rebalanced for one year without lasting harm.\n\nWhich matters more to you right now — keeping arts and community funding whole, or the flexibility that comes from suspending the open space dedication?",
@@ -689,14 +697,6 @@ const DAILY_QUESTIONS = [
     choices: ["Hazard mitigation comes first", "Housing action is more urgent", "They're equally pressing", "It's complicated"],
     sourceUrl: "/gov-hub.html",
     topics: ["meeting"]
-  },
-  {
-    date: "2026-12-01",
-    title: "Another look at the housing rulebook",
-    body: "The Planning & Zoning Commission is holding a special meeting to weigh in on the scope of a consulting review of Telluride's employee rental housing policies. That's the question underneath the question: what should the review even cover?\n\nSome folks will say the existing policies have blind spots that need outside eyes — fresh scrutiny, no sacred cows. Others will wonder whether layering consultants and commissions onto housing policy just slows things down while real people wait for real units.\n\nWhat do you think the review should actually be looking at?",
-    choices: ["The whole policy — start fresh", "Fine-tune what's already there", "Skip the review, just act", "It's complicated"],
-    sourceUrl: "/gov-hub.html",
-    topics: ["meeting"]
   }
 ];
 
@@ -856,6 +856,16 @@ const REGIONAL_NEWS_ARTICLES = [
     img: ""
   },
   {
+    title: "Record heat roasts agriculture, recreation",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 31, 2026",
+    newsTopic: "recreation",
+    copy: "It was around this time last year that a frighteningly warm winter had most people up and down Colorado’s Western Slope worrying about the year to come. And the worst, indeed, came to pass. Dismal snowpack and warm temperatures throughout last winter combined to produce the most severe drought Color",
+    href: "https://www.ouraynews.com/2026/12/30/record-heat-roasts-agriculture-recreation/?ta_paidstory",
+    img: ""
+  },
+  {
     title: "Reminder: Holy Day, First Friday and Adoration",
     source: "St. Patrick's Catholic Church",
     sourceKey: "stpatricks",
@@ -873,16 +883,6 @@ const REGIONAL_NEWS_ARTICLES = [
     newsTopic: "community",
     copy: "Merry Christmas! May the joy of this season fill your hearts! As we finish the calendar year of 2026 and begin the Year of Grace 2027, we are thankful to our Heavenly Father for all blessings and graces he bestowed upon us, our loved ones, and our...",
     href: "https://stpatrickstelluride.com/2026/parish-news/parish-bulletin-for-december-27/",
-    img: ""
-  },
-  {
-    title: "‘We just did what we had to do to make it happen’",
-    source: "Ouray County Plaindealer",
-    sourceKey: "ouray-plaindealer",
-    date: "December 24, 2026",
-    newsTopic: "community",
-    copy: "Taking a break from cleaning out her office, Pam Kraft allowed herself a moment to marvel at the intricate handwriting in Ridgway’s historic meeting minutes and founding documents — something she rarely had time to do during her 30 years as the town’s clerk and treasurer. When she took over the posi",
-    href: "https://www.ouraynews.com/2026/12/23/just-make-happen/?ta_paidstory",
     img: ""
   },
   {
@@ -920,7 +920,7 @@ const ENGAGE_MEETINGS = [
   }
 ];         // Engage Telluride project key dates
 const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-31';
-const LEGAL_NOTICES_CACHE_DATE = '2026-12-29';
+const LEGAL_NOTICES_CACHE_DATE = '2026-12-31';
 
 const MANUAL_SUMMARIES = {
   "telluride|2026-12-02|Commission for Community Assistance, Arts & Special Events - Dec 02 2026":
@@ -2831,6 +2831,188 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "Year in review",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "health",
+    copy: "The Norwood Post's most-read stories of 2026 covered a mix of local milestones: the historic 1882 Bedrock Store in Paradox Valley found new owners, a mental health transport program established a Norwood satellite station, and a small coffee business sparked a neighborhood petition that drew nearly 1,500 readers. The disc golf course got relocated to Town of Mountain Village property after the old site was cleared for a new school.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/norwood_post/article_18131ebe-38e0-485f-b7c5-883e26e352ef.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/1/c5/1c569a07-bbe3-4184-a523-a19798311b4f/6b2d25960db63.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Water commission announces encouraging water testing results",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "community",
+    copy: "Norwood tested its source water for 40 PFAS compounds — 39 came back undetected. The one found, a compound called PFOA, came in roughly 86% below the EPA standard. The testing is part of a two-year, grant-funded regional study covering 13 sites from Mancos to Paonia.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/norwood_post/article_280a80f1-e1aa-47e0-a0fd-4bde04919ff9.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Top of The Times: our annual year in review",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "public-safety",
+    copy: "The biggest local stories of 2026 centered on the Telluride ski patrol strike — the longest in history — which shut down the mountain through early January, hammered the local economy, and triggered a chain of political fallout including the resignations of Mountain Village Mayor Prohaska, Mayor Pro Tem Fee, and later Town Manager Wisor. A senior patroller was also seriously injured in an avalanche mitigation effort on Gold Hill. The Times saw online readership drop 32% after introducing a paywall and switching to a weekly format.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_c52a3067-9395-4b0f-94bb-533439459b8c.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/8/7e/87ec62db-f182-459b-8658-e15d32cd76c5/6b2bb8b80bb3d.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Telluride Foundation awards record amount for 2026 Community Grants",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "government",
+    copy: "The Telluride Foundation announced the results of its 2026 Community Grants after its year-end board and leadership meeting, continuing its long-standing commitment to supporting nonprofit organizations that serve the region (San Miguel and Ouray counties, western Montrose County and Rico).",
+    claudeSummary: false,
+    href: "https://www.telluridenews.com/news_release/article_6f485f5e-7cd2-4c7b-945f-ab135364c558.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/2/66/2665e53c-2499-4351-814a-619a017809d6/6b2cf937bbf47.image.png",
+    imgHiRes: true
+  },
+  {
+    title: "Texas poet Melissa Studdard kicks off Bardic Trails for the new year",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "recreation",
+    copy: "Talking Gourds' free Bardic Trails virtual series kicks off the new year Tuesday, Jan. 5 at 7 p.m. with Texas poet Melissa Studdard, a librettist whose work has appeared in the New York Times and been commissioned by Yale and the Philadelphia Chamber Music Society. The monthly Zoom series runs the first Tuesday of each month — visit tellurideinstitute.org for the link.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news_release/article_164d384b-093d-498a-99e9-50552b2737b2.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/1/1e/11e4c376-eb39-4699-8926-00a26bc0ef8c/6b2cf80f19adc.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Second Chance Humane Society's best adoptions of 2026",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "public-safety",
+    copy: "Second Chance Humane Society wrapped up another year of adoptions, placing hundreds of pets including some tough cases — a returned pit bull, a cat with feline leukemia, and fearful dogs who needed extra time and patience. The Gold Mountain Fire added strain, pushing animals into foster care mid-year. The Delta location also launched its first dog adoption program in May 2026.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news_release/article_6cabe2de-e99e-4190-8e80-506a03e581e4.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/cf/5cfea4f6-cac5-46c6-9d73-863969a4a87b/6b2d400e3a5a3.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Telluride Arts announces new home, new chapter for creative community",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "arts-culture",
+    copy: "Telluride Arts is kicking off 2027 with a new home, fresh energy and an ambitious vision for the future. The nonprofit arts service organization has relocated to 150 W. Pacific Ave., unit C, in the prominent corner space across from…",
+    claudeSummary: false,
+    href: "https://www.telluridenews.com/news_release/article_700c27eb-8f4b-45e5-948a-66193defe5ab.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/d7/dd7e5e62-506e-46f3-9145-cc70f0a12679/6b2d4139b2254.image.png",
+    imgHiRes: true
+  },
+  {
+    title: "Telluride Science, Telluride Foundation host award-winning chef Jordan Rubin",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "health",
+    copy: "Telluride Science and the Telluride Foundation are bringing Portland chef Jordan Rubin to the Innovation Center on Jan. 7, 6–7 p.m., for a free talk on sustainable seafood and ocean health. Rubin, a James Beard semifinalist and Food & Wine Best New Chef, runs restaurants known for locally sourced fish. Registration at reeltalktelluride.eventbrite.com.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news_release/article_a1a75d40-8a02-4471-94bf-443d58003058.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/1/7c/17ca422c-e640-4791-91fa-1482306b1cc5/6b2d4267678e2.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Telluride and Mountain Village establish regional sewer authority",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "infrastructure",
+    copy: "The Town of Telluride and the Town of Mountain Village have approved an agreement to establish the Telluride-Mountain Village Sewer Authority. The new authority will oversee the possible development and operation of a new regional wastewater treatment plant to meet…",
+    claudeSummary: false,
+    href: "https://www.telluridenews.com/news_release/article_4ea7c73d-2968-471a-8f46-9c69c89326fa.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Expanding your winter sports horizons",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "health",
+    copy: "The Telluride Curling Club is hosting a Learn to Curl Clinic at Hanley Ice Rink on Jan. 7, 9–11:30 a.m. Cost is $25; no gear or experience needed. Advance registration required at telluridecurling.com.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/gallery/article_cc059291-315a-4cc3-9efb-6a752336f40f.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/6/e1/6e1ac49d-e8e7-42fc-9a25-68039135e3b9/6b2cfaaba7655.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Letters to the Editor",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "community",
+    copy: "Worried about the future of our town",
+    claudeSummary: false,
+    href: "https://www.telluridenews.com/opinion/letters_to_editor/article_c7a634bf-b444-4d9b-bbc2-8f1031d83474.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    isLetter: true,
+    imgHiRes: true
+  },
+  {
+    title: "The late Andrea Gibson given the 2026 Karen Chamberlain Award",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "arts-culture",
+    copy: "Andrea Gibson, Denver spoken word poet and Colorado's ninth Poet Laureate, was posthumously awarded the 2026 Karen Chamberlain Award for Lifetime Achievement in Colorado Poetry. The honor came from Telluride Institute's Talking Gourds program and Grand Junction's Art Museum of Western Colorado, presented at September's Book Cliffs Poetry Festival.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news_release/article_9f8e1acf-c1d7-4277-a423-d586edb8a1de.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/3/45/34591571-dd2a-405f-8c72-25c55e675a86/6b3220756fd58.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "A love letter to 2026",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "community",
+    copy: "A local columnist looks back on a turbulent 2026 — from cheering a son at Europa Cup mogul events in Europe to launching a new writing role at the paper. Two kids left home within days of each other, but life kept moving, with new routines and unexpected upsides.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/opinion/columnists/article_5d78a000-0459-46db-88d8-a1553f49d23f.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/a/4e/a4e0a509-83a5-4a88-9389-3aa90f9f115c/6b2fcb54bc6d9.image.jpg",
+    isLetter: true,
+    imgHiRes: true
+  },
+  {
+    title: "Legals and Public Notices for Dec. 31, 2026-Jan. 6, 2027",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "public-safety",
+    copy: "Telluride Ski Ranches Association is foreclosing on Lot 7, Filing 4A after a lien default by owners Kevin and Krista Kirton. A sheriff's sale is scheduled for January 6, 2027, at 10 a.m. on the steps of 305 W. Colorado Ave. Cash or certified funds required to bid.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/legals/article_6c66c003-a16b-40a5-9b99-95eba27d0a5e.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "Barry Michael Athearn",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "community",
+    copy: "Barry \"Burt\" Athearn, 75, of Montrose passed away December 1 after contracting West Nile Virus. A CU grad who came to Telluride in the 80s, he built a career in resort real estate while becoming a well-known presence in the local community. A celebration of his life is planned in Telluride this spring.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/obituaries/article_e0e02843-e5cf-40db-941c-d568883d5fd8.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/6/78/67884aa3-556a-4563-80bc-9b2bdf6a3291/6b353289a8fad.image.png",
+    imgHiRes: true
+  },
+  {
     title: "Sharing the mountain joy at High Camp Hut",
     source: "Telluride Times",
     date: "December 30, 2026",
@@ -3385,54 +3567,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     claudeSummary: true,
     href: "https://www.telluridenews.com/norwood_post/article_41de4762-dd76-45f8-9613-af36106b4c6b.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/09/f09644d9-3322-4baf-bc43-f30c9fa10e8c/6b1fe6e1bf091.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Ilium community housing project moves forward",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-18",
-    newsTopic: "housing",
-    copy: "Mountain Village approved a notice to proceed on the Ilium Valley housing project, moving nonprofit developer Rural Homes into the full entitlement phase on a 56-acre parcel the town purchased for ~$7M in 2023. Plans call for 49 for-sale townhomes priced at $701K–$765K each, targeting buyers at 120%–200% AMI.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_5be0bdee-a531-4611-b3a7-d7e0ab7c0806.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/35/93535e86-9ba1-4754-bfdb-40f305bb6f34/6b21721799437.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Chalkboard",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "government",
-    copy: "Local birthdays and recurring community listings for the Norwood-Naturita area, including board meetings, senior meals, food pantry hours, AA meetings, and youth programs. The food pantry runs Sundays 3–6 p.m. at Norwood School; senior meals are Mondays and Thursdays at noon, free with donations welcome.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/norwood_post/article_1b1cf514-a021-4ec9-aef7-e6c0a16ce02d.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/d2/fd232f50-b99e-4e98-9ce4-6d31140e2894/6b1d737dd264a.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Keeping agricultural land in local hands",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "community",
-    copy: "Colorado West Land Trust bought three Montrose County farms totaling 456 acres for $4 million, with plans to place conservation easements on the land and eventually sell it to local producers at below-market prices. The pilot project aims to keep water tied to working farmland rather than development.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/norwood_post/article_08c2d32c-2b93-4b37-bc40-2eb8ef493039.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/a/8e/a8eec37a-678c-4338-b581-d40587239f2e/6b1c48aeccc5b.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Upcoming youth events",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "community",
-    copy: "Telluride wrestlers head to Grand Junction for the Warrior Classic on Dec. 18–19, while the basketball teams travel to Plateau Valley on the 19th. Winter Break begins the 18th.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/norwood_post/article_62766e43-55e0-49a2-a2db-71a0678108e3.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/8/38/838dd221-207e-46a2-aef7-d62575a091fd/6b1c536a7889e.image.png",
     imgHiRes: true
   },
   {
@@ -4810,10 +4944,21 @@ const KOTO_COMMUNITY_EVENTS = [
 
 const WILKINSON_EVENTS = [
   {
+    title: "Yin Yang Yoga with Miriah",
+    link: "https://telluridelibrary.libcal.com/event/18155176?hs=a",
+    description: "9:00 AM – 10:00 AM · Yin Yang yoga is a combination of Vinyasa Flow (yang) incorporating Hatha and Kundalini with Yin Restorative poses.  We&#39;ll be warming up with some movement and Vinyasa flow and settle into longer yin restorative poses. Best of both worlds. Bring your own mat if you can; the library has a limited supply. This class is free and open to the public of all skill levels. Donations to the instructor are welcome.  Miriah has been local to Telluride area for over ten years and have been teaching yoga for six years. She owns her own herbal business, makes herbal products and co-hosts a weekly podcast. She also is an avid snowboarder, photographer, sticker artist and comedian.",
+    pubDate: "2026-12-31T16:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_05_08_13_53_35.jpg"
+  },
+  {
     title: "Drop-In Ping Pong",
-    link: "https://telluridelibrary.libcal.com/event/18175027?hs=a",
+    link: "https://telluridelibrary.libcal.com/event/18175028?hs=a",
     description: "10:00 AM – 2:00 PM · Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you&#39;re a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed - just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estar&aacute; instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego cl&aacute;sico con familia y amigos. No necesita registrarse - &iexcl;simplemente venga!",
-    pubDate: "2026-12-30T17:00:00.000Z",
+    pubDate: "2026-12-31T17:00:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
@@ -4821,26 +4966,37 @@ const WILKINSON_EVENTS = [
     imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_07_11_51_10.jpg"
   },
   {
-    title: "DIY New Year&#039;s Eve Headbands / DIY Diademas De Nochevieja",
-    link: "https://telluridelibrary.libcal.com/event/18061131?hs=a",
-    description: "1:00 PM – 3:00 PM · Get ready to sparkle! Teens, make your own New Year&#39;s Eve headband at the library. All supplies provided. This program is for teens in grades 6-12. &iexcl;Prep&aacute;rate para brillar! Adolescentes, hagan su propia diadema de Nochevieja en la biblioteca. Todos los materiales est&aacute;n incluidos. Este programa es para adolescentes en grados 6 a 12.",
-    pubDate: "2026-12-30T20:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Teen Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_14_42_17.png"
-  },
-  {
-    title: "Watercolor Wednesday",
-    link: "https://telluridelibrary.libcal.com/event/18004968?hs=a",
-    description: "2:00 PM – 4:00 PM · Play with wintery watercolor painting in the Youth Programming Space! &iexcl;Divi&eacute;rtete pintando con acuarelas de invierno. Este programa ser&aacute; en la &aacute;rea de ni&ntilde;os.",
-    pubDate: "2026-12-30T21:00:00.000Z",
+    title: "Storytime / Hora De Cuentos",
+    link: "https://telluridelibrary.libcal.com/event/18240438?hs=a",
+    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
+    pubDate: "2026-12-31T17:30:00.000Z",
     source: "wilkinson",
     sourceLabel: "Wilkinson Public Library",
     category: "Library Event",
     location: "Kids Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_13_38_29.png"
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
+  },
+  {
+    title: "NYE Party Hats",
+    link: "https://telluridelibrary.libcal.com/event/17412975?hs=a",
+    description: "1:00 PM – 3:00 PM · Make your own party hat to celebrate the new year! All supplies provided. &iexcl;Haz tu propio gorro de fiesta para celebrar la nochevieja! Todos los materiales est&aacute;n incluidos.",
+    pubDate: "2026-12-31T20:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_23_17_20_03.png"
+  },
+  {
+    title: "Littles On the Move",
+    link: "https://telluridelibrary.libcal.com/event/13960376?hs=a",
+    description: "3:30 PM – 4:30 PM · Join us at this inclusive and welcoming playgroup for children ages 0-3 and their grownups. We have tunnels, a ball pit, instruments, and sensory activities. &Uacute;nase a nosotros en este grupo de juego inclusivo y acogedor para ni&ntilde;os de 0 a 3 a&ntilde;os y sus adultos. Habr&aacute; t&uacute;neles, piscina de bolas, instrumentos y actividades sensoriales.",
+    pubDate: "2026-12-31T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714667770.png"
   }
 ];
 
@@ -5894,73 +6050,14 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Winter Break - Ridgway Schools",
     link: "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
-    description: "Winter break for Ridgway Schools continues on December 30, with students and staff off for the holiday recess. The break offers families in the Ridgway area time together during the winter season.",
-    pubDate: "2026-12-30T07:00:00.000Z",
+    description: "Winter break for Ridgway Schools, with December 31 falling within the school's scheduled time off for the winter holiday period. Students and staff are on recess during this community calendar-noted break.",
+    pubDate: "2026-12-31T07:00:00.000Z",
     endDate: "2027-01-01",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
     location: "",
     imageUrl: "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg"
-  },
-  {
-    title: "Vinyasa Yoga",
-    link: "https://events.ourayridgwayevents.com/event/vinyasa-yoga",
-    description: "Vinyasa Yoga: Wednesdays 8:15-9:15 am This is a dynamic practice that will challenge, strengthen, and uplift you both physically and mentally. This practice moves through seven doorways or stages, starting by creating sacred space and connecting with your breath. Then we light the fire through a series of warmups and vinyasa flow including Surya Namaskar (sun salutations) A, B & C. The warm up prepares the body for strong holding postures and finishes with yin and conscious surrender in savasana. A sweat towel, water, mat and a sense of adventure are strongly suggested. Jenn Turner is a yoga teacher, functional fitness instructor, and retreat facilitator with more than 500 hours of yoga training and 12+ years of experience. Her work weaves together functional movement, breath, strength, mindfulness, and play to help people reconnect with their bodies and inner wisdom. …",
-    pubDate: "2026-12-30T15:15:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Decker Community Room",
-    imageUrl: "https://localist-images.azureedge.net/photos/54236148198717/huge/0ef86c6c8928d585b372ede1a89f6b6b76659d21.jpg"
-  },
-  {
-    title: "Water Aerobics",
-    link: "https://events.ourayridgwayevents.com/event/water-aerobics",
-    description: "Join a self-led water aerobics group every Wednesday (and occasionally Tuesdays and Thursdays!) from 10–11 a.m. at the Ouray Hot Springs Pool. Get a workout, build community, and enjoy a fun, positive atmosphere! Please note: Water aerobics takes place during member-only hours and is open to Ouray Hot Springs members only.",
-    pubDate: "2026-12-30T17:00:00.000Z",
-    endDate: "2027-02-24",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Ouray Hot Springs",
-    imageUrl: "https://localist-images.azureedge.net/photos/53887699628224/huge/262efc04b203189edcde410b9973aac1ca778195.jpg"
-  },
-  {
-    title: "Floating Sound Bath",
-    link: "https://events.ourayridgwayevents.com/event/floating-sound-bath",
-    description: "Group Float in warm healing waters every Wednesday @ 1:30pm. Receive gentle aquatic massage while listening to live sound therapy, vocals, bowls and more. Contact Christian 303-807-1039 to reserve your spot in advance. Please pay in advance. Sliding scale: $35-$85/person.Pay Cash at indoor pool or Venmo to @GOLDENTHREADSTHERAPY. *Orvis entry fee pay seperately.",
-    pubDate: "2026-12-30T20:30:00.000Z",
-    endDate: "2027-02-24",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Orvis Hot Springs",
-    imageUrl: "https://localist-images.azureedge.net/photos/54329351687325/huge/1e81b72abc42fb73374205a2bd7143bee62a33ef.jpg"
-  },
-  {
-    title: "Guided Tour: Historic Beaumont Hotel & Spa",
-    link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
-    description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
-    pubDate: "2026-12-30T20:30:00.000Z",
-    endDate: "2027-02-27",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Beaumont Hotel & Spa",
-    imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
-  },
-  {
-    title: "Undercurrents - Carmella Wilson and Ron Hoeksama",
-    link: "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
-    description: "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an interest in the forces that exist beneath the visible. Through movement and the internal arts, Carmella Wilson explores the relationship between the body, energy, and creative expression. Ron Hoeksema explores color, light, and abstraction, inviting new ways of seeing and experiencing the world. Together, their work offers an opportunity to discover what moves beneath the surface. Opening night is December 4 at Noel Night, from 5 to 8 PM. Come meet the artists and enjoy an evening of art and community.",
-    pubDate: "2026-12-31T00:00:00.000Z",
-    endDate: "2027-01-21",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Space to Create Gallery",
-    imageUrl: "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg"
   },
   {
     title: "Coffee with an Ice Park Ranger | Ask Me Anything with Matt Boone",
@@ -5994,6 +6091,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray County Fairgrounds and 4H Events Center",
     imageUrl: "https://localist-images.azureedge.net/photos/54648998656681/huge/71db3a4d90dfd3fe16017e677d6af366a282b9ab.jpg"
+  },
+  {
+    title: "Guided Tour: Historic Beaumont Hotel & Spa",
+    link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
+    description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
+    pubDate: "2026-12-31T20:30:00.000Z",
+    endDate: "2027-02-27",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Beaumont Hotel & Spa",
+    imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
   },
   {
     title: "New Years Eve at Alpenglow Treat Co",
@@ -6061,6 +6170,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray Hot Springs",
     imageUrl: "https://localist-images.azureedge.net/photos/54673953779137/huge/468bea6b210602771f722aa0c5e967a7499201de.jpg"
+  },
+  {
+    title: "Undercurrents - Carmella Wilson and Ron Hoeksama",
+    link: "https://events.ourayridgwayevents.com/event/undercurrents-carmella-wilson-and-ron-hoeksama",
+    description: "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an interest in the forces that exist beneath the visible. Through movement and the internal arts, Carmella Wilson explores the relationship between the body, energy, and creative expression. Ron Hoeksema explores color, light, and abstraction, inviting new ways of seeing and experiencing the world. Together, their work offers an opportunity to discover what moves beneath the surface. Opening night is December 4 at Noel Night, from 5 to 8 PM. Come meet the artists and enjoy an evening of art and community.",
+    pubDate: "2027-01-02T00:00:00.000Z",
+    endDate: "2027-01-21",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Space to Create Gallery",
+    imageUrl: "https://localist-images.azureedge.net/photos/54692013660262/huge/ea0ec8432e1b576c5c995ff06787c3b2e3280cdd.jpg"
   },
   {
     title: "Kids Climbing College",
@@ -6215,6 +6336,30 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray Community Center, San Juan Room",
     imageUrl: "https://localist-images.azureedge.net/photos/50382168464273/huge/9567987a01fc4f1da8e171fabd1eb5b7bdbdccfa.jpg"
+  },
+  {
+    title: "Water Aerobics",
+    link: "https://events.ourayridgwayevents.com/event/water-aerobics",
+    description: "Join a self-led water aerobics group every Wednesday (and occasionally Tuesdays and Thursdays!) from 10–11 a.m. at the Ouray Hot Springs Pool. Get a workout, build community, and enjoy a fun, positive atmosphere! Please note: Water aerobics takes place during member-only hours and is open to Ouray Hot Springs members only.",
+    pubDate: "2027-01-06T17:00:00.000Z",
+    endDate: "2027-02-24",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Ouray Hot Springs",
+    imageUrl: "https://localist-images.azureedge.net/photos/53887699628224/huge/262efc04b203189edcde410b9973aac1ca778195.jpg"
+  },
+  {
+    title: "Floating Sound Bath",
+    link: "https://events.ourayridgwayevents.com/event/floating-sound-bath",
+    description: "Group Float in warm healing waters every Wednesday @ 1:30pm. Receive gentle aquatic massage while listening to live sound therapy, vocals, bowls and more. Contact Christian 303-807-1039 to reserve your spot in advance. Please pay in advance. Sliding scale: $35-$85/person.Pay Cash at indoor pool or Venmo to @GOLDENTHREADSTHERAPY. *Orvis entry fee pay seperately.",
+    pubDate: "2027-01-06T20:30:00.000Z",
+    endDate: "2027-02-24",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Orvis Hot Springs",
+    imageUrl: "https://localist-images.azureedge.net/photos/54329351687325/huge/1e81b72abc42fb73374205a2bd7143bee62a33ef.jpg"
   },
   {
     title: "Zumba Fitness with Tamra",
@@ -6841,17 +6986,6 @@ const OURAY_RIDGWAY_EVENTS = [
 
 const NORWOOD_EVENTS = [
   {
-    title: "Town Hall Closed For The Holiday",
-    link: "https://www.norwoodtown.com/2026-12-24-town-hall-closed-for-the-holiday",
-    description: "Telluride's Town Hall will be closed in observance of the holiday on December 24. Normal operations will resume following the holiday period.",
-    pubDate: "2026-12-24T12:00:00.000Z",
-    source: "norwood",
-    sourceLabel: "Town of Norwood",
-    category: "Town Closure",
-    location: "Norwood, CO",
-    imageUrl: ""
-  },
-  {
     title: "Closed For Christmas Day",
     link: "https://www.norwoodtown.com/2026-12-25-closed-for-christmas-day",
     description: "The Town of Norwood will be closed on Christmas Day in observance of the holiday. Municipal offices and services will be unavailable, so residents should plan accordingly for any town business needs.",
@@ -7139,6 +7273,17 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
+  },
+  {
+    title: "Après at 9545: Mark Farina",
+    link: "https://townofmountainvillage.com/explore/events/all-events/apres-at-9545-mark-farina/",
+    description: "Après at 9545 brings house music to the pool deck at Mountain Lodge Telluride. Mark Farina headlines 7 to 9. Doors at 4.",
+    pubDate: "2027-01-30T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50331/jan30-mark-farina.jpg"
   }
 ];
 
@@ -8177,6 +8322,24 @@ const LEGAL_NOTICES = [
     url: "https://www.telluride.gov/bids.aspx?bidID=134",
     address: "",
     totBidID: "134"
+  },
+  {
+    title: "Public Hearing -- San Miguel County Planning Commission Regular Meeting (January 14, 2027)",
+    entity: "San Miguel County Planning Commission",
+    entityClass: "ent-county",
+    entityLogo: "county",
+    icon: "🏛️",
+    iconClass: "type-rfp",
+    type: "Public Notice",
+    filterTag: "public-entity",
+    summary: "The San Miguel County Planning Commission will hold its regular meeting on Thursday, January 14, 2027 at 9:00 a.m. at 333 West Colorado Ave., Second Floor, Telluride (also available via Zoom). The agenda includes public hearings on a Special Use Permit for Grace Reins equine therapy at Tract 2B Lakes at Carstens Ranch (825 High Bluff Drive) and a Special Use Permit for a Training Tower for Telluride Fire Protection District at Placerville Fire Station No. 3 (410 Front Street, Placerville). The commission will also review a recommendation for a Land Use Code amendment regarding storage sheds (Section 5-711).",
+    deadline: "2027-01-14",
+    expires: "2027-01-14",
+    dates: "12/31",
+    papers: ["ttimes_1231"],
+    url: "https://www.telluridenews.com/news/legals/article_6c66c003-a16b-40a5-9b99-95eba27d0a5e.html",
+    address: "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
+    noticeKey: "smco-planning-commission-2027-01-14"
   }
 ];
 

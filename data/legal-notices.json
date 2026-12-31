@@ -336,5 +336,25 @@
     "url": "https://www.telluride.gov/bids.aspx?bidID=134",
     "address": "",
     "totBidID": "134"
+  },
+  {
+    "title": "Public Hearing -- San Miguel County Planning Commission Regular Meeting (January 14, 2027)",
+    "entity": "San Miguel County Planning Commission",
+    "entityClass": "ent-county",
+    "entityLogo": "county",
+    "icon": "🏛️",
+    "iconClass": "type-rfp",
+    "type": "Public Notice",
+    "filterTag": "public-entity",
+    "summary": "The San Miguel County Planning Commission will hold its regular meeting on Thursday, January 14, 2027 at 9:00 a.m. at 333 West Colorado Ave., Second Floor, Telluride (also available via Zoom). The agenda includes public hearings on a Special Use Permit for Grace Reins equine therapy at Tract 2B Lakes at Carstens Ranch (825 High Bluff Drive) and a Special Use Permit for a Training Tower for Telluride Fire Protection District at Placerville Fire Station No. 3 (410 Front Street, Placerville). The commission will also review a recommendation for a Land Use Code amendment regarding storage sheds (Section 5-711).",
+    "deadline": "2027-01-14",
+    "expires": "2027-01-14",
+    "dates": "12/31",
+    "papers": [
+      "ttimes_1231"
+    ],
+    "url": "https://www.telluridenews.com/news/legals/article_6c66c003-a16b-40a5-9b99-95eba27d0a5e.html",
+    "address": "333 West Colorado Ave., Second Floor Meeting Room, Telluride, CO 81435",
+    "noticeKey": "smco-planning-commission-2027-01-14"
   }
 ]
