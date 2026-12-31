@@ -318,7 +318,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"1f577e951aaf55d2"},
 
   "telluride|2027-01-06|Commission for Community Assistance, Arts & Special Events - Jan 06 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8420","sv":4,"ph":"e75d0b5484f3327f"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8420","sv":4,"zoomUrl":"https://us06web.zoom.us/meeting/register/tZ0pc-ChqDwsGNFpPigfqqLQptmoMmpJdiOx"},
 
   "telluride|2027-01-06|Telluride Housing Authority Subcommittee - Jan 06 2027":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8434","sv":4,"ph":"29b1f0abf8c40c8d"},
@@ -345,7 +345,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "telluride|2027-01-12|Town Council - Jan 12 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330","sv":4,"ph":"0e228495dc74b352"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330","sv":4,"ph":"a3abcdff82cb3f5b"},
 
   "norwood|2027-01-13|Board of Trustees Meeting":
     {"sv":4,"ph":"b858cb282617fb09"},
@@ -369,7 +369,7 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://www.tellmed.org/files/6375d1326/THD+Special+Bd+Mtg+Agenda+12.18.26.pdf","zoomUrl":"https://us02web.zoom.us/j/2225137277?omn=84786813935&from=addon","meetingId":"222 513 7277","phone":"222 513 7277","sv":4},
 
   "telluride|2027-01-12|Telluride Housing Authority - Jan 12 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8451","sv":4,"ph":"5f91e2820cb1d1ac"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8451","sv":4,"ph":"006c9216b66c20d6"},
 
   "norwood|2026-12-21|Planning and Zoning Commission 12.21.2026 P&amp;Z BOA Metting Cancelled Meeting":
     {"agendaUrl":"https://www.norwoodtown.com/files/bfe769a7e/12.17.2026+P%26Z+BOA+Agenda+-+Cancel.docx","sv":4},
@@ -866,6 +866,16 @@ const REGIONAL_NEWS_ARTICLES = [
     img: ""
   },
   {
+    title: "New Year-How about a dive into Scripture?",
+    source: "St. Patrick's Catholic Church",
+    sourceKey: "stpatricks",
+    date: "December 31, 2026",
+    newsTopic: "community",
+    copy: "A s you look ahead at the New Year and new intentions for healthy habits don’t forget your spiritual growth. January 1st is a great day to start listening to The Bible in a Year with Father Mike Schmitz. Ascension Press is releasing a new p...",
+    href: "https://stpatrickstelluride.com/2026/parish-news/new-year-how-about-a-dive-into-scripture/",
+    img: ""
+  },
+  {
     title: "Reminder: Holy Day, First Friday and Adoration",
     source: "St. Patrick's Catholic Church",
     sourceKey: "stpatricks",
@@ -1095,7 +1105,7 @@ const MANUAL_SUMMARIES = {
     "The agenda for this Lodging Tax Panel meeting hasn't been posted yet.",
 
   "telluride|2027-01-06|Commission for Community Assistance, Arts & Special Events - Jan 06 2027":
-    "The January 6 Commission for Community Assistance, Arts & Special Events agenda hasn't been posted yet.",
+    "The main business is 2027 grant allocations — the Commission works through its averaged scoring sheets in a closed work session, then votes on final dollar amounts for each applicant. Several organizations face additional funding agreement requirements tied to outstanding compliance documents: W9s, IRS 990s and Certificates of Good Standing are still missing for Ah Haa School, Telluride Balloon Rally, Telluride Choral Society, Grace Reins Equine Therapy, Karma Tutors, Rainbow Preschool, San Miguel Watershed, Ski for All, Telluride Lizard Head Hockey Club and True North Youth Program. Those allocations, once approved, go to Town Council for review on February 2, 2027. The Commission also elects its 2027 Chairperson, Vice-Chairperson and a regular member to serve on the Ethics Commission.",
 
   "telluride|2027-01-06|Telluride Housing Authority Subcommittee - Jan 06 2027":
     "The January 6 Telluride Housing Authority Subcommittee agenda hasn't been posted yet.",
@@ -2831,6 +2841,18 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "Chalkboard",
+    source: "Telluride Times",
+    date: "December 31, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "government",
+    copy: "The Norwood area community calendar lists upcoming birthdays and regular meeting schedules for local boards, chambers, and organizations. Recurring services include the Food Pantry (Sundays 3–6 p.m.), Senior Meals (Mondays and Thursdays), Free Legal Aid (second Wednesdays), and pickleball sessions throughout the week.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/norwood_post/article_8d8d3267-033c-4cdf-b3fb-bd0d99f56cd7.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/5d/95da966a-4c0b-46c3-96bd-1d864af66f48/6b2d2adb3cea7.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "Year in review",
     source: "Telluride Times",
     date: "December 31, 2026",
@@ -2908,8 +2930,8 @@ const TELLURIDE_TIMES_ARTICLES = [
     date: "December 31, 2026",
     firstSeen: "2026-12-31",
     newsTopic: "arts-culture",
-    copy: "Telluride Arts is kicking off 2027 with a new home, fresh energy and an ambitious vision for the future. The nonprofit arts service organization has relocated to 150 W. Pacific Ave., unit C, in the prominent corner space across from…",
-    claudeSummary: false,
+    copy: "Telluride Arts has moved to 150 W. Pacific Ave., unit C — a more visible corner spot near the Silverjack Building. The new space will house The Local Shop, rotating exhibitions, artist residencies, grant programs, and public art initiatives. A public open house is set for January 14, 10 a.m. to 5 p.m.",
+    claudeSummary: true,
     href: "https://www.telluridenews.com/news_release/article_700c27eb-8f4b-45e5-948a-66193defe5ab.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/d7/dd7e5e62-506e-46f3-9145-cc70f0a12679/6b2d4139b2254.image.png",
     imgHiRes: true
@@ -2932,8 +2954,8 @@ const TELLURIDE_TIMES_ARTICLES = [
     date: "December 31, 2026",
     firstSeen: "2026-12-31",
     newsTopic: "infrastructure",
-    copy: "The Town of Telluride and the Town of Mountain Village have approved an agreement to establish the Telluride-Mountain Village Sewer Authority. The new authority will oversee the possible development and operation of a new regional wastewater treatment plant to meet…",
-    claudeSummary: false,
+    copy: "Telluride and Mountain Village have created a joint Sewer Authority to plan and potentially build a new regional wastewater treatment plant near Highway 145. The existing plant at Society Turn, built in 1987, needs major upgrades to meet current state standards and future growth. Each town contributes $100K to start; a five-member board will govern it.",
+    claudeSummary: true,
     href: "https://www.telluridenews.com/news_release/article_4ea7c73d-2968-471a-8f46-9c69c89326fa.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
     imgHiRes: true
@@ -3607,6 +3629,17 @@ const TELLURIDE_TIMES_ARTICLES = [
     copy: "",
     href: "https://www.sanmiguelcountyco.gov/CivicAlerts.aspx?aid=1426",
     img: "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=9590"
+  },
+  {
+    title: "Ridgway Sustainability Advisory Board Meeting",
+    source: "Town of Ridgway",
+    date: "January 5, 2027",
+    firstSeen: "2026-12-31",
+    newsTopic: "government",
+    copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
+    claudeSummary: false,
+    href: "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/SAB-Packet---January-5%2C-2027_0.pdf",
+    img: ""
   },
   {
     title: "Notice of Public Hearing for Town of Ridgway Wastewater Treatment Plant Renovation Project - January 13, 2027 (Notice dated December 2, 2026)",
@@ -4401,17 +4434,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 })();
 
 const KOTO_COMMUNITY_EVENTS = [
-  {
-    title: "Drop in Ping Pong at WPL",
-    link: "https://koto.org/event/drop-in-ping-pong-at-wpl/2026-12-31/",
-    description: "Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you're a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed – just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estará instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego clásico con familia y amigos. No necesita registrarse – ¡simplemente venga!",
-    pubDate: "2026-12-31T10:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Wilkinson Public Library, Telluride",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/dec-7.png"
-  },
   {
     title: "New Years Eve Dance Party",
     link: "https://koto.org/event/new-years-eve-dance-party/",
@@ -6259,7 +6281,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/senior-lunch-by-neighbor-to-neighbor",
     description: "Senior Lunch Every Monday Seniors meet to share a wonderful lunch, have a chance to socialize and enjoy an entertaining program. Transportation is provided. Neighbor to Neighbor, 970-325-4586.",
     pubDate: "2027-01-04T19:00:00.000Z",
-    endDate: "2027-02-22",
+    endDate: "2027-03-01",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -7044,9 +7066,9 @@ const NORWOOD_EVENTS = [
 
 const MOUNTAIN_VILLAGE_EVENTS = [
   {
-    title: "New Year’s Eve Fireworks",
+    title: "New Year’s Eve Fireworks & Torchlight Parade",
     link: "https://townofmountainvillage.com/explore/events/all-events/new-years-eve-torchlight-parade/",
-    description: "Ring in 2027 with fireworks from the Lift 4 area at 6:30 p.m. Fireworks are best viewed from the Mountain Village Center.",
+    description: "Telluride's annual New Year's Eve celebration in Mountain Village features a torchlight parade from the Lift 4 area and a fireworks display to welcome the new year. The torchlight parade takes place on the Mountain Village side.",
     pubDate: "2026-12-31T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7152,6 +7174,17 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
+  },
+  {
+    title: "Dry January: Pop Line Dance!",
+    link: "https://townofmountainvillage.com/explore/events/all-events/dry-january-pop-line-dance/",
+    description: "A free sober social hosted by SHOW Bar and San Miguel Resource Center at the Sheridan Opera House SHOW Bar, part of a series of Dry January events celebrating alcohol-free community connection. This gathering features pop line dancing as the activity for the evening.",
+    pubDate: "2027-01-14T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50497/mountain_village_event_images_copy.jpg"
   },
   {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
@@ -7284,6 +7317,17 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     category: "Community Event",
     location: "Mountain Village, CO",
     imageUrl: "https://townofmountainvillage.com/site/assets/files/50331/jan30-mark-farina.jpg"
+  },
+  {
+    title: "Lettuce Live at Club Red",
+    link: "https://townofmountainvillage.com/explore/events/all-events/lettuce-live-at-club-red/",
+    description: "Beyond the Groove & TMVOA Present GRAMMY-nominated six-piece funk outfit Lettuce live at Club Red.",
+    pubDate: "2027-01-30T12:00:00.000Z",
+    source: "mv",
+    sourceLabel: "Mountain Village",
+    category: "Community Event",
+    location: "Mountain Village, CO",
+    imageUrl: "https://townofmountainvillage.com/site/assets/files/50469/lettuce_1800x1200px.png"
   }
 ];
 
@@ -7600,6 +7644,18 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/65081/logo-for-dry-january-at-the-show-bar-wordmark-e1796939125623.800x533.webp"
+  },
+  {
+    title: "Telluride Gold Kings",
+    link: "https://www.telluride.com/event/telluride-gold-kings/",
+    description: "The Telluride Gold Kings play at the Sheridan Historic Bar from 6pm to 8pm. Free admission.",
+    pubDate: "2027-01-07",
+    endDate: "2027-03-25",
+    source: "telluride-com",
+    sourceLabel: "Telluride.com",
+    category: "Community Event",
+    location: "Telluride, CO",
+    imageUrl: "https://www.telluride.com/site/assets/files/58285/download_9.800x533.webp"
   },
   {
     title: "Teton Gravity Research&#039;s \"Actually, It Is Rocket Science\"",
@@ -9891,7 +9947,7 @@ const TELLURIDE_BOARD_MEETINGS = [
     agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8451",
     hasAgenda: false,
     location: "Rebekah Hall, 113 W Columbia Ave",
-    time: "3:00 PM",
+    time: "11:00 AM",
     civicwebId: 8451
   },
   {

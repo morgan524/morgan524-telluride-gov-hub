@@ -1,10 +1,14 @@
 {
-  "hash": "84739235d8c59ae13d3ac3d0cedf6bca224ed039",
-  "lede": "The most concrete thing on the government calendar this week is Tuesday's Ecology Commission meeting, where commissioners will dig into recommended updates to Telluride's 2022 Climate Action Plan across six focus areas — buildings, transportation, natural systems, and more — as the town works toward a 2027 revision. Most other boards, including the County Commissioners, Housing Authority, and Arts Commission, haven't posted agendas yet. On the community side, New Year's Eve brings the Torchlight Parade and fireworks, and the holiday weekend fills out with live music and yoga through the first days of January.",
+  "hash": "7abacab6b125d0a83a2ce468780d48cfa5f14f34",
+  "lede": "The most consequential meeting this week is Tuesday's arts grant vote, where the Commission for Community Assistance, Arts & Special Events finalizes 2027 dollar amounts for local organizations — and several applicants are still missing compliance documents like W9s, IRS 990s, and Certificates of Good Standing, which could affect their awards. The Ecology Commission also meets Tuesday to work through proposed updates to the town's Climate Action Plan across six focus areas, aiming toward a 2027 revision. Meanwhile, New Year's Eve brings the torchlight parade and fireworks, plus music at The Alibi and around town.",
   "notable": [
     {
+      "id": 2,
+      "stake": "Commission votes final 2027 grant dollars; compliance gaps may cost some orgs funding."
+    },
+    {
       "id": 4,
-      "stake": "Commissioners review proposed updates to Telluride's Climate Action Plan across six policy areas."
+      "stake": "Proposed Climate Action Plan updates across six areas open for review before 2027 revision."
     }
   ]
 }

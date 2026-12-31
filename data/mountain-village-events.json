@@ -1,8 +1,8 @@
 [
   {
-    "title": "New Year’s Eve Fireworks",
+    "title": "New Year’s Eve Fireworks & Torchlight Parade",
     "link": "https://townofmountainvillage.com/explore/events/all-events/new-years-eve-torchlight-parade/",
-    "description": "Ring in 2027 with fireworks from the Lift 4 area at 6:30 p.m. Fireworks are best viewed from the Mountain Village Center.",
+    "description": "Telluride's annual New Year's Eve celebration in Mountain Village features a torchlight parade from the Lift 4 area and a fireworks display to welcome the new year. The torchlight parade takes place on the Mountain Village side.",
     "pubDate": "2026-12-31T12:00:00.000Z",
     "source": "mv",
     "sourceLabel": "Mountain Village",
@@ -108,6 +108,17 @@
     "category": "Community Event",
     "location": "Mountain Village, CO",
     "imageUrl": "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
+  },
+  {
+    "title": "Dry January: Pop Line Dance!",
+    "link": "https://townofmountainvillage.com/explore/events/all-events/dry-january-pop-line-dance/",
+    "description": "A free sober social hosted by SHOW Bar and San Miguel Resource Center at the Sheridan Opera House SHOW Bar, part of a series of Dry January events celebrating alcohol-free community connection. This gathering features pop line dancing as the activity for the evening.",
+    "pubDate": "2027-01-14T12:00:00.000Z",
+    "source": "mv",
+    "sourceLabel": "Mountain Village",
+    "category": "Community Event",
+    "location": "Mountain Village, CO",
+    "imageUrl": "https://townofmountainvillage.com/site/assets/files/50497/mountain_village_event_images_copy.jpg"
   },
   {
     "title": "Mind Blown Telluride: Magic with Ty Gallenbeck",
@@ -240,5 +251,16 @@
     "category": "Community Event",
     "location": "Mountain Village, CO",
     "imageUrl": "https://townofmountainvillage.com/site/assets/files/50331/jan30-mark-farina.jpg"
+  },
+  {
+    "title": "Lettuce Live at Club Red",
+    "link": "https://townofmountainvillage.com/explore/events/all-events/lettuce-live-at-club-red/",
+    "description": "Beyond the Groove & TMVOA Present GRAMMY-nominated six-piece funk outfit Lettuce live at Club Red.",
+    "pubDate": "2027-01-30T12:00:00.000Z",
+    "source": "mv",
+    "sourceLabel": "Mountain Village",
+    "category": "Community Event",
+    "location": "Mountain Village, CO",
+    "imageUrl": "https://townofmountainvillage.com/site/assets/files/50469/lettuce_1800x1200px.png"
   }
 ]

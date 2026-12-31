@@ -416,11 +416,10 @@ const MV_CACHED_DATA = [
     time: "10:00 AM - 3:00 PM",
     title: "Design Review Board",
     board: "drb",
-    agendaUrl: null,
-    packetUrl: null,
+    agendaUrl: "https://townofmountainvillage.com/site/assets/files/50513/january_7-_2027_design_review_board_meeting_agenda.pdf",
+    packetUrl: "https://townofmountainvillage.com/site/assets/files/50522/january_7-_2027_design_review_board_meeting_packet.pdf",
     special: false,
-    location: "Town Hall, 455 Mountain Village Blvd, Suite A",
-    note: "Agenda typically posted the Friday before."
+    location: "Town Hall, 455 Mountain Village Blvd, Suite A"
   },
   {
     date: "January 21, 2027",

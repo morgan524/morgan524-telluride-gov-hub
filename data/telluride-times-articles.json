@@ -1,5 +1,17 @@
 [
   {
+    "title": "Chalkboard",
+    "source": "Telluride Times",
+    "date": "December 31, 2026",
+    "firstSeen": "2026-12-31",
+    "newsTopic": "government",
+    "copy": "The Norwood area community calendar lists upcoming birthdays and regular meeting schedules for local boards, chambers, and organizations. Recurring services include the Food Pantry (Sundays 3–6 p.m.), Senior Meals (Mondays and Thursdays), Free Legal Aid (second Wednesdays), and pickleball sessions throughout the week.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/norwood_post/article_8d8d3267-033c-4cdf-b3fb-bd0d99f56cd7.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/5d/95da966a-4c0b-46c3-96bd-1d864af66f48/6b2d2adb3cea7.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "Year in review",
     "source": "Telluride Times",
     "date": "December 31, 2026",
@@ -77,8 +89,8 @@
     "date": "December 31, 2026",
     "firstSeen": "2026-12-31",
     "newsTopic": "arts-culture",
-    "copy": "Telluride Arts is kicking off 2027 with a new home, fresh energy and an ambitious vision for the future. The nonprofit arts service organization has relocated to 150 W. Pacific Ave., unit C, in the prominent corner space across from…",
-    "claudeSummary": false,
+    "copy": "Telluride Arts has moved to 150 W. Pacific Ave., unit C — a more visible corner spot near the Silverjack Building. The new space will house The Local Shop, rotating exhibitions, artist residencies, grant programs, and public art initiatives. A public open house is set for January 14, 10 a.m. to 5 p.m.",
+    "claudeSummary": true,
     "href": "https://www.telluridenews.com/news_release/article_700c27eb-8f4b-45e5-948a-66193defe5ab.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/d7/dd7e5e62-506e-46f3-9145-cc70f0a12679/6b2d4139b2254.image.png",
     "imgHiRes": true
@@ -101,8 +113,8 @@
     "date": "December 31, 2026",
     "firstSeen": "2026-12-31",
     "newsTopic": "infrastructure",
-    "copy": "The Town of Telluride and the Town of Mountain Village have approved an agreement to establish the Telluride-Mountain Village Sewer Authority. The new authority will oversee the possible development and operation of a new regional wastewater treatment plant to meet…",
-    "claudeSummary": false,
+    "copy": "Telluride and Mountain Village have created a joint Sewer Authority to plan and potentially build a new regional wastewater treatment plant near Highway 145. The existing plant at Society Turn, built in 1987, needs major upgrades to meet current state standards and future growth. Each town contributes $100K to start; a five-member board will govern it.",
+    "claudeSummary": true,
     "href": "https://www.telluridenews.com/news_release/article_4ea7c73d-2968-471a-8f46-9c69c89326fa.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
     "imgHiRes": true
@@ -776,6 +788,17 @@
     "copy": "",
     "href": "https://www.sanmiguelcountyco.gov/CivicAlerts.aspx?aid=1426",
     "img": "https://www.sanmiguelcountyco.gov/ImageRepository/Document?documentID=9590"
+  },
+  {
+    "title": "Ridgway Sustainability Advisory Board Meeting",
+    "source": "Town of Ridgway",
+    "date": "January 5, 2027",
+    "firstSeen": "2026-12-31",
+    "newsTopic": "government",
+    "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
+    "claudeSummary": false,
+    "href": "https://townofridgway.colorado.gov/sites/g/files/lrnvjt1246/files/documents/SAB-Packet---January-5%2C-2027_0.pdf",
+    "img": ""
   },
   {
     "title": "Notice of Public Hearing for Town of Ridgway Wastewater Treatment Plant Renovation Project - January 13, 2027 (Notice dated December 2, 2026)",
