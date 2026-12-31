@@ -6,22 +6,8 @@
     <atom:link href="https://livabletelluride.org/feed-arts.xml" rel="self" type="application/rss+xml" />
     <description>Concerts, film, theater, gallery openings, and festivals — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:11:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:24:14 GMT</lastBuildDate>
     <ttl>360</ttl>
-    <item>
-      <title>[Wed, Dec 30] Augment Music Series - Corey Hooker</title>
-      <link>https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-1</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/augment%20music%20series%20corey%7C2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://1v09t9hszk.ucarecd.net/af00a52d-b87f-4715-aa1a-0b6463e6ab34/" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 The Alibi
-📍 The Alibi • Telluride, CO
-🕒 7:00 PM
-
-A free Wednesday night live music show at The Alibi, presented as part of the ongoing Augment Music Series in collaboration with the venue. Corey Hooker performs as part of the Local Wednesdays concert series.]]></description>
-      <media:content url="https://1v09t9hszk.ucarecd.net/af00a52d-b87f-4715-aa1a-0b6463e6ab34/" medium="image" />
-      <category>Community Event</category>
-      <category>The Alibi</category>
-    </item>
     <item>
       <title>[Thu, Dec 31] Mascolo - NYE DJ Set</title>
       <link>https://www.alibitelluride.com/calendar#eca-event=mascolo-nye-dj-set</link>
@@ -31,7 +17,7 @@ A free Wednesday night live music show at The Alibi, presented as part of the on
 📍 The Alibi • Telluride, CO
 🕒 8:30 PM
 
-Mascolo, a French-American vocalist, multi-instrumentalist, and producer, takes the decks at The Alibi for a New Year's Eve DJ set. The night offers a live music sendoff to 2026 at one of Telluride's beloved local venues.]]></description>
+Mascolo is a French-American vocalist, multi-instrumentalist, and producer. His ...]]></description>
       <media:content url="https://1v09t9hszk.ucarecd.net/c5b3912c-a04e-4a42-b283-66695bb266a4/-/crop/2922x1168/0,1910/-/preview/" medium="image" />
       <category>Community Event</category>
       <category>The Alibi</category>
@@ -58,7 +44,7 @@ Elinoff Gallery is having a blowout party and sale! Come dressed to impress in y
 📍 The Alibi • Telluride, CO
 🕒 9:00 PM
 
-Red Mountain Revival, a Blues and Rock band based in the San Juan Range, takes the stage at The Alibi on New Year's night. The local outfit brings their regional roots to one of Telluride's favorite live music venues for a late evening performance.]]></description>
+Red Mountain Revival is a San Juan Range based Blues and Rock band hailing from ...]]></description>
       <category>Community Event</category>
       <category>The Alibi</category>
     </item>
@@ -84,7 +70,7 @@ RING IN THE NEW YEAR AT THE ADOBE INN. DJ BLANCH AND FRIENDS ON THE DECKS, SURRE
 📍 The Alibi • Telluride, CO
 🕒 9:00 PM
 
-Gathr is a Telluride-based music project, and this event brings their sounds to The Alibi alongside a vinyl DJ set from Ennio Skoto. The night offers an intimate live music experience rooted in the local creative community.]]></description>
+What started as an idea between two friends has grown into Gathr, a Telluride-ba...]]></description>
       <media:content url="https://1v09t9hszk.ucarecd.net/25da2e81-4afb-4cf6-ab84-dac107864207/-/crop/3072x768/0,3298/-/preview/" medium="image" />
       <category>Community Event</category>
       <category>The Alibi</category>
@@ -116,6 +102,19 @@ Move, breathe, and energize in this dynamic bilingual class, led by Lauren Norto
       <category>KOTO</category>
     </item>
     <item>
+      <title>[Sun, Jan 3] Drop in Tech Time w/Oliver</title>
+      <link>https://koto.org/event/drop-in-tech-time-w-oliver/2027-01-03/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/drop%20in%20tech%20time%7C2027-01-03</guid>
+      <pubDate>Sun, 03 Jan 2027 20:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/tech-time-2.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
+📍 Wilkinson Public Library, Telluride
+
+Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! Pásate por el 2º piso para Tech Time con Oliver (habla español) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnología (teléfonos, tabletas, computadoras portátiles, correo electrónico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras portátiles que nuestros usuarios pueden rentar, así como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electrónicos, audiolibros, películas, música, revistas y más]]></description>
+      <media:content url="https://koto.org/wp-content/uploads/2026/12/tech-time-2.png" medium="image" />
+      <category>Community Event</category>
+      <category>KOTO</category>
+    </item>
+    <item>
       <title>[Meeting] Ouray City Council Regular Meeting — 2027-01-04</title>
       <link>https://meetings.boardbook.org/Public/Organization/2503</link>
       <guid isPermaLink="false">https://livabletelluride.org/meeting/ouraycity%7C2027-01-04%7COuray%20City%20Council%20Regular%20Meeting</guid>
@@ -138,6 +137,91 @@ Join us every Monday for "Savvy Seniors," an exciting and interactive class desi
       <media:content url="https://koto.org/wp-content/uploads/2026/12/JAN-SAVVY-2.png" medium="image" />
       <category>Community Event</category>
       <category>KOTO</category>
+    </item>
+    <item>
+      <title>[Tue, Jan 5] The Stews</title>
+      <link>https://www.telluride.com/event/the-stews/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/the%20stews%7C2027-01-05</guid>
+      <pubDate>Tue, 05 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/64588/screenshot_2026-12-03_at_11_44_38_am.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
+📍 Telluride, CO
+
+TMVOA is bringing even more live music to Mountain Village this winter with three special Tips Up bonus shows! The …]]></description>
+      <media:content url="https://www.telluride.com/site/assets/files/64588/screenshot_2026-12-03_at_11_44_38_am.800x533.webp" medium="image" />
+      <category>Community Event</category>
+      <category>Telluride.com</category>
+    </item>
+    <item>
+      <title>[Tue, Jan 5] Augment Music at the SHOW Bar</title>
+      <link>https://www.telluride.com/event/augment-music-at-the-show-bar/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/augment%20music%20at%20the%7C2027-01-05</guid>
+      <pubDate>Tue, 05 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/64385/3.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
+📍 Telluride, CO
+
+The Sheridan Arts Foundation is teaming up with Augment Music to present four free evenings of live music at SHOW Bar …]]></description>
+      <media:content url="https://www.telluride.com/site/assets/files/64385/3.800x533.webp" medium="image" />
+      <category>Community Event</category>
+      <category>Telluride.com</category>
+    </item>
+    <item>
+      <title>[Tue, Jan 5] Gather and Grieve: Grief Support Group</title>
+      <link>https://koto.org/event/gather-and-grieve-grief-support-group/2027-01-04/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/gather%20and%20grieve%20grief%7C2027-01-05</guid>
+      <pubDate>Tue, 05 Jan 2027 00:30:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/10/gather-and-grieve.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
+📍 Wilkinson Public Library, Telluride
+
+This is a closed grief support group that offers a compassionate, welcoming, and confidential space for individuals navigating the many emotions and experiences of grief. In a supportive environment, members can share their stories, honor their losses, and connect with others who understand the complexities of the grieving process without fear of judgment or pressure to move forward before they are ready. Through gentle conversation, shared experiences, and creative outlets such as art, journaling, music, poetry, and other expressive activities, participants are invited to explore their feelings, honor their loved ones, and discover meaningful ways to express what words alone cannot always capture. As a closed group, membership remains consistent throughout the group experience, allowing trust, connection, and a sense of safety to develop over time. Each person is encouraged to participate at their own pace, with the freedom to share, create, listen, or simply be present. …]]></description>
+      <media:content url="https://koto.org/wp-content/uploads/2026/10/gather-and-grieve.png" medium="image" />
+      <category>Community Event</category>
+      <category>KOTO</category>
+    </item>
+    <item>
+      <title>[Meeting] Board of County Commissioners Meeting — 2027-01-06</title>
+      <link>https://livabletelluride.org/gov-hub.html</link>
+      <guid isPermaLink="false">https://livabletelluride.org/meeting/county%7C2027-01-06%7CBoard%20of%20County%20Commissioners%20Meeting</guid>
+      <pubDate>Wed, 06 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[San Miguel County • 2027-01-06
+
+The January 6 agenda hasn't been posted yet.]]></description>
+      <category>Meeting</category>
+      <category>San Miguel County</category>
+    </item>
+    <item>
+      <title>[Meeting] Commission for Community Assistance, Arts &amp; Special Events - Jan 06 2027 — 2027-01-06</title>
+      <link>https://livabletelluride.org/gov-hub.html</link>
+      <guid isPermaLink="false">https://livabletelluride.org/meeting/telluride%7C2027-01-06%7CCommission%20for%20Community%20Assistance%2C%20Arts%20%26%20Special%20Events%20-%20Jan%2006%202027</guid>
+      <pubDate>Wed, 06 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[Town of Telluride • 2027-01-06
+
+The January 6 Commission for Community Assistance, Arts & Special Events agenda hasn't been posted yet.]]></description>
+      <category>Meeting</category>
+      <category>Town of Telluride</category>
+    </item>
+    <item>
+      <title>[Meeting] Telluride Housing Authority Subcommittee - Jan 06 2027 — 2027-01-06</title>
+      <link>https://livabletelluride.org/gov-hub.html</link>
+      <guid isPermaLink="false">https://livabletelluride.org/meeting/telluride%7C2027-01-06%7CTelluride%20Housing%20Authority%20Subcommittee%20-%20Jan%2006%202027</guid>
+      <pubDate>Wed, 06 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[Town of Telluride • 2027-01-06
+
+The January 6 Telluride Housing Authority Subcommittee agenda hasn't been posted yet.]]></description>
+      <category>Meeting</category>
+      <category>Town of Telluride</category>
+    </item>
+    <item>
+      <title>⚡ [Meeting] Ecology Commission - Jan 06 2027 — 2027-01-06</title>
+      <link>https://livabletelluride.org/gov-hub.html</link>
+      <guid isPermaLink="false">https://livabletelluride.org/meeting/telluride%7C2027-01-06%7CEcology%20Commission%20-%20Jan%2006%202027</guid>
+      <pubDate>Wed, 06 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[Town of Telluride • 2027-01-06
+
+The Ecology Commission meets to review recommended updates to the town's 2022 Climate Action Plan (CAP), working toward a 2027 revision. The draft documents circulated before the meeting propose changes across six focus areas — municipal operations, buildings and energy, transportation and land use, materials and consumption, natural systems and water, and community resilience — with a goal of carbon neutrality by 2040. The commission will also select a new chair and vice chair for the coming year.
+
+⚡ Why it matters: Commissioners review draft Climate Action Plan updates covering six policy areas.]]></description>
+      <category>Meeting</category>
+      <category>Town of Telluride</category>
     </item>
   </channel>
 </rss>

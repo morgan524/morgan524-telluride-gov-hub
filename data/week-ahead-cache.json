@@ -1,5 +1,10 @@
 {
-  "hash": "626d1eadd0f63209dc327189c8e026a6cbac0b4d",
-  "lede": "New Year's Eve is the main event this week, with the Torchlight Parade and Fireworks lighting up Thursday night alongside a full spread of countdowns and live music around town. The days leading up to it have their own rhythm — Corey Hooker at the Alibi Wednesday, a Beastie Boys tribute, crafts and ping pong at the library, and the stretch from January 1st through the 4th winds down gently with yoga, a Garcia tribute, and community gatherings at KOTO.",
-  "notable": []
+  "hash": "c1010ee00ec68e6500d56bbccbd608959cf603c6",
+  "lede": "The one meeting worth circling this week is the Ecology Commission on January 6, where commissioners will dig into recommended updates to Telluride's Climate Action Plan across six areas — buildings, transportation, natural systems, and more — as the town works toward a 2027 revision. The rest of the government calendar is quiet, with the Board of County Commissioners, Housing Authority Subcommittee, and Arts Commission all heading into the week without posted agendas. On the social side, the valley is rolling straight from New Year's Eve fireworks and torchlight into a full week of live music, yoga, and community gatherings.",
+  "notable": [
+    {
+      "id": 4,
+      "stake": "Commissioners review draft Climate Action Plan updates covering six policy areas."
+    }
+  ]
 }

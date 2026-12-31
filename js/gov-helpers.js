@@ -318,7 +318,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"1f577e951aaf55d2"},
 
   "telluride|2027-01-06|Commission for Community Assistance, Arts & Special Events - Jan 06 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8420","sv":4,"ph":"e75d0b5484f3327f"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8420","sv":4,"ph":"7f8b529c034451e9"},
 
   "telluride|2027-01-06|Telluride Housing Authority Subcommittee - Jan 06 2027":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8434","sv":4,"ph":"29b1f0abf8c40c8d"},
@@ -402,10 +402,10 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "telluride|2027-01-20|Parks & Recreation Commission - Jan 20 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8439","sv":4,"ph":"d76efecd71d0d9bc"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8439","sv":4,"ph":"007d41e1ce0d826c"},
 
   "telluride|2027-01-20|Historic & Architectural Review Commission - Jan 20 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8436","sv":4,"ph":"68883fc2ae2d2472"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8436","sv":4,"ph":"569997ec6a8dc71b"},
 
   "telluride|2027-01-20|Historic & Architectural Review Commission Chair - Jan 20 2027":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8437","sv":4,"ph":"ca50956a2469180f"},
@@ -423,7 +423,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"1ff606174e68cca5"},
 
   "telluride|2027-01-27|Historic & Architectural Review Commission - Jan 27 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8395","sv":4,"ph":"ce3faa0af71a7497"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8395","sv":4,"ph":"a0f58fc256df2da9"},
 
   "telluride|2027-01-27|Historic & Architectural Review Commission Chair - Jan 27 2027":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8394","sv":4,"ph":"d0f2dddc44c20c92"},
@@ -438,7 +438,7 @@ const MEETING_AGENDA_META = {
     {"sv":4,"ph":"b858cb282617fb09"},
 
   "telluride|2027-01-28|Planning & Zoning Commission - Jan 28 2027":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8371","sv":4,"ph":"c204a9686aeec586"},
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8371","sv":4,"ph":"17b6baff5b1323c6"},
 
   "telluride|2027-01-28|Planning & Zoning Commission Chair - Jan 28 2027":
     {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8370","sv":4,"ph":"ebb3bd39a23cee8a"},
@@ -766,6 +766,16 @@ const MEETING_PREVIEWS = {
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
+    title: "Reminder: Holy Day, First Friday and Adoration",
+    source: "St. Patrick's Catholic Church",
+    sourceKey: "stpatricks",
+    date: "December 31, 2026",
+    newsTopic: "community",
+    copy: "Just a friendly reminder of the upcoming events:December 31-No 8:30 am Mass or Holy Adoration-5:30 pm Vigil Holy Mass (fulfills the Holy Day of Obligation requirement.)January 1-Solemnity of Mary, the Holy Mother of God/First Friday8:30 am- Holy Adorat...",
+    href: "https://stpatrickstelluride.com/2026/parish-news/reminder-holy-day-first-friday-and-adoration/",
+    img: ""
+  },
+  {
     title: "Parish bulletin for December 27",
     source: "St. Patrick's Catholic Church",
     sourceKey: "stpatricks",
@@ -773,6 +783,106 @@ const REGIONAL_NEWS_ARTICLES = [
     newsTopic: "community",
     copy: "Merry Christmas! May the joy of this season fill your hearts! As we finish the calendar year of 2026 and begin the Year of Grace 2027, we are thankful to our Heavenly Father for all blessings and graces he bestowed upon us, our loved ones, and our...",
     href: "https://stpatrickstelluride.com/2026/parish-news/parish-bulletin-for-december-27/",
+    img: ""
+  },
+  {
+    title: "‘We just did what we had to do to make it happen’",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "community",
+    copy: "Taking a break from cleaning out her office, Pam Kraft allowed herself a moment to marvel at the intricate handwriting in Ridgway’s historic meeting minutes and founding documents — something she rarely had time to do during her 30 years as the town’s clerk and treasurer. When she took over the posi",
+    href: "https://www.ouraynews.com/2026/12/23/just-make-happen/?ta_paidstory",
+    img: ""
+  },
+  {
+    title: "Done deal: Ridgway Fire takes charge of EMS services",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "public-safety",
+    copy: "After a few last-minute delays, the Ridgway Fire Protection District board of directors signed an agreement Monday morning to take over Ouray County Emergency Medical Services starting Jan. 1. Ridgway Fire will continue providing fire response within the district, but will now provide EMS services c",
+    href: "https://www.ouraynews.com/2026/12/23/done-deal-ridgway-fire-takes-charge-ems-services/?ta_paidstory",
+    img: ""
+  },
+  {
+    title: "County manager, attorney score high on reviews",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "government",
+    copy: "Ouray County commissioners gave County Manager Antonio Mendez high marks in his first annual performance review as county manager, with some constructive feedback. Commissioners gave him a perfect 10 for initiative, integrity, analytic skills and problem assessment, and strategic leadership. They ga",
+    href: "https://www.ouraynews.com/2026/12/23/county-manager-attorney-score-high-reviews/?ta_paidstory",
+    img: ""
+  },
+  {
+    title: "County hikes various fees",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "land-use",
+    copy: "Ouray County commissioners increased various fees for county services last week, including a 29% hike for building permit fees to keep up with inflation. The changes were based on recommendations from Planning Director Mark Castrodale and the Land Use Department. Land use fees increased 6.4% to refl",
+    href: "https://www.ouraynews.com/2026/12/23/county-hikes-various-fees/?ta_paidstory",
+    img: ""
+  },
+  {
+    title: "City OKs regs for psychedelic mushroom businesses",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "government",
+    copy: "The city of Ouray will let natural medicine healing centers operate on Main Street and other specific areas, allowing licensed businesses to administer psychedelic mushrooms. The city council gave initial approval to the ordinance on Monday night, after receiving recommendations to OK it from the ci",
+    href: "https://www.ouraynews.com/2026/12/23/city-oks-regs-psychedelic-mushroom-businesses/?ta_paidstory",
+    img: ""
+  },
+  {
+    title: "Looking Back",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "infrastructure",
+    copy: "60 Years Ago December 22, 1966 Real estate for sale: Between 25 and 30 acres of land located four miles north of Ouray on Highway 550. $35,000; 29% down; balance over 5 years. Excellent water rights. Write Box 35, Ridgway, Colo. 50 Years Ago December 23, 1976 The election to approve the repayment co",
+    href: "https://www.ouraynews.com/2026/12/23/looking-back-20261224-0406-082665/",
+    img: ""
+  },
+  {
+    title: "After white Christmas, what will winter bring?",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "community",
+    copy: "It should be the proverbial white Christmas in the San Juans this Friday, thanks to three weeks of snowstorms and chilly days and nights. Ouray’s surrounding peaks and ridges are brilliantly white, giving hope for a normal winter season and drought-busting snowpack. Also spectacular is the Sneffels ",
+    href: "https://www.ouraynews.com/2026/12/23/white-christmas-will-winter-bring/",
+    img: ""
+  },
+  {
+    title: "Ouray County Peacejam",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "arts-culture",
+    copy: "Editor s note: The Ouray County Plaindealer is continuing its tradition of featuring nonprofit organizations based in Ouray County, serving Ouray County in a series of profiles called Season of Sharing. The purpose is to highlight the meaningful work these organizations perform and let the community",
+    href: "https://www.ouraynews.com/2026/12/23/ouray-county-peacejam-20261224-0408-531849/",
+    img: ""
+  },
+  {
+    title: "Fortuna Tierra Club",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "education",
+    copy: "Year established as a nonprofit: 1970 What does your organization do for Ouray County? Fortuna Tierra Club is a philanthropic women s organization that fundraises for scholarships and grants for teachers, which started in 1970 on north Log Hill Mesa. We hold the Log Hill Hustle on the Sunday before ",
+    href: "https://www.ouraynews.com/2026/12/23/fortuna-tierra-club-20261224-0409-050693/",
+    img: ""
+  },
+  {
+    title: "‘Everyone should have a coach Craig in their life’",
+    source: "Ouray County Plaindealer",
+    sourceKey: "ouray-plaindealer",
+    date: "December 24, 2026",
+    newsTopic: "education",
+    copy: "Four years ago, as the Supertramp song goes, Craig Kaminsky was “like a king without a castle” — essentially, a coach without a team. After seven consecutive seasons directing the Ouray High School girls’ basketball squad, he faced a deserted roster for the subsequent campaign that featured one lone",
+    href: "https://www.ouraynews.com/2026/12/23/everyone-coach-craig-life/?ta_paidstory",
     img: ""
   },
   {
@@ -809,7 +919,7 @@ const ENGAGE_MEETINGS = [
     dateUrl: "https://engagetelluride.org/wayfinding-project/widgets/79287/key_dates#43459"
   }
 ];         // Engage Telluride project key dates
-const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-30';
+const MANUAL_SUMMARIES_CACHE_DATE = '2026-12-31';
 const LEGAL_NOTICES_CACHE_DATE = '2026-12-29';
 
 const MANUAL_SUMMARIES = {
@@ -1072,7 +1182,7 @@ const MANUAL_SUMMARIES = {
     "The January 20 Parks & Recreation Commission agenda hasn't been posted yet.",
 
   "telluride|2027-01-20|Historic & Architectural Review Commission - Jan 20 2027":
-    "The January 20 Historic and Architectural Review Commission (HARC) agenda hasn't been posted yet.",
+    "The January 20 Historic and Architectural Review Commission agenda hasn't been posted yet.",
 
   "telluride|2027-01-20|Historic & Architectural Review Commission Chair - Jan 20 2027":
     "The January 20 Historic and Architectural Review Commission Chair agenda hasn't been posted yet.",
@@ -1090,7 +1200,7 @@ const MANUAL_SUMMARIES = {
     "The January 25 Open Space Commission agenda hasn't been posted yet.",
 
   "telluride|2027-01-27|Historic & Architectural Review Commission - Jan 27 2027":
-    "The January 27 Historic and Architectural Review Commission agenda hasn't been posted yet.",
+    "The January 27 Historic and Architectural Review Commission (HARC) agenda hasn't been posted yet.",
 
   "telluride|2027-01-27|Historic & Architectural Review Commission Chair - Jan 27 2027":
     "The January 27 Historic and Architectural Review Commission Chair agenda hasn't been posted yet.",
@@ -2721,6 +2831,18 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "Sharing the mountain joy at High Camp Hut",
+    source: "Telluride Times",
+    date: "December 30, 2026",
+    firstSeen: "2026-12-31",
+    newsTopic: "community",
+    copy: "High Camp Hut, a solar-powered, off-grid lodge at 11,000 feet in the San Juans, welcomed 750 guests in 2024 through the nonprofit Friends of High Camp. Andy Shoff recently took over as executive director, with plans to expand youth programs, community partnerships, and winter access in 2027.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/arts_and_entertainment/article_006f0161-03b8-401b-906b-b09e6dbd1a8e.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/6d/06de0222-dc29-4602-a0fd-0fc9cea6b816/6b2d3982778f4.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "Table for 10 at 11,300 feet",
     source: "Telluride Times",
     date: "December 30, 2026",
@@ -3314,57 +3436,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "Heart rocks: evidence of the love that surrounds us",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "community",
-    copy: "A Telluride Times writer shares a personal piece about collecting heart-shaped rocks gifted by her children from their mountain adventures, and the recent loss of her closest friend of 42 years to cancer. It's a quiet, intimate reflection on love, grief, and the small things that carry meaning.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/opinion/columnists/article_6de3e982-b2db-4ccb-8bf4-d1aa4fad6ecc.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/3/21/321a96c9-def9-4ec6-ae2e-a01e75be7829/6b1fdbd651b7f.image.jpg",
-    isLetter: true,
-    imgHiRes: true
-  },
-  {
-    title: "Adorn the Angel Tree",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "recreation",
-    copy: "The community Angel Tree at Placerville Park, by the schoolhouse, is decorated again this year. Started 23 years ago to honor Cody Simonian and Jessica Craft, the tree grows a little fuller each season. Residents are welcome to hang an ornament in memory of someone they've lost.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/arts_and_entertainment/article_c1e16db7-d968-4ae0-bf80-ef5befaa9c7e.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Fascinating medical mystery tours",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "health",
-    copy: "A local writer spent months puzzling over a persistent bitter taste that made even water unpleasant, chasing down supplements, post-Covid theories, and AI rabbit holes before a routine dental cleaning pointed toward an unexpected connection with jaw dislocations. Sometimes the answers show up where you least expect them.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/opinion/columnists/article_ebc40dc0-8059-4cc7-8541-4b5cb9ee05c4.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/bd/5bdc26c4-6939-48cd-9d14-22c0c20b0eae/6b1fdc4758826.image.jpg",
-    isLetter: true,
-    imgHiRes: true
-  },
-  {
-    title: "Heartbeat of skiing",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "recreation",
-    copy: "Early-season Nordic skiing on the mesa — fresh dusting over thin snow, scrapy stretches, a few stones and pinecones poking through. The kind of morning that reminds you why people live here. Snow needs more layers, but the season's edges are here.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/opinion/columnists/article_59a0fe7c-1e26-41c8-a16b-2cb1af902c8a.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/d4/bd4baee4-58f2-460f-b286-f572c52f0454/6b1fdc076c43c.image.jpg",
-    isLetter: true,
-    imgHiRes: true
-  },
-  {
     title: "'Raised on snow,' a ski instructor’s endless winter",
     source: "Telluride Times",
     date: "December 28, 2026",
@@ -3374,79 +3445,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     claudeSummary: true,
     href: "https://www.telluridenews.com/arts_and_entertainment/article_bcdc27a6-983d-4979-803d-0ccd97bf58cf.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/6/a8/6a85ec6a-cd0e-4104-8de2-f91ce02e07d4/6b2cfbc342fcb.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Dan Gates, Watergate and North American Model of Wildlife Conservation",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "government",
-    copy: "Colorado Trappers and Predator Hunters Association head Dan Gates promoted the failed Right to Hunt ballot measure and has repeatedly made claims about the Polis administration and wildlife science that don't hold up to scrutiny. His invocation of the North American Model of Wildlife Conservation and CPW's scientific credentials has drawn sharp criticism from those who say the agency often follows political pressure over biology.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/opinion/columnists/article_8112a7e0-a213-4072-af20-a2fdec5eb34b.html",
-    img: "",
-    isLetter: true,
-    imgHiRes: true
-  },
-  {
-    title: "Medical transportation available for veterans",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "health",
-    copy: "Veterans in Ouray and San Miguel Counties now have access to free non-emergency medical transportation to VA appointments in Montrose and Grand Junction, running on alternating Wednesdays. Pickup spots in Norwood, Placerville, and Ridgway — rides must be booked online 48 hours ahead with DD-214 or VA letter ready.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news_release/article_ca1a3f61-5288-4117-aa6c-507367b0d3d2.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/a2/ba2d2b9e-970b-4e25-a84c-47d9d7572f3f/6b1fddac9749f.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "‘Tis the season of giving, and generosity helps our animals and people",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "health",
-    copy: "Second Chance Humane Society in Ridgway is an independent nonprofit — no government funding, no national org backing — relying on thrift sales (~65% of costs), grants, and donations to operate year-round. December is their critical fundraising window. They also support community pets through clinics, a pet pantry, and surrender intake.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news_release/article_61490e28-7e24-492b-80bc-b8bb11ff7c8e.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/0/40/0401443d-8883-4334-b89f-9685f84af9b3/6b1fe2b2a2784.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Celebrating Chanukah",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "community",
-    copy: "Over 45 people gathered at Heritage Plaza on Dec. 8 for the fifth annual Chanukah in the Rockies menorah lighting. Rabbi Mendy Hirsch spoke on adding light and meaning, quoting a rabbi lost in the Bondi attack. The crowd sang together and shared donuts, latkes, and kids' crafts.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/arts_and_entertainment/article_9c2b4f8f-4181-4a8a-a32e-cb9754d4020f.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/d2/5d28f9bc-c101-4af9-add5-9f936814da74/6b1fcb39cd309.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Legals and Public Notices for Dec. 17-23, 2026",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "public-safety",
-    copy: "The Telluride Ski Ranches Association has filed a foreclosure action against Kevin and Krista Kirton over Lot 7 in Filing 4A. A sheriff's sale is scheduled for January 6, 2027 at 10 a.m. on the steps of 305 W. Colorado Ave. in Telluride. Cash or certified funds required; notice-to-cure deadline is 15 days prior to sale.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/legals/article_12f96260-d6f2-4250-87f6-6454f44e47b6.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Elisabeth Gick",
-    source: "Telluride Times",
-    date: "December 17, 2026",
-    firstSeen: "2026-12-17",
-    newsTopic: "community",
-    copy: "Elisabeth Gick, who came to Telluride over forty years ago and never left, passed away December 3rd. She ran China Rose Greenhouse, co-founded OtterSpaces Landscape Design, served MountainFilm, and helped preserve the Valley Floor. A celebration of life is planned for this summer — all are welcome.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/obituaries/article_decf39e2-585d-47f0-82b5-3065fcfdb006.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/4/64/464c0b8f-0f96-4975-8918-a385f6b5ac03/6b22ac4cbf073.image.jpg",
     imgHiRes: true
   },
   {
@@ -3479,7 +3477,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Notice of Public Hearing for Town of Ridgway Wastewater Treatment Plant Renovation Project - January 13, 2027 (Notice dated December 2, 2026)",
     source: "Town of Ridgway",
-    date: "December 30, 2026",
+    date: "December 31, 2026",
     firstSeen: "2026-12-22",
     newsTopic: "infrastructure",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3490,7 +3488,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     source: "Town of Ridgway",
-    date: "December 30, 2026",
+    date: "December 31, 2026",
     firstSeen: "2026-12-09",
     newsTopic: "housing",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3690,19 +3688,6 @@ const SMB_FORUM_ARTICLES = [
     claudeSummary: true,
     href: "https://www.sanmiguelbasinforum.com/stories/untitled,138192",
     img: "https://zeta.creativecirclecdn.com/smb/original/20261208-124805-dbc-youth%205.jpeg"
-  },
-  {
-    title: "U.S. loses elimination status of measles; locals may be impacted",
-    source: "San Miguel Basin Forum",
-    sourceKey: "smb",
-    date: "December 1, 2026",
-    firstSeen: "2026-12-01",
-    dateSource: "article",
-    newsTopic: "recreation",
-    copy: "The U.S. lost measles elimination status after cases climbed from 2,289 in 2025 to over 6,000 in 2026, with falling vaccination rates cited as a key factor. Colorado has 27 confirmed cases, 23 in unvaccinated individuals. Nucla's kindergarten MMR rate sits at 78.9% — below the 95% threshold needed for community immunity.",
-    claudeSummary: true,
-    href: "https://www.sanmiguelbasinforum.com/stories/us-loses-elimination-status-of-measles-locals-may-be-impacted,137545",
-    img: ""
   }
 ];
 
@@ -4362,7 +4347,7 @@ const KOTO_COMMUNITY_EVENTS = [
   {
     title: "Drop in Tech Time w/Oliver",
     link: "https://koto.org/event/drop-in-tech-time-w-oliver/2027-01-03/",
-    description: "A free drop-in program at Wilkinson Public Library where Oliver is available on the second floor to answer questions about everyday technology such as phones, tablets, laptops, and email. Visitors can also learn about special library collections available to check out, including Kindles, iPads, and laptops.",
+    description: "Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! Pásate por el 2º piso para Tech Time con Oliver (habla español) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnología (teléfonos, tabletas, computadoras portátiles, correo electrónico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras portátiles que nuestros usuarios pueden rentar, así como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electrónicos, audiolibros, películas, música, revistas y más",
     pubDate: "2027-01-03T13:00:00-07:00",
     source: "koto",
     sourceLabel: "KOTO",
@@ -4492,6 +4477,17 @@ const KOTO_COMMUNITY_EVENTS = [
     imageUrl: ""
   },
   {
+    title: "FREE Improv Workshop with The Fig",
+    link: "https://koto.org/event/free-improv-workshop-with-the-fig/",
+    description: "The Fig is hosting a beginner friendly, low pressure Improv Workshop on Wednesday, January 6th, from 6:30-8:30 p.m. at the Coffee Cowboy General Store.",
+    pubDate: "2027-01-06T18:30:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Coffee Cowboy General Store, Telluride",
+    imageUrl: ""
+  },
+  {
     title: "Yin Yang Yoga w/Miriah",
     link: "https://koto.org/event/yin-yang-yoga-w-miriah/",
     description: "Yin Yang yoga is a combination of Vinyasa Flow (yang) incorporating Hatha and Kundalini with Yin Restorative poses. We'll be warming up with some movement and Vinyasa flow and settle into longer yin restorative poses. Best of both worlds. Bring your own mat if you can; the library has a limited supply. This class is free and open to the public of all skill levels. Donations to the instructor are welcome. Miriah has been local to Telluride area for over ten years and have been teaching yoga for six years. She owns her own herbal business, makes herbal products and co-hosts a weekly podcast. She also is an avid snowboarder, photographer, sticker artist and comedian.",
@@ -4549,7 +4545,7 @@ const KOTO_COMMUNITY_EVENTS = [
   {
     title: "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
     link: "https://koto.org/event/reel-talk-sustainable-seafood-and-healthy-oceans-with-chef-jordan-rubin/",
-    description: "Chef Jordan Rubin — chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai in Portland, Maine, and a Food & Wine 2025 Best New Chef and James Beard Foundation semifinalist — joins Telluride Foundation and Telluride Science for an evening exploring sustainable seafood and ocean health. The event takes place at the Telluride Innovation Center.",
+    description: "Join Telluride Foundation & Telluride Science for an evening with Chef Jordan Rubin of Portland, Maine. He is the chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai. He was named one of Food & Wine’s 2025 Best New Chefs and was a 2025 James Beard Foundation semifinalist for Best Chef Northeast. Chef Rubin will talk about how important it is to know where your fish comes from, how climate change is reshaping fishing, the differences in fish farming, and how to make the responsible choice when buying seafood. This event is free but please register at https://reeltalktelluride.eventbrite.com",
     pubDate: "2027-01-07T18:00:00-07:00",
     source: "koto",
     sourceLabel: "KOTO",
@@ -4659,7 +4655,7 @@ const KOTO_COMMUNITY_EVENTS = [
   {
     title: "Drop in Tech Time w/Oliver",
     link: "https://koto.org/event/drop-in-tech-time-w-oliver/2027-01-10/",
-    description: "A free drop-in program at Wilkinson Public Library where Oliver is available at the second-floor desk to help patrons with technology questions covering phones, tablets, laptops, email, and more. Visitors can also learn about the library's special collections, including Kindles, iPads, and laptops available for checkout.",
+    description: "Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! Pásate por el 2º piso para Tech Time con Oliver (habla español) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnología (teléfonos, tabletas, computadoras portátiles, correo electrónico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras portátiles que nuestros usuarios pueden rentar, así como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electrónicos, audiolibros, películas, música, revistas y más",
     pubDate: "2027-01-10T13:00:00-07:00",
     source: "koto",
     sourceLabel: "KOTO",
@@ -4798,6 +4794,17 @@ const KOTO_COMMUNITY_EVENTS = [
     category: "Community Event",
     location: "Naturita Community Library",
     imageUrl: ""
+  },
+  {
+    title: "Yoga for All w/Jane & Jay",
+    link: "https://koto.org/event/yoga-for-all-w-jane-jay/2027-01-15/",
+    description: "Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv Light. Donations are accepted. All bodies welcome.",
+    pubDate: "2027-01-15T08:30:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Wilkinson Public Library, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/12/wellness-lineup-19.png"
   }
 ];
 
@@ -4855,7 +4862,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Dog • Collie, Border / Cattle Dog, Australian (Red Heeler) • Female",
     firstSeen: "2026-12-22",
     revealDate: "2026-12-27",
-    lastSeen: "2026-12-30"
+    lastSeen: "2026-12-31"
   },
   {
     id: "TEL-A-222",
@@ -4869,7 +4876,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Retriever, Black Labrador • Unknown",
     firstSeen: "2026-12-28",
     revealDate: "2026-12-28",
-    lastSeen: "2026-12-30"
+    lastSeen: "2026-12-31"
   },
   {
     id: "TEL-A-223",
@@ -4883,7 +4890,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Dog • Shepherd, Australian • Male",
     firstSeen: "2026-12-28",
     revealDate: "2026-12-30",
-    lastSeen: "2026-12-30"
+    lastSeen: "2026-12-31"
   }
 ];
 
@@ -4898,7 +4905,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - Corey Hooker",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-1",
-    description: "A free Wednesday night live music show at The Alibi, presented as part of the ongoing Augment Music Series in collaboration with the venue. Corey Hooker performs as part of the Local Wednesdays concert series.",
+    description: "Augment X The Alibi present - Local Wednesdays, Free Show",
     pubDate: "2026-12-30",
     time: "7:00 PM",
     source: "alibi",
@@ -4910,7 +4917,7 @@ const ALIBI_EVENTS = [
   {
     title: "Mascolo - NYE DJ Set",
     link: "https://www.alibitelluride.com/calendar#eca-event=mascolo-nye-dj-set",
-    description: "Mascolo, a French-American vocalist, multi-instrumentalist, and producer, takes the decks at The Alibi for a New Year's Eve DJ set. The night offers a live music sendoff to 2026 at one of Telluride's beloved local venues.",
+    description: "Mascolo is a French-American vocalist, multi-instrumentalist, and producer. His ...",
     pubDate: "2026-12-31",
     time: "8:30 PM",
     source: "alibi",
@@ -4922,7 +4929,7 @@ const ALIBI_EVENTS = [
   {
     title: "Red Mountain Revival",
     link: "https://www.alibitelluride.com/calendar#eca-event=red-mountain-revival-1",
-    description: "Red Mountain Revival, a Blues and Rock band based in the San Juan Range, takes the stage at The Alibi on New Year's night. The local outfit brings their regional roots to one of Telluride's favorite live music venues for a late evening performance.",
+    description: "Red Mountain Revival is a San Juan Range based Blues and Rock band hailing from ...",
     pubDate: "2027-01-01",
     time: "9:00 PM",
     source: "alibi",
@@ -4934,7 +4941,7 @@ const ALIBI_EVENTS = [
   {
     title: "ENNIO SKOTO - GATHR, Vinyl DJ Set",
     link: "https://www.alibitelluride.com/calendar#eca-event=ennio-skoto-gathr-vinyl-dj-set",
-    description: "Gathr is a Telluride-based music project, and this event brings their sounds to The Alibi alongside a vinyl DJ set from Ennio Skoto. The night offers an intimate live music experience rooted in the local creative community.",
+    description: "What started as an idea between two friends has grown into Gathr, a Telluride-ba...",
     pubDate: "2027-01-02",
     time: "9:00 PM",
     source: "alibi",
@@ -4946,7 +4953,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - Jack Haight",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-2",
-    description: "A recurring local music series at The Alibi, Augment Music Series features Jack Haight in a free Wednesday night performance. The show is part of The Alibi's ongoing collaboration with Augment to spotlight live music in Telluride.",
+    description: "Augment X The Alibi present - Local Wednesdays, Free Show",
     pubDate: "2027-01-06",
     time: "7:00 PM",
     source: "alibi",
@@ -4958,7 +4965,7 @@ const ALIBI_EVENTS = [
   {
     title: "Phyphr // Adriance // DolfyPongo",
     link: "https://www.alibitelluride.com/calendar#eca-event=phyphr-adriance-dolfypongo",
-    description: "A late-night live music event at The Alibi featuring three acts — Phyphr, Adriance, and DolfyPongo. Phyphr's sound draws from soul bass, delta blues, and electronic influences, joining the other performers for a night of original music.",
+    description: "Phyphr is creating his own sound that lies between Soul Bass, Delta Blues and Du...",
     pubDate: "2027-01-09",
     time: "9:00 PM",
     source: "alibi",
@@ -4970,7 +4977,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - Nicola's Big Mountain Blues",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-3",
-    description: "Nicola's Big Mountain Blues brings a blend of blues, soulful Americana, and guitar-driven sound to The Alibi as part of the ongoing Augment Music Series. The evening features live music in an intimate Telluride setting.",
+    description: "Nicola’s Big Mountain Blues blends elements of blues, soulful Americana, and gui...",
     pubDate: "2027-01-13",
     time: "7:00 PM",
     source: "alibi",
@@ -4982,7 +4989,7 @@ const ALIBI_EVENTS = [
   {
     title: "Pink Fuzz w/ Megaface",
     link: "https://www.alibitelluride.com/calendar#eca-event=pink-fuzz-w-megaface",
-    description: "Pink Fuzz, a Denver-based three-piece band led by a brother-sister duo, brings their sound to The Alibi for a night of live music with support from Megaface. The show begins at 9:00 PM.",
+    description: "Pink Fuzz is a brother/sister led three-piece out of Denver made up of singer/gu...",
     pubDate: "2027-01-14",
     time: "9:00 PM",
     source: "alibi",
@@ -4994,7 +5001,7 @@ const ALIBI_EVENTS = [
   {
     title: "Easy Jim Residency Night 1",
     link: "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-2",
-    description: "Easy Jim takes the stage at The Alibi for the first night of a residency engagement, bringing live music to the bar in downtown Telluride. The residency format promises multiple nights of performances from the act in the weeks ahead.",
+    description: "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
     pubDate: "2027-01-16",
     time: "9:00 PM",
     source: "alibi",
@@ -5006,7 +5013,7 @@ const ALIBI_EVENTS = [
   {
     title: "Easy Jim Residency Night 2",
     link: "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-3",
-    description: "Easy Jim continues their residency at The Alibi with a second night of live music. The late-night show is part of an ongoing series at the beloved Telluride bar.",
+    description: "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
     pubDate: "2027-01-17",
     time: "9:00 PM",
     source: "alibi",
@@ -5018,7 +5025,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - Lily Akers",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-4",
-    description: "The Augment Music Series returns to The Alibi for its Local Wednesdays showcase, featuring a free performance by Lily Akers. This weekly series highlights local talent in an intimate bar setting in downtown Telluride.",
+    description: "Augment X The Alibi present - Local Wednesdays, Free Show",
     pubDate: "2027-01-20",
     time: "7:00 PM",
     source: "alibi",
@@ -5030,7 +5037,7 @@ const ALIBI_EVENTS = [
   {
     title: "Flannel Feedback",
     link: "https://www.alibitelluride.com/calendar#eca-event=flannel-feedback",
-    description: "Flannel Feedback is a four-piece rock band performing live at The Alibi in Telluride. The late-night show begins at 9:00 PM.",
+    description: "Flannel Feedback is a four-piece rock band whose music is heavily influenced by ...",
     pubDate: "2027-01-21",
     time: "9:00 PM",
     source: "alibi",
@@ -5042,7 +5049,7 @@ const ALIBI_EVENTS = [
   {
     title: "JOSH TEED X 5AM TRIO Ft Starfox",
     link: "https://www.alibitelluride.com/calendar#eca-event=josh-teed-x-5am-trio-ft-starfox",
-    description: "Josh Teed joins forces with the 5AM Trio for a late-night live music event at The Alibi, with Starfox also featured on the bill. The 5AM Trio draw from an eclectic mix of dance music, funk, hip-hop, and jazz, promising a genre-blending set for the evening.",
+    description: "Pulling threads from dance music, funk, hip-hop, jazz, and beyond, 5AM Trio blur...",
     pubDate: "2027-01-22",
     time: "9:00 PM",
     source: "alibi",
@@ -5054,7 +5061,7 @@ const ALIBI_EVENTS = [
   {
     title: "Atlas Radio",
     link: "https://www.alibitelluride.com/calendar#eca-event=atlas-radio",
-    description: "Atlas Radio is a funk-forward jam band led by guitarist Blake Beitzel, performing live at The Alibi in Telluride. The group brings an energetic, groove-driven sound rooted in funk and jam band traditions.",
+    description: "Led by guitarist Blake Beitzel, Atlas Radio is a funk-forward jam band based in ...",
     pubDate: "2027-01-24",
     time: "8:00 PM",
     source: "alibi",
@@ -5066,7 +5073,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - Winnin' Ugly",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-5",
-    description: "A free Wednesday night live music show at The Alibi, presented as part of the ongoing Augment Music Series in collaboration with the venue. Winnin' Ugly performs as part of the Local Wednesdays series, a recurring event spotlighting live music in Telluride.",
+    description: "Augment X The Alibi present - Local Wednesdays, Free Show",
     pubDate: "2027-01-27",
     time: "7:00 PM",
     source: "alibi",
@@ -5078,7 +5085,7 @@ const ALIBI_EVENTS = [
   {
     title: "Jammy Buffet - Night 1",
     link: "https://www.alibitelluride.com/calendar#eca-event=jammy-buffet-night-1",
-    description: "A live music night at The Alibi featuring a Jimmy Buffett tribute experience. The event is the first of a multi-night run, bringing Buffett-inspired sounds to Telluride's beloved local venue.",
+    description: "Jimmy Buffett often spoke of “traveling the songlines,” a phrase borrowed from t...",
     pubDate: "2027-01-30",
     time: "9:00 PM",
     source: "alibi",
@@ -5090,7 +5097,7 @@ const ALIBI_EVENTS = [
   {
     title: "Jammy Buffet - Night 2",
     link: "https://www.alibitelluride.com/calendar#eca-event=jammy-buffet-night-2",
-    description: "Jammy Buffet returns to The Alibi for a second night of live music in Telluride. The show begins at 9:00 PM.",
+    description: "Jimmy Buffett often spoke of “traveling the songlines,” a phrase borrowed from t...",
     pubDate: "2027-01-31",
     time: "9:00 PM",
     source: "alibi",
@@ -5102,7 +5109,7 @@ const ALIBI_EVENTS = [
   {
     title: "Brainstory",
     link: "https://www.alibitelluride.com/calendar#eca-event=brainstory",
-    description: "Brainstory is a live music act performing at The Alibi in Telluride. The show begins at 9:00 PM.",
+    description: "Based in L.A. but hailing from the Inland Empire's own Rialto, CA, two-thirds of...",
     pubDate: "2027-02-02",
     time: "9:00 PM",
     source: "alibi",
@@ -5114,7 +5121,7 @@ const ALIBI_EVENTS = [
   {
     title: "Private Event",
     link: "https://www.alibitelluride.com/calendar#eca-event=private-event-1",
-    description: "A private live music event is taking place at The Alibi in Telluride. The venue is not open to the general public for this occasion, and those with inquiries can reach out directly to the venue for more information.",
+    description: "Please contact hello@alibitelluride.com with all event inquiries!",
     pubDate: "2027-02-03",
     time: "5:00 PM",
     source: "alibi",
@@ -5126,7 +5133,7 @@ const ALIBI_EVENTS = [
   {
     title: "Trestles",
     link: "https://www.alibitelluride.com/calendar#eca-event=trestles-1",
-    description: "Trestles, a surf and psych outfit from Santa Cruz, California, takes the stage at The Alibi for a night of live music. The band, formed in 2021, brings their California-rooted sound to Telluride.",
+    description: "Trestles is a surf/psych outfit from Santa Cruz, California. Formed in 2021, the...",
     pubDate: "2027-02-05",
     time: "9:00 PM",
     source: "alibi",
@@ -5138,7 +5145,7 @@ const ALIBI_EVENTS = [
   {
     title: "Hunter Archer & the Quiver",
     link: "https://www.alibitelluride.com/calendar#eca-event=hunter-archer-and-the-quiver",
-    description: "Hunter Archer & the Quiver take the stage at The Alibi for a late-night live music set. The band has been described as \"acoustically electric and eclectic,\" suggesting a dynamic sound that blends multiple influences.",
+    description: "Acoustically electric & eclectic - this musical bunch of giants captures the sto...",
     pubDate: "2027-02-07",
     time: "9:00 PM",
     source: "alibi",
@@ -5150,7 +5157,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - The Gold Kings",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-6",
-    description: "A free Wednesday night concert at The Alibi, presented as part of the ongoing Augment Music Series partnership with the venue. The Gold Kings take the stage for a live performance open to the public at no charge.",
+    description: "Augment X The Alibi present - Local Wednesdays, Free Show",
     pubDate: "2027-02-10",
     time: "7:00 PM",
     source: "alibi",
@@ -5162,7 +5169,7 @@ const ALIBI_EVENTS = [
   {
     title: "The Bright Light Social Hour",
     link: "https://www.alibitelluride.com/calendar#eca-event=the-bright-light-social-hour",
-    description: "The Bright Light Social Hour performs a live music show at The Alibi in Telluride. Known for an expansive sound and a penchant for experimentation, the band brings an energetic and ambitious live performance to the stage.",
+    description: "“Their expansive sound, penchant for experimentation and incredible shows combin...",
     pubDate: "2027-02-11",
     time: "9:00 PM",
     source: "alibi",
@@ -5174,7 +5181,7 @@ const ALIBI_EVENTS = [
   {
     title: "Easy Jim Residency Night 1",
     link: "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-4",
-    description: "Easy Jim is performing the first night of a residency at The Alibi in Telluride. The show begins at 9:00 PM.",
+    description: "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
     pubDate: "2027-02-13",
     time: "9:00 PM",
     source: "alibi",
@@ -5186,7 +5193,7 @@ const ALIBI_EVENTS = [
   {
     title: "Easy Jim Residency Night 2",
     link: "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-5",
-    description: "Easy Jim continues their residency at The Alibi with a second night of live music. The show gets underway at 9:00 PM at the beloved Telluride bar and venue.",
+    description: "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
     pubDate: "2027-02-14",
     time: "9:00 PM",
     source: "alibi",
@@ -5198,7 +5205,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - The Sweet Heavy",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-7",
-    description: "The Augment Music Series returns to The Alibi for a free Wednesday night show featuring The Sweet Heavy. This is part of the ongoing Local Wednesdays series, a collaboration between Augment and The Alibi highlighting live music in Telluride.",
+    description: "Augment X The Alibi present - Local Wednesdays, Free Show",
     pubDate: "2027-02-17",
     time: "7:00 PM",
     source: "alibi",
@@ -5210,7 +5217,7 @@ const ALIBI_EVENTS = [
   {
     title: "Rado",
     link: "https://www.alibitelluride.com/calendar#eca-event=rado",
-    description: "A live music performance by Rado at The Alibi in Telluride, starting at 9:00 PM. The band is rooted in Denver's jam scene and will be taking the stage for an evening show at this local venue.",
+    description: "Out of Denver's restless jam scene, RADO has become the kind of band you don't j...",
     pubDate: "2027-02-18",
     time: "9:00 PM",
     source: "alibi",
@@ -5222,7 +5229,7 @@ const ALIBI_EVENTS = [
   {
     title: "Desiderata",
     link: "https://www.alibitelluride.com/calendar#eca-event=desiderata-1",
-    description: "Desiderata, a band based in Fort Collins, Colorado, performs a live music set at The Alibi. The show begins at 9:00 PM.",
+    description: "Now Based in Fort Collins, Colorado, Desiderata emerges from the heart of the So...",
     pubDate: "2027-02-19",
     time: "9:00 PM",
     source: "alibi",
@@ -5234,7 +5241,7 @@ const ALIBI_EVENTS = [
   {
     title: "Where's West",
     link: "https://www.alibitelluride.com/calendar#eca-event=wheres-west",
-    description: "Where's West is a Los Angeles-based dance rock band performing a late-night show at The Alibi. The group brings a California-influenced sound to Telluride's intimate venue setting.",
+    description: "Los Angeles-based dance rock band Where's West? channels the spirit of the Calif...",
     pubDate: "2027-02-20",
     time: "9:00 PM",
     source: "alibi",
@@ -5246,7 +5253,7 @@ const ALIBI_EVENTS = [
   {
     title: "The Steppers",
     link: "https://www.alibitelluride.com/calendar#eca-event=the-steppers",
-    description: "The Steppers bring their fast-picking, hard-driving psychedelic string band sound to The Alibi for a late-night live music set. Expect an energetic evening of mind-bending string-driven music at this Telluride venue.",
+    description: "The Steppers are a fast-picking, hard-driving, mind-bending psychedelic string b...",
     pubDate: "2027-02-21",
     time: "9:00 PM",
     source: "alibi",
@@ -5258,7 +5265,7 @@ const ALIBI_EVENTS = [
   {
     title: "Dig Deep",
     link: "https://www.alibitelluride.com/calendar#eca-event=dig-deep",
-    description: "Dig Deep is a live music act rooted in the Midwest roots music scene, performing at The Alibi in Telluride. The show begins at 9:00 PM.",
+    description: "Formed in 2015 in the dead center of the thriving Midwest roots music scene in S...",
     pubDate: "2027-02-23",
     time: "9:00 PM",
     source: "alibi",
@@ -5270,7 +5277,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - Après Nova",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-8",
-    description: "A free live music event at The Alibi in Telluride, presented as part of the Augment Music Series under the Local Wednesdays format. Après Nova takes the stage for an evening of live performance in the bar's intimate setting.",
+    description: "Augment X The Alibi present - Local Wednesdays, Free Show",
     pubDate: "2027-02-24",
     time: "7:00 PM",
     source: "alibi",
@@ -5282,7 +5289,7 @@ const ALIBI_EVENTS = [
   {
     title: "The Sweet Lillies",
     link: "https://www.alibitelluride.com/calendar#eca-event=the-sweet-lillies",
-    description: "The Sweet Lillies bring their heartfelt, collaborative sound to The Alibi for a live music performance. The band is known for music that emphasizes genuine feeling and group creative spirit.",
+    description: "The Sweet Lillies' music is first and foremost heartfelt and collaborative. Thos...",
     pubDate: "2027-02-25",
     time: "9:00 PM",
     source: "alibi",
@@ -5294,7 +5301,7 @@ const ALIBI_EVENTS = [
   {
     title: "Polar Bears (DJ SET)",
     link: "https://www.alibitelluride.com/calendar#eca-event=polar-bears-dj-set",
-    description: "A DJ set by Polar Bears takes the stage at The Alibi on a Saturday night in late February. Expect an evening of DJ-driven music at one of Telluride's favorite live music venues.",
+    description: "The Polar Bears are here for one reason and one reason only: to...",
     pubDate: "2027-02-27",
     time: "9:00 PM",
     source: "alibi",
@@ -5862,7 +5869,7 @@ const OURAY_COUNTY_EVENTS = [
   {
     title: "Ouray County MAC Group Meeting",
     link: "https://ouraycountyco.gov/Calendar.aspx?EID=2380",
-    description: "A regular meeting of the Ouray County MAC (Multiple Agency Coordination) Group, held at the 4-H Event Center in Ridgway. Two or more Ouray County Commissioners may be in attendance.",
+    description: "Two or more Ouray County Commissioners may attend and participate in this event. https://ouraycountyco.gov/calendar.aspx?EID=2380",
     pubDate: "2027-01-14T14:00:00.000Z",
     source: "ouraycounty",
     sourceLabel: "Ouray County",
@@ -5873,7 +5880,7 @@ const OURAY_COUNTY_EVENTS = [
   {
     title: "Swearing-In Ceremony and Reception",
     link: "https://ouraycountyco.gov/Calendar.aspx?EID=3867",
-    description: "A formal swearing-in ceremony hosted by Ouray County, marking the official start of elected officials' terms of office. A reception follows the ceremony at the Ouray County Courthouse.",
+    description: "https://ouraycountyco.gov/calendar.aspx?EID=3867",
     pubDate: "2027-01-12T09:00:00.000Z",
     source: "ouraycounty",
     sourceLabel: "Ouray County",
@@ -5887,7 +5894,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Winter Break - Ridgway Schools",
     link: "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
-    description: "Winter break for Ridgway Schools continues on December 30, with students and staff off for the holiday recess. The break offers families in the Ridgway area time together during the winter season.",
+    description: "",
     pubDate: "2026-12-30T07:00:00.000Z",
     endDate: "2027-01-01",
     source: "oray",
@@ -5991,7 +5998,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "New Years Eve at Alpenglow Treat Co",
     link: "https://events.ourayridgwayevents.com/event/new-years-eve-at-alpenglow-treat-co",
-    description: "A family-friendly New Year's Eve celebration at Alpenglow Treat Co featuring an early countdown, a firework-themed art station for kids, complimentary sparkling apple cider toasts, and adult hot chocolate available for purchase. The event runs from 3–6pm, offering a festive way for families to ring in the new year together before the late-night festivities begin.",
+    description: "Join us on Dec. 31st for a little New Year's Eve magic! Kids can create their own colorful firework paintings before joining us for an early countdown from 3pm - 6pm. - Complimentary sparkling apple cider toasts for kids - Adult hot chocolate (Peppermint Pass) - $8) - Firework art station",
     pubDate: "2026-12-31T22:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6081,7 +6088,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Every Sat. Floating Sound Bath",
     link: "https://events.ourayridgwayevents.com/event/floating-sound-bath-4324",
-    description: "A weekly group experience at Orvis Hot Springs combining floating in warm water with live sound therapy, including vocals and singing bowls. Offered on a sliding scale, with spots reserved in advance by contacting the organizer directly.",
+    description: "Group float in warm, healing waters every Saturday @ 3pm. Receive gentle aquatic massage surrounded by live sound therapy; vocals, bowls and more. Contact Vanessa W. 720-470-2823 to reserve your spot. Sliding Scale: $35-$85/person. Please pay in advance: cash at indoor pool or Venmo: @GOLDENTHREADSTHERAPY *Orvis entry fee pay seperately",
     pubDate: "2027-01-02T22:00:00.000Z",
     endDate: "2027-02-27",
     source: "oray",
@@ -6093,14 +6100,26 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Live Jazz at Chloe's: Standard Alchemy Jazz",
     link: "https://events.ourayridgwayevents.com/event/live-music-in-the-garden-zan-waller-stefan-davenport-1540",
-    description: "Standard Alchemy, featuring Zan Waller on trumpet and Stefan Davenport on guitar, performs swing, cocktail jazz, and Great American Songbook standards every Sunday from 4:00–7:00 p.m. at Chloe's Charcuterie & Wine in Ouray. The duo occasionally welcomes special guest vocalists, with the music complemented by wine and charcuterie.",
+    description: "LIVE MUSIC! 🎶 Sundays from 4:00–7:00 p.m., Standard Alchemy (Zan Waller on trumpet, Stefan Davenport on guitar) plays swing, cocktail jazz and Great American Songbook standards, with occasional special guest vocalists. Enjoy live cocktail jazz with the perfect wine and scrumptious charcuterie. Sip, savor, and settle in for a relaxed afternoon of music and Colorado magic! 🍷🧀💛 We can’t wait to see you there! Join us! 🎵",
     pubDate: "2027-01-03T23:00:00.000Z",
-    endDate: "2027-02-21",
+    endDate: "2027-02-28",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
     location: "Chloe's Charcuterie & Wine",
     imageUrl: "https://localist-images.azureedge.net/photos/53950055817938/huge/4924d3606a12c233af2b47a380c304869dfaf267.jpg"
+  },
+  {
+    title: "Ghosts.",
+    link: "https://events.ourayridgwayevents.com/event/ghosts",
+    description: "Artist Spencer fuller presents An exploration of identity, space, violence, and sexuality at the intersection of the myth of the American West. The place we call home.",
+    pubDate: "2027-01-04T17:00:00.000Z",
+    endDate: "2027-01-28",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Decker Community Room",
+    imageUrl: "https://localist-images.azureedge.net/photos/54924055289046/huge/47a9d3dae728f7d72116c65026aab62ad7db4b31.jpg"
   },
   {
     title: "Weehawken Dance: Winter/Spring 2027 Dance Classes Begin – Montrose & Ridgway",
@@ -6152,7 +6171,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Mamas & Caregivers Connect - Prenatal, Postpartum, and Beyond",
     link: "https://events.ourayridgwayevents.com/event/mamas-caregivers-connect-prenatal-postpartum-and-beyond",
-    description: "A recurring community gathering at the Ridgway Public Library for new and expecting mothers to connect and support one another through the prenatal and postpartum journey. The group focuses on breastfeeding confidence, physical recovery, and emotional wellbeing, and meets both in person and virtually on the first Tuesday of each month.",
+    description: "A supportive skill-building community for new and expecting moms to connect, share, and grow in breastfeeding confidence, physical recovery, and emotional wellbeing throughout the prenatal and postpartum journey. Gathering in person and virtually from 11:00-12:30 pm Ridgway - 1st Tuesday of the month at Ridgway Public Library Telluride - 1st Friday of the month at Wilkinson Public Library Call with ?'s (970)-728-5613",
     pubDate: "2027-01-05T18:00:00.000Z",
     endDate: "2027-02-02",
     source: "oray",
@@ -6164,7 +6183,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Singer Songwriter Night",
     link: "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
-    description: "A recurring singer-songwriter night at The Adobe Inn, bringing together local and traveling musicians for an evening of original music. The event is part of an ongoing winter series celebrating the art of songwriting.",
+    description: "Enjoy an evening of music with songwriters from near and far all winter long.",
     pubDate: "2027-01-06T00:00:00.000Z",
     endDate: "2027-02-24",
     source: "oray",
@@ -6223,7 +6242,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
     link: "https://events.ourayridgwayevents.com/event/reel-talk-sustainable-seafood-and-healthy-oceans-with-chef-jordan-rubin",
-    description: "A community event at the Telluride Innovation Center featuring Chef Jordan Rubin — chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai in Portland, Maine, and a Food & Wine 2025 Best New Chef and James Beard Foundation semifinalist. The evening, presented by Telluride Foundation and Telluride Science, focuses on sustainable seafood and healthy oceans.",
+    description: "Join Telluride Foundation & Telluride Science for an evening with Chef Jordan Rubin of Portland, Maine. He is the chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai. He was named one of Food & Wine’s 2025 Best New Chefs and was a 2025 James Beard Foundation semifinalist for Best Chef Northeast. Chef Rubin will talk about how important it is to know where your fish comes from, how climate change is reshaping fishing, the differences in fish farming, and how to make the responsible choice when buying seafood. This event is free but please register at https://reeltalktelluride.eventbrite.com",
     pubDate: "2027-01-08T01:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6246,7 +6265,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ben Garcia",
     link: "https://events.ourayridgwayevents.com/event/ben-garcia",
-    description: "Ben Garcia is performing a live music event at a venue on North Cora Street in Ridgway. The show is listed through the Ouray Ridgway community calendar and takes place in the evening.",
+    description: "Live Music\\ https://coloradoboydepot.com/calendar/",
     pubDate: "2027-01-08T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6303,7 +6322,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Monthly Welcome Home Alliance Veteran's Coffee @ The Sherbino",
     link: "https://events.ourayridgwayevents.com/event/monthly-welcome-home-alliance-veterans-coffee-the-sherbino",
-    description: "A monthly veterans' gathering hosted by the Welcome Home Alliance at The Sherbino, offering coffee, donuts, and camaraderie for veterans of every branch, era, and ability. Representatives are on hand to share information on topics including VA navigation, housing, jobs, and volunteer and community opportunities.",
+    description: "MONTHLY WELCOME HOME ALLIANCE VETERAN’S COFFEE @ THE SHERBINO Every Branch. Every Era. Every Ability. Offering coffee, donuts and camaraderie. Mike Trickey and April Heard will be there bringing information to you on topics such as: Navigating the VA, Housing, Jobs, Volunteer Opportunities, community resources, VA benefits, recreation and mental health. For more information or to offer support (products or monetary), call 970-765-2210 or visit https://www.whafv.org/ Occurs the 2nd Tuesday of Every Month || 10 am - Noon || Free to attend || Vets Only, Please",
     pubDate: "2027-01-12T17:00:00.000Z",
     endDate: "2027-02-09",
     source: "oray",
@@ -6315,7 +6334,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Telluride",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-telluride",
-    description: "The Ridgway High School boys basketball team hosts Telluride at Ridgway Secondary School in a league matchup. Admission fees support the athletic program, with concessions available at the gym.",
+    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Telluride! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
     pubDate: "2027-01-12T22:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6394,7 +6413,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "OPL After School Craft Time",
     link: "https://events.ourayridgwayevents.com/event/opl-after-school-craft-time",
-    description: "A free drop-in program at the Ouray Public Library where children can come in and work on a craft. It's an open, informal session welcoming kids to get creative after school.",
+    description: "Open time for children to come make a craft at the Ouray Public Library.",
     pubDate: "2027-01-14T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6429,7 +6448,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Jack Haight",
     link: "https://events.ourayridgwayevents.com/event/jack-haight-9373",
-    description: "Jack Haight is performing live music at a venue on North Cora Street in Ridgway. The event is listed through the Ouray Ridgway community calendar, with additional details available at the Colorado Boy Depot website.",
+    description: "Live Music\\ https://coloradoboydepot.com/calendar/",
     pubDate: "2027-01-15T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6541,7 +6560,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "The Poppletons",
     link: "https://events.ourayridgwayevents.com/event/the-poppletons",
-    description: "The Poppletons are performing a live music event at a venue on North Cora Street in Ridgway. This community event is listed through the Ouray Ridgway Calendar and takes place in the evening on January 22nd.",
+    description: "Live Music\\ https://coloradoboydepot.com/calendar/",
     pubDate: "2027-01-22T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6563,7 +6582,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Dolores",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-dolores",
-    description: "The Ridgway High School Boys Basketball team hosts Dolores at Ridgway Secondary School. Admission supports the athletic program, with concessions available at the gym.",
+    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Dolores! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
     pubDate: "2027-01-23T18:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6596,7 +6615,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Teen Takeover at Ouray Hot Springs Pool",
     link: "https://events.ourayridgwayevents.com/event/teen-takeover",
-    description: "Teen Takeover at Ouray Hot Springs Pool is a free evening event offering middle and high school students dedicated time at the pool with swimming, basketball, Wibit races, games, music, and more. The event is split into two separate sessions — one for middle schoolers and one for high schoolers — and is free for Ouray Hot Springs members.",
+    description: "Grab your friends and take over the Ouray Hot Springs Pool for an evening of swimming, games, food, music, and hanging out. Activities include high-energy games, basketball, races on the Wibit, music, and more. 2027 Dates: Jan. 24, Feb. 7, March 7, April 4 Middle School Takeover | 5–6:45 PM High School Takeover | 7–9 PM FREE for Ouray Hot Springs Pool members $7 for everyone else All participants must: Have a waiver signed by a parent/guardian (Link to Waiver)Show a valid school ID at entry Questions about the event? Contact Zach Root | zroot@cityofouray.com",
     pubDate: "2027-01-25T00:00:00.000Z",
     endDate: "2027-02-08",
     source: "oray",
@@ -6619,7 +6638,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Ouray",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-ouray",
-    description: "A high school boys basketball game between Ridgway and Ouray takes place at the Ridgway Secondary School gym. The event is open to the community, with concessions available and admission proceeds supporting the athletic program.",
+    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Ouray! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
     pubDate: "2027-01-26T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6666,7 +6685,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Nucla",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-nucla",
-    description: "A home boys basketball game at Ridgway Secondary School, with the Ridgway High School boys team facing off against Nucla. Admission supports the athletic program, and concessions will be available for spectators.",
+    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Nucla! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
     pubDate: "2027-01-30T18:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6699,7 +6718,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "The Science of Resilience",
     link: "https://events.ourayridgwayevents.com/event/the-science-of-resilience",
-    description: "A talk at the Telluride Innovation Center featuring Dr. Haley Perlus exploring the science behind resilience — what it is, how it works in the brain and body, and how to cultivate it. The presentation addresses how people adapt to setbacks, surprises, and unexpected change.",
+    description: "Life rarely goes according to plan. Whether it’s a setback, a surprise, or a change we didn’t see coming, we’re all asked to adapt. Join Dr. Haley Perlus for a talk on what resilience really is and how to build it. She’ll explain what happens in our brains and bodies during difficult times, why some responses move us forward while others keep us stuck, and how we can strengthen our ability to adapt. Presented in partnership with RW Horizon Minds in Motion, Telluride Science, and the Telluride Adaptive Sport Program. The event is free and open to the public. RSVP HERE",
     pubDate: "2027-02-04T00:30:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6721,7 +6740,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Dove Creek",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-dove-creek",
-    description: "The Ridgway High School Boys Basketball team hosts Dove Creek at Ridgway Secondary School in an evening home game. Admission supports the school's athletic program, and concessions will be available for spectators.",
+    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Dove Creek! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
     pubDate: "2027-02-06T18:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6743,7 +6762,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "PATT of Ouray School's Community Pasta Bar",
     link: "https://events.ourayridgwayevents.com/event/patt-of-ouray-schools-community-pasta-bar",
-    description: "Ouray School's Parents and Teachers Together (PATT) hosts its annual community pasta bar at the Ouray Community Center, bringing families and neighbors together over a shared meal. The event includes an auction, with separate admission prices for adults and children.",
+    description: "this year's community pasta bar, hosted by Ouray School's Parents and Teachers Together (PATT) will held: Thursday February 11, 20275:30pm to 7pm @ Ouray's Community Center $20 for adults, $10 for children Items available for auction All are invited to attend",
     pubDate: "2027-02-12T00:30:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6754,7 +6773,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Mancos",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-mancos",
-    description: "A home boys basketball game at Ridgway Secondary School, with the Ridgway High School boys team facing off against Mancos. Admission supports the athletic program, and concessions will be available.",
+    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Mancos! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
     pubDate: "2027-02-12T22:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6787,7 +6806,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Mid-Winter Break - Ridgway Schools",
     link: "https://events.ourayridgwayevents.com/event/mid-winter-break-ridgway-schools",
-    description: "Mid-winter break for Ridgway Schools, with students out of class for the holiday period. This community calendar listing marks the break dates for families in the Ridgway school district.",
+    description: "",
     pubDate: "2027-02-15T07:00:00.000Z",
     endDate: "2027-02-22",
     source: "oray",
@@ -6799,7 +6818,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Jack Haight",
     link: "https://events.ourayridgwayevents.com/event/jack-haight-8435",
-    description: "Jack Haight is performing live music at a venue on N Cora Street in Ridgway. The event is listed through the Ouray Ridgway community calendar, with additional details available via the Colorado Boy Depot website.",
+    description: "Live Music\\ https://coloradoboydepot.com/calendar/",
     pubDate: "2027-02-19T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6824,7 +6843,7 @@ const NORWOOD_EVENTS = [
   {
     title: "Town Hall Closed For The Holiday",
     link: "https://www.norwoodtown.com/2026-12-24-town-hall-closed-for-the-holiday",
-    description: "Telluride's Town Hall will be closed in observance of the holiday on December 24. Normal operations will resume following the holiday period.",
+    description: "",
     pubDate: "2026-12-24T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
@@ -6835,7 +6854,7 @@ const NORWOOD_EVENTS = [
   {
     title: "Closed For Christmas Day",
     link: "https://www.norwoodtown.com/2026-12-25-closed-for-christmas-day",
-    description: "The Town of Norwood will be closed on Christmas Day in observance of the holiday. Municipal offices and services will be unavailable, so residents should plan accordingly for any town business needs.",
+    description: "",
     pubDate: "2026-12-25T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
@@ -6846,7 +6865,7 @@ const NORWOOD_EVENTS = [
   {
     title: "Town Hall Closed For The Holiday",
     link: "https://www.norwoodtown.com/2026-12-31-town-hall-closed-for-the-holiday",
-    description: "Norwood Town Hall will be closed in observance of the holiday. Normal operations will resume following the closure.",
+    description: "",
     pubDate: "2026-12-31T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
@@ -6857,7 +6876,7 @@ const NORWOOD_EVENTS = [
   {
     title: "Norwood Water Commission Work Session",
     link: "https://www.norwoodtown.com/2027-01-04-nwc-work-session",
-    description: "The Norwood Water Commission will hold a work session in Norwood, CO, hosted by the Town of Norwood. This government meeting provides an opportunity for commission members to review and discuss water-related matters affecting the community.",
+    description: "",
     pubDate: "2027-01-04T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
@@ -6868,7 +6887,7 @@ const NORWOOD_EVENTS = [
   {
     title: "Town Hall Closed Holiday Mlk Jr Day",
     link: "https://www.norwoodtown.com/2027-01-18-town-hall-closed-holiday-mlk-jr-day",
-    description: "Telluride Town Hall will be closed in observance of Martin Luther King Jr. Day, a federal holiday. Normal business operations will resume the following business day.",
+    description: "",
     pubDate: "2027-01-18T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
@@ -6879,7 +6898,7 @@ const NORWOOD_EVENTS = [
   {
     title: "Town Hall Closed Holiday President S Day",
     link: "https://www.norwoodtown.com/2027-02-15-town-hall-closed-holiday-president-s-day",
-    description: "Telluride Town Hall will be closed in observance of Presidents' Day on February 15. Regular town services will resume the following business day.",
+    description: "",
     pubDate: "2027-02-15T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
@@ -6890,17 +6909,6 @@ const NORWOOD_EVENTS = [
 ];
 
 const MOUNTAIN_VILLAGE_EVENTS = [
-  {
-    title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
-    link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
-    description: "This eco-grief workshop, hosted in Mountain Village, brings together Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners, and the Wilkinson Public Library to explore the emotional experience of living through environmental change. The program offers a space to sit with feelings of grief and gratitude connected to the natural world.",
-    pubDate: "2026-12-29T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
-  },
   {
     title: "New Year’s Eve Fireworks",
     link: "https://townofmountainvillage.com/explore/events/all-events/new-years-eve-torchlight-parade/",
@@ -6915,7 +6923,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
     link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
-    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Performances take place most Friday and Saturday nights.",
+    description: "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
     pubDate: "2027-01-01T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6937,7 +6945,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
     link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
-    description: "This community workshop in Mountain Village brings together Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners, and the Wilkinson Public Library to explore the emotional experience of living through environmental change. Participants will have the opportunity to sit with feelings of eco-grief and gratitude in a supported, reflective setting.",
+    description: "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
     pubDate: "2027-01-05T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6959,7 +6967,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
     link: "https://townofmountainvillage.com/explore/events/all-events/reel-talk-sustainable-seafood-and-healthy-oceans-with-chef-jordan-rubin/",
-    description: "Chef Jordan Rubin, chef and owner of Mr. Tuna in Portland, Maine, joins Telluride Foundation and Telluride Science for a community conversation about sustainable seafood and the health of our oceans. The event takes place in Mountain Village.",
+    description: "Join Telluride Foundation & Telluride Science for an evening with Chef Jordan Rubin of Portland, Maine. He is the chef and owner of Mr. Tuna,",
     pubDate: "2027-01-07T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6970,7 +6978,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Dry January: Trivia Night",
     link: "https://townofmountainvillage.com/explore/events/all-events/dry-january-trivia-night/",
-    description: "A free sober social event presented by SHOW Bar and San Miguel Resource Center, held at the Sheridan Opera House SHOW Bar as part of a series of Dry January programming. This edition features a trivia night, offering a fun, alcohol-free way to connect with the community.",
+    description: "SHOW Bar and San Miguel Resource Center present DRY JANUARY! Join us at the Sheridan Opera House SHOW Bar for a series of FREE Sober Socials to celebrate Dry",
     pubDate: "2027-01-07T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6981,7 +6989,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
     link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
-    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Performances run most Friday and Saturday nights.",
+    description: "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
     pubDate: "2027-01-08T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7003,7 +7011,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
     link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
-    description: "This community workshop in Mountain Village brings together guides from Through the Woods Doula, EcoAction Partners, and the Wilkinson Public Library to explore the emotional landscape of ecological grief and gratitude. The gathering offers participants a space to process feelings of loss and love in the context of a changing natural world.",
+    description: "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
     pubDate: "2027-01-12T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7014,7 +7022,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
     link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
-    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Performances run most Friday and Saturday nights.",
+    description: "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
     pubDate: "2027-01-15T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7036,7 +7044,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
     link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
-    description: "A community workshop in Mountain Village exploring eco-grief — the emotional weight of environmental loss — alongside gratitude and love in the face of a changing world. Led by Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners, and the Wilkinson Public Library, the program offers a space for reflection and connection around these intertwined feelings.",
+    description: "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
     pubDate: "2027-01-19T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7047,7 +7055,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "The Lone Bellow Live at Club Red",
     link: "https://townofmountainvillage.com/explore/events/all-events/the-lone-bellow-live-at-club-red/",
-    description: "The Lone Bellow performs live at Club Red in Mountain Village on January 19, 2027, marking the band's first appearance at this venue. The event is presented by Beyond the Groove Productions.",
+    description: "The Lone Bellow returns to Telluride on January 19, 2027, for their first performance at Club Red! Presented by Beyond the Groove Productions and",
     pubDate: "2027-01-19T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7058,7 +7066,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Let’s Make It Snow: Can We Engineer a Better Water Future?",
     link: "https://townofmountainvillage.com/explore/events/all-events/lets-make-it-snow-can-we-engineer-a-better-water-future/",
-    description: "A community event in Mountain Village exploring the future of water in the West, with a focus on snowpack, cloud seeding, and climate-adaptive strategies as winters become increasingly unpredictable. The discussion centers on how emerging technologies and approaches might help sustain the rivers, ranches, ski economy, and downstream communities that depend on reliable winter precipitation.",
+    description: "Snowpack is the West’s water bank, feeding our rivers, ranches, ski economy and communities downstream. As winters grow less predictable, cloud seeding,",
     pubDate: "2027-01-20T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7069,7 +7077,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Local Rock Night with Sister Sabbath & Chrome Velvet",
     link: "https://townofmountainvillage.com/explore/events/all-events/local-rock-night-with-sister-sabbath-chrome-velvet/",
-    description: "Local Rock Night brings two Telluride-area rock bands, Sister Sabbath and Chrome Velvet, to a stage in Mountain Village for an evening dedicated to live, original rock music. The event celebrates the local music scene with back-to-back performances from both acts.",
+    description: "All local. All rock. All night. Get ready for a night of pure, unapologetic rock ’n’ roll! Two local bands, one stage and an evening dedicated to the",
     pubDate: "2027-01-21T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7080,7 +7088,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
     link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
-    description: "Magician Ty Gallenbeck brings his close-up magic show, Mind Blown Telluride, to Mountain Lodge Telluride in Mountain Village, with performances running most Friday and Saturday nights. The intimate format puts Gallenbeck's sleight of hand and illusions up close for audiences.",
+    description: "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
     pubDate: "2027-01-22T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7102,7 +7110,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
     link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
-    description: "This eco-grief workshop, hosted in Mountain Village, brings together Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners, and the Wilkinson Public Library to explore the emotional landscape of living through environmental change. The program offers participants a space to process feelings of grief and gratitude connected to the natural world.",
+    description: "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
     pubDate: "2027-01-26T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7113,7 +7121,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
     link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
-    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. The Mind Blown Telluride show runs most Friday and Saturday nights, bringing an intimate magic experience to the Telluride area.",
+    description: "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
     pubDate: "2027-01-29T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7278,17 +7286,6 @@ const TELLURIDE_COM_EVENTS = [
     category: "Community Event",
     location: "Telluride, CO",
     imageUrl: "https://www.telluride.com/site/assets/files/49719/sheridan-opera-house.800x533.webp"
-  },
-  {
-    title: "Karl Denson&#039;s Afro Sonic",
-    link: "https://www.telluride.com/event/karl-densons-afro-sonic/",
-    description: "For almost four decades, Karl Denson has been one of American music’s most in-demand horn players and bandleaders — …",
-    pubDate: "2026-12-29",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/63693/karl-denson-pic-2026.800x533.webp"
   },
   {
     title: "New Year&#039;s Trunk Show Featuring MooRER",
@@ -7652,7 +7649,7 @@ const TELLURIDE_COM_EVENTS = [
   {
     title: "Vandelux On the Plaza",
     link: "https://www.telluride.com/event/vandelux-on-the-plaza-presented-by-skitech/",
-    description: "Vandelux takes the plaza for a DJ set, with support from systrom also performing a DJ set. The event brings live electronic music to an outdoor Telluride venue in the heart of winter.",
+    description: "Vandelux On the Plaza (DJ Set) with support from systrom (DJ Set).",
     pubDate: "2027-02-04",
     source: "telluride-com",
     sourceLabel: "Telluride.com",
