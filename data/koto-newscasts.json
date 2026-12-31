@@ -1,5 +1,13 @@
 [
   {
+    "title": "Newscast 12-30-26",
+    "source": "KOTO Community Radio",
+    "date": "December 31, 2026",
+    "newsTopic": "government",
+    "copy": "San Miguel County’s 2027 Budget; Philip Henderson Named Mountainfilm Guest Director; A Look Back: A Placerville Poetry Box",
+    "href": "https://koto.org/news/newscast-12-30-26/"
+  },
+  {
     "title": "Newscast 12-28-26",
     "source": "KOTO Community Radio",
     "date": "December 29, 2026",
@@ -38,13 +46,5 @@
     "newsTopic": "government",
     "copy": "Norwood Approves 2027 Budget; West End Roundup with the San Miguel Basin Forum; A Shrink and a Shaman Walk into a Bar",
     "href": "https://koto.org/news/newscast-12-17-26/"
-  },
-  {
-    "title": "Newscast 12-16-26",
-    "source": "KOTO Community Radio",
-    "date": "December 17, 2026",
-    "newsTopic": "public-safety",
-    "copy": "So Long Signs; New Technology Helps SMPA Prevent Fires; Elf Brings Community Connection and Christmas Cheer",
-    "href": "https://koto.org/news/newscast-12-16-26/"
   }
 ]
