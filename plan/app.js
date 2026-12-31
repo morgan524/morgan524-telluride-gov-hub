@@ -205,12 +205,12 @@ function circulation(){
 function aerialSection(){
  const v=[["existing","Existing parking lot","today"],["town","Town Design","town"],["lt","Livable Telluride Design","our"]];
  const [place,h]=currentSite==="carhenge"?["the Carhenge lot",880]:["Shandoka Lot L",718];
- return `<section class="section" id="site-views"><div class="section-heading"><h2>The site today and under each design</h2>${currentSite==="shandoka"?"":`<p>The same view of ${place}, fading between the existing parking lot, the Town design and the Livable Telluride design.</p>`}</div>
+ return `<section class="section" id="site-views"><div class="section-heading"><h2>The site today and under each design</h2></div>
  <figure class="aerial-fig"><div class="aerial-fade">${v.map(([f,t,k],i)=>`<div class="aerial-frame aerial-${i+1}"><img src="assets/${currentSite}-aerial-${f}.webp?v=1" width="1800" height="${h}" alt="${t}: aerial view of ${place}"><span class="design-badge badge-${k}">${t}</span></div>`).join("")}</div>
  <figcaption>Illustrative images. Scale and placement are approximate.</figcaption></figure></section>`}
 function compare(){
  const g=galleries[currentSite],c=comparison[currentSite];
- return `<section class="intro project-intro"><div><p class="eyebrow">${g.kicker}</p><h1>${g.headline}</h1></div>${currentSite==="shandoka"?"":`<div class="intro-aside"><p>${g.intro}</p><p class="micro">Preliminary proposals · Independent study, not approved plans</p></div>`}</section>
+ return `<section class="intro project-intro"><div><p class="eyebrow">${g.kicker}</p><h1>${g.headline}</h1></div></section>
  ${aerialSection()}
  ${planDownloads()}
  ${currentSite==="shandoka"?"":`<nav class="jump-nav" aria-label="On this page">${currentSite==="carhenge"?`<a href="#overview">Overview</a>`:""}<a href="#gallery">Renderings & drawings</a><a href="#cost-engineering">Costs & buildability</a><a href="#review-status">Town review status</a><a href="${discussionForumUrl(currentSite,"all")}">Community discussion</a>${currentSite==="shandoka"?(SHOW_MAX_PARKING?`<a href="#max-parking">Maximum parking alternative</a>`:"")+`<a href="#level-down">One level down option</a>`:""}</nav>`}

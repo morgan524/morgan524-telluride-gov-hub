@@ -15,9 +15,9 @@ const sOur="Independent Lot L concept · December 19, 2026";
 const sTown="Town of Telluride / applicant · Dec. 17, 2026 preliminary PUD, Exhibit G";
 const galleries={
  carhenge:{
-  headline:"Carhenge comparison",
+  headline:"Three Ideas for Carhenge",
   kicker:"Lift 7 · Lots 34 & 34B",
-  intro:"Two approaches to workforce housing, parking and a walkable neighborhood at the base of Chair 7.",
+  intro:"Approaches to workforce housing, parking and a walkable neighborhood at the base of Chair 7.",
   hero:["carhenge-overview","town-carhenge-lt-overview"],
   featured:{our:["carhenge-overview","carhenge-promenade","carhenge-south-court-sept","carhenge-chair-terrace"],town:["town-carhenge-aerial-dec-2","town-carhenge-bridge"]},
   our:[
@@ -102,7 +102,7 @@ const galleries={
   ]
  },
  shandoka:{
-  headline:"Shandoka Lot L comparison",
+  headline:"Three Ideas for Shandoka",
   kicker:"Mahoney Drive · Black Bear Road",
   intro:"Compare a shallow parking structure topped by a neighborhood park with the Town’s larger parking and housing complex.",
   hero:["shandoka-birdseye-river","town-lotl-lt-overview"],
