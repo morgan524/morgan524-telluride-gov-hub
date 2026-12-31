@@ -1,8 +1,4 @@
 {
- "c37cf080810fd29b": {
-  "lede": "Monday, the **Telluride /Special Meeting - Planning & Zoning Commission Chair** convenes to consider a lot consolidation in the Historic Residential zone district — worth keeping an eye on since how the town handles consolidations in that zone sets precedent for what the historic core looks and feels like going forward. Also on Monday, the **Ouray City Council Regular Meeting** meets, though the agenda hadn't been posted at press time.\n\nWednesday is the busiest day of the week: the **Telluride Housing Authority Subcommittee** meets, as does the **San Miguel County Board of County Commissioners Meeting** — neither has a posted agenda yet, so we'll know more closer to the day. The **Telluride Board of Education Work Session** also convenes Wednesday, and the **Telluride Ecology Commission** rounds out the evening slate, likewise without a posted agenda.\n\nThursday brings two more meetings: the **Mountain Village Design Review Board** sits for its regular session, and the **Telluride Special Meeting - Planning & Zoning Commission** convenes — no agendas posted for either as of now.",
-  "at": "2026-10-28"
- },
  "389a5bfcd6ada0e3": {
   "lede": "Monday, the **Telluride /Special Meeting - Planning & Zoning Commission Chair** convenes for what is described as a lot consolidation in the Historic Residential zone district — not a new development proposal, so scope is narrow, but Historic Residential decisions set precedents worth watching. Monday also brings the **Ouray City Council Regular Meeting**, though their agenda had not been posted at press time.\n\nWednesday is a busy one for boards and subcommittees: the **Telluride Housing Authority Subcommittee** meets, the **San Miguel County Board of County Commissioners Meeting** is on the calendar, the **Telluride Board of Education Work Session** convenes, and the **Telluride Ecology Commission** gathers — none of these four had agendas posted when this went out, so check back with each body directly for details.\n\nThursday, the **Mountain Village Design Review Board** holds a meeting, though nothing of broad public consequence is listed on its agenda. Also Thursday, the **Telluride Special Meeting - Planning & Zoning Commission** meets — no agenda had been posted at press time.",
   "at": "2026-10-28"
@@ -158,5 +154,9 @@
  "ceff20cd92970583": {
   "lede": "Monday, the **Ouray City Council Regular Meeting** convenes at 6:00 PM; its agenda had not been posted at press time.\n\nWednesday, the **San Miguel County Board of County Commissioners Meeting** opens at 9:30 AM with no agenda posted yet.\n\nThursday brings two meetings. The **Mountain Village Design Review Board** runs from 10:00 AM to 3:00 PM, and the **San Miguel County Lodging Tax Panel Meeting** follows at 1:00 PM; neither has a posted agenda at this time.",
   "at": "2026-12-30"
+ },
+ "edaa63418aa41c0b": {
+  "lede": "Monday, January 4, the **Ouray City Council Regular Meeting** convenes at 6:00 PM; its agenda is typically posted on BoardBook about a week ahead, so check there for what's on the table.\n\nWednesday, January 6, the **San Miguel County Board of County Commissioners Meeting** opens at 9:30 AM with no agenda posted yet. Later that afternoon, the **Telluride Ecology Commission** meets at 4:00 PM, also without a posted agenda.\n\nThursday, January 7, the **Mountain Village Design Review Board** runs from 10:00 AM to 3:00 PM, and the **San Miguel County Lodging Tax Panel Meeting** follows at 1:00 PM — both without posted agendas at this time.",
+  "at": "2026-12-31"
  }
 }
