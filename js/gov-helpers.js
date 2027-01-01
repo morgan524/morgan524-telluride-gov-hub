@@ -7511,7 +7511,7 @@ const NORWOOD_EVENTS = [
     imageUrl: ""
   },
   {
-    title: "Town Hall Closed Holiday President S Day",
+    title: "Town Hall Closed: Presidents' Day",
     link: "https://www.norwoodtown.com/2027-02-15-town-hall-closed-holiday-president-s-day",
     description: "",
     pubDate: "2027-02-15T12:00:00.000Z",
