@@ -45,6 +45,7 @@ footer{padding:22px 20px;background:var(--green);color:#fff;text-align:center;fo
 <main>
 <h1>Ask Town Council for a hearing</h1>
 <p class="intro">Send this short email to all seven Town Council members and the Town Manager. Change anything you like, or write your own.</p>
+<p class="intro">Fill in your name, email and where you live, then press Send. You'll get an email from Livable Telluride with a link. <b>Your letter doesn't go to the Town until you open that link and press "Send my email."</b> If you don't see it, check your spam folder.</p>
 <div class="card">
 <fieldset class="modes"><legend>Which email?</legend>
 <label><input type="radio" name="mode" value="ready" checked><span>Use this email</span></label>
@@ -57,7 +58,7 @@ footer{padding:22px 20px;background:var(--green);color:#fff;text-align:center;fo
 <label for="body">Email</label><textarea id="body" maxlength="4000"></textarea>
 <div class="send"><button type="button" class="main" id="send">Send</button><button type="button" id="copy">Copy</button></div>
 <p id="msg" role="status"></p>
-<p class="small"><b>We will email you a link to confirm. Your message goes to the Town after you click it.</b> The Town will see your name, email address and where you live, and can reply to you. We keep a copy, and we won't add you to our newsletter. Emails to the Town are generally public records.</p>
+<p class="small">The Town will see your name, email address and where you live, and can reply to you. We keep a copy, and we won't add you to our newsletter. Emails to the Town are generally public records.</p>
 <p class="small"><a id="mail" href="#">Send it from my own email instead</a></p>
 <details><summary>Who will get it</summary><ul id="who"></ul></details>
 </div>
@@ -107,7 +108,7 @@ footer{padding:22px 20px;background:var(--green);color:#fff;text-align:center;fo
       name:$('name').value,email:$('email').value,lives:$('lives').value,subject:$('subject').value,body:text(),website:$('website').value})})
     .then(function(r){return r.json()}).then(function(r){
       if(!r.ok){b.disabled=false;b.textContent='Send';if(r.field&&$(r.field))$(r.field).focus();say(r.msg||'Something went wrong. Please try again, or use Copy.',true);return}
-      b.textContent='Check your email';say('Almost done. We sent a link to '+$('email').value.trim()+'. Click it to send your message to the Town. Not there? Check your spam folder.')})
+      b.textContent='Check your email';say('Almost done. We sent a link to '+$('email').value.trim()+'. Open it and press "Send my email" to send your letter to the Town. Not there? Check your spam folder.')})
     .catch(function(){b.disabled=false;b.textContent='Send';say('We could not connect. Please try again, or use Copy.',true)})});
   ['name','email','lives','subject','body'].forEach(function(i){$(i).addEventListener('input',function(){if($('send').textContent==='Check your email'){$('send').disabled=false;$('send').textContent='Send'}})});
   $('copy').addEventListener('click',function(){
