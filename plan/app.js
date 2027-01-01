@@ -60,9 +60,8 @@ function planDownloads(){const car=currentSite==="carhenge",name=car?"Carhenge":
  return `<div class="plan-downloads" aria-label="Download the full plans">${btn("our",car?links.car:links.sh,"Download the Livable Telluride plans",car?"17 MB":"15 MB")}${btn("town",car?links.tcSet:links.tsSet,"Download the Town’s plans",car?"74 MB":"81 MB",car?"Carhenge drawing set: December 2026 drawings plus the May 2026 set":"Lot L drawing set: December 2026 drawings plus the earlier building plans")}</div>`}
 function costStrip(){
  const c=currentSite==="carhenge"?[["$91.3–112.4M","134 homes, garage and site"],["$274.8–316.5M","220 homes, garage, commercial space and site"]]:[["$35.5–44.6M","Garage, rooftop park, walkway and site"],["$124.8–156.7M","Garage, housing, mixed-use space and site"]];
- const car=currentSite==="carhenge",u=car?[["$681,000–839,000","Overall estimate, garage included, divided by 134 homes"],["$1.25–1.44M","Overall estimate, garage and commercial space included, divided by 220 homes"]]:[["$0","No homes in this design"],["$1.09M","53 homes · $57.6M for 57,550 sq ft of residential and commercial space at $1,000 per sq ft"]];
+ const car=currentSite==="carhenge",u=car?[["$681,000–839,000","Overall estimate, garage included, divided by 134 homes"],["$1.25–1.44M","Overall estimate, garage and commercial space included, divided by 220 homes"]]:[["$0","No homes in this design"],["$590,000–708,000","Housing and mixed-use space, garage not included, divided by 53 homes"]];
  return `<div class="cost-strip" aria-label="Overall estimated construction cost">${["our","town"].map((k,i)=>`<div class="cost-strip-item proposal-${k}"><span class="cost-strip-label">Overall estimated cost</span><b>${c[i][0]}</b><span class="cost-strip-what">${c[i][1]}</span></div>`).join("")}</div>
- ${car?"":`<div class="cost-strip" aria-label="Estimated parking cost">${[["our","$26.7–32.7M","390 spaces · about $68,000–84,000 per space"],["town","$88.9–112.5M","890 spaces, 500 more than the Livable Telluride design · about $100,000–126,000 per space"]].map(([k,v,w])=>`<div class="cost-strip-item proposal-${k}"><span class="cost-strip-label">Estimated parking cost</span><b>${v}</b><span class="cost-strip-what">${w}</span></div>`).join("")}</div>`}
  ${`<div class="cost-strip" aria-label="Cost per home">${["our","town"].map((k,i)=>`<div class="cost-strip-item proposal-${k}"><span class="cost-strip-label">Cost per home</span><b>${u[i][0]}</b><span class="cost-strip-what">${u[i][1]}</span></div>`).join("")}</div>`}`;
 }
 function heroCard(kind,file){
@@ -216,8 +215,8 @@ function compare(){
  ${planDownloads()}
  ${newsletterSection()}
  ${currentSite==="shandoka"?"":`<nav class="jump-nav" aria-label="On this page">${currentSite==="carhenge"?`<a href="#overview">Overview</a>`:""}<a href="#gallery">Renderings & drawings</a><a href="#cost-engineering">Costs & buildability</a><a href="#review-status">Town review status</a><a href="${discussionForumUrl(currentSite,"all")}">Community discussion</a>${currentSite==="shandoka"?(SHOW_MAX_PARKING?`<a href="#max-parking">Maximum parking alternative</a>`:"")+`<a href="#level-down">One level down option</a>`:""}</nav>`}
- ${currentSite==="carhenge"?`${costStrip()}
- <div class="hero-compare" id="overview">${heroCard("our",g.hero[0])}${heroCard("town",g.hero[1])}</div>
+ ${costStrip()}
+ ${currentSite==="carhenge"?`<div class="hero-compare" id="overview">${heroCard("our",g.hero[0])}${heroCard("town",g.hero[1])}</div>
  <p class="visual-note">Both images are illustrative renders by Livable Telluride. The Town image shows the Town’s Dec. 16, 2026 design and is not a Town exhibit. Scale and placement are approximate.</p>`:""}
  ${gallerySection()}
  ${currentSite==="shandoka"?"":`<section class="section" id="cost-engineering"><div class="section-heading"><h2>Costs & buildability</h2><p>Independent planning scenarios, not Town contractor estimates or approved budgets. Cost ranges show the upper half of each modeled range.</p></div><div class="analysis-grid">${chart(c)}${engineering(c)}</div></section>`}
