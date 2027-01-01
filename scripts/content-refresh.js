@@ -4848,6 +4848,37 @@ async function syncTelluridComEventsFast() {
   }
   events.sort((a, b) => a.pubDate.localeCompare(b.pubDate));
   console.log(`  Kept ${events.length} telluride.com event(s) within 60 days (recurring series collapsed by URL)`);
+
+  // The calendar feed has dates only. The real start time and venue are on
+  // each event's own page (Morgan 2027-01-01: "pull real times"). A page that
+  // fails to load keeps whatever the last refresh read for that link, so one
+  // slow response does not blank a time that was right an hour ago.
+  const tc = require('./lib/telluride-com.js');
+  let previous = new Map();
+  try {
+    const prior = extractJsArray(fs.readFileSync(GOV_HELPERS_JS, 'utf8'), 'TELLURIDE_COM_EVENTS') || [];
+    previous = new Map(prior.map(e => [e.link, e]));
+  } catch (_) { /* first run / unreadable: no carry-forward */ }
+  let read = 0, timed = 0, carried = 0;
+  for (let i = 0; i < events.length; i += 5) {
+    await Promise.all(events.slice(i, i + 5).map(async (ev) => {
+      let info = null;
+      try {
+        const page = await fetch(ev.link);
+        if (page && page.status === 200 && page.text) info = tc.parseEventPage(page.text);
+      } catch (_) { /* fall through to carry-forward */ }
+      if (info) {
+        read++;
+        if (info.time) { ev.time = info.time; timed++; }
+        const loc = tc.locationOf(info);
+        if (loc) ev.location = loc;
+      } else {
+        const old = previous.get(ev.link);
+        if (old) { carried++; if (old.time) ev.time = old.time; if (old.location) ev.location = old.location; }
+      }
+    }));
+  }
+  console.log(`  Event pages: ${read} read (${timed} with a start time), ${carried} kept from the last refresh`);
   return applyEventOverrides(events);
 }
 
