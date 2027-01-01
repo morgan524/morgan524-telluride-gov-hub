@@ -4457,7 +4457,7 @@ const KOTO_COMMUNITY_EVENTS = [
   {
     title: "Drop in Tech Time w/Oliver",
     link: "https://koto.org/event/drop-in-tech-time-w-oliver/2027-01-03/",
-    description: "Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! Pásate por el 2º piso para Tech Time con Oliver (habla español) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnología (teléfonos, tabletas, computadoras portátiles, correo electrónico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras portátiles que nuestros usuarios pueden rentar, así como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electrónicos, audiolibros, películas, música, revistas y más",
+    description: "A free drop-in program at Wilkinson Public Library where Oliver is available on the second floor to answer questions about everyday technology such as phones, tablets, laptops, and email. Visitors can also learn about special library collections available to check out, including Kindles, iPads, and laptops.",
     pubDate: "2027-01-03T13:00:00-07:00",
     source: "koto",
     sourceLabel: "KOTO",
@@ -4655,7 +4655,7 @@ const KOTO_COMMUNITY_EVENTS = [
   {
     title: "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
     link: "https://koto.org/event/reel-talk-sustainable-seafood-and-healthy-oceans-with-chef-jordan-rubin/",
-    description: "Join Telluride Foundation & Telluride Science for an evening with Chef Jordan Rubin of Portland, Maine. He is the chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai. He was named one of Food & Wine’s 2025 Best New Chefs and was a 2025 James Beard Foundation semifinalist for Best Chef Northeast. Chef Rubin will talk about how important it is to know where your fish comes from, how climate change is reshaping fishing, the differences in fish farming, and how to make the responsible choice when buying seafood. This event is free but please register at https://reeltalktelluride.eventbrite.com",
+    description: "Chef Jordan Rubin — chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai in Portland, Maine, and a Food & Wine 2025 Best New Chef and James Beard Foundation semifinalist — joins Telluride Foundation and Telluride Science for an evening exploring sustainable seafood and ocean health. The event takes place at the Telluride Innovation Center.",
     pubDate: "2027-01-07T18:00:00-07:00",
     source: "koto",
     sourceLabel: "KOTO",
@@ -4765,7 +4765,7 @@ const KOTO_COMMUNITY_EVENTS = [
   {
     title: "Drop in Tech Time w/Oliver",
     link: "https://koto.org/event/drop-in-tech-time-w-oliver/2027-01-10/",
-    description: "Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! Pásate por el 2º piso para Tech Time con Oliver (habla español) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnología (teléfonos, tabletas, computadoras portátiles, correo electrónico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras portátiles que nuestros usuarios pueden rentar, así como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electrónicos, audiolibros, películas, música, revistas y más",
+    description: "A free drop-in program at Wilkinson Public Library where Oliver is available at the second-floor desk to help patrons with technology questions covering phones, tablets, laptops, email, and more. Visitors can also learn about the library's special collections, including Kindles, iPads, and laptops available for checkout.",
     pubDate: "2027-01-10T13:00:00-07:00",
     source: "koto",
     sourceLabel: "KOTO",
@@ -4919,7 +4919,1348 @@ const KOTO_COMMUNITY_EVENTS = [
 ];
 
 const WILKINSON_EVENTS = [
-
+  {
+    title: "Yoga With/con Lauren",
+    link: "https://telluridelibrary.libcal.com/event/18248715?hs=a",
+    description: "10:00 AM – 11:00 AM · Move, breathe, and energize in this dynamic bilingual class, led by Lauren Norton, designed to uplift your body and mind! Blending the strength and flow of Pilates, the rhythm and energy of dance, and the grounding presence of yoga and breathwork, this session will leave you feeling strong, balanced, and revitalized. Open to all levels, this fun and fast-paced class welcomes everyone looking to build strength, flexibility, and mindfulness in a supportive community space. This class is free, but donations for the instructor are welcome. Mu&eacute;vase, respire y ll&eacute;nese de energ&iacute;a en esta din&aacute;mica clase biling&uuml;e, dirigido por Lauren Norton, dise&ntilde;ada para fortalecer su cuerpo y mente. Combinando la fuerza y fluidez del pilates, el ritmo y la energ&iacute;a de la danza, y la presencia equilibrante del yoga y la respiraci&oacute;n, esta sesi&oacute;n le dejar&aacute; sinti&eacute;ndose fuerte, en armon&iacute;a y revitalizado/a. …",
+    pubDate: "2027-01-02T17:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_23_17_28_04.jpg"
+  },
+  {
+    title: "Gentle Yoga with Kristen Milord",
+    link: "https://telluridelibrary.libcal.com/event/18043306?hs=a",
+    description: "11:00 AM – 12:00 PM · Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also has mats, bolsters, blocks and blankets available to use. This class if free, but donations to support the instructor are welcome.",
+    pubDate: "2027-01-03T18:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_03_03_14_50_39.jpg"
+  },
+  {
+    title: "Tea and Tarot",
+    link: "https://telluridelibrary.libcal.com/event/17347295?hs=a",
+    description: "1:30 PM – 3:30 PM · Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective Seating is limited; please sign up here in advance.   Tea Ceremony is a perfect elemental art. Silently, we drink tea from ancient trees grown in reverence. In this special space we give the water, fire and tea leaves a chance to communicate with us in their subtle and silent tongue. Old growth trees have been taking in sunlight, rainwater and starlight for hundreds of years. Drinking tea from their leaves in a ceremonial space allows us access parts of our heart which we usually cannot reach.",
+    pubDate: "2027-01-03T20:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_15_13_40_00.jpg"
+  },
+  {
+    title: "Musik 4 Kinders",
+    link: "https://telluridelibrary.libcal.com/event/17874571?hs=a",
+    description: "10:30 AM – 11:30 AM · Music, Movement, and Joyful Learning for Kids! This program will be in the program room. &iexcl;M&uacute;sica, Movimiento, y Aprendizaje Alegre para ni&ntilde;os! Este programa ser&aacute; en la sala de programas.",
+    pubDate: "2027-01-04T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755632545.png"
+  },
+  {
+    title: "Savvy Seniors-Open Tech",
+    link: "https://telluridelibrary.libcal.com/event/17857305?hs=a",
+    description: "1:30 PM – 2:30 PM · Join us every Monday for \"Savvy Seniors,\" an exciting and interactive class designed for senior citizens who are curious about the world around them! This unique program goes beyond basic tech lessons to explore a wide range of engaging topics, including science, technology, environmental awareness, art, and music. Each session features a guest expert who will guide participants through fun, hands-on activities—from planting your own herbs to creating art, experimenting with science, and even exploring the therapeutic power of music. Whether you're looking to enhance your tech skills, discover new hobbies, or simply enjoy stimulating conversations with peers, this class has something for everyone.",
+    pubDate: "2027-01-04T20:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Meeting Room #6 - large",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_16_11_56_13.jpg"
+  },
+  {
+    title: "Gather and Grieve: Grief Support Group",
+    link: "https://telluridelibrary.libcal.com/event/17789414?hs=a",
+    description: "5:30 PM – 7:00 PM · PLEASE NOTE: REGISTERING FOR THIS PROGRAM AUTOMATICALLY ENROLLS YOU IN THE ENTIRE SERIES. WE ENCOURAGE YOU TO ATTEND AS MANY SESSIONS AS POSSIBLE. THE SERIES RUNS FROM JANUARY 4TH THROUGH MARCH 8TH, WITH NO SESSIONS ON MARTIN LUTHER KING JR. DAY OR PRESIDENTS&#39; DAY. This is a closed grief support group that offers a compassionate, welcoming, and confidential space for individuals navigating the many emotions and experiences of grief. In a supportive environment, members can share their stories, honor their losses, and connect with others who understand the complexities of the grieving process without fear of judgment or pressure to move forward before they are ready. …",
+    pubDate: "2027-01-05T00:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_20_15_28_17.png"
+  },
+  {
+    title: "Brain Health Fitness and Connection",
+    link: "https://telluridelibrary.libcal.com/event/18008372?hs=a",
+    description: "10:30 AM – 11:30 AM · Move your body. Ignite your brain. Connect.  Have fun!  Ageless Grace&reg; is a playful brain and body fitness program based on the science of neuroplasticity: the brain's ability to change and grow at any age. Using 21 simple and fun exercises, performed seated in a chair, participants activate all five brain functions through lively, everyday movements. Perfect for all ages and abilities, Ageless Grace helps improve: Joint mobility & flexibility Balance & coordination Memory, focus & cognitive agility You'll learn to respond, react, and recover with ease, while having a great time! We will also enjoy some refreshments and connecting after the class. Registration is recommended, walk-ins are accepted if there is space.",
+    pubDate: "2027-01-05T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_15_05_56.jpg"
+  },
+  {
+    title: "Storytime / Hora De Cuentos",
+    link: "https://telluridelibrary.libcal.com/event/18240439?hs=a",
+    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
+    pubDate: "2027-01-05T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
+  },
+  {
+    title: "Humanities for Humans- Philosophy with Andy Konigsmark",
+    link: "https://telluridelibrary.libcal.com/event/17856461?hs=a",
+    description: "12:00 PM – 1:00 PM · Humanities for Humans: Connect with the ideas, stories, and history that shape our world. Ever felt like academic discussions are trapped in a tower? Humanities for Humans brings big ideas back to earth. Join us at the library for an approachable, thought-provoking journey through philosophy, literature, and history. Led by passionate local educators, this multi-disciplinary course breaks down complex topics into engaging, real-world conversations for everyone—no prior background required. BYOLunch. Hot tea, coffee and cookies will be provided. Course Lineup & Instructors: January: Philosophy with Andy Konigsmark Dive into the big questions of existence, ethics, and everyday logic. Andy makes deep thinking practical and accessible. February: Literature with David Lavender Explore timeless stories and hidden themes. David guides you through powerful texts to uncover what they teach us about ourselves. …",
+    pubDate: "2027-01-05T19:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_17_14_31_38.png"
+  },
+  {
+    title: "I Heart Art",
+    link: "https://telluridelibrary.libcal.com/event/18061384?hs=a",
+    description: "3:30 PM – 4:30 PM · Looking for a fun and enriching way to spend your afternoons? Join us Tuesdays for I Heart Art, designed especially for kids aged 5-12!  &iquest;Buscas una manera divertida de pasar tus tardes? &iexcl;Unete a nuestro programa extracurricular, dise&ntilde;ado especialmente para ni&ntilde;os de 5 a 12 a&ntilde;os!",
+    pubDate: "2027-01-05T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_20_13_47_03.png"
+  },
+  {
+    title: "Art for Grief for Men with Daniel Kanow",
+    link: "https://telluridelibrary.libcal.com/event/17778012?hs=a",
+    description: "5:00 PM – 8:00 PM · Art for Grief for Men An In-Person Workshop with Daniel Kanow Sometimes what we carry is difficult to put into words. Art offers another way. Men experience grief in many different ways. Whether navigating the loss of a loved one, changes in relationships, personal challenges, or significant life transitions, finding a way to express those experiences can be difficult. This workshop offers men a supportive, welcoming space to explore grief through creative expression, without the pressure to talk about personal experiences or find the right words. Through guided, low-pressure art-making, participants will explore emotions, memories, and personal experiences using painting, drawing, and mixed media. The emphasis is not on artistic ability or creating a perfect piece, but on discovering what can emerge through the creative process. No art experience is necessary. Participants are encouraged to work at their own pace. …",
+    pubDate: "2027-01-06T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_27_12_05_29.png"
+  },
+  {
+    title: "Bardic Trails Online Poetry Night with Melissa Studdard",
+    link: "https://telluridelibrary.libcal.com/event/18343537?hs=a",
+    description: "7:00 PM – 8:30 PM · The Telluride Institute&#39;s Bardic Trails poetry night features an award-winning guest poet sharing their new and exciting work. The reading will be followed with a Q & A about the poet's work and inspirations, with time afterwards for poetry sharing from attendees – a Gourd Circle of sharing whatever poetry attendees wish, or just listening in. The free Bardic Trails virtual Zoom series is on the first Tuesday of each month. Visit < https://www. tellurideinstitute.org/ western-slope-calendar > to get the zoom link each month , Thanks to the Wilkinson Public Library, Cantor Family, the Guttman Family Foundation, CCAASE and our Fischer and Cantor contest participants for supporting our program and projects. Poet and librettist Melissa Studdard of Texas, Aspen and around the country starts at Bardic Trails online Jan. 5 th at 7 pm MT. …",
+    pubDate: "2027-01-06T02:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Wilkinson Public Library",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_06_29_15_45_27.jpg"
+  },
+  {
+    title: "Radio Biblioteca",
+    link: "https://telluridelibrary.libcal.com/event/18302278?hs=a",
+    description: "Radio Biblioteca is a bilingual library program broadcast on KOTO 91.7 FM, offering community news and upcoming events in both English and Spanish. The program airs every other Wednesday, connecting Telluride's Spanish-speaking residents with local information and library resources.",
+    pubDate: "2027-01-06T19:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "KOTO Radio Station",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_18_17_27_24.png"
+  },
+  {
+    title: "Kids Cook",
+    link: "https://telluridelibrary.libcal.com/event/18061210?hs=a",
+    description: "A hands-on cooking program for kids hosted at the Wilkinson Public Library's Kids Area. Young participants have the opportunity to learn basic culinary skills in a fun, guided setting.",
+    pubDate: "2027-01-06T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_16_05_35.png"
+  },
+  {
+    title: "Written in the Stars: An Introduction to Astrology",
+    link: "https://telluridelibrary.libcal.com/event/18157064?hs=a",
+    description: "5:00 PM – 6:30 PM · PLEASE NOTE: This is a four-week progressive workshop, so we kindly ask that you plan to attend all four sessions . You only need to register for the first class, and you&#39;ll automatically be enrolled in the entire series. Curious about astrology and what lies beyond your zodiac sign? Join Jay Holt of Luvlight Acupuncture for a four-week introductory workshop exploring the fascinating world of astrology. Discover the significance of zodiac signs, planets, houses, and birth charts while exploring astrology as a tool for self-reflection and personal discovery. Whether you&#39;re completely new to astrology or looking to deepen your understanding, this series offers a welcoming space to explore the language of the stars.",
+    pubDate: "2027-01-07T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_04_11_58_50.jpg"
+  },
+  {
+    title: "Yin Yang Yoga with Miriah",
+    link: "https://telluridelibrary.libcal.com/event/18155208?hs=a",
+    description: "9:00 AM – 10:00 AM · Yin Yang yoga is a combination of Vinyasa Flow (yang) incorporating Hatha and Kundalini with Yin Restorative poses.  We&#39;ll be warming up with some movement and Vinyasa flow and settle into longer yin restorative poses. Best of both worlds. Bring your own mat if you can; the library has a limited supply. This class is free and open to the public of all skill levels. Donations to the instructor are welcome.  Miriah has been local to Telluride area for over ten years and have been teaching yoga for six years. She owns her own herbal business, makes herbal products and co-hosts a weekly podcast. She also is an avid snowboarder, photographer, sticker artist and comedian.",
+    pubDate: "2027-01-07T16:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_05_08_13_53_35.jpg"
+  },
+  {
+    title: "Storytime / Hora De Cuentos",
+    link: "https://telluridelibrary.libcal.com/event/18240440?hs=a",
+    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
+    pubDate: "2027-01-07T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
+  },
+  {
+    title: "Middle School Mayhem and Laugh-Out-Loud Misadventures with Jeff Kinney (Online Talk)",
+    link: "https://telluridelibrary.libcal.com/event/18216672?hs=a",
+    description: "2:00 PM – 2:30 PM · This event will be 30 minutes in length. Join us online for a hilarious, action-packed virtual conversation with #1 international bestselling author Jeff Kinney as he introduces the 21st book in his globally beloved series, Diary of a Wimpy Kid: Fight or Flight . Greg Heffley is about to learn that surviving middle school is no easy feat. In Fight or Flight , Greg's hard-earned expertise on navigating the rough-and-tumble world of middle school is put to the test. When a secret binder filled with Greg's notes on the school's biggest bullies falls into the wrong hands, his world quickly begins to unravel. Now it's a race against time before the truth comes out. Will Greg throw in the towel—or go down swinging? …",
+    pubDate: "2027-01-07T21:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Wilkinson Public Library",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_10_12_30_02.jpg"
+  },
+  {
+    title: "Littles On the Move",
+    link: "https://telluridelibrary.libcal.com/event/13960377?hs=a",
+    description: "3:30 PM – 4:30 PM · Join us at this inclusive and welcoming playgroup for children ages 0-3 and their grownups. We have tunnels, a ball pit, instruments, and sensory activities. &Uacute;nase a nosotros en este grupo de juego inclusivo y acogedor para ni&ntilde;os de 0 a 3 a&ntilde;os y sus adultos. Habr&aacute; t&uacute;neles, piscina de bolas, instrumentos y actividades sensoriales.",
+    pubDate: "2027-01-07T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714667770.png"
+  },
+  {
+    title: "Spark Lab: Tinker Time with Pinhead",
+    link: "https://telluridelibrary.libcal.com/event/18061301?hs=a",
+    description: "Spark Lab: Tinker Time with Pinhead is a hands-on library program for kids hosted at the Wilkinson Public Library's Kids Area. The drop-in session runs from 3:30 to 4:30 PM and invites young tinkerers to explore creativity and hands-on making with Pinhead, the library's beloved maker educator.",
+    pubDate: "2027-01-07T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_16_13_28.png"
+  },
+  {
+    title: "French Happy Hour",
+    link: "https://telluridelibrary.libcal.com/event/18273378?hs=a",
+    description: "5:00 PM – 6:00 PM · Practice speaking in French with other French speakers in an informal setting at the Alibi. Light snacks are provided and beverages are available to purchase at the bar. Space is limited, sign up at www.telluridelibrary.org.",
+    pubDate: "2027-01-08T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "The Alibi",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_16_12_13_20.jpg"
+  },
+  {
+    title: "Hive Mind: Learn to Play Hive with Damon",
+    link: "https://telluridelibrary.libcal.com/event/17851855?hs=a",
+    description: "5:30 PM – 7:00 PM · Hive is a majorly addictive strategic game for two players.  Learn to play this engaging game with local expers, Damon Nilsson! For teens and adults.  Please sign up below.  We&#39;ll have snacks! More about Hive here .",
+    pubDate: "2027-01-08T00:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_03_15_14_16.jpg"
+  },
+  {
+    title: "Yoga for ALL with Jane & Jay",
+    link: "https://telluridelibrary.libcal.com/event/18155496?hs=a",
+    description: "8:30 AM – 9:45 AM · Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv Light. Donations are accepted. All bodies welcome.",
+    pubDate: "2027-01-08T15:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1715278303.jpg"
+  },
+  {
+    title: "You & Me / Tu Y Yo",
+    link: "https://telluridelibrary.libcal.com/event/17874706?hs=a",
+    description: "10:30 AM – 11:00 AM · Join us every Friday for a fun and engaging parent-child program designed for preschoolers! Each week, we explore a new theme through hands-on activities that spark creativity.    &iexcl;Acomp&aacute;&ntilde;enos todos los viernes en un programa divertido y din&aacute;mico para padres e hijos, dise&ntilde;ado para ni&ntilde;os en edad preescolar! Cada semana exploramos un tema nuevo a trav&eacute;s de actividades pr&aacute;cticas que estimulan la creatividad.",
+    pubDate: "2027-01-08T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_30_13_07_23.png"
+  },
+  {
+    title: "Mamas and Caregivers Connect with Bright Futures",
+    link: "https://telluridelibrary.libcal.com/event/17871734?hs=a",
+    description: "11:00 AM – 12:30 PM · A supportive skill-building community for new and expecting moms to connect, share, and grow in breastfeeding confidence, physical recovery, and emotional wellbeing throughout the perinatal and postpartum journey. In collaboration with Bright Futures. Please sign up in advance if possible.",
+    pubDate: "2027-01-08T18:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_14_16_10_28.png"
+  },
+  {
+    title: "Sound Bath with Danielle",
+    link: "https://telluridelibrary.libcal.com/event/18005884?hs=a",
+    description: "4:45 PM – 6:00 PM · Please arrive at 4:45 to get settled and the sound bath will begin promptly at 5:00.  Late arrivals will not be admitted.  Thank you for your consideration of other participants.  Space is limited; please sign up below! Join us for an hour of traveling through sound and the inner self! In this once a month community event, we are healing the body and auric field with a multitude of sound frequencies.  Hosted by Danielle Christmas, sound healer/ Reiki 2/ YTT 200hr/ breathwork coach. The library has a limited number of mats, so please bring your own mat if you can.  Blankets also recommended.",
+    pubDate: "2027-01-08T23:45:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_12_36_26.jpg"
+  },
+  {
+    title: "Yoga With/con Lauren",
+    link: "https://telluridelibrary.libcal.com/event/18248776?hs=a",
+    description: "10:00 AM – 11:00 AM · Move, breathe, and energize in this dynamic bilingual class, led by Lauren Norton, designed to uplift your body and mind! Blending the strength and flow of Pilates, the rhythm and energy of dance, and the grounding presence of yoga and breathwork, this session will leave you feeling strong, balanced, and revitalized. Open to all levels, this fun and fast-paced class welcomes everyone looking to build strength, flexibility, and mindfulness in a supportive community space. This class is free, but donations for the instructor are welcome. Mu&eacute;vase, respire y ll&eacute;nese de energ&iacute;a en esta din&aacute;mica clase biling&uuml;e, dirigido por Lauren Norton, dise&ntilde;ada para fortalecer su cuerpo y mente. Combinando la fuerza y fluidez del pilates, el ritmo y la energ&iacute;a de la danza, y la presencia equilibrante del yoga y la respiraci&oacute;n, esta sesi&oacute;n le dejar&aacute; sinti&eacute;ndose fuerte, en armon&iacute;a y revitalizado/a. …",
+    pubDate: "2027-01-09T17:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_23_17_28_04.jpg"
+  },
+  {
+    title: "Día De Sledding",
+    link: "https://telluridelibrary.libcal.com/event/18250224?hs=a",
+    description: "10:30 AM – 12:30 PM · D&iacute;a de Sledding para toda la familia.  Vamos estar en parque del Pueblo (Town Park) y vamos a disfrutar el invierno.  Todos son Bienvenidos.  Si tienes preguntas p&oacute;ngase en contacto con Domi o Claudia.   Nos vemos en el Warming Hut en el parque para darles sus equipo.",
+    pubDate: "2027-01-10T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Town Park",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_20_14_05_26.png"
+  },
+  {
+    title: "Gentle Yoga with Kristen Milord",
+    link: "https://telluridelibrary.libcal.com/event/18043307?hs=a",
+    description: "11:00 AM – 12:00 PM · Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also has mats, bolsters, blocks and blankets available to use. This class if free, but donations to support the instructor are welcome.",
+    pubDate: "2027-01-10T18:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_03_03_14_50_39.jpg"
+  },
+  {
+    title: "Drop-In Tech Time with Oliver",
+    link: "https://telluridelibrary.libcal.com/event/18043330?hs=a",
+    description: "1:00 PM – 3:00 PM · Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! P&aacute;sate por el 2&ordm; piso para Tech Time con Oliver (habla espa&ntilde;ol) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnolog&iacute;a (tel&eacute;fonos, tabletas, computadoras port&aacute;tiles, correo electr&oacute;nico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras port&aacute;tiles que nuestros usuarios pueden rentar, as&iacute; como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electr&oacute;nicos, audiolibros, pel&iacute;culas, m&uacute;sica, revistas y m&aacute;s.",
+    pubDate: "2027-01-10T20:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "2nd Floor Desk",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714410099.jpg"
+  },
+  {
+    title: "Tea and Tarot",
+    link: "https://telluridelibrary.libcal.com/event/17347296?hs=a",
+    description: "1:30 PM – 4:30 PM · Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective Seating is limited; please sign up here in advance.   Tea Ceremony is a perfect elemental art. Silently, we drink tea from ancient trees grown in reverence. In this special space we give the water, fire and tea leaves a chance to communicate with us in their subtle and silent tongue. Old growth trees have been taking in sunlight, rainwater and starlight for hundreds of years. Drinking tea from their leaves in a ceremonial space allows us access parts of our heart which we usually cannot reach.",
+    pubDate: "2027-01-10T20:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_15_13_40_00.jpg"
+  },
+  {
+    title: "Sound Immersion with Dustin",
+    link: "https://telluridelibrary.libcal.com/event/17900991?hs=a",
+    description: "A sound immersion experience hosted by Dustin, taking place in the Program Room at Wilkinson Public Library. This library event offers attendees an opportunity to experience an immersive audio environment in an intimate, community setting.",
+    pubDate: "2027-01-10T21:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_27_12_51_19.png"
+  },
+  {
+    title: "Musik 4 Kinders",
+    link: "https://telluridelibrary.libcal.com/event/17874572?hs=a",
+    description: "10:30 AM – 11:30 AM · Music, Movement, and Joyful Learning for Kids! This program will be in the program room. &iexcl;M&uacute;sica, Movimiento, y Aprendizaje Alegre para ni&ntilde;os! Este programa ser&aacute; en la sala de programas.",
+    pubDate: "2027-01-11T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755632545.png"
+  },
+  {
+    title: "Piano in the Periodicals with Oliver Henry",
+    link: "https://telluridelibrary.libcal.com/event/18273570?hs=a",
+    description: "12:00 PM – 1:00 PM · Craving a break from the hustle and bustle of your day? Take a lunchtime escape to the library for a dose of tranquility. Settle into a comfy chair and unwind with ethereal piano melodies played live by WPL&#39;s very own, Oliver Henry, of Apr&egrave;s Nova. Unplug from your devices and bring a book, magazine, or simply enjoy a moment of peace and quiet. This program is a great way to de-stress, recharge, and refocus for the rest of your afternoon. Feel free to bring your lunch and enjoy it while listening to the music! No registration required. Join us on the second Monday of the month from 12-1pm at the Wilkinson Public Library.",
+    pubDate: "2027-01-11T19:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Lower Terrace - outdoors",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_16_12_24_33.png"
+  },
+  {
+    title: "Cocina Con Corazón",
+    link: "https://telluridelibrary.libcal.com/event/18250379?hs=a",
+    description: "12:00 PM – 1:30 PM · Tendremos el programa Cocina con Coraz&oacute;n cada mes asociado con Ah Haa para traer m&aacute;s programas para la comunidad de hispanohablantes. Vamos a cocinar frittata con chili verde y salchicha con Dennis.  Este program solamente es para adultos y en espa&ntilde;ol.   &iexcl;Tenemos espacio para 12 adultos, inscr&iacute;bete con Claudia hoy!  Todos los niveles de espa&ntilde;ol son bienvenidos.",
+    pubDate: "2027-01-11T19:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Ahh Haa School of Arts",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_28_17_33_35.jpg"
+  },
+  {
+    title: "Savvy Seniors-Podcast & Color",
+    link: "https://telluridelibrary.libcal.com/event/17857306?hs=a",
+    description: "1:30 PM – 2:30 PM · Join us every Monday for \"Savvy Seniors,\" an exciting and interactive class designed for senior citizens who are curious about the world around them! This unique program goes beyond basic tech lessons to explore a wide range of engaging topics, including science, technology, environmental awareness, art, and music. Each session features a guest expert who will guide participants through fun, hands-on activities—from planting your own herbs to creating art, experimenting with science, and even exploring the therapeutic power of music. Whether you're looking to enhance your tech skills, discover new hobbies, or simply enjoy stimulating conversations with peers, this class has something for everyone.",
+    pubDate: "2027-01-11T20:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Meeting Room #6 - large",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_16_11_56_31.jpg"
+  },
+  {
+    title: "Gather and Grieve: Grief Support Group",
+    link: "https://telluridelibrary.libcal.com/event/17789415?hs=a",
+    description: "5:30 PM – 7:00 PM · PLEASE NOTE: TO PARTICIPATE IN SUBSEQUENT GATHER AND GRIEVE SESSIONS, YOU MUST HAVE REGISTERED FOR AND ATTENDED THE INTRODUCTORY SESSION ON JANUARY 4TH. This is a closed grief support group that offers a compassionate, welcoming, and confidential space for individuals navigating the many emotions and experiences of grief. In a supportive environment, members can share their stories, honor their losses, and connect with others who understand the complexities of the grieving process without fear of judgment or pressure to move forward before they are ready. Through gentle conversation, shared experiences, and creative outlets such as art, journaling, music, poetry, and other expressive activities, participants are invited to explore their feelings, honor their loved ones, and discover meaningful ways to express what words alone cannot always capture. …",
+    pubDate: "2027-01-12T00:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_20_15_28_17.png"
+  },
+  {
+    title: "Cardio Dance (Baile Cardio) with Kelsey",
+    link: "https://telluridelibrary.libcal.com/event/17954228?hs=a",
+    description: "6:00 PM – 7:00 PM · Join us for a fun evening of dancing and getting your heart rate up!  You will be having so much fun, you won&#39;t even know you are exercising!  Led by Kelsey Trottier from the Telluride Dance Collective. 2nd and 4th Monday of the month. &iexcl;&Uacute;nete a nosotros para una divertida noche de baile y ejercicio! Te divertir&aacute;s tanto que ni te dar&aacute;s cuenta de que est&aacute;s haciendo ejercicio. Dirigido por Kelsey Trottier del Telluride Dance Collective.",
+    pubDate: "2027-01-12T01:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1768253322.jpg"
+  },
+  {
+    title: "A Court of Forgotten Melody Release Party",
+    link: "https://telluridelibrary.libcal.com/event/18192317?hs=a",
+    description: "9:00 PM – 11:59 PM · Between the Covers and the Wilkinson Public Library are thrilled to invite you to join us at The Alibi in Telluride for a midnight release party for bestselling author Sarah J Maas&#39; latest in her critically acclaimed and wildly beloved adult romantasy series: A Court of Forgotten Melody. Book #7 in the series drops at midnight January 12.  The party begins at 9:00pm on January 11.  No ticket or book purchase is required to join the party, but preorder the book to guarantee your copy, to be given out at midnight! In order to ensure your very own copy at midnight on January 11th, preorder from Between the Covers HERE or by stopping in during business hours by end of day Thursday, December 10th. Let us know you&#39;re coming by signing up below!",
+    pubDate: "2027-01-12T04:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "The Alibi",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_08_17_01_17.png"
+  },
+  {
+    title: "Brain Health Fitness and Connection",
+    link: "https://telluridelibrary.libcal.com/event/18008373?hs=a",
+    description: "10:30 AM – 11:30 AM · Move your body. Ignite your brain. Connect.  Have fun!  Ageless Grace&reg; is a playful brain and body fitness program based on the science of neuroplasticity: the brain's ability to change and grow at any age. Using 21 simple and fun exercises, performed seated in a chair, participants activate all five brain functions through lively, everyday movements. Perfect for all ages and abilities, Ageless Grace helps improve: Joint mobility & flexibility Balance & coordination Memory, focus & cognitive agility You'll learn to respond, react, and recover with ease, while having a great time! We will also enjoy some refreshments and connecting after the class. Registration is recommended, walk-ins are accepted if there is space.",
+    pubDate: "2027-01-12T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_15_05_56.jpg"
+  },
+  {
+    title: "Storytime / Hora De Cuentos",
+    link: "https://telluridelibrary.libcal.com/event/18240441?hs=a",
+    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
+    pubDate: "2027-01-12T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
+  },
+  {
+    title: "Humanities for Humans- Philosophy with Andy Konigsmark",
+    link: "https://telluridelibrary.libcal.com/event/17856462?hs=a",
+    description: "12:00 PM – 1:00 PM · Humanities for Humans: Connect with the ideas, stories, and history that shape our world. Ever felt like academic discussions are trapped in a tower? Humanities for Humans brings big ideas back to earth. Join us at the library for an approachable, thought-provoking journey through philosophy, literature, and history. Led by passionate local educators, this multi-disciplinary course breaks down complex topics into engaging, real-world conversations for everyone—no prior background required. BYOLunch. Hot tea, coffee and cookies will be provided. Course Lineup & Instructors: January: Philosophy with Andy Konigsmark Dive into the big questions of existence, ethics, and everyday logic. Andy makes deep thinking practical and accessible. February: Literature with David Lavender Explore timeless stories and hidden themes. David guides you through powerful texts to uncover what they teach us about ourselves. …",
+    pubDate: "2027-01-12T19:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_08_16_08_58.jpg"
+  },
+  {
+    title: "I Heart Art: Ah Haa",
+    link: "https://telluridelibrary.libcal.com/event/18061412?hs=a",
+    description: "3:30 PM – 4:30 PM · Looking for a fun and enriching way to spend your afternoons? Join us Tuesdays for I Heart Art, designed especially for kids aged 5-12!  &iquest;Buscas una manera divertida de pasar tus tardes? &iexcl;Unete a nuestro programa extracurricular, dise&ntilde;ado especialmente para ni&ntilde;os de 5 a 12 a&ntilde;os!",
+    pubDate: "2027-01-12T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_16_23_23.png"
+  },
+  {
+    title: "Free Legal Clinic - Clínica Jurídica Gratuita (Zoom)",
+    link: "https://telluridelibrary.libcal.com/event/18278203?hs=a",
+    description: "4:00 PM – 5:40 PM · A FREE legal clinic for parties who have no attorney. Sign up today because spots are limited. Volunteer attorneys will answer questions, help fill out forms, and explain the process and procedure for legalissues. The volunteer attorneys do not represent you and this clinic is information only.  BY APPOINTMENT ONLY. Call 970-728-4519 for more information and to sign up. Una cl&iacute;nica de asesoramiento jur&iacute;dico GRATUITO para las personas que notienen abogado. Abogados voluntarios responder&aacute;n a preguntas, ayudar&aacute;n a llenar formularios y explicar&aacute;n el proceso y el procedimiento de cuestiones jur&iacute;dicas. Los abogados voluntarios no te representan y esta cl&iacute;nica es s&oacute;lo informativa. CON CITA PREVIA. Llame a 970-728-4519 para m&aacute;s informaci&oacute;n y para registrarse.",
+    pubDate: "2027-01-12T23:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Meeting Room #5 - small",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1760996664.jpg"
+  },
+  {
+    title: "Middle School Matters: Navigating Technology, AI, and Adolescence",
+    link: "https://telluridelibrary.libcal.com/event/17800722?hs=a",
+    description: "5:30 PM – 6:30 PM · Join Telluride Mountain School for a conversation about how technology, social media, and AI intersect with adolescent development, influencing the way young people learn, connect, communicate, and understand themselves. We'll explore the developmental considerations behind these emerging technologies and discuss practical strategies for helping young people navigate the digital world with curiosity, confidence, and intention. Nxt one: March 9th  time and topic TBD Claire Eastham is a Licensed Marriage and Family Therapist who has been providing emotional support to kids in schools since 2013. She focuses on adolescent mental health and development, social-emotional learning, and the cultivation of emotional intelligence and resilience.",
+    pubDate: "2027-01-13T00:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_27_14_37_36.jpg"
+  },
+  {
+    title: "Lite Lunch-Partita by Barbara Kingsolver",
+    link: "https://telluridelibrary.libcal.com/event/17493965?hs=a",
+    description: "12:00 PM – 1:00 PM · From the Pulitzer Prize-winning author of Demon Copperhead, a story of a brief, passionate, life-changing love affair, wrapped up in what might be the greatest romance of all: our eternal humanlonging for art and beauty. Livia Cable has made her peace with her marriage and modest livelihood in the farm country where she grew up, until a shocking phone call from an old lover shakes her to the core. Decades earlier, this man knew her as Livia Bohusz, a music conservatory student estranged from her home and family, uncertain of anything except her passion for music and promise as an extraordinary pianist. His request, now, to see her again stirs up ghosts she's kept at bay for a lifetime. …",
+    pubDate: "2027-01-13T19:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_08_12_18_42.png"
+  },
+  {
+    title: "Movie and A Snack Club",
+    link: "https://telluridelibrary.libcal.com/event/17282956?hs=a",
+    description: "3:30 PM – 5:30 PM · Wrap your school day with a movie and a snack at the library! The movie is a surprise, chosen the day of the program. Snacks provided.  &iexcl;Termina tu d&iacute;a escolar con una pel&iacute;cula y un refrigerio en la biblioteca! La pel&iacute;cula es una sorpresa, elegida el mismo d&iacute;a del programa. Se proporcionar&aacute;n refrigerios.",
+    pubDate: "2027-01-13T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_13_39_51.png"
+  },
+  {
+    title: "Parenting Workshop",
+    link: "https://telluridelibrary.libcal.com/event/16950310?hs=a",
+    description: "5:00 PM – 6:30 PM · Join us for a fun and informative family workshop focused on understanding your child&#39;s behaviors. Guest speakers will share helpful tips on how to support children through all the ranges of their emotions. Come learn, connect, and discover simple ways to support your child's well-being! FREE DINNER AND CHILDCARE / CENA Y CUIDADO DE NI&Ntilde;OS GRATIS Acomp&aacute;&ntilde;enos en un taller familiar, divertido e informativo, centrado en comprender el comportamiento de su hijo o hija. Nuestros ponentes invitados compartir&aacute;n consejos &uacute;tiles sobre c&oacute;mo apoyar a los ni&ntilde;os y ni&ntilde;as a transitar por todo el espectro de sus emociones. &iexcl;Venga a aprender, conectar y descubrir formas sencillas de favorecer el bienestar de su hijo o hija!",
+    pubDate: "2027-01-14T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_15_15_24_57.png"
+  },
+  {
+    title: "Written in the Stars: Introduction to Astrology",
+    link: "https://telluridelibrary.libcal.com/event/18157065?hs=a",
+    description: "5:00 PM – 6:30 PM · PLEASE NOTE: This is a four-week progressive workshop, so we kindly ask that you plan to attend all four sessions . You only need to register for the first class, and you&#39;ll automatically be enrolled in the entire series. Curious about astrology and what lies beyond your zodiac sign? Join Jay Holt of Luvlight Acupuncture for a four-week introductory workshop exploring the fascinating world of astrology. Discover the significance of zodiac signs, planets, houses, and birth charts while exploring astrology as a tool for self-reflection and personal discovery. Whether you&#39;re completely new to astrology or looking to deepen your understanding, this series offers a welcoming space to explore the language of the stars.",
+    pubDate: "2027-01-14T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_04_12_06_18.jpg"
+  },
+  {
+    title: "Cafecito Con Un Policía",
+    link: "https://telluridelibrary.libcal.com/event/17583000?hs=a",
+    description: "5:30 PM – 6:30 PM · Cafecito con un polic&iacute;a es un programa que pasa cada mes, tienes la oportunidad de tener conversacionales con nuestros polic&iacute;as en la area.",
+    pubDate: "2027-01-14T00:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_14_15_30_15.jpg"
+  },
+  {
+    title: "Dudes Who Read Book Club: Lamb",
+    link: "https://telluridelibrary.libcal.com/event/18273443?hs=a",
+    description: "5:30 PM – 6:30 PM · Join us for Dudes Who Read , led by our very own library bookworms, Dennis and Oliver. This month, the dudes will be discussing Lamb by Christopher Moore. This month&#39;s meeting will be at Oak (250 W San Juan Ave). Light snacks will be provided. Seats are limited, so make sure to sign up to secure your spot. Everyone knows about the immaculate conception and the crucifixion. But what happened to Jesus between the manger and the Sermon on the Mount? In this hilarious and bold novel, the acclaimed Christopher Moore shares the greatest story never told: the life of Christ as seen by his boyhood pal, Biff. Just what was Jesus doing during the many years that have gone unrecorded in the Bible? …",
+    pubDate: "2027-01-14T00:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Oak The New Fat Alley BBQ",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_16_12_16_31.jpg"
+  },
+  {
+    title: "Yin Yang Yoga with Miriah",
+    link: "https://telluridelibrary.libcal.com/event/18155209?hs=a",
+    description: "9:00 AM – 10:00 AM · Yin Yang yoga is a combination of Vinyasa Flow (yang) incorporating Hatha and Kundalini with Yin Restorative poses.  We&#39;ll be warming up with some movement and Vinyasa flow and settle into longer yin restorative poses. Best of both worlds. Bring your own mat if you can; the library has a limited supply. This class is free and open to the public of all skill levels. Donations to the instructor are welcome.  Miriah has been local to Telluride area for over ten years and have been teaching yoga for six years. She owns her own herbal business, makes herbal products and co-hosts a weekly podcast. She also is an avid snowboarder, photographer, sticker artist and comedian.",
+    pubDate: "2027-01-14T16:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_05_08_13_53_35.jpg"
+  },
+  {
+    title: "Storytime / Hora De Cuentos",
+    link: "https://telluridelibrary.libcal.com/event/18240442?hs=a",
+    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
+    pubDate: "2027-01-14T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
+  },
+  {
+    title: "Littles On the Move",
+    link: "https://telluridelibrary.libcal.com/event/13960378?hs=a",
+    description: "3:30 PM – 4:30 PM · Join us at this inclusive and welcoming playgroup for children ages 0-3 and their grownups. We have tunnels, a ball pit, instruments, and sensory activities. &Uacute;nase a nosotros en este grupo de juego inclusivo y acogedor para ni&ntilde;os de 0 a 3 a&ntilde;os y sus adultos. Habr&aacute; t&uacute;neles, piscina de bolas, instrumentos y actividades sensoriales.",
+    pubDate: "2027-01-14T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714667770.png"
+  },
+  {
+    title: "Spark Lab: EcoAction Partners",
+    link: "https://telluridelibrary.libcal.com/event/18061302?hs=a",
+    description: "Spark Lab: EcoAction Partners is a library program for kids held in the Kids Area at Wilkinson Public Library. The hour-long session connects young learners with EcoAction Partners for a hands-on exploration of environmental topics.",
+    pubDate: "2027-01-14T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_16_13_28.png"
+  },
+  {
+    title: "Time, Truth, and Yesteryear: In Conversation with Caro Claire Burke (Online Talk)",
+    link: "https://telluridelibrary.libcal.com/event/18216744?hs=a",
+    description: "5:00 PM – 6:00 PM · Join us online for a provocative and darkly humorous conversation with author Caro Claire Burke as we dive into the debut book everyone's been buzzing about— Yesteryear , a GMA Book Club Pick and one of New York Times Best Books of the Year. Natalie lives a traditional lifestyle. Her charming farmhouse is rustic, her husband a handsome cowboy, her six children each more delightful than the last. So what if there are nannies and producers behind the scenes, her kitchen hiding industrial-grade fridges and ovens, her husband the heir to a political dynasty? What Natalie's followers—all 8 million of them—don't know won't hurt them. And The Angry Women? The privileged, Ivy League, coastal elite haters who call her an antifeminist iconoclast? They're sick with jealousy. …",
+    pubDate: "2027-01-15T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Wilkinson Public Library",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_10_12_32_55.jpg"
+  },
+  {
+    title: "Entrenamiento De RCP",
+    link: "https://telluridelibrary.libcal.com/event/18004980?hs=a",
+    description: "5:00 PM – 8:00 PM · Entrenamiento de reanimaci&oacute;n cardiorrespiratoria.  Al final de la clase recibir&aacute;s un certificado de RCP. por favor reg&iacute;strese para esta clase con Domi o Claudia.   Espacio es limitado.",
+    pubDate: "2027-01-15T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_15_14_07_10.jpg"
+  },
+  {
+    title: "Booze and Books",
+    link: "https://telluridelibrary.libcal.com/event/17825225?hs=a",
+    description: "5:15 PM – 6:30 PM · Sip on a libation while chatting with other bibliophiles about books you have read recently. It&#39;s totally open ended and open to everyone! 5:15 the second Thursday of every month. Please sign up in advance . January through March we will meet at Between the Covers Bookstore!",
+    pubDate: "2027-01-15T00:15:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Between the Covers Bookstore",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_27_14_47_43.jpg"
+  },
+  {
+    title: "Yoga for ALL with Jane & Jay",
+    link: "https://telluridelibrary.libcal.com/event/18155497?hs=a",
+    description: "8:30 AM – 9:45 AM · Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv Light. Donations are accepted. All bodies welcome.",
+    pubDate: "2027-01-15T15:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1715278303.jpg"
+  },
+  {
+    title: "You & Me / Tu Y Yo",
+    link: "https://telluridelibrary.libcal.com/event/17874707?hs=a",
+    description: "10:30 AM – 11:00 AM · Join us every Friday for a fun and engaging parent-child program designed for preschoolers! Each week, we explore a new theme through hands-on activities that spark creativity.    &iexcl;Acomp&aacute;&ntilde;enos todos los viernes en un programa divertido y din&aacute;mico para padres e hijos, dise&ntilde;ado para ni&ntilde;os en edad preescolar! Cada semana exploramos un tema nuevo a trav&eacute;s de actividades pr&aacute;cticas que estimulan la creatividad.",
+    pubDate: "2027-01-15T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_30_13_07_23.png"
+  },
+  {
+    title: "Fridays Creativos",
+    link: "https://telluridelibrary.libcal.com/event/18305623?hs=a",
+    description: "3:30 PM – 5:30 PM · Esta clase est&aacute; dise&ntilde;ada para introducir a los artistas al mundo de los medios 2D y 3D. Se utiliza una amplia gama de materiales de arte, como pasteles al &oacute;leo, materiales reciclados, pintura acr&iacute;lica y mucho m&aacute;s. Los estudiantes aprender&aacute;n siguiendo a la profesora con un m&eacute;todo paso a paso que les va a permitir ver c&oacute;mo sus proyectos toman forma de principio a fin. Para inscripciones, contactese con Domi 970.728.4519 Ext: 112 Edades: K-4to grado (5-10 a&ntilde;os)   This class is designed to introduce artists to the world of both 2D and 3D media. Using a wide range of art supplies such as recycled materials, oil pastels, acrylic paint, and so much more. Students will learn by following the teacher in a step-by-step method that allows the child to see projects take shape from beginning to end. Ages: K-4th grade (5-10years old)",
+    pubDate: "2027-01-15T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Ahh Haa School of Arts",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_20_14_20_09.png"
+  },
+  {
+    title: "Read It/Watch It: Fahrenheit 451",
+    link: "https://telluridelibrary.libcal.com/event/18251350?hs=a",
+    description: "5:00 PM – 7:00 PM · Join us for Read It/Watch It: Sci Fi Edition!  This month we&#39;ll talk about the book Fahrenheit 451  at 5:00 and fire up the movie around 5:30. The library will provide popcorn and seltzers.   The first four people who sign up geta free copy of the book to keep! You can come even if you don&#39;t sign up here for one of our free give-away copies of the book (while supplies last). You can check out a copy of the book, download it on Libby or Hoopla (reading or listening!), buy your own copy at Between the Covers, or just come watch the movie! Come nerd out with us at our next Sci-Fi Read It/Watch It on March 19th.  Book and movie TBD and you can help influence the choice by showing up at this event!",
+    pubDate: "2027-01-16T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_27_15_03_09.jpg"
+  },
+  {
+    title: "Yoga With/con Lauren",
+    link: "https://telluridelibrary.libcal.com/event/18248777?hs=a",
+    description: "10:00 AM – 11:00 AM · Move, breathe, and energize in this dynamic bilingual class, led by Lauren Norton, designed to uplift your body and mind! Blending the strength and flow of Pilates, the rhythm and energy of dance, and the grounding presence of yoga and breathwork, this session will leave you feeling strong, balanced, and revitalized. Open to all levels, this fun and fast-paced class welcomes everyone looking to build strength, flexibility, and mindfulness in a supportive community space. This class is free, but donations for the instructor are welcome. Mu&eacute;vase, respire y ll&eacute;nese de energ&iacute;a en esta din&aacute;mica clase biling&uuml;e, dirigido por Lauren Norton, dise&ntilde;ada para fortalecer su cuerpo y mente. Combinando la fuerza y fluidez del pilates, el ritmo y la energ&iacute;a de la danza, y la presencia equilibrante del yoga y la respiraci&oacute;n, esta sesi&oacute;n le dejar&aacute; sinti&eacute;ndose fuerte, en armon&iacute;a y revitalizado/a. …",
+    pubDate: "2027-01-16T17:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_23_17_28_04.jpg"
+  },
+  {
+    title: "Gentle Yoga with Kristen Milord",
+    link: "https://telluridelibrary.libcal.com/event/18043308?hs=a",
+    description: "11:00 AM – 12:00 PM · Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also has mats, bolsters, blocks and blankets available to use. This class if free, but donations to support the instructor are welcome.",
+    pubDate: "2027-01-17T18:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_03_03_14_50_39.jpg"
+  },
+  {
+    title: "Tea and Tarot",
+    link: "https://telluridelibrary.libcal.com/event/17347297?hs=a",
+    description: "1:30 PM – 4:30 PM · Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective Seating is limited; please sign up here in advance.   Tea Ceremony is a perfect elemental art. Silently, we drink tea from ancient trees grown in reverence. In this special space we give the water, fire and tea leaves a chance to communicate with us in their subtle and silent tongue. Old growth trees have been taking in sunlight, rainwater and starlight for hundreds of years. Drinking tea from their leaves in a ceremonial space allows us access parts of our heart which we usually cannot reach.",
+    pubDate: "2027-01-17T20:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_15_13_40_00.jpg"
+  },
+  {
+    title: "Brain Health Fitness and Connection",
+    link: "https://telluridelibrary.libcal.com/event/18008374?hs=a",
+    description: "10:30 AM – 11:30 AM · Move your body. Ignite your brain. Connect.  Have fun!  Ageless Grace&reg; is a playful brain and body fitness program based on the science of neuroplasticity: the brain's ability to change and grow at any age. Using 21 simple and fun exercises, performed seated in a chair, participants activate all five brain functions through lively, everyday movements. Perfect for all ages and abilities, Ageless Grace helps improve: Joint mobility & flexibility Balance & coordination Memory, focus & cognitive agility You'll learn to respond, react, and recover with ease, while having a great time! We will also enjoy some refreshments and connecting after the class. Registration is recommended, walk-ins are accepted if there is space.",
+    pubDate: "2027-01-19T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_15_05_56.jpg"
+  },
+  {
+    title: "Storytime / Hora De Cuentos",
+    link: "https://telluridelibrary.libcal.com/event/18240443?hs=a",
+    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
+    pubDate: "2027-01-19T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
+  },
+  {
+    title: "Harnessing Joy Through Life&#039;s Great Labors: A Conversation with Brandi Sellerz-Jackson (Online Talk)",
+    link: "https://telluridelibrary.libcal.com/event/18216862?hs=a",
+    description: "12:00 PM – 1:00 PM · Join us in virtual conversation with Brandi Sellerz-Jackson as she talks about her book, On Thriving: Harnessing Joy Through Life's Great Labors , a moving guide to self-awareness and radical joy that Ms . magazine praised for taking readers beyond survival into presence and pleasure. Drawing from her experiences as a doula and intimate storytelling from her own life, Sellerz-Jackson guides us through the many phases of these great labors—labors that we can get stuck in, stunting our ability to thrive. Across age, gender, economic status, or background, we all move through the great labor of our relationships, our mental health, grief and loss, and the feeling of being othered. …",
+    pubDate: "2027-01-19T19:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Wilkinson Public Library",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_10_12_38_54.jpg"
+  },
+  {
+    title: "Humanities for Humans- Philosophy with Andy Konigsmark",
+    link: "https://telluridelibrary.libcal.com/event/17856463?hs=a",
+    description: "12:00 PM – 1:00 PM · Humanities for Humans: Connect with the ideas, stories, and history that shape our world. Ever felt like academic discussions are trapped in a tower? Humanities for Humans brings big ideas back to earth. Join us at the library for an approachable, thought-provoking journey through philosophy, literature, and history. Led by passionate local educators, this multi-disciplinary course breaks down complex topics into engaging, real-world conversations for everyone—no prior background required. BYOLunch. Hot tea, coffee and cookies will be provided. Course Lineup & Instructors: January: Philosophy with Andy Konigsmark Dive into the big questions of existence, ethics, and everyday logic. Andy makes deep thinking practical and accessible. February: Literature with David Lavender Explore timeless stories and hidden themes. David guides you through powerful texts to uncover what they teach us about ourselves. …",
+    pubDate: "2027-01-19T19:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_08_16_09_55.jpg"
+  },
+  {
+    title: "I Heart Art",
+    link: "https://telluridelibrary.libcal.com/event/18061413?hs=a",
+    description: "3:30 PM – 4:30 PM · Looking for a fun and enriching way to spend your afternoons? Join us Tuesdays for I Heart Art, designed especially for kids aged 5-12!  &iquest;Buscas una manera divertida de pasar tus tardes? &iexcl;Unete a nuestro programa extracurricular, dise&ntilde;ado especialmente para ni&ntilde;os de 5 a 12 a&ntilde;os!",
+    pubDate: "2027-01-19T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_16_23_23.png"
+  },
+  {
+    title: "Talking Gourds Presents: Stories and Poems",
+    link: "https://telluridelibrary.libcal.com/event/17685977?hs=a",
+    description: "The Telluride Institute's Talking Gourds Poetry Program hosts a recurring Stories and Poems series at the Wilkinson Public Library's Magazine Room on the third Tuesday of each month. The event features a live reading by a poet or storyteller, followed by a Talking Gourds session open to attendees.",
+    pubDate: "2027-01-20T00:15:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_05_04_15_58_44.jpg"
+  },
+  {
+    title: "Spanish Happy Hour",
+    link: "https://telluridelibrary.libcal.com/event/18245661?hs=a",
+    description: "5:30 PM – 6:30 PM · Practice your Spanish skills with other Spanish speakers at La Cocina. The Library will provide appetizers, and the bar will be available for you to purchase a beverage of your choice. Registration is not required, but it helps us have an idea of how many people will be in attendance, and therefore how much food to order.  All levels welcome! Practica tus habilidades de espa&ntilde;ol con otros hispanohablantes en La Cocina. La Biblioteca le proporcionar&aacute; aperitivos, y el bar estar&aacute; disponible para que usted compre una bebida de su selecci&oacute;n. No es necesario registrarse, pero nos ayuda a tener una idea de cu&aacute;ntas personas estar&aacute;n presentes, y por lo tanto, cu&aacute;nta comida pedir. Todos los niveles son bienvenidos!",
+    pubDate: "2027-01-20T00:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "La Cocina de Luz Restaurant",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_14_12_39_35.jpg"
+  },
+  {
+    title: "Beans & Books",
+    link: "https://telluridelibrary.libcal.com/event/18269272?hs=a",
+    description: "8:30 AM – 9:30 AM · What better way to start out your day than by sipping on a hot cup of coffee while chatting with other bibliophiles about books? It&#39;s a chance to talk about whatever you have been reading (or listening to) and hear about what other folks have been reading (or listening to). Drop in anytime at the beautiful Coffee Cowboy General Store on the corner of Pacific and Willow the third Wednesday of every month!",
+    pubDate: "2027-01-20T15:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Coffee Cowboy General Store",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1762980178.jpg"
+  },
+  {
+    title: "Kids Cook",
+    link: "https://telluridelibrary.libcal.com/event/18061211?hs=a",
+    description: "A free library program for kids held at the Wilkinson Public Library's Kids Area, where young participants get hands-on experience in the kitchen. The hour-long session runs from 3:30 to 4:30 PM and offers children a fun, educational introduction to cooking.",
+    pubDate: "2027-01-20T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_16_05_35.png"
+  },
+  {
+    title: "Written in the Stars: An Introduction to Astrology",
+    link: "https://telluridelibrary.libcal.com/event/18157066?hs=a",
+    description: "5:00 PM – 6:30 PM · PLEASE NOTE: This is a four-week progressive workshop, so we kindly ask that you plan to attend all four sessions . You only need to register for the first class, and you&#39;ll automatically be enrolled in the entire series. Curious about astrology and what lies beyond your zodiac sign? Join Jay Holt of Luvlight Acupuncture for a four-week introductory workshop exploring the fascinating world of astrology. Discover the significance of zodiac signs, planets, houses, and birth charts while exploring astrology as a tool for self-reflection and personal discovery. Whether you&#39;re completely new to astrology or looking to deepen your understanding, this series offers a welcoming space to explore the language of the stars.",
+    pubDate: "2027-01-21T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_07_13_44_45.jpg"
+  },
+  {
+    title: "The Classics Taproom Society: The Shining with Scott Lambert",
+    link: "https://telluridelibrary.libcal.com/event/17298309?hs=a",
+    description: "5:30 PM – 6:30 PM · The Classics Taproom Society: Old Books. Fresh Pours. New Conversations. Discover the magic of classic literature in our newest book club, where we celebrate the milestones of timeless works! With the upcoming 50th, 75th, and 100th anniversaries of these literary treasures in 2026 and 2027, there's no better time to dive deep into great stories. Each month features a passionate guest moderator who will guide you through rich discussions. Telluride Brewing Company will be offering $5 TBC beers and 10% off food during the book club. …",
+    pubDate: "2027-01-21T00:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Brewing Company",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_07_14_40_57.jpg"
+  },
+  {
+    title: "Yin Yang Yoga with Miriah",
+    link: "https://telluridelibrary.libcal.com/event/18155210?hs=a",
+    description: "9:00 AM – 10:00 AM · Yin Yang yoga is a combination of Vinyasa Flow (yang) incorporating Hatha and Kundalini with Yin Restorative poses.  We&#39;ll be warming up with some movement and Vinyasa flow and settle into longer yin restorative poses. Best of both worlds. Bring your own mat if you can; the library has a limited supply. This class is free and open to the public of all skill levels. Donations to the instructor are welcome.  Miriah has been local to Telluride area for over ten years and have been teaching yoga for six years. She owns her own herbal business, makes herbal products and co-hosts a weekly podcast. She also is an avid snowboarder, photographer, sticker artist and comedian.",
+    pubDate: "2027-01-21T16:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_05_08_13_53_35.jpg"
+  },
+  {
+    title: "Ski Patrol Storytime with Pika",
+    link: "https://telluridelibrary.libcal.com/event/17843549?hs=a",
+    description: "A library program for children hosted at the Kids Area, featuring Ski Patrol Storytime with Pika. The event runs from 10:30 to 11:30 AM at Wilkinson Public Library.",
+    pubDate: "2027-01-21T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_16_14_38_57.png"
+  },
+  {
+    title: "Storytime / Hora De Cuentos",
+    link: "https://telluridelibrary.libcal.com/event/18240444?hs=a",
+    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
+    pubDate: "2027-01-21T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Wilkinson Public Library",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
+  },
+  {
+    title: "Into the Long Night: Grief, Wonder, and Life in Antarctica with Stephanie Krzywonos (Online Talk)",
+    link: "https://telluridelibrary.libcal.com/event/18216920?hs=a",
+    description: "12:00 PM – 1:00 PM · Join us for an online conversation with Xicana writer Stephanie Krzywonos as she discusses The Blue Hours: My Summers and Winter in Antarctica . After six polar summers and one winter spent working on \"the Ice,\" Krzywonos brings a rare firsthand perspective to a place most of us will only ever imagine. Humans have romanticized Antarctica for centuries. To Stephanie Krzywonos, Antarctica, and its well-known tragedies and hidden histories, are places to search for answers and belonging—and something larger than herself. Hungry for the sublime and haunted over her best friend's tragic death, Stephanie leaves her entire life behind to live in Antarctica as an ordinary worker and tests the limits of survival. …",
+    pubDate: "2027-01-21T19:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Wilkinson Public Library",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_10_12_43_37.jpg"
+  },
+  {
+    title: "Littles On the Move",
+    link: "https://telluridelibrary.libcal.com/event/13960379?hs=a",
+    description: "3:30 PM – 4:30 PM · Join us at this inclusive and welcoming playgroup for children ages 0-3 and their grownups. We have tunnels, a ball pit, instruments, and sensory activities. &Uacute;nase a nosotros en este grupo de juego inclusivo y acogedor para ni&ntilde;os de 0 a 3 a&ntilde;os y sus adultos. Habr&aacute; t&uacute;neles, piscina de bolas, instrumentos y actividades sensoriales.",
+    pubDate: "2027-01-21T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714667770.png"
+  },
+  {
+    title: "Spark Lab",
+    link: "https://telluridelibrary.libcal.com/event/18061303?hs=a",
+    description: "Spark Lab is a library program for kids held at the Wilkinson Public Library's Kids Area. The hour-long session runs from 3:30 to 4:30 PM and offers a hands-on learning experience for young participants.",
+    pubDate: "2027-01-21T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_16_13_28.png"
+  },
+  {
+    title: "Floral Therapy with Nested",
+    link: "https://telluridelibrary.libcal.com/event/18030987?hs=a",
+    description: "4:00 PM – 6:00 PM · Join Ashley Hoglund, owner of Nested, for a little floral therapy at Telluride Arts HQ (at their new location; 150 W Pacific Ave-on the corner)! In this hands-on workshop series, explore the art of floral design while creating stunning, one-of-a-kind arrangements inspired by the seasons and the emotions they evoke. Floristry has long been called the business of emotions , and we&#39;re embracing that wholeheartedly! Each session will focus on a different emotion, exploring how color, texture, and form can bring feelings to life through flowers. One month might celebrate joy with bright, vibrant blooms, while another might embrace tranquility through soft hues and delicate textures. Along the way, you&#39;ll learn new floral design techniques, experiment with seasonal blooms, and take home a beautiful arrangement that&#39;s uniquely yours. …",
+    pubDate: "2027-01-21T23:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Arts HQ",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_16_16_01_55.jpg"
+  },
+  {
+    title: "Cancer Support Group",
+    link: "https://telluridelibrary.libcal.com/event/18071362?hs=a",
+    description: "5:00 PM – 6:00 PM · Join us for a supportive and compassionate space at our Cancer Support Group held every 3rd Thursday of the month from 5:00 PM to 6:00 PM . This group is designed for individuals currently experiencing cancer and for those who are in remission, offering a safe and welcoming environment for sharing personal stories, experiences, and encouragement. Whether you&#39;re navigating your cancer journey or reflecting on the road to recovery, this group provides emotional support and the opportunity to connect with others who understand your unique challenges. Come and find strength in the community, share your experiences, and know you&#39;re not alone in your journey.",
+    pubDate: "2027-01-22T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Meeting Room #6 - large",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_02_26_11_55_25.jpg"
+  },
+  {
+    title: "Moonlight Progressive Dinner • Cena Bajo La Luz De La Luna",
+    link: "https://telluridelibrary.libcal.com/event/18361356?hs=a",
+    description: "5:30 PM – 8:00 PM · Ski or walk between three stations on the Valley Floor by the Shell station: soup, cider, and cookies. This event is free! &bull; Esqu&iacute;a o camina hasta tres estaciones de sopa, bebidas y galletas dispersas en los senderos al lado de la estaci&oacute;n Shell en el Valley Floor. &iexcl;Este evento es gratis!",
+    pubDate: "2027-01-22T00:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Wilkinson Public Library",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_30_15_59_28.png"
+  },
+  {
+    title: "Backcountry Chats",
+    link: "https://telluridelibrary.libcal.com/event/17112328?hs=a",
+    description: "6:00 PM – 8:00 PM · Telluride Mountain Club Presents: 2026 – 2027 Backcountry Chats Series Thursday, December 10th: Welcome Back Winter Thursday, January 21st: Shifting Snowpack: Climate Change in the San Juans Thursday, February 18th: Case Studies & Care Thursday, March 18th: Telluride Ski History All Backcountry Chats will be held at the Wilkinson Public Library from 6:00pm – 8:00pm. Pizza provided! We look forward to seeing you there. Welcome Back Winter - December 10, 2026 Join the Telluride Mountain Club and PI Avy Fund for our first Backcountry Chat of the season, Thursday, December 10th! We will cover several important topics to help backcountry users get dialed before heading into the mountains. Colorado Avalanche Information Center (CAIC) forecaster, Chris Dickson, will provide an update on current snowpack conditions and share tips for the season ahead. …",
+    pubDate: "2027-01-22T01:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_14_14_27_14.jpg"
+  },
+  {
+    title: "Yoga for ALL with Jane & Jay",
+    link: "https://telluridelibrary.libcal.com/event/18155498?hs=a",
+    description: "8:30 AM – 9:45 AM · Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv Light. Donations are accepted. All bodies welcome.",
+    pubDate: "2027-01-22T15:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1715278303.jpg"
+  },
+  {
+    title: "Coffee, Croissants and Cribbage",
+    link: "https://telluridelibrary.libcal.com/event/18216957?hs=a",
+    description: "10:00 AM – 11:30 AM · Coffee, croissants and cribbage is back! Come by the library Magazine Room 10-11:30am for friendly competition, free coffee and pastries, and community connection. May the nibs be with you.",
+    pubDate: "2027-01-22T17:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_10_12_46_30.jpg"
+  },
+  {
+    title: "You & Me / Tu Y Yo",
+    link: "https://telluridelibrary.libcal.com/event/17874708?hs=a",
+    description: "10:30 AM – 11:00 AM · Join us every Friday for a fun and engaging parent-child program designed for preschoolers! Each week, we explore a new theme through hands-on activities that spark creativity.    &iexcl;Acomp&aacute;&ntilde;enos todos los viernes en un programa divertido y din&aacute;mico para padres e hijos, dise&ntilde;ado para ni&ntilde;os en edad preescolar! Cada semana exploramos un tema nuevo a trav&eacute;s de actividades pr&aacute;cticas que estimulan la creatividad.",
+    pubDate: "2027-01-22T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_30_13_07_23.png"
+  },
+  {
+    title: "Yoga With/con Lauren",
+    link: "https://telluridelibrary.libcal.com/event/18248778?hs=a",
+    description: "10:00 AM – 11:00 AM · Move, breathe, and energize in this dynamic bilingual class, led by Lauren Norton, designed to uplift your body and mind! Blending the strength and flow of Pilates, the rhythm and energy of dance, and the grounding presence of yoga and breathwork, this session will leave you feeling strong, balanced, and revitalized. Open to all levels, this fun and fast-paced class welcomes everyone looking to build strength, flexibility, and mindfulness in a supportive community space. This class is free, but donations for the instructor are welcome. Mu&eacute;vase, respire y ll&eacute;nese de energ&iacute;a en esta din&aacute;mica clase biling&uuml;e, dirigido por Lauren Norton, dise&ntilde;ada para fortalecer su cuerpo y mente. Combinando la fuerza y fluidez del pilates, el ritmo y la energ&iacute;a de la danza, y la presencia equilibrante del yoga y la respiraci&oacute;n, esta sesi&oacute;n le dejar&aacute; sinti&eacute;ndose fuerte, en armon&iacute;a y revitalizado/a. …",
+    pubDate: "2027-01-23T17:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_23_17_28_04.jpg"
+  },
+  {
+    title: "Movie Matinee: The Princess Bride",
+    link: "https://telluridelibrary.libcal.com/event/18334364?hs=a",
+    description: "The Wilkinson Public Library is screening the beloved classic *The Princess Bride* in the Program Room. This free library event offers a chance to enjoy the timeless adventure and romance film in a community setting.",
+    pubDate: "2027-01-23T21:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_23_14_40_49.png"
+  },
+  {
+    title: "Escalando En Hielo En Ames",
+    link: "https://telluridelibrary.libcal.com/event/18260539?hs=a",
+    description: "7:30 AM – 12:00 PM · Vamos a escalar en Ames el domingo 24 de enero.  Por favor de reg&iacute;strate con Claudia.   Nos vamos a ver el domingo a las 7:30 de la ma&ntilde;ana en la biblioteca.",
+    pubDate: "2027-01-24T14:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Lobby",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_15_11_49_19.jpg"
+  },
+  {
+    title: "Gentle Yoga with Kristen Milord",
+    link: "https://telluridelibrary.libcal.com/event/18043309?hs=a",
+    description: "11:00 AM – 12:00 PM · Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also has mats, bolsters, blocks and blankets available to use. This class if free, but donations to support the instructor are welcome.",
+    pubDate: "2027-01-24T18:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_03_03_14_50_39.jpg"
+  },
+  {
+    title: "Drop-In Tech Time with Oliver",
+    link: "https://telluridelibrary.libcal.com/event/18043332?hs=a",
+    description: "1:00 PM – 3:00 PM · Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! P&aacute;sate por el 2&ordm; piso para Tech Time con Oliver (habla espa&ntilde;ol) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnolog&iacute;a (tel&eacute;fonos, tabletas, computadoras port&aacute;tiles, correo electr&oacute;nico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras port&aacute;tiles que nuestros usuarios pueden rentar, as&iacute; como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electr&oacute;nicos, audiolibros, pel&iacute;culas, m&uacute;sica, revistas y m&aacute;s.",
+    pubDate: "2027-01-24T20:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "2nd Floor Desk",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714410099.jpg"
+  },
+  {
+    title: "Tea and Tarot",
+    link: "https://telluridelibrary.libcal.com/event/17347298?hs=a",
+    description: "1:30 PM – 3:30 PM · Tea and Tarot Sessions with Jade Rose and others from Sanctuary Collective Seating is limited; please sign up here in advance.   Tea Ceremony is a perfect elemental art. Silently, we drink tea from ancient trees grown in reverence. In this special space we give the water, fire and tea leaves a chance to communicate with us in their subtle and silent tongue. Old growth trees have been taking in sunlight, rainwater and starlight for hundreds of years. Drinking tea from their leaves in a ceremonial space allows us access parts of our heart which we usually cannot reach.",
+    pubDate: "2027-01-24T20:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_15_13_40_00.jpg"
+  },
+  {
+    title: "Non-Fiction Book Club: Book of Possibility by Jim Curtis",
+    link: "https://telluridelibrary.libcal.com/event/18261443?hs=a",
+    description: "2:00 PM – 4:30 PM · Join Lee Shea Betten for an inspiring journey into The Book of Possibility by Jim Curtis . Books will be available at the end of December! If you enjoyed Manifest or Don't Believe Everything You Think , you'll love this practical and compassionate guide to personal transformation. In The Book of Possibility , transformational coach Jim Curtis explores how the thoughts, beliefs, and patterns we carry beneath the surface influence our health, relationships, confidence, and overall happiness. Jim shares his personal experiences, decades of coaching knowledge, and powerful techniques to help us understand what may be holding us back—and how to create meaningful, lasting change. His approach combines neuroscience, hypnotherapy, mindfulness, and spirituality in an easy-to-understand way. At the heart of the book is a simple three-step process: Release: Let go of fear, limiting beliefs, and old patterns that no longer serve you. …",
+    pubDate: "2027-01-24T21:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_30_11_55_48.png"
+  },
+  {
+    title: "Musik 4 Kinders",
+    link: "https://telluridelibrary.libcal.com/event/17874574?hs=a",
+    description: "10:30 AM – 11:30 AM · Music, Movement, and Joyful Learning for Kids! This program will be in the program room. &iexcl;M&uacute;sica, Movimiento, y Aprendizaje Alegre para ni&ntilde;os! Este programa ser&aacute; en la sala de programas.",
+    pubDate: "2027-01-25T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755632545.png"
+  },
+  {
+    title: "Strings and Keys with Annie and Oliver",
+    link: "https://telluridelibrary.libcal.com/event/18193582?hs=a",
+    description: "12:00 PM – 1:00 PM · Unwind at the library with live violin and piano music from violinist, Annie Foxen and pianist, Oliver Henry (both WPL staff members). Perfect for reading, relaxing, or simply listening. Free and open to the public. All ages are welcome.",
+    pubDate: "2027-01-25T19:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Lobby",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_13_45_39.jpg"
+  },
+  {
+    title: "Monday Movie Matinee: The Brutalist",
+    link: "https://telluridelibrary.libcal.com/event/17857330?hs=a",
+    description: "1:30 PM – 3:30 PM · Join us on the last Monday of each month for a Monday Movie Matinee! Bring a dessert to share if you'd like, then sit back, relax, and enjoy the show! This January, we'll be showing The Brutalist! This program is free and open to the public. Everyone is welcome! Escaping post-war Europe, visionary architect L&aacute;szl&oacute; T&oacute;th (Adrien Brody) arrives in America to rebuild his life, his work, and his marriage to his wife Erzs&eacute;bet (Felicity Jones) after being forced apart during wartime by shifting borders and regimes. On his own in a strange new country, L&aacute;szl&oacute; settles in Pennsylvania, where the wealthy and prominent industrialist Harrison Lee Van Buren (Guy Pearce) recognizes his talent for building. Monumental in both visual power and narrative scope, The Brutalist is a new American epic from acclaimed filmmaker Brady Corbet.",
+    pubDate: "2027-01-25T20:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_16_12_00_20.jpg"
+  },
+  {
+    title: "Gather and Grieve: Grief Support Group",
+    link: "https://telluridelibrary.libcal.com/event/17789417?hs=a",
+    description: "5:30 PM – 7:00 PM · PLEASE NOTE: TO PARTICIPATE IN SUBSEQUENT GATHER AND GRIEVE SESSIONS, YOU MUST HAVE REGISTERED FOR AND ATTENDED THE INTRODUCTORY SESSION ON JANUARY 4TH. This is a closed grief support group that offers a compassionate, welcoming, and confidential space for individuals navigating the many emotions and experiences of grief. In a supportive environment, members can share their stories, honor their losses, and connect with others who understand the complexities of the grieving process without fear of judgment or pressure to move forward before they are ready. Through gentle conversation, shared experiences, and creative outlets such as art, journaling, music, poetry, and other expressive activities, participants are invited to explore their feelings, honor their loved ones, and discover meaningful ways to express what words alone cannot always capture. …",
+    pubDate: "2027-01-26T00:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_20_15_28_17.png"
+  },
+  {
+    title: "Cardio Dance (Baile Cardio) with Kelsey",
+    link: "https://telluridelibrary.libcal.com/event/17787626?hs=a",
+    description: "6:00 PM – 7:00 PM · Join us for a fun evening of dancing and getting your heart rate up!  You will be having so much fun, you won&#39;t even know you are exercising!  Led by Kelsey Trottier from the Telluride Dance Collective. 2nd and 4th Monday of the month. &iexcl;&Uacute;nete a nosotros para una divertida noche de baile y ejercicio! Te divertir&aacute;s tanto que ni te dar&aacute;s cuenta de que est&aacute;s haciendo ejercicio. Dirigido por Kelsey Trottier del Telluride Dance Collective.",
+    pubDate: "2027-01-26T01:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1768253322.jpg"
+  },
+  {
+    title: "The Listening Club: Mitski&#039;s Bury Me at Makeout Creek",
+    link: "https://telluridelibrary.libcal.com/event/17298552?hs=a",
+    description: "6:00 PM – 7:00 PM · Take some time to listen to the month&#39;s featured album. Then, join The Listening Club the fourth Monday of each month for a deep discussion of the album lead by your album guide for the evening. Your knowledgeable guide will bring you cultural, historical, and musical context that will surprise and delight you, as well as bring you a greater understanding of the music you are hearing. It&#39;s like a book club, but for albums! Come join the fun at Telluride Music Company and get into a raffle for a vinyl copy of the month&#39;s featured album and enjoy some FREE pizza with the discussion. Bring your own beverage. ( Signing up here in advance helps us know how much pizza to order! …",
+    pubDate: "2027-01-26T01:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Music Company",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_08_25_16_11_15.jpg"
+  },
+  {
+    title: "Brain Health Fitness and Connection",
+    link: "https://telluridelibrary.libcal.com/event/18008375?hs=a",
+    description: "10:30 AM – 11:30 AM · Move your body. Ignite your brain. Connect.  Have fun!  Ageless Grace&reg; is a playful brain and body fitness program based on the science of neuroplasticity: the brain's ability to change and grow at any age. Using 21 simple and fun exercises, performed seated in a chair, participants activate all five brain functions through lively, everyday movements. Perfect for all ages and abilities, Ageless Grace helps improve: Joint mobility & flexibility Balance & coordination Memory, focus & cognitive agility You'll learn to respond, react, and recover with ease, while having a great time! We will also enjoy some refreshments and connecting after the class. Registration is recommended, walk-ins are accepted if there is space.",
+    pubDate: "2027-01-26T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_12_15_05_56.jpg"
+  },
+  {
+    title: "Storytime / Hora De Cuentos",
+    link: "https://telluridelibrary.libcal.com/event/18240445?hs=a",
+    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
+    pubDate: "2027-01-26T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
+  },
+  {
+    title: "Lunch & Learn: Humanities for Humans- Philosophy with Andy Konigsmark",
+    link: "https://telluridelibrary.libcal.com/event/17856464?hs=a",
+    description: "12:00 PM – 1:00 PM · Humanities for Humans: Connect with the ideas, stories, and history that shape our world. Ever felt like academic discussions are trapped in a tower? Humanities for Humans brings big ideas back to earth. Join us at the library for an approachable, thought-provoking journey through philosophy, literature, and history. Led by passionate local educators, this multi-disciplinary course breaks down complex topics into engaging, real-world conversations for everyone—no prior background required. Lunch will be provided in this session. Course Lineup & Instructors: January: Philosophy with Andy Konigsmark Dive into the big questions of existence, ethics, and everyday logic. Andy makes deep thinking practical and accessible. February: Literature with David Lavender Explore timeless stories and hidden themes. David guides you through powerful texts to uncover what they teach us about ourselves. …",
+    pubDate: "2027-01-26T19:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_08_16_07_34.jpg"
+  },
+  {
+    title: "I Heart Art",
+    link: "https://telluridelibrary.libcal.com/event/18061414?hs=a",
+    description: "2:30 PM – 3:30 PM · Looking for a fun and enriching way to spend your afternoons? Join us Tuesdays for I Heart Art, designed especially for kids aged 5-12!  &iquest;Buscas una manera divertida de pasar tus tardes? &iexcl;Unete a nuestro programa extracurricular, dise&ntilde;ado especialmente para ni&ntilde;os de 5 a 12 a&ntilde;os!",
+    pubDate: "2027-01-26T21:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_16_23_23.png"
+  },
+  {
+    title: "Adult Craft Night: Beaded Jewelry with Leticia",
+    link: "https://telluridelibrary.libcal.com/event/18060630?hs=a",
+    description: "5:00 PM – 7:00 PM · Join us for a colorful evening of creativity with Leticia Reza Carrillo of Artesania Original Wixarika. Discover the beautiful art of Huichol (Wix&aacute;rika) beadwork, a rich artistic tradition of the Indigenous Wix&aacute;rika people of Mexico, known for its vibrant colors, intricate patterns, and cultural symbolism. Explore beading techniques and create your own simple piece of jewelry (bracelet or earrings) to take home while connecting with this unique artistic tradition. This workshop is free, and all supplies will be provided. Space is limited, so please register in advance at telluridelibrary.org.",
+    pubDate: "2027-01-27T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_15_12_46_54.jpg"
+  },
+  {
+    title: "Funder Connect for Non-Profits",
+    link: "https://telluridelibrary.libcal.com/event/18141436?hs=a",
+    description: "10:30 AM – 12:00 PM · Wednesday, January 27th at 10:30am – Noon on Zoom with Community Resouce Center    Funder Connections are an opportunity for peer-learning and discovering new funding opportunities for those who work and volunteer in the nonprofit community. Participants will gain insight and information on the following: Priorities of Gates Family Foundation Nonprofit programs and opportunities Funding application submission and review process Tips for success Opportunity for open dialogue and questions with Gates Family Foundation Free for non-profits! Sign up here: https://crcco.org/event/funder-connection-gates-family-foundation/ In addition to live trainings, CRC also offers On Demand Video Trainings , Guided Skill Tracks . and Custom training options .",
+    pubDate: "2027-01-27T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: ""
+  },
+  {
+    title: "Radio Biblioteca",
+    link: "https://telluridelibrary.libcal.com/event/18302290?hs=a",
+    description: "Radio Biblioteca is a bilingual library program broadcast on KOTO 91.7 FM, bringing community news and events to Spanish and English speakers in the Telluride area. Produced in partnership with Wilkinson Public Library, the program airs every other Wednesday and serves as a resource for staying connected with local happenings.",
+    pubDate: "2027-01-27T19:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "KOTO Radio Station",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_18_17_27_24.png"
+  },
+  {
+    title: "Movie and A Snack Club",
+    link: "https://telluridelibrary.libcal.com/event/17282953?hs=a",
+    description: "3:30 PM – 5:00 PM · Wrap your school day with a movie and a snack at the library! The movie is a surprise, chosen the day of the program. Snacks provided.  &iexcl;Termina tu d&iacute;a escolar con una pel&iacute;cula y un refrigerio en la biblioteca! La pel&iacute;cula es una sorpresa, elegida el mismo d&iacute;a del programa. Se proporcionar&aacute;n refrigerios.",
+    pubDate: "2027-01-27T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_13_40_57.png"
+  },
+  {
+    title: "Written in the Stars: An Introduction to Astrology",
+    link: "https://telluridelibrary.libcal.com/event/18157067?hs=a",
+    description: "5:00 PM – 6:30 PM · PLEASE NOTE: This is a four-week progressive workshop, so we kindly ask that you plan to attend all four sessions . You only need to register for the first class, and you&#39;ll automatically be enrolled in the entire series. Curious about astrology and what lies beyond your zodiac sign? Join Jay Holt of Luvlight Acupuncture for a four-week introductory workshop exploring the fascinating world of astrology. Discover the significance of zodiac signs, planets, houses, and birth charts while exploring astrology as a tool for self-reflection and personal discovery. Whether you&#39;re completely new to astrology or looking to deepen your understanding, this series offers a welcoming space to explore the language of the stars.",
+    pubDate: "2027-01-28T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Telluride Room",
+    imageUrl: ""
+  },
+  {
+    title: "Romance with Rachel: A World Apart by Meghan Nesmith",
+    link: "https://telluridelibrary.libcal.com/event/18156917?hs=a",
+    description: "5:30 PM – 7:00 PM · If you haven&#39;t been paying attention.... Romance is IN! Welcome to Wilkinson&#39;s newest book club celebrating the sales-sweeping genre on love and all its glory—Romance with Rachel. Each month, join Rachel in reading a romance novel from a new subgenre and then engage the group in discussion about all the nitty gritty details. At the end of the event, our ravenous romance readers will collaboratively choose the novel for the next month. For our January 27th meeting, we will be reading a book by a brand new novelist Meghan Nesmith called A World Apart. Goodreads Summary . Per usual, a few copies will be first come, first serve. If you should need help sourcing a copy, please reach out to rbrand@telluridelibrary.org. …",
+    pubDate: "2027-01-28T00:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_03_15_57_40.png"
+  },
+  {
+    title: "Coffee and Climate Conversations",
+    link: "https://telluridelibrary.libcal.com/event/17735077?hs=a",
+    description: "8:30 AM – 9:30 AM · Unite with fellow local climate activists to explore how we can make a positive impact on our environment through informed discussion and local action. In collaboration with EcoAction Partners and Sheep Mountain Alliance.",
+    pubDate: "2027-01-28T15:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_28_15_32_24.jpg"
+  },
+  {
+    title: "Yin Yang Yoga with Miriah",
+    link: "https://telluridelibrary.libcal.com/event/18155211?hs=a",
+    description: "9:00 AM – 10:00 AM · Yin Yang yoga is a combination of Vinyasa Flow (yang) incorporating Hatha and Kundalini with Yin Restorative poses.  We&#39;ll be warming up with some movement and Vinyasa flow and settle into longer yin restorative poses. Best of both worlds. Bring your own mat if you can; the library has a limited supply. This class is free and open to the public of all skill levels. Donations to the instructor are welcome.  Miriah has been local to Telluride area for over ten years and have been teaching yoga for six years. She owns her own herbal business, makes herbal products and co-hosts a weekly podcast. She also is an avid snowboarder, photographer, sticker artist and comedian.",
+    pubDate: "2027-01-28T16:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_05_08_13_53_35.jpg"
+  },
+  {
+    title: "Storytime / Hora De Cuentos",
+    link: "https://telluridelibrary.libcal.com/event/18240446?hs=a",
+    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
+    pubDate: "2027-01-28T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
+  },
+  {
+    title: "Littles On the Move",
+    link: "https://telluridelibrary.libcal.com/event/13960380?hs=a",
+    description: "3:30 PM – 4:30 PM · Join us at this inclusive and welcoming playgroup for children ages 0-3 and their grownups. We have tunnels, a ball pit, instruments, and sensory activities. &Uacute;nase a nosotros en este grupo de juego inclusivo y acogedor para ni&ntilde;os de 0 a 3 a&ntilde;os y sus adultos. Habr&aacute; t&uacute;neles, piscina de bolas, instrumentos y actividades sensoriales.",
+    pubDate: "2027-01-28T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714667770.png"
+  },
+  {
+    title: "Spark Lab: Telluride Theatre",
+    link: "https://telluridelibrary.libcal.com/event/18061304?hs=a",
+    description: "Spark Lab is a hands-on program hosted by Telluride Theatre at the Wilkinson Public Library's Magazine Room, running from 3:30 to 4:30 PM. This library event brings together participants for a creative, theatre-focused workshop experience.",
+    pubDate: "2027-01-28T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Magazine Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_11_19_16_13_28.png"
+  },
+  {
+    title: "Craft Collective at the Alibi",
+    link: "https://telluridelibrary.libcal.com/event/18166500?hs=a",
+    description: "5:00 PM – 7:00 PM · In a world that&#39;s increasingly digital, there&#39;s something special about creating something with your own two hands—and even more special about doing it together. Join us for Craft Collective in the cozy fireplace nook at the Alibi; a welcoming space to slow down, connect with others, and celebrate the beauty of handmade things. Whether you&#39;re knitting, crocheting, quilting, embroidering, sketching, or working on some other craft project you&#39;ve been meaning to finish, bring it along! This isn&#39;t a class, and there&#39;s no pressure to create something perfect (or even finish what you started!). It&#39;s simply an opportunity to share ideas, swap stories, learn from one another, and enjoy the company of fellow makers. We believe there&#39;s something irreplaceable about human creativity and connection. Every handmade creation carries a little piece of the person who made it—their time, imagination, patience, and care. …",
+    pubDate: "2027-01-29T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "The Alibi",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_07_13_57_56.jpg"
+  },
+  {
+    title: "Yoga for ALL with Jane & Jay",
+    link: "https://telluridelibrary.libcal.com/event/18155499?hs=a",
+    description: "8:30 AM – 9:45 AM · Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv Light. Donations are accepted. All bodies welcome.",
+    pubDate: "2027-01-29T15:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1715278303.jpg"
+  },
+  {
+    title: "You & Me / Tu Y Yo",
+    link: "https://telluridelibrary.libcal.com/event/17874709?hs=a",
+    description: "10:30 AM – 11:00 AM · Join us every Friday for a fun and engaging parent-child program designed for preschoolers! Each week, we explore a new theme through hands-on activities that spark creativity.    &iexcl;Acomp&aacute;&ntilde;enos todos los viernes en un programa divertido y din&aacute;mico para padres e hijos, dise&ntilde;ado para ni&ntilde;os en edad preescolar! Cada semana exploramos un tema nuevo a trav&eacute;s de actividades pr&aacute;cticas que estimulan la creatividad.",
+    pubDate: "2027-01-29T17:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_30_13_07_23.png"
+  },
+  {
+    title: "Yoga With/con Lauren",
+    link: "https://telluridelibrary.libcal.com/event/18248779?hs=a",
+    description: "10:00 AM – 11:00 AM · Move, breathe, and energize in this dynamic bilingual class, led by Lauren Norton, designed to uplift your body and mind! Blending the strength and flow of Pilates, the rhythm and energy of dance, and the grounding presence of yoga and breathwork, this session will leave you feeling strong, balanced, and revitalized. Open to all levels, this fun and fast-paced class welcomes everyone looking to build strength, flexibility, and mindfulness in a supportive community space. This class is free, but donations for the instructor are welcome. Mu&eacute;vase, respire y ll&eacute;nese de energ&iacute;a en esta din&aacute;mica clase biling&uuml;e, dirigido por Lauren Norton, dise&ntilde;ada para fortalecer su cuerpo y mente. Combinando la fuerza y fluidez del pilates, el ritmo y la energ&iacute;a de la danza, y la presencia equilibrante del yoga y la respiraci&oacute;n, esta sesi&oacute;n le dejar&aacute; sinti&eacute;ndose fuerte, en armon&iacute;a y revitalizado/a. …",
+    pubDate: "2027-01-30T17:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_23_17_28_04.jpg"
+  },
+  {
+    title: "Manualidades Y Cuentos Bilingues • Bilingual Crafts and Stories",
+    link: "https://telluridelibrary.libcal.com/event/16072547?hs=a",
+    description: "3:00 PM – 4:00 PM · Ven por las manualidades, qu&eacute;date por las historias! &bull; Come for the crafts, stay for the stories!",
+    pubDate: "2027-01-30T22:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Kids Area",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_20_16_02_43.png"
+  }
 ];
 
 // Bot-managed by scripts/content-refresh.js Task 7 (syncHumaneSocietyAnimals).
@@ -4983,7 +6324,7 @@ const ALIBI_EVENTS = [
   {
     title: "Red Mountain Revival",
     link: "https://www.alibitelluride.com/calendar#eca-event=red-mountain-revival-1",
-    description: "Red Mountain Revival is a San Juan Range based Blues and Rock band hailing from ...",
+    description: "Red Mountain Revival, a Blues and Rock band based in the San Juan Range, takes the stage at The Alibi on New Year's night. The local outfit brings their regional roots to one of Telluride's favorite live music venues for a late evening performance.",
     pubDate: "2027-01-01",
     time: "9:00 PM",
     source: "alibi",
@@ -4995,7 +6336,7 @@ const ALIBI_EVENTS = [
   {
     title: "ENNIO SKOTO - GATHR, Vinyl DJ Set",
     link: "https://www.alibitelluride.com/calendar#eca-event=ennio-skoto-gathr-vinyl-dj-set",
-    description: "What started as an idea between two friends has grown into Gathr, a Telluride-ba...",
+    description: "Gathr is a Telluride-based music project, and this event brings their sounds to The Alibi alongside a vinyl DJ set from Ennio Skoto. The night offers an intimate live music experience rooted in the local creative community.",
     pubDate: "2027-01-02",
     time: "9:00 PM",
     source: "alibi",
@@ -5007,7 +6348,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - Jack Haight",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-2",
-    description: "Augment X The Alibi present - Local Wednesdays, Free Show",
+    description: "A recurring local music series at The Alibi, Augment Music Series features Jack Haight in a free Wednesday night performance. The show is part of The Alibi's ongoing collaboration with Augment to spotlight live music in Telluride.",
     pubDate: "2027-01-06",
     time: "7:00 PM",
     source: "alibi",
@@ -5019,7 +6360,7 @@ const ALIBI_EVENTS = [
   {
     title: "Phyphr // Adriance // DolfyPongo",
     link: "https://www.alibitelluride.com/calendar#eca-event=phyphr-adriance-dolfypongo",
-    description: "Phyphr is creating his own sound that lies between Soul Bass, Delta Blues and Du...",
+    description: "A late-night live music event at The Alibi featuring three acts — Phyphr, Adriance, and DolfyPongo. Phyphr's sound draws from soul bass, delta blues, and electronic influences, joining the other performers for a night of original music.",
     pubDate: "2027-01-09",
     time: "9:00 PM",
     source: "alibi",
@@ -5031,7 +6372,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - Nicola's Big Mountain Blues",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-3",
-    description: "Nicola’s Big Mountain Blues blends elements of blues, soulful Americana, and gui...",
+    description: "Nicola's Big Mountain Blues brings a blend of blues, soulful Americana, and guitar-driven sound to The Alibi as part of the ongoing Augment Music Series. The evening features live music in an intimate Telluride setting.",
     pubDate: "2027-01-13",
     time: "7:00 PM",
     source: "alibi",
@@ -5043,7 +6384,7 @@ const ALIBI_EVENTS = [
   {
     title: "Pink Fuzz w/ Megaface",
     link: "https://www.alibitelluride.com/calendar#eca-event=pink-fuzz-w-megaface",
-    description: "Pink Fuzz is a brother/sister led three-piece out of Denver made up of singer/gu...",
+    description: "Pink Fuzz, a Denver-based three-piece band led by a brother-sister duo, brings their sound to The Alibi for a night of live music with support from Megaface. The show begins at 9:00 PM.",
     pubDate: "2027-01-14",
     time: "9:00 PM",
     source: "alibi",
@@ -5055,7 +6396,7 @@ const ALIBI_EVENTS = [
   {
     title: "Easy Jim Residency Night 1",
     link: "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-2",
-    description: "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
+    description: "Easy Jim takes the stage at The Alibi for the first night of a residency engagement, bringing live music to the bar in downtown Telluride. The residency format promises multiple nights of performances from the act in the weeks ahead.",
     pubDate: "2027-01-16",
     time: "9:00 PM",
     source: "alibi",
@@ -5067,7 +6408,7 @@ const ALIBI_EVENTS = [
   {
     title: "Easy Jim Residency Night 2",
     link: "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-3",
-    description: "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
+    description: "Easy Jim continues their residency at The Alibi with a second night of live music. The late-night show is part of an ongoing series at the beloved Telluride bar.",
     pubDate: "2027-01-17",
     time: "9:00 PM",
     source: "alibi",
@@ -5079,7 +6420,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - Lily Akers",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-4",
-    description: "Augment X The Alibi present - Local Wednesdays, Free Show",
+    description: "The Augment Music Series returns to The Alibi for its Local Wednesdays showcase, featuring a free performance by Lily Akers. This weekly series highlights local talent in an intimate bar setting in downtown Telluride.",
     pubDate: "2027-01-20",
     time: "7:00 PM",
     source: "alibi",
@@ -5091,7 +6432,7 @@ const ALIBI_EVENTS = [
   {
     title: "Flannel Feedback",
     link: "https://www.alibitelluride.com/calendar#eca-event=flannel-feedback",
-    description: "Flannel Feedback is a four-piece rock band whose music is heavily influenced by ...",
+    description: "Flannel Feedback is a four-piece rock band performing live at The Alibi in Telluride. The late-night show begins at 9:00 PM.",
     pubDate: "2027-01-21",
     time: "9:00 PM",
     source: "alibi",
@@ -5103,7 +6444,7 @@ const ALIBI_EVENTS = [
   {
     title: "JOSH TEED X 5AM TRIO Ft Starfox",
     link: "https://www.alibitelluride.com/calendar#eca-event=josh-teed-x-5am-trio-ft-starfox",
-    description: "Pulling threads from dance music, funk, hip-hop, jazz, and beyond, 5AM Trio blur...",
+    description: "Josh Teed joins forces with the 5AM Trio for a late-night live music event at The Alibi, with Starfox also featured on the bill. The 5AM Trio draw from an eclectic mix of dance music, funk, hip-hop, and jazz, promising a genre-blending set for the evening.",
     pubDate: "2027-01-22",
     time: "9:00 PM",
     source: "alibi",
@@ -5115,7 +6456,7 @@ const ALIBI_EVENTS = [
   {
     title: "Atlas Radio",
     link: "https://www.alibitelluride.com/calendar#eca-event=atlas-radio",
-    description: "Led by guitarist Blake Beitzel, Atlas Radio is a funk-forward jam band based in ...",
+    description: "Atlas Radio is a funk-forward jam band led by guitarist Blake Beitzel, performing live at The Alibi in Telluride. The group brings an energetic, groove-driven sound rooted in funk and jam band traditions.",
     pubDate: "2027-01-24",
     time: "8:00 PM",
     source: "alibi",
@@ -5127,7 +6468,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - Winnin' Ugly",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-5",
-    description: "Augment X The Alibi present - Local Wednesdays, Free Show",
+    description: "A free Wednesday night live music show at The Alibi, presented as part of the ongoing Augment Music Series in collaboration with the venue. Winnin' Ugly performs as part of the Local Wednesdays series, a recurring event spotlighting live music in Telluride.",
     pubDate: "2027-01-27",
     time: "7:00 PM",
     source: "alibi",
@@ -5139,7 +6480,7 @@ const ALIBI_EVENTS = [
   {
     title: "Jammy Buffet - Night 1",
     link: "https://www.alibitelluride.com/calendar#eca-event=jammy-buffet-night-1",
-    description: "Jimmy Buffett often spoke of “traveling the songlines,” a phrase borrowed from t...",
+    description: "A live music night at The Alibi featuring a Jimmy Buffett tribute experience. The event is the first of a multi-night run, bringing Buffett-inspired sounds to Telluride's beloved local venue.",
     pubDate: "2027-01-30",
     time: "9:00 PM",
     source: "alibi",
@@ -5151,7 +6492,7 @@ const ALIBI_EVENTS = [
   {
     title: "Jammy Buffet - Night 2",
     link: "https://www.alibitelluride.com/calendar#eca-event=jammy-buffet-night-2",
-    description: "Jimmy Buffett often spoke of “traveling the songlines,” a phrase borrowed from t...",
+    description: "Jammy Buffet returns to The Alibi for a second night of live music in Telluride. The show begins at 9:00 PM.",
     pubDate: "2027-01-31",
     time: "9:00 PM",
     source: "alibi",
@@ -5163,7 +6504,7 @@ const ALIBI_EVENTS = [
   {
     title: "Brainstory",
     link: "https://www.alibitelluride.com/calendar#eca-event=brainstory",
-    description: "Based in L.A. but hailing from the Inland Empire's own Rialto, CA, two-thirds of...",
+    description: "Brainstory is a live music act performing at The Alibi in Telluride. The show begins at 9:00 PM.",
     pubDate: "2027-02-02",
     time: "9:00 PM",
     source: "alibi",
@@ -5175,7 +6516,7 @@ const ALIBI_EVENTS = [
   {
     title: "Private Event",
     link: "https://www.alibitelluride.com/calendar#eca-event=private-event-1",
-    description: "Please contact hello@alibitelluride.com with all event inquiries!",
+    description: "A private live music event is taking place at The Alibi in Telluride. The venue is not open to the general public for this occasion, and those with inquiries can reach out directly to the venue for more information.",
     pubDate: "2027-02-03",
     time: "5:00 PM",
     source: "alibi",
@@ -5187,7 +6528,7 @@ const ALIBI_EVENTS = [
   {
     title: "Trestles",
     link: "https://www.alibitelluride.com/calendar#eca-event=trestles-1",
-    description: "Trestles is a surf/psych outfit from Santa Cruz, California. Formed in 2021, the...",
+    description: "Trestles, a surf and psych outfit from Santa Cruz, California, takes the stage at The Alibi for a night of live music. The band, formed in 2021, brings their California-rooted sound to Telluride.",
     pubDate: "2027-02-05",
     time: "9:00 PM",
     source: "alibi",
@@ -5199,7 +6540,7 @@ const ALIBI_EVENTS = [
   {
     title: "Hunter Archer & the Quiver",
     link: "https://www.alibitelluride.com/calendar#eca-event=hunter-archer-and-the-quiver",
-    description: "Acoustically electric & eclectic - this musical bunch of giants captures the sto...",
+    description: "Hunter Archer & the Quiver take the stage at The Alibi for a late-night live music set. The band has been described as \"acoustically electric and eclectic,\" suggesting a dynamic sound that blends multiple influences.",
     pubDate: "2027-02-07",
     time: "9:00 PM",
     source: "alibi",
@@ -5211,7 +6552,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - The Gold Kings",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-6",
-    description: "Augment X The Alibi present - Local Wednesdays, Free Show",
+    description: "A free Wednesday night concert at The Alibi, presented as part of the ongoing Augment Music Series partnership with the venue. The Gold Kings take the stage for a live performance open to the public at no charge.",
     pubDate: "2027-02-10",
     time: "7:00 PM",
     source: "alibi",
@@ -5223,7 +6564,7 @@ const ALIBI_EVENTS = [
   {
     title: "The Bright Light Social Hour",
     link: "https://www.alibitelluride.com/calendar#eca-event=the-bright-light-social-hour",
-    description: "“Their expansive sound, penchant for experimentation and incredible shows combin...",
+    description: "The Bright Light Social Hour performs a live music show at The Alibi in Telluride. Known for an expansive sound and a penchant for experimentation, the band brings an energetic and ambitious live performance to the stage.",
     pubDate: "2027-02-11",
     time: "9:00 PM",
     source: "alibi",
@@ -5235,7 +6576,7 @@ const ALIBI_EVENTS = [
   {
     title: "Easy Jim Residency Night 1",
     link: "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-4",
-    description: "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
+    description: "Easy Jim is performing the first night of a residency at The Alibi in Telluride. The show begins at 9:00 PM.",
     pubDate: "2027-02-13",
     time: "9:00 PM",
     source: "alibi",
@@ -5247,7 +6588,7 @@ const ALIBI_EVENTS = [
   {
     title: "Easy Jim Residency Night 2",
     link: "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-5",
-    description: "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
+    description: "Easy Jim continues their residency at The Alibi with a second night of live music. The show gets underway at 9:00 PM at the beloved Telluride bar and venue.",
     pubDate: "2027-02-14",
     time: "9:00 PM",
     source: "alibi",
@@ -5259,7 +6600,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - The Sweet Heavy",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-7",
-    description: "Augment X The Alibi present - Local Wednesdays, Free Show",
+    description: "The Augment Music Series returns to The Alibi for a free Wednesday night show featuring The Sweet Heavy. This is part of the ongoing Local Wednesdays series, a collaboration between Augment and The Alibi highlighting live music in Telluride.",
     pubDate: "2027-02-17",
     time: "7:00 PM",
     source: "alibi",
@@ -5271,7 +6612,7 @@ const ALIBI_EVENTS = [
   {
     title: "Rado",
     link: "https://www.alibitelluride.com/calendar#eca-event=rado",
-    description: "Out of Denver's restless jam scene, RADO has become the kind of band you don't j...",
+    description: "A live music performance by Rado at The Alibi in Telluride, starting at 9:00 PM. The band is rooted in Denver's jam scene and will be taking the stage for an evening show at this local venue.",
     pubDate: "2027-02-18",
     time: "9:00 PM",
     source: "alibi",
@@ -5283,7 +6624,7 @@ const ALIBI_EVENTS = [
   {
     title: "Desiderata",
     link: "https://www.alibitelluride.com/calendar#eca-event=desiderata-1",
-    description: "Now Based in Fort Collins, Colorado, Desiderata emerges from the heart of the So...",
+    description: "Desiderata, a band based in Fort Collins, Colorado, performs a live music set at The Alibi. The show begins at 9:00 PM.",
     pubDate: "2027-02-19",
     time: "9:00 PM",
     source: "alibi",
@@ -5295,7 +6636,7 @@ const ALIBI_EVENTS = [
   {
     title: "Where's West",
     link: "https://www.alibitelluride.com/calendar#eca-event=wheres-west",
-    description: "Los Angeles-based dance rock band Where's West? channels the spirit of the Calif...",
+    description: "Where's West is a Los Angeles-based dance rock band performing a late-night show at The Alibi. The group brings a California-influenced sound to Telluride's intimate venue setting.",
     pubDate: "2027-02-20",
     time: "9:00 PM",
     source: "alibi",
@@ -5307,7 +6648,7 @@ const ALIBI_EVENTS = [
   {
     title: "The Steppers",
     link: "https://www.alibitelluride.com/calendar#eca-event=the-steppers",
-    description: "The Steppers are a fast-picking, hard-driving, mind-bending psychedelic string b...",
+    description: "The Steppers bring their fast-picking, hard-driving psychedelic string band sound to The Alibi for a late-night live music set. Expect an energetic evening of mind-bending string-driven music at this Telluride venue.",
     pubDate: "2027-02-21",
     time: "9:00 PM",
     source: "alibi",
@@ -5319,7 +6660,7 @@ const ALIBI_EVENTS = [
   {
     title: "Dig Deep",
     link: "https://www.alibitelluride.com/calendar#eca-event=dig-deep",
-    description: "Formed in 2015 in the dead center of the thriving Midwest roots music scene in S...",
+    description: "Dig Deep is a live music act rooted in the Midwest roots music scene, performing at The Alibi in Telluride. The show begins at 9:00 PM.",
     pubDate: "2027-02-23",
     time: "9:00 PM",
     source: "alibi",
@@ -5331,7 +6672,7 @@ const ALIBI_EVENTS = [
   {
     title: "Augment Music Series - Après Nova",
     link: "https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-8",
-    description: "Augment X The Alibi present - Local Wednesdays, Free Show",
+    description: "A free live music event at The Alibi in Telluride, presented as part of the Augment Music Series under the Local Wednesdays format. Après Nova takes the stage for an evening of live performance in the bar's intimate setting.",
     pubDate: "2027-02-24",
     time: "7:00 PM",
     source: "alibi",
@@ -5343,7 +6684,7 @@ const ALIBI_EVENTS = [
   {
     title: "The Sweet Lillies",
     link: "https://www.alibitelluride.com/calendar#eca-event=the-sweet-lillies",
-    description: "The Sweet Lillies' music is first and foremost heartfelt and collaborative. Thos...",
+    description: "The Sweet Lillies bring their heartfelt, collaborative sound to The Alibi for a live music performance. The band is known for music that emphasizes genuine feeling and group creative spirit.",
     pubDate: "2027-02-25",
     time: "9:00 PM",
     source: "alibi",
@@ -5355,7 +6696,7 @@ const ALIBI_EVENTS = [
   {
     title: "Polar Bears (DJ SET)",
     link: "https://www.alibitelluride.com/calendar#eca-event=polar-bears-dj-set",
-    description: "The Polar Bears are here for one reason and one reason only: to...",
+    description: "A DJ set by Polar Bears takes the stage at The Alibi on a Saturday night in late February. Expect an evening of DJ-driven music at one of Telluride's favorite live music venues.",
     pubDate: "2027-02-27",
     time: "9:00 PM",
     source: "alibi",
@@ -5367,7 +6708,7 @@ const ALIBI_EVENTS = [
   {
     title: "Nether Hour",
     link: "https://www.alibitelluride.com/calendar#eca-event=nether-hour",
-    description: "“We don’t play country music, but we’re good ole boys from the country.” Down ...",
+    description: "Nether Hour is a live music act taking the stage at The Alibi in Telluride, with a sound rooted in something other than country despite the band's rural sensibilities. The show begins at 9:00 PM.",
     pubDate: "2027-02-28",
     time: "9:00 PM",
     source: "alibi",
@@ -5935,7 +7276,7 @@ const OURAY_COUNTY_EVENTS = [
   {
     title: "Ouray County MAC Group Meeting",
     link: "https://ouraycountyco.gov/Calendar.aspx?EID=2380",
-    description: "Two or more Ouray County Commissioners may attend and participate in this event. https://ouraycountyco.gov/calendar.aspx?EID=2380",
+    description: "A regular meeting of the Ouray County MAC (Multiple Agency Coordination) Group, held at the 4-H Event Center in Ridgway. Two or more Ouray County Commissioners may be in attendance.",
     pubDate: "2027-01-14T14:00:00-07:00",
     source: "ouraycounty",
     sourceLabel: "Ouray County",
@@ -5946,7 +7287,7 @@ const OURAY_COUNTY_EVENTS = [
   {
     title: "Swearing-In Ceremony and Reception",
     link: "https://ouraycountyco.gov/Calendar.aspx?EID=3867",
-    description: "https://ouraycountyco.gov/calendar.aspx?EID=3867",
+    description: "A formal swearing-in ceremony hosted by Ouray County, marking the official start of elected officials' terms of office. A reception follows the ceremony at the Ouray County Courthouse.",
     pubDate: "2027-01-12T09:00:00-07:00",
     source: "ouraycounty",
     sourceLabel: "Ouray County",
@@ -5960,7 +7301,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Winter Break - Ridgway Schools",
     link: "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
-    description: "",
+    description: "Winter break for Ridgway Schools is underway, giving students and families time off from the regular academic schedule. This community calendar entry marks the continuation of the holiday break period for the Ridgway school district.",
     pubDate: "2027-01-01T07:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6029,7 +7370,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Every Sat. Floating Sound Bath",
     link: "https://events.ourayridgwayevents.com/event/floating-sound-bath-4324",
-    description: "Group float in warm, healing waters every Saturday @ 3pm. Receive gentle aquatic massage surrounded by live sound therapy; vocals, bowls and more. Contact Vanessa W. 720-470-2823 to reserve your spot. Sliding Scale: $35-$85/person. Please pay in advance: cash at indoor pool or Venmo: @GOLDENTHREADSTHERAPY *Orvis entry fee pay seperately",
+    description: "A weekly group experience at Orvis Hot Springs combining floating in warm water with live sound therapy, including vocals and singing bowls. Offered on a sliding scale, with spots reserved in advance by contacting the organizer directly.",
     pubDate: "2027-01-02T22:00:00.000Z",
     endDate: "2027-02-27",
     source: "oray",
@@ -6041,7 +7382,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Live Jazz at Chloe's: Standard Alchemy Jazz",
     link: "https://events.ourayridgwayevents.com/event/live-music-in-the-garden-zan-waller-stefan-davenport-1540",
-    description: "LIVE MUSIC! 🎶 Sundays from 4:00–7:00 p.m., Standard Alchemy (Zan Waller on trumpet, Stefan Davenport on guitar) plays swing, cocktail jazz and Great American Songbook standards, with occasional special guest vocalists. Enjoy live cocktail jazz with the perfect wine and scrumptious charcuterie. Sip, savor, and settle in for a relaxed afternoon of music and Colorado magic! 🍷🧀💛 We can’t wait to see you there! Join us! 🎵",
+    description: "Standard Alchemy, featuring Zan Waller on trumpet and Stefan Davenport on guitar, performs swing, cocktail jazz, and Great American Songbook standards every Sunday from 4:00–7:00 p.m. at Chloe's Charcuterie & Wine in Ouray. The duo occasionally welcomes special guest vocalists, with the music complemented by wine and charcuterie.",
     pubDate: "2027-01-03T23:00:00.000Z",
     endDate: "2027-02-28",
     source: "oray",
@@ -6112,7 +7453,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Mamas & Caregivers Connect - Prenatal, Postpartum, and Beyond",
     link: "https://events.ourayridgwayevents.com/event/mamas-caregivers-connect-prenatal-postpartum-and-beyond",
-    description: "A supportive skill-building community for new and expecting moms to connect, share, and grow in breastfeeding confidence, physical recovery, and emotional wellbeing throughout the prenatal and postpartum journey. Gathering in person and virtually from 11:00-12:30 pm Ridgway - 1st Tuesday of the month at Ridgway Public Library Telluride - 1st Friday of the month at Wilkinson Public Library Call with ?'s (970)-728-5613",
+    description: "A recurring community gathering at the Ridgway Public Library for new and expecting mothers to connect and support one another through the prenatal and postpartum journey. The group focuses on breastfeeding confidence, physical recovery, and emotional wellbeing, and meets both in person and virtually on the first Tuesday of each month.",
     pubDate: "2027-01-05T18:00:00.000Z",
     endDate: "2027-02-02",
     source: "oray",
@@ -6124,7 +7465,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Singer Songwriter Night",
     link: "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
-    description: "Enjoy an evening of music with songwriters from near and far all winter long.",
+    description: "A recurring singer-songwriter night at The Adobe Inn, bringing together local and traveling musicians for an evening of original music. The event is part of an ongoing winter series celebrating the art of songwriting.",
     pubDate: "2027-01-06T00:00:00.000Z",
     endDate: "2027-03-02",
     source: "oray",
@@ -6207,7 +7548,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
     link: "https://events.ourayridgwayevents.com/event/reel-talk-sustainable-seafood-and-healthy-oceans-with-chef-jordan-rubin",
-    description: "Join Telluride Foundation & Telluride Science for an evening with Chef Jordan Rubin of Portland, Maine. He is the chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai. He was named one of Food & Wine’s 2025 Best New Chefs and was a 2025 James Beard Foundation semifinalist for Best Chef Northeast. Chef Rubin will talk about how important it is to know where your fish comes from, how climate change is reshaping fishing, the differences in fish farming, and how to make the responsible choice when buying seafood. This event is free but please register at https://reeltalktelluride.eventbrite.com",
+    description: "A community event at the Telluride Innovation Center featuring Chef Jordan Rubin — chef and owner of Mr. Tuna, owner of Ladyfish, and co-owner of Crispy Gai in Portland, Maine, and a Food & Wine 2025 Best New Chef and James Beard Foundation semifinalist. The evening, presented by Telluride Foundation and Telluride Science, focuses on sustainable seafood and healthy oceans.",
     pubDate: "2027-01-08T01:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6242,7 +7583,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ben Garcia",
     link: "https://events.ourayridgwayevents.com/event/ben-garcia",
-    description: "Live Music\\ https://coloradoboydepot.com/calendar/",
+    description: "Ben Garcia is performing a live music event at a venue on North Cora Street in Ridgway. The show is listed through the Ouray Ridgway community calendar and takes place in the evening.",
     pubDate: "2027-01-08T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6311,7 +7652,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Monthly Welcome Home Alliance Veteran's Coffee @ The Sherbino",
     link: "https://events.ourayridgwayevents.com/event/monthly-welcome-home-alliance-veterans-coffee-the-sherbino",
-    description: "MONTHLY WELCOME HOME ALLIANCE VETERAN’S COFFEE @ THE SHERBINO Every Branch. Every Era. Every Ability. Offering coffee, donuts and camaraderie. Mike Trickey and April Heard will be there bringing information to you on topics such as: Navigating the VA, Housing, Jobs, Volunteer Opportunities, community resources, VA benefits, recreation and mental health. For more information or to offer support (products or monetary), call 970-765-2210 or visit https://www.whafv.org/ Occurs the 2nd Tuesday of Every Month || 10 am - Noon || Free to attend || Vets Only, Please",
+    description: "A monthly veterans' gathering hosted by the Welcome Home Alliance at The Sherbino, offering coffee, donuts, and camaraderie for veterans of every branch, era, and ability. Representatives are on hand to share information on topics including VA navigation, housing, jobs, and volunteer and community opportunities.",
     pubDate: "2027-01-12T17:00:00.000Z",
     endDate: "2027-02-09",
     source: "oray",
@@ -6323,7 +7664,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Telluride",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-telluride",
-    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Telluride! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
+    description: "The Ridgway High School boys basketball team hosts Telluride at Ridgway Secondary School in a league matchup. Admission fees support the athletic program, with concessions available at the gym.",
     pubDate: "2027-01-12T22:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6402,7 +7743,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "OPL After School Craft Time",
     link: "https://events.ourayridgwayevents.com/event/opl-after-school-craft-time",
-    description: "Open time for children to come make a craft at the Ouray Public Library.",
+    description: "A free drop-in program at the Ouray Public Library where children can come in and work on a craft. It's an open, informal session welcoming kids to get creative after school.",
     pubDate: "2027-01-14T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6437,7 +7778,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Jack Haight",
     link: "https://events.ourayridgwayevents.com/event/jack-haight-9373",
-    description: "Live Music\\ https://coloradoboydepot.com/calendar/",
+    description: "Jack Haight is performing live music at a venue on North Cora Street in Ridgway. The event is listed through the Ouray Ridgway community calendar, with additional details available at the Colorado Boy Depot website.",
     pubDate: "2027-01-15T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6549,7 +7890,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "The Poppletons",
     link: "https://events.ourayridgwayevents.com/event/the-poppletons",
-    description: "Live Music\\ https://coloradoboydepot.com/calendar/",
+    description: "The Poppletons are performing a live music event at a venue on North Cora Street in Ridgway. This community event is listed through the Ouray Ridgway Calendar and takes place in the evening on January 22nd.",
     pubDate: "2027-01-22T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6571,7 +7912,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Dolores",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-dolores",
-    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Dolores! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
+    description: "The Ridgway High School Boys Basketball team hosts Dolores at Ridgway Secondary School. Admission supports the athletic program, with concessions available at the gym.",
     pubDate: "2027-01-23T18:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6604,7 +7945,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Teen Takeover at Ouray Hot Springs Pool",
     link: "https://events.ourayridgwayevents.com/event/teen-takeover",
-    description: "Grab your friends and take over the Ouray Hot Springs Pool for an evening of swimming, games, food, music, and hanging out. Activities include high-energy games, basketball, races on the Wibit, music, and more. 2027 Dates: Jan. 24, Feb. 7, March 7, April 4 Middle School Takeover | 5–6:45 PM High School Takeover | 7–9 PM FREE for Ouray Hot Springs Pool members $7 for everyone else All participants must: Have a waiver signed by a parent/guardian (Link to Waiver)Show a valid school ID at entry Questions about the event? Contact Zach Root | zroot@cityofouray.com",
+    description: "Teen Takeover at Ouray Hot Springs Pool is a free evening event offering middle and high school students dedicated time at the pool with swimming, basketball, Wibit races, games, music, and more. The event is split into two separate sessions — one for middle schoolers and one for high schoolers — and is free for Ouray Hot Springs members.",
     pubDate: "2027-01-25T00:00:00.000Z",
     endDate: "2027-02-08",
     source: "oray",
@@ -6627,7 +7968,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Ouray",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-ouray",
-    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Ouray! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
+    description: "A high school boys basketball game between Ridgway and Ouray takes place at the Ridgway Secondary School gym. The event is open to the community, with concessions available and admission proceeds supporting the athletic program.",
     pubDate: "2027-01-26T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6674,7 +8015,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Nucla",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-nucla",
-    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Nucla! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
+    description: "A home boys basketball game at Ridgway Secondary School, with the Ridgway High School boys team facing off against Nucla. Admission supports the athletic program, and concessions will be available for spectators.",
     pubDate: "2027-01-30T18:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6707,7 +8048,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "The Science of Resilience",
     link: "https://events.ourayridgwayevents.com/event/the-science-of-resilience",
-    description: "Life rarely goes according to plan. Whether it’s a setback, a surprise, or a change we didn’t see coming, we’re all asked to adapt. Join Dr. Haley Perlus for a talk on what resilience really is and how to build it. She’ll explain what happens in our brains and bodies during difficult times, why some responses move us forward while others keep us stuck, and how we can strengthen our ability to adapt. Presented in partnership with RW Horizon Minds in Motion, Telluride Science, and the Telluride Adaptive Sport Program. The event is free and open to the public. RSVP HERE",
+    description: "A talk at the Telluride Innovation Center featuring Dr. Haley Perlus exploring the science behind resilience — what it is, how it works in the brain and body, and how to cultivate it. The presentation addresses how people adapt to setbacks, surprises, and unexpected change.",
     pubDate: "2027-02-04T00:30:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6729,7 +8070,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Dove Creek",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-dove-creek",
-    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Dove Creek! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
+    description: "The Ridgway High School Boys Basketball team hosts Dove Creek at Ridgway Secondary School in an evening home game. Admission supports the school's athletic program, and concessions will be available for spectators.",
     pubDate: "2027-02-06T18:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6751,7 +8092,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "PATT of Ouray School's Community Pasta Bar",
     link: "https://events.ourayridgwayevents.com/event/patt-of-ouray-schools-community-pasta-bar",
-    description: "this year's community pasta bar, hosted by Ouray School's Parents and Teachers Together (PATT) will held: Thursday February 11, 20275:30pm to 7pm @ Ouray's Community Center $20 for adults, $10 for children Items available for auction All are invited to attend",
+    description: "Ouray School's Parents and Teachers Together (PATT) hosts its annual community pasta bar at the Ouray Community Center, bringing families and neighbors together over a shared meal. The event includes an auction, with separate admission prices for adults and children.",
     pubDate: "2027-02-12T00:30:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6762,7 +8103,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Ridgway HS Boys Basketball vs. Mancos",
     link: "https://events.ourayridgwayevents.com/event/ridgway-hs-boys-basketball-vs-mancos",
-    description: "Join us at the Ridgway Secondary Gym as the Ridgway High School Boys Basketball team takes on Mancos! Bring your friends and family, check out our concessions, and cheer on our athletes! Admission supports our athletic program and a great home crowd makes all the difference. Go Demons! Adults: $5 Seniors (65+): $3 Students: FREE Season Pass: $100 (good for the entire year) HS Boys Basketball Schedule",
+    description: "A home boys basketball game at Ridgway Secondary School, with the Ridgway High School boys team facing off against Mancos. Admission supports the athletic program, and concessions will be available.",
     pubDate: "2027-02-12T22:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6795,7 +8136,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Mid-Winter Break - Ridgway Schools",
     link: "https://events.ourayridgwayevents.com/event/mid-winter-break-ridgway-schools",
-    description: "",
+    description: "Mid-winter break for Ridgway Schools, with students out of class for the holiday period. This community calendar listing marks the break dates for families in the Ridgway school district.",
     pubDate: "2027-02-15T07:00:00.000Z",
     endDate: "2027-02-22",
     source: "oray",
@@ -6807,7 +8148,7 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Jack Haight",
     link: "https://events.ourayridgwayevents.com/event/jack-haight-8435",
-    description: "Live Music\\ https://coloradoboydepot.com/calendar/",
+    description: "Jack Haight is performing live music at a venue on N Cora Street in Ridgway. The event is listed through the Ouray Ridgway community calendar, with additional details available via the Colorado Boy Depot website.",
     pubDate: "2027-02-19T23:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
@@ -6832,7 +8173,7 @@ const NORWOOD_EVENTS = [
   {
     title: "Town Hall Closed For The Holiday",
     link: "https://www.norwoodtown.com/2026-12-31-town-hall-closed-for-the-holiday",
-    description: "",
+    description: "Norwood Town Hall will be closed in observance of the holiday. Normal operations will resume following the closure.",
     pubDate: "2026-12-31T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
@@ -6843,7 +8184,7 @@ const NORWOOD_EVENTS = [
   {
     title: "Norwood Water Commission Work Session",
     link: "https://www.norwoodtown.com/2027-01-04-nwc-work-session",
-    description: "",
+    description: "The Norwood Water Commission will hold a work session in Norwood, CO, hosted by the Town of Norwood. This government meeting provides an opportunity for commission members to review and discuss water-related matters affecting the community.",
     pubDate: "2027-01-04T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
@@ -6854,7 +8195,7 @@ const NORWOOD_EVENTS = [
   {
     title: "Town Hall Closed Holiday Mlk Jr Day",
     link: "https://www.norwoodtown.com/2027-01-18-town-hall-closed-holiday-mlk-jr-day",
-    description: "",
+    description: "Telluride Town Hall will be closed in observance of Martin Luther King Jr. Day, a federal holiday. Normal business operations will resume the following business day.",
     pubDate: "2027-01-18T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
@@ -6865,7 +8206,7 @@ const NORWOOD_EVENTS = [
   {
     title: "Town Hall Closed Holiday President S Day",
     link: "https://www.norwoodtown.com/2027-02-15-town-hall-closed-holiday-president-s-day",
-    description: "",
+    description: "Telluride Town Hall will be closed in observance of Presidents' Day on February 15. Regular town services will resume the following business day.",
     pubDate: "2027-02-15T12:00:00.000Z",
     source: "norwood",
     sourceLabel: "Town of Norwood",
@@ -6879,7 +8220,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
     link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
-    description: "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
+    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Performances take place most Friday and Saturday nights.",
     pubDate: "2027-01-01T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6899,20 +8240,9 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     imageUrl: "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
   },
   {
-    title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
-    link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
-    description: "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
-    pubDate: "2027-01-05T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
-  },
-  {
     title: "Tuesday Aprés with The Stews",
     link: "https://townofmountainvillage.com/explore/events/all-events/tuesday-apres-with-the-stews/",
-    description: "Tuesday Après featuring The Stews Kick off the après season in Mountain Village with Tuesday Après, a special bonus show added to TMVOA’s winter concert",
+    description: "Tuesday Après featuring The Stews is a live music event in Mountain Village, part of TMVOA's winter concert series. The show offers a special bonus performance to kick off the après-ski season on a Tuesday afternoon.",
     pubDate: "2027-01-05T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6934,7 +8264,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
     link: "https://townofmountainvillage.com/explore/events/all-events/reel-talk-sustainable-seafood-and-healthy-oceans-with-chef-jordan-rubin/",
-    description: "Join Telluride Foundation & Telluride Science for an evening with Chef Jordan Rubin of Portland, Maine. He is the chef and owner of Mr. Tuna,",
+    description: "Chef Jordan Rubin, chef and owner of Mr. Tuna in Portland, Maine, joins Telluride Foundation and Telluride Science for a community conversation about sustainable seafood and the health of our oceans. The event takes place in Mountain Village.",
     pubDate: "2027-01-07T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6945,7 +8275,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Dry January: Trivia Night",
     link: "https://townofmountainvillage.com/explore/events/all-events/dry-january-trivia-night/",
-    description: "SHOW Bar and San Miguel Resource Center present DRY JANUARY! Join us at the Sheridan Opera House SHOW Bar for a series of FREE Sober Socials to celebrate Dry",
+    description: "A free sober social event presented by SHOW Bar and San Miguel Resource Center, held at the Sheridan Opera House SHOW Bar as part of a series of Dry January programming. This edition features a trivia night, offering a fun, alcohol-free way to connect with the community.",
     pubDate: "2027-01-07T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6956,7 +8286,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
     link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
-    description: "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
+    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Performances run most Friday and Saturday nights.",
     pubDate: "2027-01-08T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -6976,20 +8306,9 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     imageUrl: "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
   },
   {
-    title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
-    link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
-    description: "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
-    pubDate: "2027-01-12T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
-  },
-  {
     title: "Dry January: Pop Line Dance!",
     link: "https://townofmountainvillage.com/explore/events/all-events/dry-january-pop-line-dance/",
-    description: "SHOW Bar and San Miguel Resource Center present DRY JANUARY! Join us at the Sheridan Opera House SHOW Bar for a series of FREE Sober Socials to celebrate Dry",
+    description: "A free sober social hosted by SHOW Bar and San Miguel Resource Center at the Sheridan Opera House SHOW Bar, part of a series of Dry January events celebrating alcohol-free community connection. This gathering features pop line dancing as the activity for the evening.",
     pubDate: "2027-01-14T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7000,7 +8319,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
     link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
-    description: "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
+    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. Performances run most Friday and Saturday nights.",
     pubDate: "2027-01-15T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7020,20 +8339,9 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     imageUrl: "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
   },
   {
-    title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
-    link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
-    description: "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
-    pubDate: "2027-01-19T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
-  },
-  {
     title: "The Lone Bellow Live at Club Red",
     link: "https://townofmountainvillage.com/explore/events/all-events/the-lone-bellow-live-at-club-red/",
-    description: "The Lone Bellow returns to Telluride on January 19, 2027, for their first performance at Club Red! Presented by Beyond the Groove Productions and",
+    description: "The Lone Bellow performs live at Club Red in Mountain Village on January 19, 2027, marking the band's first appearance at this venue. The event is presented by Beyond the Groove Productions.",
     pubDate: "2027-01-19T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7044,7 +8352,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Let’s Make It Snow: Can We Engineer a Better Water Future?",
     link: "https://townofmountainvillage.com/explore/events/all-events/lets-make-it-snow-can-we-engineer-a-better-water-future/",
-    description: "Snowpack is the West’s water bank, feeding our rivers, ranches, ski economy and communities downstream. As winters grow less predictable, cloud seeding,",
+    description: "A community event in Mountain Village exploring the future of water in the West, with a focus on snowpack, cloud seeding, and climate-adaptive strategies as winters become increasingly unpredictable. The discussion centers on how emerging technologies and approaches might help sustain the rivers, ranches, ski economy, and downstream communities that depend on reliable winter precipitation.",
     pubDate: "2027-01-20T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7055,7 +8363,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Local Rock Night with Sister Sabbath & Chrome Velvet",
     link: "https://townofmountainvillage.com/explore/events/all-events/local-rock-night-with-sister-sabbath-chrome-velvet/",
-    description: "All local. All rock. All night. Get ready for a night of pure, unapologetic rock ’n’ roll! Two local bands, one stage and an evening dedicated to the",
+    description: "Local Rock Night brings two Telluride-area rock bands, Sister Sabbath and Chrome Velvet, to a stage in Mountain Village for an evening dedicated to live, original rock music. The event celebrates the local music scene with back-to-back performances from both acts.",
     pubDate: "2027-01-21T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7066,7 +8374,7 @@ const MOUNTAIN_VILLAGE_EVENTS = [
   {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
     link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
-    description: "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
+    description: "Magician Ty Gallenbeck brings his close-up magic show, Mind Blown Telluride, to Mountain Lodge Telluride in Mountain Village, with performances running most Friday and Saturday nights. The intimate format puts Gallenbeck's sleight of hand and illusions up close for audiences.",
     pubDate: "2027-01-22T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7086,20 +8394,9 @@ const MOUNTAIN_VILLAGE_EVENTS = [
     imageUrl: "https://townofmountainvillage.com/site/assets/files/50249/alloy-live-music-1800x900.jpg"
   },
   {
-    title: "Eco- Grief Workshop: Between Grief & Gratitude, Where Love & Loss Meet in a Changing World",
-    link: "https://townofmountainvillage.com/explore/events/all-events/eco-grief-workshop-between-grief-gratitude-where-love-loss-meet-in-a-changing-world/",
-    description: "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
-    pubDate: "2027-01-26T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/49601/between_grief_gratitude_web_16_x_9_in.png"
-  },
-  {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
     link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",
-    description: "Mind Blown Telluride: magician Ty Gallenbeck's close-up magic show at Mountain Lodge Telluride in Mountain Village. Shows run most Friday and Saturday nights",
+    description: "A close-up magic show featuring magician Ty Gallenbeck, held at Mountain Lodge Telluride in Mountain Village. The Mind Blown Telluride show runs most Friday and Saturday nights, bringing an intimate magic experience to the Telluride area.",
     pubDate: "2027-01-29T12:00:00.000Z",
     source: "mv",
     sourceLabel: "Mountain Village",
@@ -7684,7 +8981,7 @@ const TELLURIDE_COM_EVENTS = [
   {
     title: "Vandelux On the Plaza",
     link: "https://www.telluride.com/event/vandelux-on-the-plaza-presented-by-skitech/",
-    description: "Vandelux On the Plaza (DJ Set) with support from systrom (DJ Set).",
+    description: "Vandelux takes the plaza for a DJ set, with support from systrom also performing a DJ set. The event brings live electronic music to an outdoor Telluride venue in the heart of winter.",
     pubDate: "2027-02-04",
     source: "telluride-com",
     sourceLabel: "Telluride.com",

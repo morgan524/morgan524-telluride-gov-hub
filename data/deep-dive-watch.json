@@ -1,9 +1,9 @@
 {
- "generated": "2027-01-01T15:14:22.031Z",
+ "generated": "2027-01-01T15:41:44.543Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
-   "lastUpdated": "2026-12-22",
+   "lastUpdated": "2027-01-01",
    "upcoming": [],
    "recent": [],
    "developments": [],
@@ -11,7 +11,7 @@
   },
   "medcenter": {
    "label": "Telluride Medical Center",
-   "lastUpdated": "2026-09-27",
+   "lastUpdated": "2027-01-01",
    "upcoming": [],
    "recent": [
     {
@@ -22,9 +22,7 @@
     }
    ],
    "developments": [],
-   "stale": [
-    "Telluride Medical Center: med discussed it on 2026-12-18 (\"Regular Board Meeting\") but the deep dive was last edited 2026-09-27."
-   ]
+   "stale": []
   },
   "code": {
    "label": "Code Changes & Accelerated Review",
@@ -61,7 +59,7 @@
   },
   "wildfire": {
    "label": "Wildfire Resiliency",
-   "lastUpdated": "2026-06-01",
+   "lastUpdated": "2027-01-01",
    "upcoming": [],
    "recent": [],
    "developments": [],
