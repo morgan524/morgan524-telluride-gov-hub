@@ -20,8 +20,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/46449/mvwmplanetpic2.800x533.webp"
+    "location": "Mountain Village Wine Merchant, Mountain Village",
+    "imageUrl": "https://www.telluride.com/site/assets/files/46449/mvwmplanetpic2.800x533.webp",
+    "time": "4:00 PM"
   },
   {
     "title": "Mind Blown",
@@ -32,7 +33,7 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
+    "location": "Mountain Lodge Telluride, Mountain Village",
     "imageUrl": "https://www.telluride.com/site/assets/files/36321/couch_1600x900.800x533.webp"
   },
   {
@@ -44,7 +45,7 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
+    "location": "Hanley Ice Rink, Telluride",
     "imageUrl": "https://www.telluride.com/site/assets/files/64458/tdp4468.800x533.webp"
   },
   {
@@ -56,8 +57,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/62697/screenshot_2026-06-03_at_1_50_16_pm.800x533.webp"
+    "location": "Telluride Wine Merchant, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/62697/screenshot_2026-06-03_at_1_50_16_pm.800x533.webp",
+    "time": "4:00 PM"
   },
   {
     "title": "Telluride Art Walk",
@@ -69,7 +71,8 @@
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
     "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/36708/download_2.800x533.webp"
+    "imageUrl": "https://www.telluride.com/site/assets/files/36708/download_2.800x533.webp",
+    "time": "5:00 PM"
   },
   {
     "title": "Easy Jim",
@@ -80,7 +83,7 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
+    "location": "The Alibi, Telluride",
     "imageUrl": "https://www.telluride.com/site/assets/files/52961/easy_jim_gotoheaven_eventbrite-ezgif_com-webp-to-jpg-converter.800x533.webp"
   },
   {
@@ -92,8 +95,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64198/lodge-winter-2200x1237.800x533.webp"
+    "location": "Alloy Kitchen, Mountain Village",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64198/lodge-winter-2200x1237.800x533.webp",
+    "time": "4:00 PM"
   },
   {
     "title": "Augment Music Project Live at The Alibi",
@@ -104,8 +108,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64824/augment_poster_instagram_post_4_5.800x533.webp"
+    "location": "The Alibi, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64824/augment_poster_instagram_post_4_5.800x533.webp",
+    "time": "7:00 PM"
   },
   {
     "title": "Live Music at Mountain Lodge",
@@ -116,8 +121,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/62862/download_9.800x533.webp"
+    "location": "Mountain Lodge Telluride, Mountain Village",
+    "imageUrl": "https://www.telluride.com/site/assets/files/62862/download_9.800x533.webp",
+    "time": "4:00 PM"
   },
   {
     "title": "Holiday Programming",
@@ -128,7 +134,7 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
+    "location": "Mountain Village, CO",
     "imageUrl": "https://www.telluride.com/site/assets/files/64634/bb78c058-5455-cdfe-20aa-acbfede1a7f0-7ea79a6151ce3151.800x533.webp"
   },
   {
@@ -140,7 +146,7 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
+    "location": "Historic Sheridan Opera House, Telluride",
     "imageUrl": "https://www.telluride.com/site/assets/files/49719/sheridan-opera-house.800x533.webp"
   },
   {
@@ -152,8 +158,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/65115/cashmerered_new_years_trunk_show_moorer.800x533.webp"
+    "location": "CashmereRED, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65115/cashmerered_new_years_trunk_show_moorer.800x533.webp",
+    "time": "10:00 AM"
   },
   {
     "title": "New Year&#039;s Eve Torchlight Parade & Fireworks",
@@ -164,7 +171,8 @@
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
     "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/43841/torch2-2100x1400-0321debd-b521-4a85-89e7-ae7e6aba206f.800x533.webp"
+    "imageUrl": "https://www.telluride.com/site/assets/files/43841/torch2-2100x1400-0321debd-b521-4a85-89e7-ae7e6aba206f.800x533.webp",
+    "time": "6:30 PM"
   },
   {
     "title": "Neal&#039;s New Years Eve Blowout Sale Party",
@@ -174,8 +182,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/65072/download_5.800x533.webp"
+    "location": "Elinoff Gallery, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65072/download_5.800x533.webp",
+    "time": "4:00 PM"
   },
   {
     "title": "New Year&#039;s Eve Party",
@@ -185,8 +194,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/65123/screenshot_2026-12-29_at_4_11_38_pm.800x533.webp"
+    "location": "Van Atta, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65123/screenshot_2026-12-29_at_4_11_38_pm.800x533.webp",
+    "time": "10:00 PM"
   },
   {
     "title": "Countdown to 2027",
@@ -197,7 +207,8 @@
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
     "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/51024/elisha-terada-_b4ppn1ssgw-unsplash.800x533.webp"
+    "imageUrl": "https://www.telluride.com/site/assets/files/51024/elisha-terada-_b4ppn1ssgw-unsplash.800x533.webp",
+    "time": "11:15 PM"
   },
   {
     "title": "New Year&#039;s Eve at the Last Dollar Saloon",
@@ -207,8 +218,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/51182/screenshot_2026-12-29_at_4_14_55_pm.800x533.webp"
+    "location": "Last Dollar Saloon, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/51182/screenshot_2026-12-29_at_4_14_55_pm.800x533.webp",
+    "time": "9:00 PM"
   },
   {
     "title": "New Year&#039;s Eve Launchpad Dinner",
@@ -218,8 +230,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/56695/fa8558877cba52b45751543daf53864f.800x533.webp"
+    "location": "Ah Haa School for the Arts, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/56695/fa8558877cba52b45751543daf53864f.800x533.webp",
+    "time": "6:15 PM"
   },
   {
     "title": "Mascolo",
@@ -229,8 +242,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64422/screenshot_2026-11-19_at_2_59_01_pm.800x533.webp"
+    "location": "The Alibi, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64422/screenshot_2026-11-19_at_2_59_01_pm.800x533.webp",
+    "time": "8:30 PM"
   },
   {
     "title": "Sixtiesmania",
@@ -240,8 +254,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/63699/soh_photo_1.800x533.webp"
+    "location": "Historic Sheridan Opera House, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/63699/soh_photo_1.800x533.webp",
+    "time": "10:30 PM"
   },
   {
     "title": "Falco & Book Play Jerry Garcia",
@@ -252,7 +267,7 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
+    "location": "Historic Sheridan Opera House, Telluride",
     "imageUrl": "https://www.telluride.com/site/assets/files/63702/falcobookportwashington-19.800x533.webp"
   },
   {
@@ -263,8 +278,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64588/screenshot_2026-12-03_at_11_44_38_am.800x533.webp"
+    "location": "Heritage Plaza, Mountain Village",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64588/screenshot_2026-12-03_at_11_44_38_am.800x533.webp",
+    "time": "3:00 PM"
   },
   {
     "title": "Augment Music at the SHOW Bar",
@@ -275,8 +291,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64385/3.800x533.webp"
+    "location": "The Show Bar, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64385/3.800x533.webp",
+    "time": "6:00 PM"
   },
   {
     "title": "Reel Talk: Sustainable Seafood and Healthy Oceans with Chef Jordan Rubin",
@@ -286,8 +303,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64771/tuna0107_2200x1237.800x533.webp"
+    "location": "Telluride Science & Innovation Center, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64771/tuna0107_2200x1237.800x533.webp",
+    "time": "6:00 PM"
   },
   {
     "title": "Dry January",
@@ -298,8 +316,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/65081/logo-for-dry-january-at-the-show-bar-wordmark-e1796939125623.800x533.webp"
+    "location": "The Show Bar, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65081/logo-for-dry-january-at-the-show-bar-wordmark-e1796939125623.800x533.webp",
+    "time": "6:30 PM"
   },
   {
     "title": "Telluride Gold Kings",
@@ -310,8 +329,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/58285/download_9.800x533.webp"
+    "location": "New Sheridan Bar, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/58285/download_9.800x533.webp",
+    "time": "6:00 PM"
   },
   {
     "title": "Teton Gravity Research&#039;s \"Actually, It Is Rocket Science\"",
@@ -321,8 +341,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/63796/screenshot-2026-10-12-at-10_30_44-am.800x533.webp"
+    "location": "Historic Sheridan Opera House, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/63796/screenshot-2026-10-12-at-10_30_44-am.800x533.webp",
+    "time": "8:00 PM"
   },
   {
     "title": "2nd Annual AI Summit for Rural Communities: The Agentic Era: From Chatbots to Coworkers",
@@ -333,7 +354,7 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
+    "location": "Telluride Science & Innovation Center, Telluride",
     "imageUrl": "https://www.telluride.com/site/assets/files/64537/ai_telluride_com.800x533.webp"
   },
   {
@@ -345,8 +366,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/61382/visittelluridebanner.800x533.webp"
+    "location": "Heritage Plaza, Mountain Village",
+    "imageUrl": "https://www.telluride.com/site/assets/files/61382/visittelluridebanner.800x533.webp",
+    "time": "3:00 PM"
   },
   {
     "title": "The Lone Bellow",
@@ -356,8 +378,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/63802/the-lone-bellow-ezgif_com-webp-to-jpg-converter.800x533.webp"
+    "location": "Club Red, Mountain Village",
+    "imageUrl": "https://www.telluride.com/site/assets/files/63802/the-lone-bellow-ezgif_com-webp-to-jpg-converter.800x533.webp",
+    "time": "8:00 PM"
   },
   {
     "title": "Let’s Make It Snow: Can We Engineer a Better Water Future?",
@@ -367,8 +390,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64626/rainmaker_telluride_com.800x533.webp"
+    "location": "Telluride Science & Innovation Center, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64626/rainmaker_telluride_com.800x533.webp",
+    "time": "6:00 PM"
   },
   {
     "title": "Community Concert",
@@ -379,8 +403,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/60285/ezgif-img_9713.800x533.webp"
+    "location": "Telluride Science & Innovation Center, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/60285/ezgif-img_9713.800x533.webp",
+    "time": "5:30 PM"
   },
   {
     "title": "Local Rock Night With Sister Sabbath & Chrome Velvet",
@@ -390,8 +415,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64378/local_rock_night.800x533.webp"
+    "location": "Historic Sheridan Opera House, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64378/local_rock_night.800x533.webp",
+    "time": "8:00 PM"
   },
   {
     "title": "Atlas Radio",
@@ -401,8 +427,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64426/screenshot_2026-11-19_at_3_03_34_pm.800x533.webp"
+    "location": "The Alibi, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64426/screenshot_2026-11-19_at_3_03_34_pm.800x533.webp",
+    "time": "8:00 PM"
   },
   {
     "title": "John Craigie & the Bones of J.R. Jones",
@@ -412,7 +439,7 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
+    "location": "Historic Sheridan Opera House, Telluride",
     "imageUrl": "https://www.telluride.com/site/assets/files/63773/john_craigie.800x533.webp"
   },
   {
@@ -423,8 +450,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/63805/screenshot_2026-10-13_at_4_07_42_pm.800x533.webp"
+    "location": "Club Red, Mountain Village",
+    "imageUrl": "https://www.telluride.com/site/assets/files/63805/screenshot_2026-10-13_at_4_07_42_pm.800x533.webp",
+    "time": "8:00 PM"
   },
   {
     "title": "Chill With Chamber Music",
@@ -434,8 +462,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/58269/ezgif-community-concert-6.800x533.webp"
+    "location": "Surrounding Areas, CO",
+    "imageUrl": "https://www.telluride.com/site/assets/files/58269/ezgif-community-concert-6.800x533.webp",
+    "time": "6:00 PM"
   },
   {
     "title": "KOTO Lip Sync Contest",
@@ -445,7 +474,7 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
+    "location": "Historic Sheridan Opera House, Telluride",
     "imageUrl": "https://www.telluride.com/site/assets/files/43998/142305303_5020736287998688_2446105765743191808_n.800x533.webp"
   },
   {
@@ -456,8 +485,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64867/screenshot_2026-12-17_at_9_24_25_am.800x533.webp"
+    "location": "Club Red, Mountain Village",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64867/screenshot_2026-12-17_at_9_24_25_am.800x533.webp",
+    "time": "8:00 PM"
   },
   {
     "title": "Special Screening of Best Day Ever",
@@ -467,8 +497,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/65095/screenshot_2026-12-28_at_3_19_07_pm.800x533.webp"
+    "location": "Telluride Science & Innovation Center, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65095/screenshot_2026-12-28_at_3_19_07_pm.800x533.webp",
+    "time": "5:30 PM"
   },
   {
     "title": "Brainstory",
@@ -478,8 +509,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64430/screenshot_2026-11-19_at_3_05_08_pm.800x533.webp"
+    "location": "The Alibi, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64430/screenshot_2026-11-19_at_3_05_08_pm.800x533.webp",
+    "time": "9:00 PM"
   },
   {
     "title": "The Science of Resilience",
@@ -489,8 +521,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/65047/resilience0203_2200x1237.800x533.webp"
+    "location": "Telluride Science & Innovation Center, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65047/resilience0203_2200x1237.800x533.webp",
+    "time": "5:30 PM"
   },
   {
     "title": "Stewart Goodyear",
@@ -500,8 +533,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64119/ezgif-stewart-goodyear-1.800x533.webp"
+    "location": "Michael D. Palm Theatre, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64119/ezgif-stewart-goodyear-1.800x533.webp",
+    "time": "7:00 PM"
   },
   {
     "title": "Vandelux On the Plaza",
@@ -511,8 +545,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64850/vandelux_on_the_plaza.800x533.webp"
+    "location": "Heritage Plaza, Mountain Village",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64850/vandelux_on_the_plaza.800x533.webp",
+    "time": "3:00 PM"
   },
   {
     "title": "Hadestown",
@@ -523,7 +558,7 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
+    "location": "Historic Sheridan Opera House, Telluride",
     "imageUrl": "https://www.telluride.com/site/assets/files/63799/hadestown-telluride.800x533.webp"
   },
   {
@@ -535,8 +570,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/45399/23rd_comedy_fest_tb.800x533.webp"
+    "location": "Historic Sheridan Opera House, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/45399/23rd_comedy_fest_tb.800x533.webp",
+    "time": "8:00 PM"
   },
   {
     "title": "ArtThrob",
@@ -546,8 +582,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/46446/332517558_513349650926798_8312462454304678129_n.800x533.webp"
+    "location": "Ah Haa School for the Arts, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/46446/332517558_513349650926798_8312462454304678129_n.800x533.webp",
+    "time": "6:00 PM"
   },
   {
     "title": "Robert Earl Keen",
@@ -557,8 +594,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64753/robert-earl-keen-2200px-1237px.800x533.webp"
+    "location": "Club Red, Mountain Village",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64753/robert-earl-keen-2200px-1237px.800x533.webp",
+    "time": "7:30 PM"
   },
   {
     "title": "Mountainfilm Annual Fundraiser: Adventure Shorts",
@@ -568,8 +606,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/65102/mf27_fundraiser_visittelluride_2200x1237.800x533.webp"
+    "location": "Historic Sheridan Opera House, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/65102/mf27_fundraiser_visittelluride_2200x1237.800x533.webp",
+    "time": "6:00 PM"
   },
   {
     "title": "TAB Student Fashion Show",
@@ -580,8 +619,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/43951/download.800x533.webp"
+    "location": "Michael D. Palm Theatre, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/43951/download.800x533.webp",
+    "time": "6:00 PM"
   },
   {
     "title": "Pete Muller & Friends",
@@ -591,8 +631,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/63776/pete_muller_ks_trio_shervin_lainez.800x533.webp"
+    "location": "Historic Sheridan Opera House, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/63776/pete_muller_ks_trio_shervin_lainez.800x533.webp",
+    "time": "8:00 PM"
   },
   {
     "title": "Where&#039;s West",
@@ -602,8 +643,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64435/screenshot_2026-11-19_at_3_11_16_pm.800x533.webp"
+    "location": "The Alibi, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64435/screenshot_2026-11-19_at_3_11_16_pm.800x533.webp",
+    "time": "9:00 PM"
   },
   {
     "title": "The Steppers",
@@ -613,8 +655,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64439/screenshot_2026-11-19_at_3_23_03_pm.800x533.webp"
+    "location": "The Alibi, Telluride",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64439/screenshot_2026-11-19_at_3_23_03_pm.800x533.webp",
+    "time": "9:00 PM"
   },
   {
     "title": "TAB Fashion Show",
@@ -625,8 +668,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/44828/2019tabgalaphotosmattkroll-318.800x533.webp"
+    "location": "Telluride Conference Center, Mountain Village",
+    "imageUrl": "https://www.telluride.com/site/assets/files/44828/2019tabgalaphotosmattkroll-318.800x533.webp",
+    "time": "7:00 PM"
   },
   {
     "title": "An Evening with BOND Wines: A Rare Journey Through the Grand Crus of Napa Valley",
@@ -636,8 +680,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64510/bond.800x533.webp"
+    "location": "Madeline Hotel and Residences, Auberge Collection, Mountain Village",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64510/bond.800x533.webp",
+    "time": "6:00 PM"
   },
   {
     "title": "Chris Smith",
@@ -648,8 +693,9 @@
     "source": "telluride-com",
     "sourceLabel": "Telluride.com",
     "category": "Community Event",
-    "location": "Telluride, CO",
-    "imageUrl": "https://www.telluride.com/site/assets/files/64036/1s8a2088.800x533.webp"
+    "location": "Gorrono Ranch, Mountain Village",
+    "imageUrl": "https://www.telluride.com/site/assets/files/64036/1s8a2088.800x533.webp",
+    "time": "12:00 PM"
   },
   {
     "title": "Telluride Gay Ski Week",

@@ -216,7 +216,7 @@
     "href": "https://www.telluride.com/event/falco-book-play-jerry-garcia/",
     "date": "2027-01-02",
     "time": "",
-    "location": "Telluride, CO",
+    "location": "Historic Sheridan Opera House, Telluride",
     "town": "Telluride",
     "img": "https://www.telluride.com/site/assets/files/63702/falcobookportwashington-19.800x533.webp",
     "category": "Community Event",
@@ -426,6 +426,19 @@
     "type": "Talks & Classes"
   },
   {
+    "title": "The Stews",
+    "href": "https://www.telluride.com/event/the-stews/",
+    "date": "2027-01-05",
+    "time": "3:00 PM",
+    "location": "Heritage Plaza, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://www.telluride.com/site/assets/files/64588/screenshot_2026-12-03_at_11_44_38_am.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "TMVOA is bringing even more live music to Mountain Village this winter with three special Tips Up bonus shows! The …",
+    "type": "Music"
+  },
+  {
     "title": "TMHS Miner Community Meeting",
     "href": "https://koto.org/event/tmhs-miner-community-meeting/",
     "date": "2027-01-05",
@@ -569,19 +582,6 @@
     "category": "Community Event",
     "source": "Mountain Village",
     "desc": "Tuesday Après featuring The Stews Kick off the après season in Mountain Village with Tuesday Après, a special bonus show added to TMVOA’s winter concert",
-    "type": "Music"
-  },
-  {
-    "title": "The Stews",
-    "href": "https://www.telluride.com/event/the-stews/",
-    "date": "2027-01-05",
-    "time": "",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/64588/screenshot_2026-12-03_at_11_44_38_am.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "TMVOA is bringing even more live music to Mountain Village this winter with three special Tips Up bonus shows! The …",
     "type": "Music"
   },
   {
@@ -784,6 +784,34 @@
     "type": "Food & Drink"
   },
   {
+    "title": "Telluride Gold Kings",
+    "href": "https://www.telluride.com/event/telluride-gold-kings/",
+    "date": "2027-01-07",
+    "time": "6:00 PM",
+    "location": "New Sheridan Bar, Telluride",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/58285/download_9.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "The Telluride Gold Kings play at the Sheridan Historic Bar from 6pm to 8pm. Free admission.",
+    "type": "Arts & Film",
+    "endDate": "2027-03-25"
+  },
+  {
+    "title": "Dry January",
+    "href": "https://www.telluride.com/event/dry-january/",
+    "date": "2027-01-07",
+    "time": "6:30 PM",
+    "location": "The Show Bar, Telluride",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/65081/logo-for-dry-january-at-the-show-bar-wordmark-e1796939125623.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "SHOW Bar and San Miguel Resource Center present DRY JANUARY! Join them at the Sheridan Show Bar for a series of Sober …",
+    "type": "Community",
+    "endDate": "2027-01-27"
+  },
+  {
     "title": "Steps Tavern Presents Karaoke Night",
     "href": "https://events.ourayridgwayevents.com/event/steps-tavern-presents-karaoke-night-6356",
     "date": "2027-01-07",
@@ -848,34 +876,6 @@
     "source": "Mountain Village",
     "desc": "SHOW Bar and San Miguel Resource Center present DRY JANUARY! Join us at the Sheridan Opera House SHOW Bar for a series of FREE Sober Socials to celebrate Dry",
     "type": "Arts & Film"
-  },
-  {
-    "title": "Dry January",
-    "href": "https://www.telluride.com/event/dry-january/",
-    "date": "2027-01-07",
-    "time": "",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/65081/logo-for-dry-january-at-the-show-bar-wordmark-e1796939125623.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "SHOW Bar and San Miguel Resource Center present DRY JANUARY! Join them at the Sheridan Show Bar for a series of Sober …",
-    "type": "Community",
-    "endDate": "2027-01-27"
-  },
-  {
-    "title": "Telluride Gold Kings",
-    "href": "https://www.telluride.com/event/telluride-gold-kings/",
-    "date": "2027-01-07",
-    "time": "",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/58285/download_9.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "The Telluride Gold Kings play at the Sheridan Historic Bar from 6pm to 8pm. Free admission.",
-    "type": "Arts & Film",
-    "endDate": "2027-03-25"
   },
   {
     "title": "Mamas & Caregivers Connect w/Bright Futures",
@@ -969,6 +969,19 @@
     "type": "Community"
   },
   {
+    "title": "Teton Gravity Research&#039;s \"Actually, It Is Rocket Science\"",
+    "href": "https://www.telluride.com/event/teton-gravity-researchs-actually-it-is-rocket-science/",
+    "date": "2027-01-08",
+    "time": "8:00 PM",
+    "location": "Historic Sheridan Opera House, Telluride",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/63796/screenshot-2026-10-12-at-10_30_44-am.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Actually, It Is Rocket Science is a tongue-in-cheek look at the seemingly reckless abandon that many of the world’s …",
+    "type": "Talks & Classes"
+  },
+  {
     "title": "Yoga for All w/Jane & Jay",
     "href": "https://koto.org/event/yoga-for-all-w-jane-jay/2027-01-08/",
     "date": "2027-01-08",
@@ -1020,19 +1033,6 @@
     "source": "Mountain Village",
     "desc": "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 p.m.",
     "type": "Music"
-  },
-  {
-    "title": "Teton Gravity Research&#039;s \"Actually, It Is Rocket Science\"",
-    "href": "https://www.telluride.com/event/teton-gravity-researchs-actually-it-is-rocket-science/",
-    "date": "2027-01-08",
-    "time": "",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/63796/screenshot-2026-10-12-at-10_30_44-am.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "Actually, It Is Rocket Science is a tongue-in-cheek look at the seemingly reckless abandon that many of the world’s …",
-    "type": "Talks & Classes"
   },
   {
     "title": "Yoga With/con Lauren",
@@ -1589,6 +1589,20 @@
     "type": "Community"
   },
   {
+    "title": "Tips Up Fri-Yay",
+    "href": "https://www.telluride.com/event/tips-up-fri-yay/",
+    "date": "2027-01-15",
+    "time": "3:00 PM",
+    "location": "Heritage Plaza, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://www.telluride.com/site/assets/files/61382/visittelluridebanner.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Head to Mountain Village for Tips-Up FriYAY, an après ski music series held every Friday in Heritage Plaza. Think live …",
+    "type": "Community",
+    "endDate": "2027-03-26"
+  },
+  {
     "title": "Jack Haight",
     "href": "https://events.ourayridgwayevents.com/event/jack-haight-9373",
     "date": "2027-01-15",
@@ -1652,20 +1666,6 @@
     "source": "Mountain Village",
     "desc": "Live music all winter at Mountain Lodge Telluride in Mountain Village. Local acts play the Après Lounge from 4 to 7 p.m.",
     "type": "Music"
-  },
-  {
-    "title": "Tips Up Fri-Yay",
-    "href": "https://www.telluride.com/event/tips-up-fri-yay/",
-    "date": "2027-01-15",
-    "time": "",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/61382/visittelluridebanner.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "Head to Mountain Village for Tips-Up FriYAY, an après ski music series held every Friday in Heritage Plaza. Think live …",
-    "type": "Community",
-    "endDate": "2027-03-26"
   },
   {
     "title": "Paint & Sip with Nicole Greenfield: \"Winters Dawn\"",
@@ -1891,6 +1891,20 @@
     "type": "Music"
   },
   {
+    "title": "Community Concert",
+    "href": "https://www.telluride.com/event/community-concert/",
+    "date": "2027-01-21",
+    "time": "5:30 PM",
+    "location": "Telluride Science & Innovation Center, Telluride",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/60285/ezgif-img_9713.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "A fun and free chamber music series featuring talented local musicians. These concerts will appeal to both first time …",
+    "type": "Music",
+    "endDate": "2027-03-25"
+  },
+  {
     "title": "Watercolor & Wine with Katey Fetch: \"Wolf Moon and Mountains\"",
     "href": "https://events.ourayridgwayevents.com/event/watercolor-wine-with-katey-fetch-wolf-moon-and-mountains",
     "date": "2027-01-21",
@@ -1928,20 +1942,6 @@
     "source": "Mountain Village",
     "desc": "All local. All rock. All night. Get ready for a night of pure, unapologetic rock ’n’ roll! Two local bands, one stage and an evening dedicated to the",
     "type": "Community"
-  },
-  {
-    "title": "Community Concert",
-    "href": "https://www.telluride.com/event/community-concert/",
-    "date": "2027-01-21",
-    "time": "",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/60285/ezgif-img_9713.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "A fun and free chamber music series featuring talented local musicians. These concerts will appeal to both first time …",
-    "type": "Music",
-    "endDate": "2027-03-25"
   },
   {
     "title": "Ski and Board Days",
@@ -2118,7 +2118,7 @@
     "href": "https://www.telluride.com/event/john-craigie-the-bones-of-j.r-jones/",
     "date": "2027-01-24",
     "time": "",
-    "location": "Telluride, CO",
+    "location": "Historic Sheridan Opera House, Telluride",
     "town": "Telluride",
     "img": "https://www.telluride.com/site/assets/files/63773/john_craigie.800x533.webp",
     "category": "Community Event",
@@ -2180,6 +2180,19 @@
     "type": "Food & Drink"
   },
   {
+    "title": "Dogs in a Pile",
+    "href": "https://www.telluride.com/event/dogs-in-a-pile/",
+    "date": "2027-01-26",
+    "time": "8:00 PM",
+    "location": "Club Red, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://www.telluride.com/site/assets/files/63805/screenshot_2026-10-13_at_4_07_42_pm.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Something organic has been blooming from Asbury Park, New Jersey, and is now making its way around the world. Dogs In A …",
+    "type": "Community"
+  },
+  {
     "title": "The Sherbino and Telluride Foundation Present: All Aboard! Nonprofit Leadership Essentials for Board and Staff Members – RSVP Required",
     "href": "https://sherbino.org/event/the-sherbino-and-telluride-foundation-present-all-aboard-nonprofit-leadership-essentials-for-board-and-staff-members-rsvp-required/",
     "date": "2027-01-26",
@@ -2204,19 +2217,6 @@
     "source": "Mountain Village",
     "desc": "Join Lauren Norton of Through the Woods Doula, Mollie Theis of EcoAction Partners and the Wilkinson Public Library for a four-",
     "type": "Talks & Classes"
-  },
-  {
-    "title": "Dogs in a Pile",
-    "href": "https://www.telluride.com/event/dogs-in-a-pile/",
-    "date": "2027-01-26",
-    "time": "",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/63805/screenshot_2026-10-13_at_4_07_42_pm.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "Something organic has been blooming from Asbury Park, New Jersey, and is now making its way around the world. Dogs In A …",
-    "type": "Community"
   },
   {
     "title": "Community Conversation",
@@ -2381,7 +2381,7 @@
     "href": "https://www.telluride.com/event/koto-lip-sync-contest/",
     "date": "2027-01-30",
     "time": "",
-    "location": "Telluride, CO",
+    "location": "Historic Sheridan Opera House, Telluride",
     "town": "Telluride",
     "img": "https://www.telluride.com/site/assets/files/43998/142305303_5020736287998688_2446105765743191808_n.800x533.webp",
     "category": "Community Event",
@@ -2549,9 +2549,9 @@
     "title": "Vandelux On the Plaza",
     "href": "https://www.telluride.com/event/vandelux-on-the-plaza-presented-by-skitech/",
     "date": "2027-02-04",
-    "time": "",
-    "location": "Telluride, CO",
-    "town": "Telluride",
+    "time": "3:00 PM",
+    "location": "Heritage Plaza, Mountain Village",
+    "town": "Mountain Village",
     "img": "https://www.telluride.com/site/assets/files/64850/vandelux_on_the_plaza.800x533.webp",
     "category": "Community Event",
     "source": "Telluride.com",
@@ -2615,7 +2615,7 @@
     "href": "https://www.telluride.com/event/hadestown/",
     "date": "2027-02-05",
     "time": "",
-    "location": "Telluride, CO",
+    "location": "Historic Sheridan Opera House, Telluride",
     "town": "Telluride",
     "img": "https://www.telluride.com/site/assets/files/63799/hadestown-telluride.800x533.webp",
     "category": "Community Event",
@@ -2716,6 +2716,20 @@
     "type": "Family & Kids"
   },
   {
+    "title": "Telluride Comedy Festival",
+    "href": "https://www.telluride.com/event/telluride-comedy-festival/",
+    "date": "2027-02-11",
+    "time": "8:00 PM",
+    "location": "Historic Sheridan Opera House, Telluride",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/45399/23rd_comedy_fest_tb.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "The Sheridan Arts Foundation and Jeb Berrier present the 26th annual Telluride Comedy Festival at the historic Sheridan …",
+    "type": "Festivals",
+    "endDate": "2027-02-15"
+  },
+  {
     "title": "The Bright Light Social Hour",
     "href": "https://www.alibitelluride.com/calendar#eca-event=the-bright-light-social-hour",
     "date": "2027-02-11",
@@ -2727,20 +2741,6 @@
     "source": "The Alibi",
     "desc": "“Their expansive sound, penchant for experimentation and incredible shows combin...",
     "type": "Community"
-  },
-  {
-    "title": "Telluride Comedy Festival",
-    "href": "https://www.telluride.com/event/telluride-comedy-festival/",
-    "date": "2027-02-11",
-    "time": "",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/45399/23rd_comedy_fest_tb.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "The Sheridan Arts Foundation and Jeb Berrier present the 26th annual Telluride Comedy Festival at the historic Sheridan …",
-    "type": "Festivals",
-    "endDate": "2027-02-15"
   },
   {
     "title": "Ridgway HS Boys Basketball vs. Mancos",
@@ -2782,24 +2782,11 @@
     "type": "Food & Drink"
   },
   {
-    "title": "Easy Jim Residency Night 1",
-    "href": "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-4",
-    "date": "2027-02-13",
-    "time": "9:00 PM",
-    "location": "The Alibi • Telluride, CO",
-    "town": "Telluride",
-    "img": "https://1v09t9hszk.ucarecd.net/5a0e2028-07e8-4974-b039-d62e8ab44ab4/",
-    "category": "Live Music",
-    "source": "The Alibi",
-    "desc": "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
-    "type": "Community"
-  },
-  {
     "title": "ArtThrob",
     "href": "https://www.telluride.com/event/artthrob/",
     "date": "2027-02-13",
-    "time": "",
-    "location": "Telluride, CO",
+    "time": "6:00 PM",
+    "location": "Ah Haa School for the Arts, Telluride",
     "town": "Telluride",
     "img": "https://www.telluride.com/site/assets/files/46446/332517558_513349650926798_8312462454304678129_n.800x533.webp",
     "category": "Community Event",
@@ -2811,13 +2798,26 @@
     "title": "Robert Earl Keen",
     "href": "https://www.telluride.com/event/robert-earl-keen/",
     "date": "2027-02-13",
-    "time": "",
-    "location": "Telluride, CO",
-    "town": "Telluride",
+    "time": "7:30 PM",
+    "location": "Club Red, Mountain Village",
+    "town": "Mountain Village",
     "img": "https://www.telluride.com/site/assets/files/64753/robert-earl-keen-2200px-1237px.800x533.webp",
     "category": "Community Event",
     "source": "Telluride.com",
     "desc": "Beyond the Groove Productions and TMVOA present Robert Earl Keen Live at Club Red. Robert Earl Keen, a renowned …",
+    "type": "Community"
+  },
+  {
+    "title": "Easy Jim Residency Night 1",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=easy-jim-residency-4",
+    "date": "2027-02-13",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/5a0e2028-07e8-4974-b039-d62e8ab44ab4/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "“Settle back, easy Jim…” The iconic lyric from Robert Hunter’s Althea captured t...",
     "type": "Community"
   },
   {
@@ -2834,6 +2834,19 @@
     "type": "Community"
   },
   {
+    "title": "Mountainfilm Annual Fundraiser: Adventure Shorts",
+    "href": "https://www.telluride.com/event/mountainfilm-annual-fundraiser-adventure-shorts/",
+    "date": "2027-02-15",
+    "time": "6:00 PM",
+    "location": "Historic Sheridan Opera House, Telluride",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/65102/mf27_fundraiser_visittelluride_2200x1237.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "Join Mountainfilm for their Annual Fundraiser at the Sheridan Opera House. Enjoy a night of adventure films, plus a …",
+    "type": "Arts & Film"
+  },
+  {
     "title": "Mid-Winter Break - Ridgway Schools",
     "href": "https://events.ourayridgwayevents.com/event/mid-winter-break-ridgway-schools",
     "date": "2027-02-15",
@@ -2846,19 +2859,6 @@
     "desc": "",
     "type": "Community",
     "endDate": "2027-02-22"
-  },
-  {
-    "title": "Mountainfilm Annual Fundraiser: Adventure Shorts",
-    "href": "https://www.telluride.com/event/mountainfilm-annual-fundraiser-adventure-shorts/",
-    "date": "2027-02-15",
-    "time": "",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/65102/mf27_fundraiser_visittelluride_2200x1237.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "Join Mountainfilm for their Annual Fundraiser at the Sheridan Opera House. Enjoy a night of adventure films, plus a …",
-    "type": "Arts & Film"
   },
   {
     "title": "Meal Prep/Cooking Classes",
@@ -2952,24 +2952,11 @@
     "type": "Food & Drink"
   },
   {
-    "title": "Desiderata",
-    "href": "https://www.alibitelluride.com/calendar#eca-event=desiderata-1",
-    "date": "2027-02-19",
-    "time": "9:00 PM",
-    "location": "The Alibi • Telluride, CO",
-    "town": "Telluride",
-    "img": "https://1v09t9hszk.ucarecd.net/9f1c09af-1a45-4187-b9fb-98829d65642c/-/crop/2550x2551/0,0/-/preview/",
-    "category": "Live Music",
-    "source": "The Alibi",
-    "desc": "Now Based in Fort Collins, Colorado, Desiderata emerges from the heart of the So...",
-    "type": "Community"
-  },
-  {
     "title": "TAB Student Fashion Show",
     "href": "https://www.telluride.com/event/tab-student-fashion-show/",
     "date": "2027-02-19",
-    "time": "",
-    "location": "Telluride, CO",
+    "time": "6:00 PM",
+    "location": "Michael D. Palm Theatre, Telluride",
     "town": "Telluride",
     "img": "https://www.telluride.com/site/assets/files/43951/download.800x533.webp",
     "category": "Community Event",
@@ -2982,14 +2969,27 @@
     "title": "Pete Muller & Friends",
     "href": "https://www.telluride.com/event/pete-muller-friends/",
     "date": "2027-02-19",
-    "time": "",
-    "location": "Telluride, CO",
+    "time": "8:00 PM",
+    "location": "Historic Sheridan Opera House, Telluride",
     "town": "Telluride",
     "img": "https://www.telluride.com/site/assets/files/63776/pete_muller_ks_trio_shervin_lainez.800x533.webp",
     "category": "Community Event",
     "source": "Telluride.com",
     "desc": "Pianist, songwriter and storyteller Pete Muller brings a soulful blend of rock, Americana and roots music to the stage …",
     "type": "Music"
+  },
+  {
+    "title": "Desiderata",
+    "href": "https://www.alibitelluride.com/calendar#eca-event=desiderata-1",
+    "date": "2027-02-19",
+    "time": "9:00 PM",
+    "location": "The Alibi • Telluride, CO",
+    "town": "Telluride",
+    "img": "https://1v09t9hszk.ucarecd.net/9f1c09af-1a45-4187-b9fb-98829d65642c/-/crop/2550x2551/0,0/-/preview/",
+    "category": "Live Music",
+    "source": "The Alibi",
+    "desc": "Now Based in Fort Collins, Colorado, Desiderata emerges from the heart of the So...",
+    "type": "Community"
   },
   {
     "title": "Where's West",
@@ -3044,6 +3044,20 @@
     "type": "Community"
   },
   {
+    "title": "TAB Fashion Show",
+    "href": "https://www.telluride.com/event/tab-fashion-show/",
+    "date": "2027-02-25",
+    "time": "7:00 PM",
+    "location": "Telluride Conference Center, Mountain Village",
+    "town": "Telluride",
+    "img": "https://www.telluride.com/site/assets/files/44828/2019tabgalaphotosmattkroll-318.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "The TAB Annual Fashion Show is a show as unique as Telluride itself. It is not your average fashion show — the event …",
+    "type": "Community",
+    "endDate": "2027-02-28"
+  },
+  {
     "title": "The Sweet Lillies",
     "href": "https://www.alibitelluride.com/calendar#eca-event=the-sweet-lillies",
     "date": "2027-02-25",
@@ -3057,45 +3071,31 @@
     "type": "Community"
   },
   {
-    "title": "TAB Fashion Show",
-    "href": "https://www.telluride.com/event/tab-fashion-show/",
-    "date": "2027-02-25",
-    "time": "",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/44828/2019tabgalaphotosmattkroll-318.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "The TAB Annual Fashion Show is a show as unique as Telluride itself. It is not your average fashion show — the event …",
-    "type": "Community",
-    "endDate": "2027-02-28"
-  },
-  {
-    "title": "An Evening with BOND Wines: A Rare Journey Through the Grand Crus of Napa Valley",
-    "href": "https://www.telluride.com/event/an-evening-with-bond-wines-a-rare-journey-through-the-grand-crus-of-napa-valley/",
-    "date": "2027-02-26",
-    "time": "",
-    "location": "Telluride, CO",
-    "town": "Telluride",
-    "img": "https://www.telluride.com/site/assets/files/64510/bond.800x533.webp",
-    "category": "Community Event",
-    "source": "Telluride.com",
-    "desc": "For one extraordinary evening, Madeline Hotel & Residences welcomes BOND, one of Napa Valley’s most revered wine …",
-    "type": "Food & Drink"
-  },
-  {
     "title": "Chris Smith",
     "href": "https://www.telluride.com/event/chris-smith-gorrono-ranch/",
     "date": "2027-02-26",
-    "time": "",
-    "location": "Telluride, CO",
-    "town": "Telluride",
+    "time": "12:00 PM",
+    "location": "Gorrono Ranch, Mountain Village",
+    "town": "Mountain Village",
     "img": "https://www.telluride.com/site/assets/files/64036/1s8a2088.800x533.webp",
     "category": "Community Event",
     "source": "Telluride.com",
     "desc": "Chris Smith is a Traverse City, MI based musician, multi-instrumentalist and songwriter who has been performing …",
     "type": "Music",
     "endDate": "2027-03-01"
+  },
+  {
+    "title": "An Evening with BOND Wines: A Rare Journey Through the Grand Crus of Napa Valley",
+    "href": "https://www.telluride.com/event/an-evening-with-bond-wines-a-rare-journey-through-the-grand-crus-of-napa-valley/",
+    "date": "2027-02-26",
+    "time": "6:00 PM",
+    "location": "Madeline Hotel and Residences, Auberge Collection, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://www.telluride.com/site/assets/files/64510/bond.800x533.webp",
+    "category": "Community Event",
+    "source": "Telluride.com",
+    "desc": "For one extraordinary evening, Madeline Hotel & Residences welcomes BOND, one of Napa Valley’s most revered wine …",
+    "type": "Food & Drink"
   },
   {
     "title": "Young & Dead - Live at The Sherbino",
