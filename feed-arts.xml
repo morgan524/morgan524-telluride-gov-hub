@@ -6,7 +6,7 @@
     <atom:link href="https://livabletelluride.org/feed-arts.xml" rel="self" type="application/rss+xml" />
     <description>Concerts, film, theater, gallery openings, and festivals — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:41:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:57:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>[Fri, Jan 1] Red Mountain Revival</title>
@@ -17,7 +17,7 @@
 📍 The Alibi • Telluride, CO
 🕒 9:00 PM
 
-Red Mountain Revival, a Blues and Rock band based in the San Juan Range, takes the stage at The Alibi on New Year's night. The local outfit brings their regional roots to one of Telluride's favorite live music venues for a late evening performance.]]></description>
+Red Mountain Revival is a San Juan Range based Blues and Rock band hailing from ...]]></description>
       <category>Community Event</category>
       <category>The Alibi</category>
     </item>
@@ -30,7 +30,7 @@ Red Mountain Revival, a Blues and Rock band based in the San Juan Range, takes t
 📍 The Alibi • Telluride, CO
 🕒 9:00 PM
 
-Gathr is a Telluride-based music project, and this event brings their sounds to The Alibi alongside a vinyl DJ set from Ennio Skoto. The night offers an intimate live music experience rooted in the local creative community.]]></description>
+What started as an idea between two friends has grown into Gathr, a Telluride-ba...]]></description>
       <media:content url="https://1v09t9hszk.ucarecd.net/25da2e81-4afb-4cf6-ab84-dac107864207/-/crop/3072x768/0,3298/-/preview/" medium="image" />
       <category>Community Event</category>
       <category>The Alibi</category>
@@ -60,6 +60,19 @@ Rewind to the ’60s! Break out the mod dresses, go-go boots, velvet sport coats
       <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_23_17_28_04.jpg" medium="image" />
       <category>Community Event</category>
       <category>Wilkinson Public Library</category>
+    </item>
+    <item>
+      <title>[Sun, Jan 3] Drop in Tech Time w/Oliver</title>
+      <link>https://koto.org/event/drop-in-tech-time-w-oliver/2027-01-03/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/drop%20in%20tech%20time%7C2027-01-03</guid>
+      <pubDate>Sun, 03 Jan 2027 20:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/tech-time-2.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
+📍 Wilkinson Public Library, Telluride
+
+Drop by the 2nd floor desk for Tech Time with Oliver every Sunday from 1-3pm. Bring your questions about technology (phones, tablets, laptops, email, etc.) or learn about special collections the library offers, such as the Kindles, iPads, and laptops our patrons can check out as well as the library apps you can download to your devices to access free ebooks, audiobooks, movies, music, magazines and more! Pásate por el 2º piso para Tech Time con Oliver (habla español) todos los domingos de 1 a 3pm. Traiga sus preguntas sobre tecnología (teléfonos, tabletas, computadoras portátiles, correo electrónico, etc.) o conozca las colecciones especiales que ofrece la biblioteca, como los Kindles, iPads y computadoras portátiles que nuestros usuarios pueden rentar, así como las aplicaciones de la biblioteca que puede descargar en sus dispositivos para acceder a libros electrónicos, audiolibros, películas, música, revistas y más]]></description>
+      <media:content url="https://koto.org/wp-content/uploads/2026/12/tech-time-2.png" medium="image" />
+      <category>Community Event</category>
+      <category>KOTO</category>
     </item>
     <item>
       <title>[Meeting] Ouray City Council Work Session — 2027-01-04</title>
