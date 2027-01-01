@@ -300,6 +300,6 @@ small.req{font-size:15.5px;font-weight:400;color:var(--muted)}
 @media(max-width:480px){.hero-stats .stat strong{font-size:22px}}
 .cost-strip+.hero-compare{margin-top:24px}
 
-.newsletter-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px 30px}.newsletter-card h2{margin:6px 0 12px}.newsletter-card h2 a{color:inherit;text-decoration:none}.newsletter-card h2 a:hover{text-decoration:underline}.newsletter-card>p:not(.eyebrow){max-width:850px;margin:0 0 20px}.newsletter-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-@media(max-width:720px){.newsletter-card{padding:22px 20px}}
+.newsletter-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px 30px;text-align:center}.newsletter-card .eyebrow{justify-content:center}.newsletter-card .eyebrow:before{display:none}.newsletter-card h2{margin:6px 0 12px}.newsletter-card h2 a{color:inherit;text-decoration:none}.newsletter-card h2 a:hover{text-decoration:underline}.newsletter-card>p:not(.eyebrow){max-width:850px;margin:0 auto 20px}.newsletter-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center}
+@media(max-width:720px){.newsletter-card{padding:22px 20px}.newsletter-actions .primary{max-width:100%;padding-left:12px;padding-right:12px;white-space:normal}}
 #newsletter+.jump-nav{margin-top:36px}
