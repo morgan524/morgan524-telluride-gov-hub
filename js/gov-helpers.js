@@ -465,6 +465,14 @@ const DEEP_DIVE_UPDATES = [];
 // (data/daily-questions.json); votes live in Firestore daily_questions/{date}.
 const DAILY_QUESTIONS = [
   {
+    date: "2027-01-01",
+    title: "Four of the ten driest years — all in the last decade",
+    body: "The numbers from 2026 are hard to argue with: snowpack hit 55% of median, and the San Miguel River logged its fourth-lowest April–July streamflow in 89 years of records. Four of the ten driest years on that record have come in the last decade. Fall rains improved soil conditions heading into winter, but researchers aren't calling it a turnaround.\n\nSome see data like this as a clear signal that water use and planning need to change now. Others point to natural variability — El Niño years, wet cycles — and want to see more seasons before drawing hard conclusions.\n\nWhere do you come down: is the pattern clear enough to act on, or do we need more data first?",
+    choices: ["Pattern's clear — time to act", "Still too variable to call", "Act and keep watching", "It's complicated"],
+    sourceUrl: "https://www.telluridenews.com/news/article_7499fa41-e243-4a0b-bae7-65c86ae1185f.html",
+    topics: ["community"]
+  },
+  {
     date: "2026-12-31",
     title: "The strike, the resignations, the paywall — what sticks?",
     body: "The longest ski patrol strike in history shut down the mountain through early January, hit the local economy hard, and set off a chain of political departures — Mountain Village Mayor Prohaska, Mayor Pro Tem Fee, and Town Manager Wisor all left. A senior patroller was seriously injured during avalanche mitigation on Gold Hill. Meanwhile, the Times introduced a paywall and went weekly, and online readership dropped 32%.\n\nSome will say accountability finally landed where it belonged. Others will argue the leadership losses leave the town worse off than the dispute itself. And the paywall question is its own argument up here — local journalism or a barrier to it?\n\nLooking back at 2026, what do you think did the most lasting damage to this community?",
@@ -695,14 +703,6 @@ const DAILY_QUESTIONS = [
     choices: ["Bigger is better — worth it", "Too much overlap and street closure", "Fine if Spring Break isn't squeezed", "It's complicated"],
     sourceUrl: "/gov-hub.html",
     topics: ["meeting"]
-  },
-  {
-    date: "2026-12-02",
-    title: "One pot, two plans",
-    body: "The county is moving to procure two things at once: an update to the multi-jurisdictional hazard mitigation plan and a new housing action plan. That's not unusual — budgets get bundled. But it puts two genuinely different priorities in the same procurement cycle, and people tend to have strong feelings about which one deserves more attention up here. Some will say hazard mitigation is the bedrock — you can't house people in a community that's unprepared for disaster. Others will say the housing crisis is the more immediate threat to who actually gets to live here long-term. Neither argument is wrong. So which do you think deserves to drive the agenda right now?",
-    choices: ["Hazard mitigation comes first", "Housing action is more urgent", "They're equally pressing", "It's complicated"],
-    sourceUrl: "/gov-hub.html",
-    topics: ["meeting"]
   }
 ];
 
@@ -817,7 +817,7 @@ const REGIONAL_NEWS_ARTICLES = [
     date: "December 31, 2026",
     newsTopic: "community",
     copy: "The New Year s edition of the Plaindealer has traditionally served as a way for us to look back on the most significant local stories we ve covered in the past year. In some ways, it s a top 10 list none of us wished for, considering the year we had. You ll find this year s selection is heavily affe",
-    href: "https://www.ouraynews.com/2026/12/30/weve-doubled-local-news-help-us-keep-going-150th-year/",
+    href: "https://www.ouraynews.com/2026/12/30/weve-doubled-local-news-help-us-keep-going-150th-year/?ta_paidstory",
     img: ""
   },
   {
@@ -867,7 +867,7 @@ const REGIONAL_NEWS_ARTICLES = [
     date: "December 31, 2026",
     newsTopic: "arts-culture",
     copy: "Editor s note: The Ouray County Plaindealer is continuing its tradition of featuring nonprofit organizations based in Ouray County, serving Ouray County in a series of profiles called Season of Sharing. The purpose is to highlight the meaningful work these organizations perform and let the community",
-    href: "https://www.ouraynews.com/2026/12/30/sherbino-theater-ridgway-chautauqua-20261231-0211-024112/",
+    href: "https://www.ouraynews.com/2026/12/30/sherbino-theater-ridgway-chautauqua-20261231-0211-024112/?ta_paidstory",
     img: ""
   },
   {
@@ -2852,6 +2852,30 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "The first Water Table dinner took place this month",
+    source: "Telluride Times",
+    date: "January 1, 2027",
+    firstSeen: "2027-01-01",
+    newsTopic: "community",
+    copy: "Ten people gathered at Gurley Lake in Norwood on Dec. 4 for the first of three \"Water Table\" Jeffersonian dinners organized by the San Miguel Basin Forum, funded by a Bridging Colorado grant. The group — ranchers, farmers, guides, and water professionals — shared experiences and data, including a noted 20% drop in local monsoon precipitation over 25 years.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/norwood_post/article_1b20a056-1cf5-4ca5-a65c-88c0ede2554a.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/a5/9a5cd99b-32bc-473e-bd50-0a74f637fdb4/6b2d2c108a7b3.image.jpg",
+    imgHiRes: true
+  },
+  {
+    title: "San Juans experienced 'striking' drought conditions in 2026",
+    source: "Telluride Times",
+    date: "January 1, 2027",
+    firstSeen: "2027-01-01",
+    newsTopic: "community",
+    copy: "San Miguel Basin snowpack hit just 55% of median in 2026, and the San Miguel River recorded its fourth-lowest streamflow on record for April–July. Four of the 10 driest years in 89 years of data have come in the last decade. Soils are heading into winter in better shape after fall rains, but experts say persistent drought remains a real concern regardless of El Niño.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/news/article_7499fa41-e243-4a0b-bae7-65c86ae1185f.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/57/d57bcf27-d67c-420d-87b7-8a5625b02a87/6b3572c6ea412.image.png",
+    imgHiRes: true
+  },
+  {
     title: "Telluride Rewind",
     source: "Telluride Times",
     date: "December 31, 2026",
@@ -3004,7 +3028,7 @@ const TELLURIDE_TIMES_ARTICLES = [
     copy: "A Telluride resident draws a parallel between Nederland's stalled attempt to purchase Eldora Ski Area and Telluride's spending on Carhenge and Shandoka design — reportedly over $2M to Design Workshop — without clear final cost estimates. The writer questions whether due diligence has been done on two major new construction projects with significant unknowns.",
     claudeSummary: true,
     href: "https://www.telluridenews.com/opinion/letters_to_editor/article_c7a634bf-b444-4d9b-bbc2-8f1031d83474.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    img: "",
     letterAuthor: "Bernie Niznik",
     isLetter: true,
     imgHiRes: true
@@ -3553,18 +3577,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     claudeSummary: true,
     href: "https://www.telluridenews.com/news/article_81e0caef-b250-4bef-9b96-e7345905f15e.html",
     img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/47/547a9efb-c471-4519-9c94-d67cb59093ac/6b256bec1b1f9.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "'Raised on snow,' a ski instructor’s endless winter",
-    source: "Telluride Times",
-    date: "December 28, 2026",
-    firstSeen: "2026-12-28",
-    newsTopic: "education",
-    copy: "Dylan Barr grew up skiing in Telluride — on the slopes at 17 months old — and after some hard years including an ACL tear and losing his father, found his footing as a ski instructor following his mom's example. He graduated high school in 2025, spent last summer teaching at Thredbo in Australia, and is now back full-time with Telluride's ski school working toward his PSIA Level 2 cert.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/arts_and_entertainment/article_bcdc27a6-983d-4979-803d-0ccd97bf58cf.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/6/a8/6a85ec6a-cd0e-4104-8de2-f91ce02e07d4/6b2cfbc342fcb.image.jpg",
     imgHiRes: true
   },
   {
@@ -4399,17 +4411,6 @@ const TELLURIDE_ROTARY_MEETINGS = (function () {
 
 const KOTO_COMMUNITY_EVENTS = [
   {
-    title: "New Years Eve Dance Party",
-    link: "https://koto.org/event/new-years-eve-dance-party/",
-    description: "RING IN THE NEW YEAR AT THE ADOBE INN. DJ BLANCH AND FRIENDS ON THE DECKS, SURREALIST ART INSTALLATION, TAROT CARD READINGS, LATE NIGHT SNACKS, LIGHT SHOW AND MORE!",
-    pubDate: "2026-12-31T20:00:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Adobe Inn, Ridgway",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/12/Dec-31-2026-7.jpeg"
-  },
-  {
     title: "Yoga for All w/Jane & Jay",
     link: "https://koto.org/event/yoga-for-all-w-jane-jay/2027-01-01/",
     description: "Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv Light. Donations are accepted. All bodies welcome.",
@@ -4434,17 +4435,6 @@ const KOTO_COMMUNITY_EVENTS = [
   {
     title: "Mind Blown Telluride",
     link: "https://koto.org/event/mind-blown-telluride-2/2027-01-02/",
-    description: "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
-    pubDate: "2027-01-02T17:30:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Mountain Lodge Telluride, Mountain Village",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
-  },
-  {
-    title: "Mind Blown Telluride",
-    link: "https://koto.org/event/mind-blown-telluride-3/2027-01-02/",
     description: "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
     pubDate: "2027-01-02T17:30:00-07:00",
     source: "koto",
@@ -4762,17 +4752,6 @@ const KOTO_COMMUNITY_EVENTS = [
     imageUrl: "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
   },
   {
-    title: "Mind Blown Telluride",
-    link: "https://koto.org/event/mind-blown-telluride-3/2027-01-09/",
-    description: "Mind Blown Telluride is the Number 1 show in Telluride, Colorado. It is a \"Must See!\" One of the hottest tickets in town, selling out frequently. This show has VERY LIMITED tickets available, so everyone will experience the astonishing magic of Ty Gallenbeck up close. You will laugh, question reality, and be part of creating an experience you will not soon forget. This show is recommended for ages 12 and up.",
-    pubDate: "2027-01-09T17:30:00-07:00",
-    source: "koto",
-    sourceLabel: "KOTO",
-    category: "Community Event",
-    location: "Mountain Lodge Telluride, Mountain Village",
-    imageUrl: "https://koto.org/wp-content/uploads/2026/10/Visit-Telluride-Graphic.jpg"
-  },
-  {
     title: "Gentle Yoga w/Kristen Milord",
     link: "https://koto.org/event/gentle-yoga-w-kristen-milord/2027-01-10/",
     description: "Breathe, stretch, and reset with gentle yoga taught by Kristen Milord, Sundays from 11:00 am to 12:00 pm. This free, accessible class is open to all levels—no prior experience needed. Feel free to bring your own mat, or the library also has mats, bolsters, blocks and blankets available to use. This class if free, but donations to support the instructor are welcome.",
@@ -4940,61 +4919,7 @@ const KOTO_COMMUNITY_EVENTS = [
 ];
 
 const WILKINSON_EVENTS = [
-  {
-    title: "Yin Yang Yoga with Miriah",
-    link: "https://telluridelibrary.libcal.com/event/18155176?hs=a",
-    description: "9:00 AM – 10:00 AM · Yin Yang yoga is a combination of Vinyasa Flow (yang) incorporating Hatha and Kundalini with Yin Restorative poses.  We&#39;ll be warming up with some movement and Vinyasa flow and settle into longer yin restorative poses. Best of both worlds. Bring your own mat if you can; the library has a limited supply. This class is free and open to the public of all skill levels. Donations to the instructor are welcome.  Miriah has been local to Telluride area for over ten years and have been teaching yoga for six years. She owns her own herbal business, makes herbal products and co-hosts a weekly podcast. She also is an avid snowboarder, photographer, sticker artist and comedian.",
-    pubDate: "2026-12-31T16:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_05_08_13_53_35.jpg"
-  },
-  {
-    title: "Drop-In Ping Pong",
-    link: "https://telluridelibrary.libcal.com/event/18175028?hs=a",
-    description: "10:00 AM – 2:00 PM · Drop by the library for casual table tennis matches. Our ping pong table will be set up and ready for players of all ages and skill levels. Whether you&#39;re a first-timer or a seasoned player, come enjoy this classic game with family and friends. No registration needed - just drop in! First come, first served (pun intended!) Pase por la biblioteca para partidos casuales de tenis de mesa. Nuestra mesa de ping pong estar&aacute; instalada y lista para jugadores de todas las edades y niveles de habilidad. Ya sea que juegue por primera vez o sea un jugador experimentado, venga a disfrutar de este juego cl&aacute;sico con familia y amigos. No necesita registrarse - &iexcl;simplemente venga!",
-    pubDate: "2026-12-31T17:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_07_11_51_10.jpg"
-  },
-  {
-    title: "Storytime / Hora De Cuentos",
-    link: "https://telluridelibrary.libcal.com/event/18240438?hs=a",
-    description: "10:30 AM – 11:30 AM · English stories, songs, rhymes and fun for children of all ages and their parents or caregivers. Cuentos, canciones, rimas y diversi&oacute;n en ingl&eacute;s para ni&ntilde;os de todas las edades y sus padres o cuidadores.",
-    pubDate: "2026-12-31T17:30:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Kids Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1755887187.png"
-  },
-  {
-    title: "NYE Party Hats",
-    link: "https://telluridelibrary.libcal.com/event/17412975?hs=a",
-    description: "1:00 PM – 3:00 PM · Make your own party hat to celebrate the new year! All supplies provided. &iexcl;Haz tu propio gorro de fiesta para celebrar la nochevieja! Todos los materiales est&aacute;n incluidos.",
-    pubDate: "2026-12-31T20:00:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Kids Area",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_10_23_17_20_03.png"
-  },
-  {
-    title: "Littles On the Move",
-    link: "https://telluridelibrary.libcal.com/event/13960376?hs=a",
-    description: "3:30 PM – 4:30 PM · Join us at this inclusive and welcoming playgroup for children ages 0-3 and their grownups. We have tunnels, a ball pit, instruments, and sensory activities. &Uacute;nase a nosotros en este grupo de juego inclusivo y acogedor para ni&ntilde;os de 0 a 3 a&ntilde;os y sus adultos. Habr&aacute; t&uacute;neles, piscina de bolas, instrumentos y actividades sensoriales.",
-    pubDate: "2026-12-31T22:30:00.000Z",
-    source: "wilkinson",
-    sourceLabel: "Wilkinson Public Library",
-    category: "Library Event",
-    location: "Program Room",
-    imageUrl: "https://d68g328n4ug0e.cloudfront.net/data/feat_img/6460/19928/1714667770.png"
-  }
+
 ];
 
 // Bot-managed by scripts/content-refresh.js Task 7 (syncHumaneSocietyAnimals).
@@ -5055,18 +4980,6 @@ const HUMANE_SOCIETY_ANIMALS = [
  * Seeded 2026-05-29 with 3 events so the Events tab shows content
  * on Day 1; bot overwrites on first run. */
 const ALIBI_EVENTS = [
-  {
-    title: "Mascolo - NYE DJ Set",
-    link: "https://www.alibitelluride.com/calendar#eca-event=mascolo-nye-dj-set",
-    description: "Mascolo, a French-American vocalist, multi-instrumentalist, and producer, takes the decks at The Alibi for a New Year's Eve DJ set. The night offers a live music sendoff to 2026 at one of Telluride's beloved local venues.",
-    pubDate: "2026-12-31",
-    time: "8:30 PM",
-    source: "alibi",
-    sourceLabel: "The Alibi",
-    category: "Live Music",
-    location: "The Alibi • Telluride, CO",
-    imageUrl: "https://1v09t9hszk.ucarecd.net/c5b3912c-a04e-4a42-b283-66695bb266a4/-/crop/2922x1168/0,1910/-/preview/"
-  },
   {
     title: "Red Mountain Revival",
     link: "https://www.alibitelluride.com/calendar#eca-event=red-mountain-revival-1",
@@ -6047,115 +5960,13 @@ const OURAY_RIDGWAY_EVENTS = [
   {
     title: "Winter Break - Ridgway Schools",
     link: "https://events.ourayridgwayevents.com/event/winter-break-ridgway-schools",
-    description: "Winter break for Ridgway Schools, with December 31 falling within the school's scheduled time off for the winter holiday period. Students and staff are on recess during this community calendar-noted break.",
-    pubDate: "2026-12-31T07:00:00.000Z",
-    endDate: "2027-01-01",
+    description: "Winter break for Ridgway Schools is underway, giving students and families time off from the regular academic schedule. This community calendar entry marks the continuation of the holiday break period for the Ridgway school district.",
+    pubDate: "2027-01-01T07:00:00.000Z",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
     location: "",
     imageUrl: "https://localist-images.azureedge.net/photos/52196842516113/huge/34c03f502c2e6b24c2bdceae7a155d7b6d463e8f.jpg"
-  },
-  {
-    title: "Coffee with an Ice Park Ranger | Ask Me Anything with Matt Boone",
-    link: "https://events.ourayridgwayevents.com/event/ouray-ice-parkcoffee-with-a-ranger-ask-me-anything-with-matt-boone",
-    description: "Ever wonder what goes on behind the scenes at the Ouray Ice Park? Grab a cup of coffee and join Ouray Ice Park Ranger Matt Boone for an informal morning of conversation and questions. From climbing etiquette and park operations to ice conditions and what a day in the life of an Ice Park Ranger looks like, this is your opportunity to ask away! Whether you're a seasoned ice climber, a first-time visitor, or a curious local, everyone is welcome. Stop by, pull up a chair, and get to know one of the people who helps keep the Park running throughout the winter. Bring your curiosity and your questions!",
-    pubDate: "2026-12-31T14:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Artisan Bakery",
-    imageUrl: "https://localist-images.azureedge.net/photos/54896983100101/huge/77bcb83cb4ffddb82aac19d5c46e2538b93426eb.jpg"
-  },
-  {
-    title: "Functional Fitness - Strength & Mobility Training For Women",
-    link: "https://events.ourayridgwayevents.com/event/functional-fitness-strength-mobility-training-for-women-8391",
-    description: "Welcome to Ridgway's functional strength and mobility training for women. Functional means we focus on movements that mimic everyday activities and improve overall mobility, strength and fitness. Exercises often work multiple muscle groups simultaneously, improving coordination and stability. I love the female group setting because we get a chance to really connect and not only get stronger physically but build real community. Come for a drop in and get a taste or commit long term to transformation, vitality and longevity. All levels are welcome. Let's do hard things together! Every Tuesday & Thursday 8:15-9:15 am / Please check the website for dates and sign up! Location: 1075 Sherman St, Suite 201 / Weehawken Dance Studio (RIGS Building on the corner of Sherman and Amelia) Parking and entrance to the building are on N. Amelia St. …",
-    pubDate: "2026-12-31T15:15:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Weehawken Ridgway (Old Schoolhouse)",
-    imageUrl: "https://localist-images.azureedge.net/photos/54236057466628/huge/10f1882bcc97fe1b7ad4209e2431edd0781a413f.jpg"
-  },
-  {
-    title: "Cimarron Gathering Place: Tuesdays & Thursdays",
-    link: "https://events.ourayridgwayevents.com/event/cimarron-gathering-place-5106",
-    description: "To see the calendar for each day's detailed schedule of events go to www.gotorocc.org/cimarron-gathering-place . Scheduled activities include: tai chi, Qi Gong, games, crafts, discussion groups, talks and more. All are welcome!!",
-    pubDate: "2026-12-31T16:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Ouray County Fairgrounds and 4H Events Center",
-    imageUrl: "https://localist-images.azureedge.net/photos/54648998656681/huge/71db3a4d90dfd3fe16017e677d6af366a282b9ab.jpg"
-  },
-  {
-    title: "Guided Tour: Historic Beaumont Hotel & Spa",
-    link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
-    description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
-    pubDate: "2026-12-31T20:30:00.000Z",
-    endDate: "2027-02-27",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Beaumont Hotel & Spa",
-    imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
-  },
-  {
-    title: "New Years Eve at Alpenglow Treat Co",
-    link: "https://events.ourayridgwayevents.com/event/new-years-eve-at-alpenglow-treat-co",
-    description: "A family-friendly New Year's Eve celebration at Alpenglow Treat Co featuring an early countdown, a firework-themed art station for kids, complimentary sparkling apple cider toasts, and adult hot chocolate available for purchase. The event runs from 3–6pm, offering a festive way for families to ring in the new year together before the late-night festivities begin.",
-    pubDate: "2026-12-31T22:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Alpenglow Treat Co",
-    imageUrl: "https://localist-images.azureedge.net/photos/54851352179273/huge/9a14096a3bc95c6d8f40ca18e2745485ddc07ca6.jpg"
-  },
-  {
-    title: "New Year's Eve - Ouray Elks #492 Karaoke",
-    link: "https://events.ourayridgwayevents.com/event/new-years-eve-ouray-elks-492-karaoke",
-    description: "Please join us for our annual NYE Karaoke. This event it open to the public and free to attend! Beverages will be available for purchase. Cocktails starting at 6:00pm and karaoke will begin at 7:00pm. Join us outside at 12:00am for the spectacular fireworks show.",
-    pubDate: "2027-01-01T01:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Ouray Elks Lodge #492",
-    imageUrl: "https://localist-images.azureedge.net/photos/54790288844954/huge/da98a55ad4553b9c74d64ea13c24f315ddfe5678.jpg"
-  },
-  {
-    title: "New Year's Eve Dance Party",
-    link: "https://events.ourayridgwayevents.com/event/new-years-eve-dance-party",
-    description: "Ring in the New Year at the Adobe Inn. DJ Blanch and Friends on the decks, surrealist art installation, tarot card readings, late night snacks, light show and more!",
-    pubDate: "2027-01-01T03:00:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "The Adobe Inn",
-    imageUrl: "https://localist-images.azureedge.net/photos/54879520250017/huge/d1be4b22671f19ca9ac346d2f03f53240e8bab90.jpg"
-  },
-  {
-    title: "Steps Tavern Presents Karaoke Night",
-    link: "https://events.ourayridgwayevents.com/event/steps-tavern-presents-karaoke-night-6356",
-    description: "Steps Tavern Presents Karaoke Night. Doors Open at 8:00 PM every Thursday Night.",
-    pubDate: "2027-01-01T03:00:00.000Z",
-    endDate: "2027-02-26",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Steps Tavern",
-    imageUrl: "https://localist-images.azureedge.net/photos/54808965147887/huge/ced11df7ce850168900e6e83b1535552b7793f6e.jpg"
-  },
-  {
-    title: "New Years Eve",
-    link: "https://events.ourayridgwayevents.com/event/new-years-eve",
-    description: "Enjoy the fireworks at midnight in Ouray! Watch from Main Street or anywhere in town with a view of Mount Abrams (the mountain South of town). Find ideas for other activities while in town at www.visitouray.com/winter !",
-    pubDate: "2027-01-01T06:59:00.000Z",
-    source: "oray",
-    sourceLabel: "Ouray Ridgway Calendar",
-    category: "Community Event",
-    location: "Main Street Ouray",
-    imageUrl: "https://localist-images.azureedge.net/photos/54869858605565/huge/f16b406caf7d9f2056b97ad4a0a3b52b85c21925.jpg"
   },
   {
     title: "Polar Plunge",
@@ -6167,6 +5978,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Ouray Hot Springs",
     imageUrl: "https://localist-images.azureedge.net/photos/54673953779137/huge/468bea6b210602771f722aa0c5e967a7499201de.jpg"
+  },
+  {
+    title: "Guided Tour: Historic Beaumont Hotel & Spa",
+    link: "https://events.ourayridgwayevents.com/event/guided-tour-historic-beaumont-hotel-spa",
+    description: "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours offer a behind-the-scenes look at the hotel’s original architecture, fascinating stories, and notable guests. Perfect for history lovers and curious travelers alike. The Beaumont Hotel has been a cherished landmark in Ouray, hosting dignitaries, celebrities, and visitors from around the world, making it a prime sight for any vacation. Its Victorian architecture and luxurious details have made it an iconic destination for those looking to explore Colorado’s past. Tickets must be purchased before 12:00 pm the day of selected tour.",
+    pubDate: "2027-01-01T20:30:00.000Z",
+    endDate: "2027-02-27",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Beaumont Hotel & Spa",
+    imageUrl: "https://localist-images.azureedge.net/photos/54028675143904/huge/ebfc00389a64e579a48a893200a2e27823511c3a.jpg"
   },
   {
     title: "Undercurrents - Carmella Wilson and Ron Hoeksama",
@@ -6303,7 +6126,7 @@ const OURAY_RIDGWAY_EVENTS = [
     link: "https://events.ourayridgwayevents.com/event/singer-songwriter-night",
     description: "A recurring singer-songwriter night at The Adobe Inn, bringing together local and traveling musicians for an evening of original music. The event is part of an ongoing winter series celebrating the art of songwriting.",
     pubDate: "2027-01-06T00:00:00.000Z",
-    endDate: "2027-02-24",
+    endDate: "2027-03-02",
     source: "oray",
     sourceLabel: "Ouray Ridgway Calendar",
     category: "Community Event",
@@ -6391,6 +6214,18 @@ const OURAY_RIDGWAY_EVENTS = [
     category: "Community Event",
     location: "Telluride Innovation Center",
     imageUrl: "https://localist-images.azureedge.net/photos/54753728548822/huge/1d74bdce0048f5f366ffb06b756046a72bb6a05d.jpg"
+  },
+  {
+    title: "Steps Tavern Presents Karaoke Night",
+    link: "https://events.ourayridgwayevents.com/event/steps-tavern-presents-karaoke-night-6356",
+    description: "Steps Tavern Presents Karaoke Night. Doors Open at 8:00 PM every Thursday Night.",
+    pubDate: "2027-01-08T03:00:00.000Z",
+    endDate: "2027-02-26",
+    source: "oray",
+    sourceLabel: "Ouray Ridgway Calendar",
+    category: "Community Event",
+    location: "Steps Tavern",
+    imageUrl: "https://localist-images.azureedge.net/photos/54808965147887/huge/ced11df7ce850168900e6e83b1535552b7793f6e.jpg"
   },
   {
     title: "San Juan Skijoring",
@@ -6995,17 +6830,6 @@ const OURAY_RIDGWAY_EVENTS = [
 
 const NORWOOD_EVENTS = [
   {
-    title: "Closed For Christmas Day",
-    link: "https://www.norwoodtown.com/2026-12-25-closed-for-christmas-day",
-    description: "The Town of Norwood will be closed on Christmas Day in observance of the holiday. Municipal offices and services will be unavailable, so residents should plan accordingly for any town business needs.",
-    pubDate: "2026-12-25T12:00:00.000Z",
-    source: "norwood",
-    sourceLabel: "Town of Norwood",
-    category: "Town Closure",
-    location: "Norwood, CO",
-    imageUrl: ""
-  },
-  {
     title: "Town Hall Closed For The Holiday",
     link: "https://www.norwoodtown.com/2026-12-31-town-hall-closed-for-the-holiday",
     description: "Norwood Town Hall will be closed in observance of the holiday. Normal operations will resume following the closure.",
@@ -7052,17 +6876,6 @@ const NORWOOD_EVENTS = [
 ];
 
 const MOUNTAIN_VILLAGE_EVENTS = [
-  {
-    title: "New Year’s Eve Fireworks & Torchlight Parade",
-    link: "https://townofmountainvillage.com/explore/events/all-events/new-years-eve-torchlight-parade/",
-    description: "Telluride's annual New Year's Eve celebration in Mountain Village features a torchlight parade from the Lift 4 area and a fireworks display to welcome the new year. The torchlight parade takes place on the Mountain Village side.",
-    pubDate: "2026-12-31T12:00:00.000Z",
-    source: "mv",
-    sourceLabel: "Mountain Village",
-    category: "Community Event",
-    location: "Mountain Village, CO",
-    imageUrl: "https://townofmountainvillage.com/site/assets/files/27572/torchlight_parade.jpg"
-  },
   {
     title: "Mind Blown Telluride: Magic with Ty Gallenbeck",
     link: "https://townofmountainvillage.com/explore/events/all-events/mind-blown-telluride-magic-with-ty-gallenbeck/",

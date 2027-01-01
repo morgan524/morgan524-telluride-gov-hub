@@ -659,23 +659,13 @@ const MED_CACHE_DATE = '2027-01-01';
 
 const MED_CACHED_DATA = [
   {
-    date: "December 18, 2026",
-    time: "8:30 AM",
-    title: "Regular Board Meeting",
-    agendaUrl: "https://www.tellmed.org/files/6375d1326/THD+Special+Bd+Mtg+Agenda+12.18.26.pdf",
-    packetUrl: null,
-    special: true,
-    location: "500 W Pacific Ave, Telluride / Zoom"
-  },
-  {
     date: "January 28, 2027",
     time: "8:30 AM - 11:30 AM",
     title: "Regular Board Meeting",
     agendaUrl: null,
     packetUrl: null,
     special: false,
-    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom",
-    note: "Next scheduled meeting -- agenda posted before the meeting."
+    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom"
   },
   {
     date: "February 25, 2027",
@@ -684,8 +674,97 @@ const MED_CACHED_DATA = [
     agendaUrl: null,
     packetUrl: null,
     special: false,
-    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom",
-    note: "Next scheduled meeting -- agenda posted before the meeting."
+    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom"
+  },
+  {
+    date: "March 25, 2027",
+    time: "8:30 AM - 11:30 AM",
+    title: "Regular Board Meeting",
+    agendaUrl: null,
+    packetUrl: null,
+    special: false,
+    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom"
+  },
+  {
+    date: "April 22, 2027",
+    time: "8:30 AM - 11:30 AM",
+    title: "Regular Board Meeting",
+    agendaUrl: null,
+    packetUrl: null,
+    special: false,
+    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom"
+  },
+  {
+    date: "May 27, 2027",
+    time: "8:30 AM - 11:30 AM",
+    title: "Regular Board Meeting",
+    agendaUrl: null,
+    packetUrl: null,
+    special: false,
+    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom"
+  },
+  {
+    date: "June 24, 2027",
+    time: "8:30 AM - 11:30 AM",
+    title: "Regular Board Meeting",
+    agendaUrl: null,
+    packetUrl: null,
+    special: false,
+    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom"
+  },
+  {
+    date: "July 22, 2027",
+    time: "8:30 AM - 11:30 AM",
+    title: "Regular Board Meeting",
+    agendaUrl: null,
+    packetUrl: null,
+    special: false,
+    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom"
+  },
+  {
+    date: "August 26, 2027",
+    time: "8:30 AM - 11:30 AM",
+    title: "Regular Board Meeting",
+    agendaUrl: null,
+    packetUrl: null,
+    special: false,
+    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom"
+  },
+  {
+    date: "September 23, 2027",
+    time: "8:30 AM - 11:30 AM",
+    title: "Regular Board Meeting",
+    agendaUrl: null,
+    packetUrl: null,
+    special: false,
+    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom"
+  },
+  {
+    date: "October 28, 2027",
+    time: "8:30 AM - 11:30 AM",
+    title: "Regular Board Meeting",
+    agendaUrl: null,
+    packetUrl: null,
+    special: false,
+    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom"
+  },
+  {
+    date: "November 18, 2027",
+    time: "8:30 AM - 11:30 AM",
+    title: "Regular Board Meeting",
+    agendaUrl: null,
+    packetUrl: null,
+    special: false,
+    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom"
+  },
+  {
+    date: "December 10, 2027",
+    time: "8:30 AM - 11:30 AM",
+    title: "Regular Board Meeting",
+    agendaUrl: null,
+    packetUrl: null,
+    special: false,
+    location: "333 W Colorado Ave (2nd Floor), Telluride / Zoom"
   }
 ];
 

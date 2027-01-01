@@ -1,18 +1,11 @@
 {
- "generated": "2027-01-01T06:05:23.867Z",
+ "generated": "2027-01-01T14:53:58.830Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
    "lastUpdated": "2026-12-22",
    "upcoming": [],
-   "recent": [
-    {
-     "source": "telluride",
-     "date": "2026-12-17",
-     "title": "Planning & Zoning Commission - Dec 17 2026",
-     "snippet": "Two public hearing items are on the docket. First is a preliminary small-scale subdivision at 335 W Colorado Avenue, where San Miguel County — the owner — is asking to consolidate three existing lots…"
-    }
-   ],
+   "recent": [],
    "developments": [],
    "stale": []
   },
@@ -92,18 +85,11 @@
      "date": "2026-12-21",
      "title": "SMART Gondola Advisory Committee",
      "snippet": "The December 21 SMART Gondola Advisory Committee agenda hasn't been posted yet."
-    },
-    {
-     "source": "telluride",
-     "date": "2026-12-17",
-     "title": "San Miguel Authority for Regional Transportation - Dec 17 2026",
-     "snippet": "The San Miguel Authority for Regional Transportation (SMART) board convenes in a special session via Zoom to vote on hiring Steve Spade as SMART's new Executive Director. That's the single…"
     }
    ],
    "developments": [],
    "stale": [
-    "Gondola 3A: smart discussed it on 2026-12-21 (\"SMART Gondola Advisory Committee\") but the deep dive was last edited 2026-07-20.",
-    "Gondola 3A: telluride discussed it on 2026-12-17 (\"San Miguel Authority for Regional Transportation - Dec 17…\") but the deep dive was last edited 2026-07-20."
+    "Gondola 3A: smart discussed it on 2026-12-21 (\"SMART Gondola Advisory Committee\") but the deep dive was last edited 2026-07-20."
    ]
   },
   "norwoodwater": {
