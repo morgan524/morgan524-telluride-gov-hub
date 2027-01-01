@@ -25,6 +25,38 @@ body{margin:0;background:#eaf0eb}#carPublic{max-width:1140px;margin:auto}button:
 #carPublic header img{width:64px;height:auto}
 #carPublic .mstage,#carPublic .mrow{overflow-wrap:anywhere}
 #carPublic .mstage .mstatus{display:block}
+</style><style id="chamberStyle">.tvframe{display:grid;place-items:center;background:#071d19;width:100%;aspect-ratio:16/9;container-type:inline-size;overflow:hidden;border-radius:12px}
+.tvframe.theater,.tvframe:fullscreen{width:100vw;height:100dvh;position:fixed;inset:0;z-index:9999;border-radius:0;container-type:size}
+.tvframe.theater .tvpanel,.tvframe:fullscreen .tvpanel{width:min(100cqw,177.777cqh)}
+.tvpanel{width:100%;aspect-ratio:16/9;container-type:size;position:relative;text-align:left;color:#f7fff9;background:linear-gradient(120deg,#123e32,#08251f);font-family:Arial,Helvetica,sans-serif;overflow:hidden}
+.tvpanel *{box-sizing:border-box}
+.tvpanel .tbar,.tvpanel .tfeet{position:absolute;left:4.5%;right:4.5%;display:flex;align-items:center;justify-content:space-between}
+.tvpanel .tbar{top:6%;height:12%;border-bottom:1px solid #65877b;padding-bottom:1.5cqw;font-weight:600;font-size:2.3cqw}
+.tvpanel .ttag{font-size:1.55cqw;letter-spacing:.12cqw;color:#c2e2ce;text-transform:uppercase}
+.tvpanel .ttopic{position:absolute;left:4.5%;top:25%;font-size:2.1cqw;color:#c6ec9f;font-weight:bold}
+.tvpanel .tquote{position:absolute;left:4.5%;top:33%;width:55%;height:39%;line-height:1.14;font-family:Georgia,serif;font-size:3.6cqw;overflow-wrap:anywhere;text-wrap:pretty}
+.tvpanel .tkind{position:absolute;left:4.5%;width:55%;top:73%;font:bold 1.6cqw/1.2 Arial;color:#ffcf68}
+.tvpanel .tclock{position:absolute;left:63%;width:33%;top:24%;height:47%;border-left:1px solid #65877b;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.6cqw;padding-left:2cqw;--accent:#c6ec9f}
+.tvpanel .tclock[data-warn="soon"]{--accent:#ffcf68}
+.tvpanel .tclock[data-warn="end"]{--accent:#ff9684}
+.tvpanel .tdigits{font:bold 9.6cqw/1 Arial;letter-spacing:-.45cqw;font-variant-numeric:tabular-nums;color:var(--accent)}
+.tvpanel .tstate{font:bold 2.1cqw/1.1 Arial;color:var(--accent)}
+.tvpanel .ttrack{width:87%;height:.72cqw;background:#426357;border-radius:1cqw;overflow:hidden}
+.tvpanel .ttrack div{background:var(--accent);height:100%}
+.tvpanel .tfeet{height:18%;border-top:1px solid #65877b;bottom:4%;font-size:2cqw}
+.tvpanel .tfeet b{font-size:4.4cqw;color:#c6ec9f;vertical-align:middle;padding-right:1cqw}
+.tvpanel .tfeet span:last-child{color:#c2e2ce;font-size:1.65cqw}
+#carPublic .timerbox{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:14px 0}
+#carPublic .timerbox input{width:78px;min-width:0;font-size:16px}
+#carPublic .timerbox label{display:inline-flex;gap:6px;align-items:center;white-space:nowrap;margin:0}
+#carPublic .timerbox .primary{min-width:100px}
+#carPublic .tvnote{background:#f1f6ef;padding:12px;border-radius:8px;margin-bottom:14px}
+#carPublic .tvnote textarea{width:100%;resize:vertical;display:block;margin:8px 0}
+#carPublic .tvnote button{margin-right:6px}
+#carPublic .tvnote label{margin:0}
+#carPublic .tvnote summary{padding:0}
+#carPublic .tvmobile{display:none}
+@container(max-width:620px){#carPublic .tvmobile{display:block;padding:10px 0;font-weight:600;font-size:17px}#carPublic .timerbox button{padding:8px;font-size:13px}}
 </style></head><body>
 <div id="carPublic">
 <style>
@@ -113,44 +145,135 @@ function options(list,val){return list.map((v,i)=>'<option value="'+i+'" '+(i===
 ask.elements.topic.innerHTML=options(topics,1).replace(/<option[^>]*>All topics<\/option>/,'')
 function message(t=''){$('#msg').hidden=!t;$('#msg').textContent=t}
 function sources(r){return r.oral?'<div class="source"><small>Hearing · 00:'+(21+r.id)+':18</small><p>'+e(r.oral)+'</p><small>Written comment · Dec '+(10+r.id)+'</small><p>'+e(r.email)+'</p></div>':'<p class="source">'+e(r.original)+'</p>'}
-let fromFloor=false,meeting=false,clock=null,seconds=24
-const order=[0,1,2,3,4,5,6,7],floor=[0,1],counts=[12,7,5,3,4,9,6,3],votes=new Set()
-const words=r=>r.oral||r.original||r.q
+let waiting=false,fromFloor=false,meeting=false,clock=null,seconds=180,limit=180,remaining=180000,deadline=0,speaker=1,screenWin=null,focusTV=false
+const order=[0,1,2,3,4,5,6,7],floor=[0],counts=[12,7,5,3,4,9,6,3],votes=new Set()
+const current=()=>floor[floor.length-1]
+const words=r=>r.oral||r.q
+const said=r=>r.summary?words(r):'“'+words(r)+'”'
 const tally=id=>(counts[id]||0)+Number(votes.has(id))
-const meter=id=>floor.includes(id)?'<div class="notice"><b>Live Meeting · '+tally(id)+' concur</b><br>“'+e(words(find(id)))+'”<br>'+btn('meeting','Open meeting board →','','link')+'</div>':''
-function pause(){clearInterval(clock);clock=null}
+const meter=id=>floor.includes(id)?'<div class="notice"><b>Live Meeting · '+tally(id)+' concur</b><br>'+e(said(find(id)))+(find(id).summary?' <small>(Summary reviewed by clerk)</small>':'')+'<br>'+btn('meeting','Open meeting board →','','link')+'</div>':''
+const screenMarkup='<div class="tvpanel"><div class="tbar"><div>Carhenge &nbsp; / &nbsp; Public comment</div><div class="ttag">Livable Telluride · Demo</div></div><div class="ttopic"></div><div class="tquote"></div><div class="tkind"></div><div class="tclock"><div class="ttag">Time remaining</div><div class="tdigits"></div><div class="ttrack"><div></div></div><div class="tstate"></div></div><div class="tfeet"><span class="ttally"></span><span class="tref"></span></div></div>'
+function screens(){
+ const frames=[]
+ if(meeting&&$('#previewTV'))frames.push($('#previewTV'))
+ if(screenWin&&!screenWin.closed)frames.push(screenWin.document.querySelector('.tvframe'))
+ if(focusTV)frames.push($('#bigTV'))
+ return frames.filter(Boolean)
+}
+function fit(frame){
+ const node=frame.querySelector('.tquote')
+ if(!node||!node.clientWidth)return
+ let size=3.85
+ node.style.fontSize=size+'cqw'
+ while(size>1.1&&(node.scrollHeight>node.clientHeight||node.scrollWidth>node.clientWidth)){
+ size-=.08;node.style.fontSize=size+'cqw'
+ }
+}
+function paint(){
+ const r=find(current())
+ for(const frame of screens()){
+ const q=s=>frame.querySelector(s)
+ q('.ttopic').textContent='Speaker '+String(speaker).padStart(2,'0')+(waiting?'':'   /   '+topics[r.t])
+ q('.tquote').textContent=waiting?'Waiting for a reviewed comment…':said(r)
+ q('.tkind').textContent='Fictional example'+(!waiting&&r.summary?' · Summary reviewed by clerk':'')
+ q('.ttally').innerHTML=waiting?'Public comment':'<b>'+tally(r.id)+'</b> concur'
+ q('.tref').textContent=waiting?'Livable Telluride':code(r)+'   ·   Comment '+floor.length+'   /   Sample count'
+ fit(frame)
+ }
+ displayTime()
+}
+function displayTime(){
+ const mins=Math.floor(seconds/60),fmt=String(mins).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')
+ const label=!seconds?'Time elapsed':clock?(seconds<=30?'Final seconds':'Speaking'):remaining===limit*1000?'Ready':'Paused'
+ for(const frame of screens()){
+ let q=s=>frame.querySelector(s)
+ q('.tdigits').textContent=fmt
+ q('.tdigits').style.fontSize=(fmt.length>5?47/fmt.length:9.6)+'cqw'
+ q('.tstate').textContent=label
+ q('.tclock').dataset.warn=!seconds?'end':seconds<=30?'soon':''
+ q('.ttrack div').style.width=remaining/(limit*10)+'%'
+ }
+ if(meeting&&$('#timerStart')){
+ $('#timerStart').textContent=clock?'Pause':!remaining?'Restart':remaining===limit*1000?'Start':'Resume'
+ $('#tvtime').textContent=fmt+' · '+label
+ }
+}
+function tickTime(){
+ if(!clock)return
+ remaining=Math.max(0,deadline-performance.now())
+ seconds=Math.ceil(remaining/1000)
+ if(!remaining){clearInterval(clock);clock=null}
+ displayTime()
+}
+function pause(){if(clock)tickTime();clearInterval(clock);clock=null;displayTime()}
+function resetSpeaker(){pause();seconds=limit;remaining=limit*1000;displayTime()}
+function toggleTime(){
+ if(clock){pause();return}
+ if(!remaining)resetSpeaker()
+ deadline=performance.now()+remaining;clock=setInterval(tickTime,125);displayTime()
+}
+function nextSpeaker(){speaker++;resetSpeaker();waiting=floor.length===order.length;if(waiting)renderMeeting();else nextComment()}
 function nextComment(){
  const id=order.find(i=>!floor.includes(i))
- if(id===undefined){pause();return}
- floor.push(id);seconds=24
- if(floor.length===order.length)pause()
- renderMeeting()
+ if(id===undefined){paint();return}
+ floor.push(id);renderMeeting()
+}
+function keyboard(ev){
+ if(ev.altKey||ev.ctrlKey||ev.metaKey||ev.repeat||/^(INPUT|TEXTAREA|SELECT|BUTTON|SUMMARY|A)$/.test(ev.target.tagName))return
+ if(!meeting&&!focusTV&&ev.currentTarget===window)return
+ if(ev.code==='Space'){ev.preventDefault();toggleTime()}
+ if(ev.key==='Escape'&&focusTV)closeTV()
+}
+function closeTV(){
+ focusTV=false;$('#bigTV')?.remove()
+ if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})
+}
+function big(){
+ const panel=document.createElement('div');panel.id='bigTV';panel.className='tvframe theater';panel.innerHTML=screenMarkup;document.body.append(panel);focusTV=true;document.activeElement?.blur()
+ panel.onclick=closeTV
+ panel.requestFullscreen?.().catch(()=>{})
+ paint()
+}
+function pop(){
+ if(screenWin&&!screenWin.closed){screenWin.focus();paint();return}
+ screenWin=window.open('','_blank','popup,width=1280,height=720')
+ if(!screenWin){message('Allow pop-ups for the second display, or select Full screen.');return}
+ const d=screenWin.document
+ d.title='Carhenge · Chamber display'
+ const st=d.createElement('style');st.textContent=$('#chamberStyle').textContent+'body{margin:0;background:#071d19;overflow:hidden}';d.head.append(st)
+ d.body.innerHTML='<div class="tvframe theater">'+screenMarkup+'</div>'
+ d.body.ondblclick=()=>{if(d.fullscreenElement)d.exitFullscreen();else d.body.requestFullscreen?.().catch(()=>{})}
+ screenWin.addEventListener('resize',paint);screenWin.addEventListener('keydown',keyboard);paint()
 }
 function concurControl(id){
  const yes=votes.has(id)
  return '<button data-action="concur" data-id="'+id+'" aria-pressed="'+yes+'" class="'+(yes?'active':'')+'">'+(yes?'✓ Undo concurrence':'I concur')+'</button>'
 }
 function renderMeeting(){
- const id=floor[floor.length-1],r=find(id),end=floor.length===order.length
- const controls=end?'<small>All sample comments shown</small>':btn('play',clock?'Pause':'Play comments')+btn('next','Next comment →')
- $('#meeting').innerHTML='<div class="mtop"><div><div class="label">Simulated hearing &nbsp; / &nbsp; Public comment</div><h2>Carhenge Redevelopment</h2></div><div class="flex">'+controls+'</div></div>'+
- '<section class="mstage"><div class="flex"><span class="mtag">LATEST COMMENT &nbsp; · &nbsp; '+topics[r.t].toUpperCase()+'</span><small class="push">Comment '+floor.length+' of '+order.length+' &nbsp; / &nbsp; '+code(r)+'</small></div><blockquote>“'+e(words(r))+'”</blockquote><div class="flex"><span class="mcount">'+tally(id)+'</span> concur '+concurControl(id)+'<small class="push">'+(clock?'Next speaker in <span id="secs">'+seconds+'</span>s':end?'Sample testimony complete':'Playback paused')+'</small></div><div class="mstatus" role="status" id="announcement">'+(votes.has(id)?'Your concurrence is included.':'Select I concur to add your support.')+'</div>'+(clock?'<div class="mline"><div id="barTime" style="width:'+seconds/24*100+'%"></div></div>':'')+'</section>'+
- '<p class="mnote">Sample counts plus your selections in this tab. Concurrence applies to the speaker’s comment, independently of any staff response. Counts are not a community poll.</p>'+
+ const id=current(),r=find(id),end=floor.length===order.length
+ $('#meeting').innerHTML='<div class="mtop"><div><div class="label">Simulated hearing · Operator view</div><h2>Chamber display</h2></div><div class="flex">'+btn('big','Full screen')+btn('pop','Open TV window ↗','','primary')+'</div></div>'+
+ '<div class="tvframe" id="previewTV">'+screenMarkup+'</div><div class="tvmobile" id="tvtime"></div>'+
+ '<div class="timerbox"><button class="primary" id="timerStart" data-action="toggle">Start</button>'+btn('restore','Reset time')+btn('speaker','Next speaker →')+'<label>Limit <input id="duration" aria-label="Speaker limit in minutes and seconds" value="'+Math.floor(limit/60)+':'+String(limit%60).padStart(2,'0')+'" inputmode="text"></label>'+btn('duration','Set time')+'</div>'+
+ '<div class="mnote">Use minutes:seconds or whole minutes. Set time stops and resets the clock. Move the TV window to the second screen and double-click it to fill the display. Space starts or pauses the timer. Click or press Esc to leave the single-screen preview.</div>'+
+ '<div class="tvnote"><div class="flex">'+(waiting?'<b>Waiting for a point</b>':'<b>Current comment · '+code(r)+'</b>'+concurControl(id))+(end?'':btn('next','Next point, same speaker'))+'</div><p role="status" id="announcement">'+(waiting?'Post the next speaker’s point below.':votes.has(id)?'Your concurrence is included.':'Concur with this comment or post a new point without restarting the clock.')+'</p><details id="compose"><summary>Post a point from this speaker</summary><label>Topic <select id="pointTopic">'+options(topics,r.t).replace(/<option[^>]*>All topics<\/option>/,'')+'</select></label><label>Reviewed statement for the TV (150 characters maximum)<textarea id="brief" maxlength="150" rows="2"></textarea></label>'+btn('post','Show on TV','','primary')+'<small id="validation" role="alert"></small></details></div>'+
  '<div class="flex"><h2>Meeting record</h2><small class="push">'+votes.size+' you supported · '+floor.length+' comments</small></div>'+
- floor.slice().reverse().map((n,i)=>{let x=find(n);return '<div class="mrow"><div><small>'+code(x)+' · '+topics[x.t]+' · Comment '+(floor.length-i)+'</small> &nbsp; <span class="badge b'+x.s+'">'+states[x.s]+'</span><strong>“'+e(words(x))+'”</strong><div class="flex">'+btn('open','Public Q&A →',n,'link')+btn('edit','Staff desk →',n,'link')+'</div></div><div class="mnumber">'+tally(n)+'<small>concur</small></div>'+concurControl(n)+'</div>'}).join('')+
- '<div class="flex" style="margin-top:18px">'+btn('newpoint','＋ Add a meeting comment','','primary')+'<small>The clerk reviews new comments before they appear here.</small></div>'
+ floor.slice().reverse().map((n,i)=>{let x=find(n);return '<div class="mrow"><div><small>'+code(x)+' · '+topics[x.t]+' · Comment '+(floor.length-i)+'</small> &nbsp; <span class="badge b'+x.s+'">'+states[x.s]+'</span><strong>'+e(said(x))+'</strong>'+(x.summary?'<small>Summary reviewed by clerk</small>':'')+'<div class="flex">'+btn('open','Public Q&A →',n,'link')+btn('edit','Staff desk →',n,'link')+'</div></div><div class="mnumber">'+tally(n)+'<small>concur</small></div>'+concurControl(n)+'</div>'}).join('')+
+ '<p class="mnote">Sample counts include this tab’s selections. They apply to each statement separately. No other devices are connected.</p>'+btn('newpoint','Send a comment for clerk review')
+ paint()
 }
-function startPlay(){
- if(clock){pause();renderMeeting();return}
- clock=setInterval(()=>{
- if(document.hidden)return
- if(--seconds<=0){nextComment();return}
- $('#secs').textContent=seconds;$('#barTime').style.width=seconds/24*100+'%'
- },1000);renderMeeting()
+function postPoint(){
+ const q=$('#brief').value.trim().replace(/\s+/g,' ')
+ if(!q||q.length>150){$('#validation').textContent='Enter 1 to 150 characters.';return}
+ const id=rows.length,t=Number($("#pointTopic").value)
+ rows.unshift({id,t,q,original:q,summary:true,n:0,s:0,team:'Town Clerk',due:'Jan 20',next:'Department response pending.',live:true,history:['Reviewed during public comment'],follow:false,agree:false,a:'',change:''})
+ order.push(id);floor.push(id);waiting=false;renderMeeting()
 }
-function leaveMeeting(){pause();meeting=false;if(location.protocol!=='file:'&&location.hash==='#live')history.replaceState(null,'',location.pathname+location.search)}
+function leaveMeeting(){meeting=false;if(location.protocol!=='file:'&&location.hash==='#live')history.replaceState(null,'',location.pathname+location.search)}
 function enterMeeting(){staff=false;meeting=true;message();draw();if(location.protocol!=='file:'&&location.hash!=='#live')history.replaceState(null,'','#live')}
-
+window.addEventListener('resize',paint)
+window.addEventListener('keydown',keyboard)
+window.addEventListener('pagehide',()=>{if(screenWin&&!screenWin.closed)screenWin.close()})
+document.addEventListener('fullscreenchange',()=>{if(focusTV&&!document.fullscreenElement)closeTV();else paint()})
 function pub(){
 tabs.forEach((b,i)=>b.setAttribute('aria-pressed',mode===i))
 let all=rows.filter(r=>r.live)
@@ -171,7 +294,7 @@ if(!r){$('#staff').innerHTML=html+'<p class="notice">This queue is clear.</p>'+b
 const d=draft(r)
 html+='<div class="staff-grid"><aside>'+items.map(x=>btn('select','<small>'+code(x)+' · '+topics[x.t]+'</small>'+e(x.q),x.id,x===r?'active':'')).join('')+'</aside><div><h3>'+code(r)+' · '+(r.live?'Department review':'Clerk review')+'</h3>'+meter(r.id)+(!r.live?sources(r):'<details><summary>Source comments</summary>'+sources(r)+'</details>')+'<form id="editor">'
 const field=(key,name,req=true)=>'<label>'+name+'<textarea name="'+key+'" maxlength="1200" '+(req?'required':'')+'>'+e(d[key])+'</textarea></label>'
-if(r.fromFloor&&!r.live)html+='<p>Approval also displays the original comment on the Live Meeting board.</p>';if(!r.live)html+=field('q',r.oral?'Suggested combined question · simulated AI draft':'Public wording · review before posting')
+if(r.fromFloor&&!r.live)html+='<p>Approval displays your reviewed wording (up to 150 characters) on the meeting board. The original stays on file.</p>';if(!r.live)html+=field('q',r.fromFloor?'Reviewed point for meeting screen':r.oral?'Suggested combined question · simulated AI draft':'Public wording · review before posting')
 else html+='<p><b>'+e(r.q)+'</b></p>'
 html+='<label>Responsible team<select name="team">'+options(teams,d.team)+'</select></label><label>Response due<input name="due" maxlength="35" required value="'+e(d.due)+'"></label>'
 if(r.live&&r.id===8)html+=btn('sample','Use example staff response',8,'link');if(r.live)html+=field('a','Department response')+'<label>Response status<select name="s">'+options(states,d.s).replace(/<option[^>]*>Awaiting answer<\/option>/,'')+'</select></label>'+field('next','Next step')+field('change','What changed because of this comment? (optional)',false)
@@ -181,9 +304,9 @@ const editor=$('#editor')
 editor.oninput=ev=>{let f=ev.target;d[f.name]=f.tagName==='SELECT'?Number(f.value):f.value;message()}
 editor.onsubmit=ev=>{
 ev.preventDefault()
-if(!d.q.trim()||!d.due.trim()||r.live&&(!d.a.trim()||!d.next.trim())){message('Complete the required fields first.');return}
+if(!r.live&&r.fromFloor&&d.q.trim().length>150){message('Shorten the meeting statement to 150 characters or fewer. The original comment stays on file.');$('#msg').scrollIntoView({block:'nearest'});return}if(!d.q.trim()||!d.due.trim()||r.live&&(!d.a.trim()||!d.next.trim())){message('Complete the required fields first.');return}
 r.team=teams[d.team];r.due=d.due
-if(!r.live){if(r.next==='Staff review pending.')r.next='Department response pending.';r.q=d.q;r.live=true;if(r.fromFloor&&!floor.includes(r.id)){floor.push(r.id);order.push(r.id);seconds=24}r.history.push('Clerk approved and assigned to '+r.team);queue=1;draw();message('Question visible in Public Q&A. Enter the department response below.');focusDesk()}
+if(!r.live){if(r.next==='Staff review pending.')r.next='Department response pending.';r.q=d.q.trim();r.summary=!!r.fromFloor&&r.q!==r.original;r.live=true;if(r.fromFloor&&!floor.includes(r.id)){floor.push(r.id);order.push(r.id);waiting=false;paint()}r.history.push('Clerk approved and assigned to '+r.team);queue=1;draw();message('Question visible in Public Q&A. Enter the department response below.');focusDesk()}
 else{r.a=d.a;r.next=d.next;r.change=d.change;r.s=d.s;r.history.push(r.team+' published a response · '+states[r.s]);show(r.id);message(code(r)+' updated in this preview. No data was sent.')}
 }}
 function focusDesk(){$('#staff h3')?.scrollIntoView({block:'start'})}
@@ -213,18 +336,30 @@ switch(action){
 case 'reset':if(confirm('Clear your demo edits and restore the sample questions?'))location.reload();break
 case 'public':go(0);break
 case 'meeting':enterMeeting();break
-case 'play':startPlay();break
+case 'big':big();break
+case 'pop':pop();break
+case 'post':postPoint();break
+case 'toggle':toggleTime();break
+case 'restore':resetSpeaker();$('#timerStart').focus();break
+case 'speaker':nextSpeaker();break
+case 'duration':{
+ const field=$('#duration'),m=/^(\d{1,5})(?::([0-5]\d))?$/.exec(field.value.trim())
+ let total=m?Number(m[1])*60+Number(m[2]||0):0
+ if(!total){field.setCustomValidity('Use a positive time such as 5:00 or 0:30.');field.reportValidity();field.oninput=()=>field.setCustomValidity('');break}
+ field.setCustomValidity('');limit=total;resetSpeaker();field.value=Math.floor(limit/60)+':'+String(limit%60).padStart(2,'0');$('#timerStart').focus();break}
 case 'next':nextComment();break
-case 'newpoint':go(0);fromFloor=true;ask.hidden=false;message('Meeting comment · Enter a fictional comment. After clerk approval your original words will appear on the meeting board.');similar();ask.elements.question.focus();break
+case 'newpoint':go(0);fromFloor=true;ask.hidden=false;message('Meeting comment · Enter a fictional comment. After clerk approval your reviewed point will appear on the meeting board.');similar();ask.elements.question.focus();break
 case 'concur':{
  if(!meeting||!floor.includes(id))break
  const adding=!votes.has(id)
  if(adding)votes.add(id);else votes.delete(id)
  const match='[data-action="concur"][data-id="'+id+'"]'
  const pos=Array.from(root.querySelectorAll(match)).indexOf(b)
+ const draftText=$('#brief').value,expanded=$('#compose').open,pointTopic=$('#pointTopic').value
  renderMeeting()
+ $('#brief').value=draftText;$('#compose').open=expanded;$('#pointTopic').value=pointTopic
  $('#announcement').textContent=code(r)+(adding?' · Your concurrence was counted.':' · Your concurrence was removed.')
- root.querySelectorAll(match)[Math.max(0,pos)]?.focus({preventScroll:true})
+ if(!ev.detail)root.querySelectorAll(match)[Math.max(0,pos)]?.focus({preventScroll:true})
  break}
 case 'staff':leaveMeeting();staff=true;draw();break
 case 'queue':queue=id;sel=undefined;desk();break
