@@ -235,6 +235,12 @@ function timeOf(e) {
   // so the day survives any timezone. Converted to MT it rendered as a bogus
   // "5:00 AM"/"6:00 AM" on every such card (Norwood's Noel Night, 2026-10-10).
   if (e.pubDate && /T12:00(?::00(?:\.0+)?)?Z$/.test(String(e.pubDate).trim())) return '';
+  // A bare "YYYY-MM-DD" has no time in it. new Date() reads it as UTC midnight,
+  // which is 5:00 PM (6:00 PM in summer) the day before in Mountain Time — so
+  // every Telluride.com event was shown starting at "5:00 PM" whatever its
+  // real hour (The Stews, 3 PM; a film at 8 PM). Found by the source check,
+  // 2027-01-01. Same rule as dateKeyOf: do not convert a value with no time.
+  if (isCalendarDate(e.pubDate)) return '';
   if (e.pubDate) {
     const d = new Date(e.pubDate);
     if (!isNaN(d)) {
@@ -430,4 +436,4 @@ function run(repoRoot) {
 }
 
 if (require.main === module) run();
-module.exports = { buildEventsIndex, run, actSuppressionIndex, isActSuppressed, normTitle, dedupTitle, dedupKeys, dateKeyOf };
+module.exports = { buildEventsIndex, run, actSuppressionIndex, isActSuppressed, normTitle, dedupTitle, dedupKeys, dateKeyOf, timeOf };

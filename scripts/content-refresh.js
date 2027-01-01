@@ -4044,9 +4044,20 @@ function parseICalEvents(icsText) {
     };
     const decode = s => String(s).replace(/\\n/gi, ' ').replace(/\\,/g, ',').replace(/\\;/g, ';').replace(/\\\\/g, '\\');
     const parseDt = raw => {
-      const mm = String(raw).match(/^(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2})(\d{2}))?/);
+      // The feed's times are Mountain wall-clock (DTSTART;TZID=America/Denver).
+      // `new Date(y, m, d, h)` read them in the RUNNER's zone, which is UTC, so
+      // every Ouray County event was stored seven hours early (a 9:00 AM
+      // swearing-in listed at 2:00 AM; found by the source check, 2027-01-01).
+      // A date with no time used to be given a made-up 9 AM; it now carries no
+      // time at all (real times only).
+      const mm = String(raw).match(/^(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2})(\d{2})(Z)?)?/);
       if (!mm) return null;
-      return new Date(+mm[1], +mm[2] - 1, +mm[3], +(mm[4] || 9), +(mm[5] || 0), +(mm[6] || 0));
+      let d;
+      if (mm[4] == null) d = mtMoment(+mm[1], +mm[2] - 1, +mm[3], 12, 0);
+      else if (mm[7]) d = new Date(Date.UTC(+mm[1], +mm[2] - 1, +mm[3], +mm[4], +mm[5], +mm[6]));
+      else d = mtMoment(+mm[1], +mm[2] - 1, +mm[3], +mm[4], +mm[5]);
+      d.hasTime = mm[4] != null;
+      return d;
     };
     const summary = decode(get('SUMMARY'));
     if (!summary) continue;
@@ -4084,7 +4095,7 @@ async function syncOurayCountyEvents() {
     if (startMs < now) continue;
     if (startMs > horizon) continue;
     if (GOV_MEETING_PATTERN_NODE.test(ev.summary)) { skippedGov++; continue; }
-    const key = (ev.uid || ev.summary) + '|' + ev.start.toISOString().slice(0, 10);
+    const key = (ev.uid || ev.summary) + '|' + mtIsoString(ev.start).slice(0, 10);
     if (seen.has(key)) continue;
     seen.add(key);
     let link = ev.url || '';
@@ -4097,7 +4108,9 @@ async function syncOurayCountyEvents() {
       title: ev.summary,
       link,
       description: smartTruncate(ev.description || '', EVENT_DESC_MAX),
-      pubDate: ev.start.toISOString(),
+      // Mountain offset, so the date and the clock both read right downstream;
+      // a date-only entry stays a bare calendar date (no invented hour).
+      pubDate: ev.start.hasTime ? mtIsoString(ev.start) : mtIsoString(ev.start).slice(0, 10),
       source: 'ouraycounty',
       sourceLabel: 'Ouray County',
       category: 'Community Event',

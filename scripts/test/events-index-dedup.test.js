@@ -23,3 +23,11 @@ test('short heads and different days do not merge', () => {
 test('unhyphenated titles keep a single key', () => {
   assert.strictEqual(dedupKeys('Yoga at Hartwell Park', '2026-10-13').length, 1);
 });
+
+test('timeOf: a date-only pubDate has no start time (was a bogus "5:00 PM")', () => {
+  const { timeOf } = require('../build-events-index.js');
+  assert.equal(timeOf({ pubDate: '2027-01-05' }), '');
+  assert.equal(timeOf({ pubDate: '2027-07-05' }), '');
+  assert.equal(timeOf({ pubDate: '2027-01-12T09:00:00-07:00' }), '9:00 AM');
+  assert.equal(timeOf({ pubDate: '2027-01-05', time: '3:00 PM' }), '3:00 PM');
+});
