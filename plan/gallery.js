@@ -104,7 +104,7 @@ const galleries={
   ]
  },
  shandoka:{
-  headline:"Three Ideas for Shandoka",
+  headline:"Three Ideas for Shandoka: Town Design. Smaller Design. Leave it.",
   kicker:"Mahoney Drive · Black Bear Road",
   intro:"Compare a shallow parking structure topped by a neighborhood park with the Town’s larger parking and housing complex.",
   hero:["shandoka-birdseye-river","town-lotl-lt-overview"],
