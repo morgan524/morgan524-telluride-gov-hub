@@ -145,4 +145,11 @@ test('doors vs. show time is not a time error', () => {
   const at = (time) => sv.confirmMismatch('time', { pageStartTime: '6:00 PM', evidence }, [{ date: '2027-01-05', time }], '2027-01-05');
   assert.equal(at('7:00 PM'), false);
   assert.equal(at('5:00 PM'), true);
+  // the model may quote only the page's "Time 6pm" field (2027-01-01 SHOW Bar)
+  const page = 'free to the community. ' + evidence + ' The free music series dates include: The Details Time 6pm';
+  const bare = (time, text) => sv.confirmMismatch('time', { pageStartTime: '6:00 PM', evidence: 'Time\n6pm' },
+    [{ date: '2027-01-05', time }], '2027-01-05', text);
+  assert.equal(bare('7:00 PM', page), false);
+  assert.equal(bare('5:00 PM', page), true);
+  assert.equal(bare('7:00 PM', 'The Show Bar Time 6pm'), true);
 });

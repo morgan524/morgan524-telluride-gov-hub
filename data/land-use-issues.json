@@ -544,7 +544,7 @@
     }
   },
   "code": {
-    "lastUpdated": "2026-07-19",
+    "lastUpdated": "2027-01-01",
     "label": "Code Changes & Accelerated Review",
     "heroImage": "/assets/ssr/SMC-Housing-Code-Update-infographic.jpg",
     "heroAlt": "San Miguel County Housing Code Update infographic showing Phase 1 Project Foundation (Fall/Winter 2025), Phase 2 Issue Identification & Analysis (Spring 2026), and Phase 3 Final Audit Report and Code Drafting (Summer 2026).",
@@ -555,7 +555,7 @@
     "legalIssuesSub": "Specific places where the County's April 8 LUCA Draft removed or weakened SSR-recommended limits on the Accelerated Housing Review process.",
     "intro": "Code reform is often where the biggest long-term land-use changes happen, because one ordinance can affect every future project, not just one site, for better or worse. The most active local example right now is the San Miguel County Housing Code Update, a 15-month land use code audit being shaped by an appointed Stakeholder Strategic Roundtable (SSR).",
     "statusTitle": "The Final Code Audit Report is out -- the first full picture of the proposed Land Use Code changes.",
-    "statusCopy": "San Miguel County is undertaking a comprehensive land use code audit (June 2025 -- Sept 2026) funded by a Colorado Proposition 123 Local Planning Capacity Grant. The Stakeholder Strategic Roundtable (SSR) -- a mix of County staff, planning commissioners, school and housing officials, and 12 appointed community members -- meets monthly to review existing housing policies and shape draft amendments. The County notes this work also positions it for Proposition 123 \"Fast Track Approval\" funding, but does NOT satisfy SB24-174, which still requires a separate Housing Action Plan by January 1, 2028. If review timelines shorten or approval standards shift through this code audit, the practical balance between faster housing production and meaningful public review, environmental protection, and growth management changes for years to come.",
+    "statusCopy": "San Miguel County is undertaking a comprehensive land use code audit (June 2025 -- Sept 2026) funded by a Colorado Proposition 123 Local Planning Capacity Grant. The Stakeholder Strategic Roundtable (SSR) -- a mix of County staff, planning commissioners, school and housing officials, and 12 appointed community members -- meets monthly to review existing housing policies and shape draft amendments. The County notes this work also positions it for Proposition 123 \"Fast Track Approval\" funding, but does NOT satisfy SB24-174, which still requires a separate Housing Action Plan by January 1, 2028. If review timelines shorten or approval standards shift through this code audit, the practical balance between faster housing production and meaningful public review, environmental protection, and growth management changes for years to come. The County has hired Jim Campbell as its new Planning Director. Campbell is due to start the second week of January 2027.",
     "nextStep": "Read the Final Code Audit Report (public draft, July 2026) on the County project page -- it contains the actual proposed code amendments, zone by zone. The SSR meets again July 27. Comments go to housingupdate@sanmiguelcountyco.gov before the Planning Commission and BOCC take up adoption this fall.",
     "controversyUpdate": {
       "date": "May 14, 2026",
@@ -662,6 +662,12 @@
         "date": "Winter 2026",
         "title": "Adoption process for the final code amendments",
         "copy": "The County moves to formal adoption of the updated land use code, completing the 15-month process. Adopted text -- not the summary -- is what governs every future application.",
+        "future": true
+      },
+      {
+        "date": "May 1, 2027",
+        "title": "County housing mitigation gap fee set to rise to $1,205 per square foot",
+        "copy": "The gap fee, one part of the county's Employee Housing Impact Mitigation Fee on new homes, is scheduled to go from $1,112 to $1,205 per square foot, about 8%, under the yearly update. Separately, the BOCC holds a public hearing January 6, 2027 on a code amendment that would raise the exemption from 2,000 to 2,500 square feet and lower the mitigation rate for homes under 8,500 square feet. The Planning Commission recommended the amendment December 10.",
         "future": true
       }
     ],
