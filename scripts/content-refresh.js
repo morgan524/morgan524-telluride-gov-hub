@@ -4344,7 +4344,11 @@ async function syncKotoCommunityEvents() {
 // rather than JSON, so we parse it with regex. Each event's detail
 // page has an og:image we fetch for the card photo.
 
-const WILKINSON_API = 'https://telluridelibrary.libcal.com/api_events.php?cid=19928&days=30';
+// `m=month` is the coming month; `l` lifts the default 50-event cap (about two
+// weeks of this calendar). The old `days=30` parameter is ignored by LibCal,
+// which then returns TODAY only — so the site never had more than one day of
+// library events, and none at all on a day the library was closed (2027-01-01).
+const WILKINSON_API = 'https://telluridelibrary.libcal.com/api_events.php?cid=19928&m=month&l=200';
 
 function parseWilkinsonHtml(html) {
   const events = [];
@@ -6938,12 +6942,28 @@ function parseMVWhenText(whenText, fromMs, toMs) {
     // only series to May–Oct. "Winter" text is left alone — those pages carry
     // a real date range ("November 26, 2026 to April 4, 2027").
     const summerOnly = /\bsummer\b/i.test(text) && !/\bwinter\b/i.test(text);
+    // "Tuesdays in August" (the Eco-Grief Workshop) meets only in the month it
+    // names. Ignoring that put an August 2026 series on every Tuesday of
+    // January 2027. Reads "in August", "in June and July", "in June-August".
+    const monthName = '(january|february|march|april|may|june|july|august|september|october|november|december)';
+    const scoped = new RegExp(`\\b(?:in|during|throughout)\\s+${monthName}\\b(?:\\s*(-|–|—|to|through|and|&)\\s*${monthName}\\b)?`, 'i').exec(text);
+    let months = null;
+    if (scoped) {
+      const num = (name) => new Date(`${name} 1, 2000`).getMonth();
+      months = [num(scoped[1])];
+      if (scoped[3]) {
+        const last = num(scoped[3]);
+        if (/and|&/i.test(scoped[2])) months.push(last);
+        else for (let m = months[0]; m !== last;) { m = (m + 1) % 12; months.push(m); }
+      }
+    }
     const cur = new Date(fromMs);
     // Advance to first matching weekday
     while (cur.getDay() !== weekday) cur.setDate(cur.getDate() + 1);
     cur.setHours(12, 0, 0, 0);
     while (cur.getTime() <= toMs) {
-      if (!summerOnly || (cur.getMonth() >= 4 && cur.getMonth() <= 9)) dates.push(new Date(cur));
+      const inSeason = !summerOnly || (cur.getMonth() >= 4 && cur.getMonth() <= 9);
+      if (inSeason && (!months || months.includes(cur.getMonth()))) dates.push(new Date(cur));
       cur.setDate(cur.getDate() + 7);
     }
     return dates;
