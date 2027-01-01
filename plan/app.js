@@ -122,25 +122,6 @@ function gallerySection(){
 
 // Maximum Parking Alternative (601-space study): hidden 2026-12-21 at Morgan's request ("we do not need that much parking"). Kept intact; set to true to restore the section and its jump link.
 const SHOW_MAX_PARKING=false;
-function levelDownSection(){
- if(currentSite!=="shandoka")return "";
- const credit="Livable Telluride · independent concept study, Dec. 21, 2026 · test fit of marked stalls and rough cost ranges, not engineered, certified or bid";
- const sheets=[["shandoka-upper","Upper level · 186 spaces","Unchanged from the Livable Telluride design"],["shandoka-leveldown-lower","Lower level · 192 spaces","Twelve stalls come out for the ramp down · sheet S-04L"],["shandoka-leveldown-third","Third level · 196 spaces","New level below the garage, same rows and columns · sheet S-03L"],["shandoka-leveldown-section","Section and ramp profile","Three levels under the park, with the water table · sheet S-06L"]];
- const stats=[["574","marked spaces","184 more than the 390 in the Livable Telluride design"],["0","tandem spaces","Every space can be used without moving another car"],["14 ft","below the water table","The Town’s packet puts groundwater less than 5 ft down"],["$159,000–208,000","per added space","Rough range, against $68,000–84,000 for the design as drawn"]];
- const rows=[["Upper level","186","186"],["Lower level","204","192"],["Third level, below","None","196"]];
- const cost=[["Upper level","Raised deck, plus the roof deck that carries the park","186","$16.4–20.2M","$89,000–109,000"],["Lower level","Shallow cut to 5 ft, foundations, walls, slab","204","$10.2–12.6M","$50,000–62,000"],["Third level, below","Deeper dig, water control, thick base slab, a new structural floor, stronger walls, ramp and systems","184 net","$29.3–38.2M","$159,000–208,000"]];
- return `<section class="section" id="level-down"><div class="section-heading"><div><p class="eyebrow">Livable Telluride · alternative study</p><h2>One Level Down Option</h2></div><p>What would it take to add parking without giving up the rooftop park?</p></div>
- <article class="maxpark-card proposal-our"><p class="maxpark-lead">The Livable Telluride design has 390 marked spaces on two levels under a rooftop park. This study keeps the park and everything above ground, and adds a third parking level underneath. It gains 184 spaces, none of them tandem. It also puts the garage about 14 ft into the groundwater, which is where most of the cost comes from. It is a test fit, not the proposed design.</p>
- <div class="maxpark-stats">${stats.map(([v,l,w])=>`<div class="maxpark-stat"><b${v.length>8?' style="font-size:23px"':""}>${v}</b><span>${l}</span><small>${w}</small></div>`).join("")}</div>
- <div class="density-scroll"><table class="density-table"><thead><tr><th>Level</th><th>Livable Telluride design</th><th>One level down option</th></tr></thead><tbody>${rows.map(r=>`<tr><th>${r[0]}</th><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("")}<tr><th>Total</th><td><b>390</b></td><td><b>574</b></td></tr></tbody></table></div>
- <div class="maxpark-sheets">${sheets.map(([f,t,d])=>`<button class="render-tile sheet-tile" data-image="${f}" data-caption="${esc("One Level Down Option: "+t)}" data-credit="${esc(credit)}" aria-label="Enlarge ${esc(t)}"><div class="render-image"><img src="assets/thumbs/${f}.jpg" loading="lazy" alt="${esc(t)}"><span class="render-expand" aria-hidden="true">⤢</span></div><div class="render-title"><b>${t}</b><small>${d}</small></div></button>`).join("")}</div>
- <h3 class="maxpark-h">Rough cost per space, level by level</h3>
- <div class="density-scroll"><table class="density-table"><thead><tr><th>Level</th><th>What the money buys</th><th>Spaces</th><th>Rough cost</th><th>Per space</th></tr></thead><tbody>${cost.map(r=>`<tr><th>${r[0]}</th><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td><b>${r[4]}</b></td></tr>`).join("")}<tr><th>All three levels</th><td>Garage only</td><td><b>574</b></td><td><b>$55.9–70.9M</b></td><td><b>$98,000–124,000</b></td></tr></tbody></table></div>
- <p class="agreement-note"><b>The third level costs about as much as the first two together.</b> It would roughly double the garage cost to add 47% more spaces. With it, the average cost per space lands at about the same range as the Town’s deeper 890-space garage, $100,000–126,000.</p>
- <h3 class="maxpark-h">What is not known</h3>
- <ul class="maxpark-list"><li><b>The water.</b> No seasonal groundwater depth or soil data went into this. Engineering work nearby modeled very large inflows for deep basements. A geotechnical report could move these figures a long way in either direction.</li><li><b>Whether it is allowed.</b> Part of the lot is in the flood zone. The rules for parking below the flood level have not been checked.</li><li><b>Running cost.</b> Permanent pumps and ventilation fans run for the life of the building. That cost is not in the table.</li><li><b>The layout.</b> Exit distances, accessible stalls, ventilation and ramp headroom are unchecked. The count could change.</li></ul>
- <p class="card-source">${credit}. The first two levels split the page’s existing $26.7–32.7M garage estimate by structure. The third level is built up from typical unit costs with a mountain-town allowance. Hard construction cost only. Click a drawing to enlarge it.</p></article></section>`;
-}
 function maxParkingSection(){
  if(currentSite!=="shandoka")return "";
  const credit="Livable Telluride · independent concept study, Dec. 20, 2026 · test fit of marked stalls, not engineered or certified";
@@ -214,13 +195,13 @@ function compare(){
  ${aerialSection()}
  ${planDownloads()}
  ${newsletterSection()}
- ${currentSite==="shandoka"?"":`<nav class="jump-nav" aria-label="On this page">${currentSite==="carhenge"?`<a href="#overview">Overview</a>`:""}<a href="#gallery">Renderings & drawings</a><a href="#cost-engineering">Costs & buildability</a><a href="#review-status">Town review status</a><a href="${discussionForumUrl(currentSite,"all")}">Community discussion</a>${currentSite==="shandoka"?(SHOW_MAX_PARKING?`<a href="#max-parking">Maximum parking alternative</a>`:"")+`<a href="#level-down">One level down option</a>`:""}</nav>`}
+ ${currentSite==="shandoka"?"":`<nav class="jump-nav" aria-label="On this page">${currentSite==="carhenge"?`<a href="#overview">Overview</a>`:""}<a href="#gallery">Renderings & drawings</a><a href="#cost-engineering">Costs & buildability</a><a href="#review-status">Town review status</a><a href="${discussionForumUrl(currentSite,"all")}">Community discussion</a>${currentSite==="shandoka"?(SHOW_MAX_PARKING?`<a href="#max-parking">Maximum parking alternative</a>`:""):""}</nav>`}
  ${costStrip()}
  ${currentSite==="carhenge"?`<div class="hero-compare" id="overview">${heroCard("our",g.hero[0])}${heroCard("town",g.hero[1])}</div>
  <p class="visual-note">Both images are illustrative renders by Livable Telluride. The Town image shows the Town’s Dec. 16, 2026 design and is not a Town exhibit. Scale and placement are approximate.</p>`:""}
  ${gallerySection()}
  ${currentSite==="shandoka"?"":`<section class="section" id="cost-engineering"><div class="section-heading"><h2>Costs & buildability</h2><p>Independent planning scenarios, not Town contractor estimates or approved budgets. Cost ranges show the upper half of each modeled range.</p></div><div class="analysis-grid">${chart(c)}${engineering(c)}</div></section>`}
- ${SHOW_MAX_PARKING?maxParkingSection():""}${levelDownSection()}${reviewStatus()}${projectSources()}`;
+ ${SHOW_MAX_PARKING?maxParkingSection():""}${reviewStatus()}${projectSources()}`;
 }
 function reviewStatus(){
  const car=currentSite==="carhenge";
