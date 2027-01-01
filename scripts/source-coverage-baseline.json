@@ -1,20 +1,35 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2027-01-01",
   "items": {
     "telluride:summaries": {
       "level": "YELLOW",
       "since": "2026-09-29",
-      "what": "Town of Telluride: 3 meeting(s) this week have an agenda but no summary"
+      "what": "Town of Telluride: 1 meeting(s) this week have an agenda but no summary"
     },
     "county:summaries": {
       "level": "YELLOW",
       "since": "2026-12-02",
       "what": "San Miguel County: 1 meeting(s) this week have an agenda but no summary"
     },
-    "telluride:probe-cap": {
-      "level": "YELLOW",
-      "since": "2026-12-02",
-      "what": "telluride: API returned exactly 20 items — check for a silent page cap"
+    "fire:probe-match": {
+      "level": "RED",
+      "since": "2027-01-01",
+      "what": "fire: listing page no longer matches /Agenda[^\"]*\\.pdf/"
+    },
+    "med:probe-match": {
+      "level": "RED",
+      "since": "2027-01-01",
+      "what": "med: listing page no longer matches /Agenda\\.pdf/"
+    },
+    "norwood:probe-match": {
+      "level": "RED",
+      "since": "2027-01-01",
+      "what": "norwood: listing page no longer matches /Agenda attachment for/"
+    },
+    "airport:probe-http": {
+      "level": "RED",
+      "since": "2027-01-01",
+      "what": "airport: listing HTTP 403"
     },
     "recaps:freshness": {
       "level": "YELLOW",
