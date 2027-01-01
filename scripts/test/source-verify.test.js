@@ -114,5 +114,11 @@ test('confirmMismatch: a model "mismatch" must survive the arithmetic', () => {
   assert.equal(sv.confirmMismatch('time', { pageStartTime: '5:00 PM' }, L, '2027-01-02'), false);
   assert.equal(sv.confirmMismatch('time', { pageStartTime: '3:00 PM' }, L, '2027-01-02'), true);
   assert.equal(sv.confirmMismatch('time', { pageStartTime: '7:30 PM' }, [{ date: '2027-01-02', time: '' }], '2027-01-02'), false);
-  assert.equal(sv.confirmMismatch('venue', {}, L, '2027-01-02'), true);
+  // an exhibit that opened earlier with no end date is unconfirmed, not an error
+  assert.equal(sv.confirmMismatch('date', { pageStartDate: '2026-12-04', pageEndDate: '' }, L, '2027-01-02'), 'soft');
+  // venue: the same place with more detail is not a mismatch; a town-only listing proves nothing
+  const V = [{ date: '2027-01-06', location: 'Wilkinson Public Library, Telluride' }];
+  assert.equal(sv.confirmMismatch('venue', {}, V, '2027-01-06', 'Wilkinson Public Library 100 West Pacific Ave'), false);
+  assert.equal(sv.confirmMismatch('venue', {}, V, '2027-01-06', 'Held at the Sheridan Opera House'), true);
+  assert.equal(sv.confirmMismatch('venue', {}, [{ date: '2027-01-06', location: 'Mountain Village, CO' }], '2027-01-06', 'SHOW Bar'), false);
 });

@@ -77,18 +77,33 @@ function clockMinutes(str) {
 // page time where we publish none).
 //   date: real only if the page's own start/end dates exclude every date we list.
 //   time: real only if we publish a time AND it differs from the page's by 15+ minutes.
-function confirmMismatch(verdict, answer, listings, when) {
+function confirmMismatch(verdict, answer, listings, when, pageText) {
   if (verdict === 'date') {
     const start = String(answer.pageStartDate || '').slice(0, 10);
     const end = String(answer.pageEndDate || '').slice(0, 10) || start;
     if (!/^\d{4}-\d{2}-\d{2}$/.test(start)) return false;               // page date not pinned down
-    return !listings.some(l => l.date >= start && l.date <= end);
+    if (listings.some(l => l.date >= start && l.date <= end)) return false;
+    // An opening date before ours with no end date is usually an exhibit or a
+    // run still going: unconfirmed, not an error.
+    if (!String(answer.pageEndDate || '').trim() && listings.every(l => l.date > start)) return 'soft';
+    return true;
   }
   if (verdict === 'time') {
     const ours = clockMinutes((listings.find(l => l.date === when) || listings[0]).time);
     const theirs = clockMinutes(answer.pageStartTime);
     if (ours == null || theirs == null) return false;                     // we list no time, or theirs is unclear
     return Math.abs(ours - theirs) >= 15;
+  }
+  if (verdict === 'venue') {
+    //   venue: real only if the distinctive words of OUR venue are nowhere on
+    //   the page. "Wilkinson Public Library" vs the same library with its
+    //   street address is the same place. A town-only listing proves nothing.
+    const ours = (listings.find(l => l.date === when) || listings[0]).location || '';
+    const generic = /^(the|and|room|center|centre|hall|house|building|street|avenue|blvd|road|telluride|mountain|village|ridgway|ouray|norwood|colorado|community|public|north|south|east|west)$/;
+    const words = squash(ours).replace(/[^a-z0-9 ]/g, ' ').split(' ').filter(w => w.length >= 4 && !generic.test(w) && !/^\d+$/.test(w));
+    if (!words.length) return false;
+    const page = squash(pageText);
+    return !words.some(w => page.includes(w));
   }
   return true;
 }
@@ -269,9 +284,10 @@ async function checkEventSources(ctx, add, opts = {}) {
       const g = item.group;
       const proven = quoteFound(a.evidence, item.page);
       const when = a.date || g.listings[0].date;
-      if (!confirmMismatch(v, a, g.listings, when)) { counts.ok++; continue; }
+      const real = confirmMismatch(v, a, g.listings, when, item.page);
+      if (!real) { counts.ok++; continue; }
       // Unproven, or the page simply no longer shows it: one rolled-up line, not a finding each.
-      if (!proven || v === 'not_found') {
+      if (!proven || v === 'not_found' || real === 'soft') {
         soft.push(`"${g.title}" on ${when} — ${v === 'not_found' ? 'page no longer shows it' : v + ' may differ (no quote found)'}: ${g.href}`);
         continue;
       }
