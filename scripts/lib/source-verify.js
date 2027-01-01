@@ -100,6 +100,12 @@ function confirmMismatch(verdict, answer, listings, when, pageText, occurrences 
     if (occurrences.some(o => o.date === when && o.minutes === ours)) return false;
     // "Bar Opens 6pm, Live Music 7-8:30pm": we list the show, not the doors.
     if (/\b(doors?|bar|opens?)\b/i.test(answer.evidence || '') && quotedStartTimes(answer.evidence).includes(ours)) return false;
+    // Same, when the model quoted only the page's bare "Time 6pm" field: the
+    // page itself says 6 is when doors or the bar open and ours is the show.
+    for (const m of String(pageText || '').matchAll(/\b(?:doors?(?:\s+opens?)?|bar\s+opens?)(?:\s+at)?[\s:]*\d[^\n]{0,60}/gi)) {
+      const [opens, ...later] = quotedStartTimes(m[0]);
+      if (opens === theirs && later.includes(ours)) return false;
+    }
     return Math.abs(ours - theirs) >= 15;
   }
   if (verdict === 'venue') {
