@@ -56,7 +56,7 @@ const COUNTY_CIVICCLERK_AGENDA_FILES = {
   919:  1705,  // Planning Commission May 14 2026
 };
 
-const COUNTY_CACHE_DATE = '2026-12-31';
+const COUNTY_CACHE_DATE = '2027-01-01';
 
 const COUNTY_CACHED_DATA = [
   {
@@ -121,7 +121,9 @@ const COUNTY_CACHED_DATA = [
     type: "bocc",
     location: "333 West Colorado Ave, 3rd floor, Telluride, CO 81435",
     civicClerkId: 1122,
-    note: null
+    note: null,
+    packetUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1122/files/agenda/2127",
+    agendaUrl: "https://sanmiguelcoco.portal.civicclerk.com/event/1122/files/agenda/2126"
   },
   {
     date: "January 7, 2027",
@@ -290,17 +292,9 @@ const COUNTY_CACHED_DATA = [
 
 const SMART_BOARD_URL = 'https://smarttelluride.colorado.gov/board-meetings';
 
-const SMART_CACHE_DATE = '2026-12-31';
+const SMART_CACHE_DATE = '2027-01-01';
 
 const SMART_CACHED_DATA = [
-  {
-    date: "December 10, 2026",
-    time: "4:00 PM",
-    title: "SMART Board of Directors",
-    location: "SMART Office, Lawson Hill (also virtual — see agenda)",
-    agendaUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART_Board_Special_Meeting_Agenda_December_7th_2026.pdf",
-    packetUrl: "https://smarttelluride.colorado.gov/sites/g/files/lrnvjt2346/files/documents/SMART-Board-Packet_December-10-2026.pdf"
-  },
   {
     date: "January 14, 2027",
     time: "4:00 PM",
@@ -313,7 +307,7 @@ const SMART_CACHED_DATA = [
 
 const TMVOA_URL = 'https://tmvoa.org/meetings-events/meeting-materials/';
 
-const TMVOA_CACHE_DATE = '2026-12-31';
+const TMVOA_CACHE_DATE = '2027-01-01';
 
 // TMVOA (Telluride Mountain Village Owners Association) — a private HOA, not
 // a government body, but its Gondola Leadership/Subcommittee meetings and
@@ -408,7 +402,7 @@ const MV_TC_URL = 'https://townofmountainvillage.com/government/town-council/tow
 
 const MV_DRB_URL = 'https://townofmountainvillage.com/business/planning/design-review-board/';
 
-const MV_CACHE_DATE = '2026-12-31';
+const MV_CACHE_DATE = '2027-01-01';
 
 const MV_CACHED_DATA = [
   {
@@ -480,7 +474,7 @@ const MV_CACHED_DATA = [
 
 const SCHOOL_BOARD_URL = 'https://www.tellurideschool.org/agendasandminutes';
 
-const SCHOOL_CACHE_DATE = '2026-12-31';
+const SCHOOL_CACHE_DATE = '2027-01-01';
 
 const SCHOOL_CACHED_DATA = [
   {
@@ -634,7 +628,7 @@ const SCHOOL_CACHED_DATA = [
 
 const FIRE_BOARD_URL = 'https://www.telluridefire.com/board-meetings';
 
-const FIRE_CACHE_DATE = '2026-12-31';
+const FIRE_CACHE_DATE = '2027-01-01';
 
 const FIRE_CACHED_DATA = [
   {
@@ -661,7 +655,7 @@ const FIRE_CACHED_DATA = [
 
 const MED_BOARD_URL = 'https://www.tellmed.org/board-meetings';
 
-const MED_CACHE_DATE = '2026-12-31';
+const MED_CACHE_DATE = '2027-01-01';
 
 const MED_CACHED_DATA = [
   {
@@ -703,7 +697,7 @@ const NORWOOD_NWC_URL = 'https://www.norwoodtown.com/nwc-meetings';
 
 const NORWOOD_SAN_URL = 'https://www.norwoodtown.com/norwood-sanitation-district-meeting';
 
-const NORWOOD_CACHE_DATE = '2026-12-31';
+const NORWOOD_CACHE_DATE = '2027-01-01';
 
 const NORWOOD_CACHED_DATA = [
   {
@@ -772,7 +766,7 @@ const OPHIR_GA_URL = 'https://townofophir.colorado.gov/general-assembly-2';
 
 const OPHIR_PZ_URL = 'https://townofophir.colorado.gov/planning-and-zoning';
 
-const OPHIR_CACHE_DATE = '2026-12-31';
+const OPHIR_CACHE_DATE = '2027-01-01';
 
 const OPHIR_CACHED_DATA = [
   {
@@ -1067,10 +1061,30 @@ const OURAY_CITY_CACHED_DATA = [
     boardbookId: 779022,
     agendaUrl: "https://meetings.boardbook.org/Public/Agenda/2503?meeting=779022",
     packetUrl: "https://meetings.boardbook.org/Public/DownloadAgenda/2503?meeting=779022"
+  },
+  {
+    date: "January 4, 2027",
+    time: "3:30 PM",
+    title: "Ouray City Council Work Session",
+    board: "council",
+    location: "Ouray Community Center, 320 6th Ave, Ouray, CO 81427",
+    boardbookId: 784326,
+    agendaUrl: "https://meetings.boardbook.org/Public/Agenda/2503?meeting=784326",
+    packetUrl: "https://meetings.boardbook.org/Public/DownloadAgenda/2503?meeting=784326"
+  },
+  {
+    date: "January 4, 2027",
+    time: "5:30 PM",
+    title: "Ouray City Council Regular Meeting",
+    board: "council",
+    location: "Ouray Community Center, 320 6th Ave, Ouray, CO 81427",
+    boardbookId: 783563,
+    agendaUrl: "https://meetings.boardbook.org/Public/Agenda/2503?meeting=783563",
+    packetUrl: "https://meetings.boardbook.org/Public/DownloadAgenda/2503?meeting=783563"
   }
 ];
 
-const RIDGWAY_CACHE_DATE = '2026-12-31';
+const RIDGWAY_CACHE_DATE = '2027-01-01';
 
 // Ridgway meeting stubs. Town Council = 2nd Wednesday @ 6:00 PM; Planning
 // Commission = 3rd Wednesday @ 5:30 PM. The agenda/packet PDF for each date is
@@ -1117,7 +1131,7 @@ const TOWN_CIVICWEB_IDS = {
 
 const TELLURIDE_HARC_URL = 'https://telluride.gov/100/Historic-and-Architectural-Review-Commis';
 
-const TELLURIDE_CACHE_DATE = '2026-12-31';
+const TELLURIDE_CACHE_DATE = '2027-01-01';
 
 const TELLURIDE_CACHED_DATA = [
   {
@@ -1196,7 +1210,7 @@ const TELLURIDE_CACHED_DATA = [
 
 const AIRPORT_BOARD_URL = 'https://tellurideairport.com/traa-board-information/';
 
-const AIRPORT_CACHE_DATE = '2026-12-31';
+const AIRPORT_CACHE_DATE = '2027-01-01';
 
 const AIRPORT_CACHED_DATA = [
   {

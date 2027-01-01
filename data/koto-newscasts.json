@@ -1,5 +1,13 @@
 [
   {
+    "title": "Newscast 12-31-26",
+    "source": "KOTO Community Radio",
+    "date": "January 1, 2027",
+    "newsTopic": "arts-culture",
+    "copy": "West End Roundup with the San Miguel Basin Forum; Sandhill Cranes Flock to Delta; A Look Back: Cowboy Heritage and Poetry Shine in the West End",
+    "href": "https://koto.org/news/newscast-12-31-26/"
+  },
+  {
     "title": "Newscast 12-30-26",
     "source": "KOTO Community Radio",
     "date": "December 31, 2026",
@@ -38,13 +46,5 @@
     "newsTopic": "government",
     "copy": "Hospital District Terminates Potential Partnership with CommonSpirit; County Commissioner Lance Waring Bids Farewell; Telluride School District Searches for New Superintendent",
     "href": "https://koto.org/news/newscast-12-18-26/"
-  },
-  {
-    "title": "Newscast 12-17-26",
-    "source": "KOTO Community Radio",
-    "date": "December 18, 2026",
-    "newsTopic": "government",
-    "copy": "Norwood Approves 2027 Budget; West End Roundup with the San Miguel Basin Forum; A Shrink and a Shaman Walk into a Bar",
-    "href": "https://koto.org/news/newscast-12-17-26/"
   }
 ]

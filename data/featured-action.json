@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-31T21:19:10.106Z",
+ "generated": "2027-01-01T06:05:23.870Z",
  "pinned": false,
- "topic": "norwoodwater",
- "topicLabel": "Norwood Water",
- "headline": "Norwood Water goes before Norwood Water Commission Meeting on Tuesday, January 12",
- "blurb": "The January 12 Norwood Water Commission agenda hasn't been posted yet.",
+ "topic": "code",
+ "topicLabel": "Code Changes & Accelerated Review",
+ "headline": "Code Changes & Accelerated Review goes before Board of County Commissioners Meeting on Wednesday, January 6",
+ "blurb": "The biggest item is a public hearing on a Land Use Code amendment to the Employee Housing Impact Fee and Mitigation requirements — a code change that sets the terms under which development must offset its pressure on the local workforce housing supply.",
  "images": [],
  "deepDive": {
-  "label": "Norwood Water",
-  "href": "/deep-dive-norwoodwater.html"
+  "label": "Code Changes & Accelerated Review",
+  "href": "/deep-dive-code.html"
  },
  "meeting": {
-  "title": "Norwood Water Commission Meeting",
-  "sourceLabel": "Town of Norwood",
-  "date": "2027-01-12",
-  "humanDate": "Tuesday, January 12",
-  "time": "",
-  "location": "1670 Naturita St, Norwood CO 81423",
-  "agendaUrl": "",
-  "hasAgenda": false,
-  "packetUrl": "",
-  "link": "https://www.norwoodtown.com/nwc-meetings",
-  "zoomLink": "",
-  "livestream": ""
+  "title": "Board of County Commissioners Meeting",
+  "sourceLabel": "San Miguel County",
+  "date": "2027-01-06",
+  "humanDate": "Wednesday, January 6",
+  "time": "9:30 AM",
+  "location": "333 West Colorado Ave, 3rd floor, Telluride, CO 81435",
+  "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1122/files/agenda/2126",
+  "hasAgenda": true,
+  "packetUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1122/files/agenda/2127",
+  "link": "https://sanmiguelcoco.portal.civicclerk.com/event/1122/files/agenda/2126",
+  "zoomLink": "https://us02web.zoom.us/meeting/register/u8TZb6hdRzKdQnhWGbQpzA",
+  "livestream": "https://www.youtube.com/@sanmiguelcountyco/streams"
  }
 }

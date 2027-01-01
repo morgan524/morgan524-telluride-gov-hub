@@ -61,7 +61,9 @@
     "type": "bocc",
     "location": "333 West Colorado Ave, 3rd floor, Telluride, CO 81435",
     "civicClerkId": 1122,
-    "note": null
+    "note": null,
+    "packetUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1122/files/agenda/2127",
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1122/files/agenda/2126"
   },
   {
     "date": "January 7, 2027",

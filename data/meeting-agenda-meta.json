@@ -318,11 +318,17 @@
   },
   "county|2027-01-06|Board of County Commissioners Meeting": {
     "sv": 4,
-    "ph": "a12dfd2ce826475e"
+    "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1122/files/agenda/2126",
+    "zoomUrl": "https://us02web.zoom.us/meeting/register/u8TZb6hdRzKdQnhWGbQpzA",
+    "meetingId": "863 1391 3382",
+    "passcode": "108817",
+    "phone": "719-359-4580"
   },
   "mv|2027-01-07|Design Review Board": {
     "sv": 4,
-    "ph": "b858cb282617fb09"
+    "agendaUrl": "https://townofmountainvillage.com/site/assets/files/50513/january_7-_2027_design_review_board_meeting_agenda.pdf",
+    "zoomUrl": "https://us06web.zoom.us/j/81868696984?pwd=JhPZNjqJoMbd3aRfQmLpUPjYlONoB7.1",
+    "meetingId": "818 6869 6984"
   },
   "telluride|2026-12-14|Ecology Commission Work Session - Dec 14 2026": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8419",
@@ -388,7 +394,7 @@
   "telluride|2027-01-12|Town Council - Jan 12 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8330",
     "sv": 4,
-    "ph": "a3abcdff82cb3f5b"
+    "ph": "4e2d837e7ae0d76c"
   },
   "norwood|2027-01-13|Board of Trustees Meeting": {
     "sv": 4,
@@ -429,7 +435,7 @@
   "telluride|2027-01-12|Telluride Housing Authority - Jan 12 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8451",
     "sv": 4,
-    "ph": "006c9216b66c20d6"
+    "ph": "bbd2423007e929f4"
   },
   "norwood|2026-12-21|Planning and Zoning Commission 12.21.2026 P&amp;Z BOA Metting Cancelled Meeting": {
     "agendaUrl": "https://www.norwoodtown.com/files/bfe769a7e/12.17.2026+P%26Z+BOA+Agenda+-+Cancel.docx",
@@ -474,17 +480,17 @@
   "telluride|2027-01-20|Parks & Recreation Commission - Jan 20 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8439",
     "sv": 4,
-    "ph": "d76efecd71d0d9bc"
+    "ph": "65c5dbdf65878188"
   },
   "telluride|2027-01-20|Historic & Architectural Review Commission - Jan 20 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8436",
     "sv": 4,
-    "ph": "68883fc2ae2d2472"
+    "ph": "2e7a6847ddc857f7"
   },
   "telluride|2027-01-20|Historic & Architectural Review Commission Chair - Jan 20 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8437",
     "sv": 4,
-    "ph": "ca50956a2469180f"
+    "ph": "b7a8ad66729183c1"
   },
   "county|2027-01-20|Board of County Commissioners Meeting": {
     "sv": 4,
@@ -505,12 +511,12 @@
   "telluride|2027-01-27|Historic & Architectural Review Commission - Jan 27 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8395",
     "sv": 4,
-    "ph": "ce3faa0af71a7497"
+    "ph": "038b8bc06db39ced"
   },
   "telluride|2027-01-27|Historic & Architectural Review Commission Chair - Jan 27 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8394",
     "sv": 4,
-    "ph": "d0f2dddc44c20c92"
+    "ph": "e58f365b10c81207"
   },
   "county|2027-01-27|Board of County Commissioners Meeting": {
     "sv": 4
@@ -526,17 +532,25 @@
   "telluride|2027-01-28|Planning & Zoning Commission - Jan 28 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8371",
     "sv": 4,
-    "ph": "c204a9686aeec586"
+    "ph": "3ad1eaae9151c3de"
   },
   "telluride|2027-01-28|Planning & Zoning Commission Chair - Jan 28 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8370",
     "sv": 4,
-    "ph": "ebb3bd39a23cee8a"
+    "ph": "509998561f3a22c6"
   },
   "telluride|2027-01-06|Ecology Commission - Jan 06 2027": {
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8452",
     "zoomUrl": "https://us06web.zoom.us/j/87646027957?pwd=fWFTQRmeFZ5gk83ydWEkdsfCXpz7H8.1",
     "phone": "970-728-2496",
+    "sv": 4
+  },
+  "ouraycity|2027-01-04|Ouray City Council Work Session": {
+    "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=784326",
+    "sv": 4
+  },
+  "ouraycity|2027-01-04|Ouray City Council Regular Meeting": {
+    "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=783563",
     "sv": 4
   }
 }

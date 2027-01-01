@@ -1,14 +1,22 @@
 {
-  "hash": "7abacab6b125d0a83a2ce468780d48cfa5f14f34",
-  "lede": "The most consequential meeting this week is Tuesday's arts grant vote, where the Commission for Community Assistance, Arts & Special Events finalizes 2027 dollar amounts for local organizations — and several applicants are still missing compliance documents like W9s, IRS 990s, and Certificates of Good Standing, which could affect their awards. The Ecology Commission also meets Tuesday to work through proposed updates to the town's Climate Action Plan across six focus areas, aiming toward a 2027 revision. Meanwhile, New Year's Eve brings the torchlight parade and fireworks, plus music at The Alibi and around town.",
+  "hash": "8b4ff10b57e6cab7e46e1e304876ed36c890104f",
+  "lede": "The biggest thing on the calendar this week is Tuesday's San Miguel County Commissioners meeting, where a public hearing on a Land Use Code amendment to the Employee Housing Impact Fee and Mitigation requirements goes before the board — this is the kind of code change that shapes how much, or how little, new development has to do to offset its squeeze on workforce housing. Also worth your attention: Ouray City Council holds a public hearing and second reading on rules governing natural medicine facilities, and Mountain Village's Design Review Board takes up proposed changes to Ridgeline Lot regulations that could affect the most visible terrain in the valley.",
   "notable": [
     {
       "id": 2,
-      "stake": "Commission votes final 2027 grant dollars; compliance gaps may cost some orgs funding."
+      "stake": "Public hearing on workforce housing impact fee code change — development rules at stake."
     },
     {
-      "id": 4,
-      "stake": "Proposed Climate Action Plan updates across six areas open for review before 2027 revision."
+      "id": 1,
+      "stake": "Public hearing and second reading on natural medicine facility regulations in Ouray."
+    },
+    {
+      "id": 3,
+      "stake": "Commission votes on final 2027 grant dollar amounts for local arts and community orgs."
+    },
+    {
+      "id": 6,
+      "stake": "DRB reviews proposed code changes to Ridgeline Lot rules — high-visibility development terrain."
     }
   ]
 }

@@ -1,5 +1,17 @@
 [
   {
+    "title": "Telluride Rewind",
+    "source": "Telluride Times",
+    "date": "December 31, 2026",
+    "firstSeen": "2027-01-01",
+    "newsTopic": "public-safety",
+    "copy": "From the Dec. 30, 1966 Telluride Times: local soldier Calvin Brown was wounded in Vietnam and earned a Purple Heart — while his family back home won the Fire Department's Christmas decoration contest. Fifty-eight years later, both details still land with some weight.",
+    "claudeSummary": true,
+    "href": "https://www.telluridenews.com/news/article_b8e9fff0-eb58-4b65-8107-4a32961ac016.html",
+    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/22/d222aeb8-df0f-4f75-942a-2479275b8758/6b2fd537dce02.image.jpg",
+    "imgHiRes": true
+  },
+  {
     "title": "Chalkboard",
     "source": "Telluride Times",
     "date": "December 31, 2026",
@@ -52,9 +64,9 @@
     "source": "Telluride Times",
     "date": "December 31, 2026",
     "firstSeen": "2026-12-31",
-    "newsTopic": "government",
-    "copy": "The Telluride Foundation announced the results of its 2026 Community Grants after its year-end board and leadership meeting, continuing its long-standing commitment to supporting nonprofit organizations that serve the region (San Miguel and Ouray counties, western Montrose County and Rico).",
-    "claudeSummary": false,
+    "newsTopic": "community",
+    "copy": "The Telluride Foundation awarded $1.42 million to 86 regional nonprofits in its 2026 Community Grants cycle — a record year, with 93 organizations requesting nearly $1.9 million. Over half of applicants reported significant cuts to state and federal funding. Combined with other programs, the foundation's total 2026 regional impact reached $10.4 million.",
+    "claudeSummary": true,
     "href": "https://www.telluridenews.com/news_release/article_6f485f5e-7cd2-4c7b-945f-ab135364c558.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/2/66/2665e53c-2499-4351-814a-619a017809d6/6b2cf937bbf47.image.png",
     "imgHiRes": true
@@ -136,11 +148,12 @@
     "source": "Telluride Times",
     "date": "December 31, 2026",
     "firstSeen": "2026-12-31",
-    "newsTopic": "community",
-    "copy": "Worried about the future of our town",
-    "claudeSummary": false,
+    "newsTopic": "recreation",
+    "copy": "A Telluride resident draws a parallel between Nederland's stalled attempt to purchase Eldora Ski Area and Telluride's spending on Carhenge and Shandoka design — reportedly over $2M to Design Workshop — without clear final cost estimates. The writer questions whether due diligence has been done on two major new construction projects with significant unknowns.",
+    "claudeSummary": true,
     "href": "https://www.telluridenews.com/opinion/letters_to_editor/article_c7a634bf-b444-4d9b-bbc2-8f1031d83474.html",
     "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/custom/image/2313c0ad-ec4f-49ac-a039-903e08c87a91.jpg",
+    "letterAuthor": "Bernie Niznik",
     "isLetter": true,
     "imgHiRes": true
   },
@@ -691,66 +704,6 @@
     "imgHiRes": true
   },
   {
-    "title": "THD board votes unanimously to end partnership talks with CommonSpirit",
-    "source": "Telluride Times",
-    "date": "December 18, 2026",
-    "firstSeen": "2026-12-19",
-    "newsTopic": "health",
-    "copy": "The Telluride Hospital District board voted unanimously to end partnership talks with CommonSpirit Health after strong community opposition — roughly 70 people showed up with concerns about losing reproductive and end-of-life care under Catholic health directives. CommonSpirit's proposed workaround didn't satisfy the board. The community was heard.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/news/article_42db5376-66bd-4a31-a738-506b8953ccab.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/b/9e/b9e70853-0f21-4faf-985b-395d55ad28aa/6b258a456aa0f.image.jpg",
-    "imgHiRes": true
-  },
-  {
-    "title": "Soil: Where It All Begins",
-    "source": "Telluride Times",
-    "date": "December 18, 2026",
-    "firstSeen": "2026-12-18",
-    "newsTopic": "education",
-    "copy": "Students across the district competed in the Shavano Conservation District's annual poster contest, this year focused on soil conservation. The goal is getting young people thinking about natural resources early. Winners were recently recognized.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/norwood_post/article_6967f9a8-c977-440e-9e78-d3b7531823d7.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/c/82/c826f691-c745-4c75-906f-d310cba51005/6b1d75c80e6de.image.jpg",
-    "imgHiRes": true
-  },
-  {
-    "title": "Future Farmers of American congratulations",
-    "source": "Telluride Times",
-    "date": "December 18, 2026",
-    "firstSeen": "2026-12-18",
-    "newsTopic": "education",
-    "copy": "JD Johnson, a Norwood student, received a $1,750 FFA Supervised Agricultural Experience grant to buy a trap thrower for shotgun skills training. The project benefits students of all ages while building JD's own leadership along the way.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/norwood_post/article_f6baf3ea-da5e-436d-9733-a2756c2dc414.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/d/c0/dc05e85a-2fc0-44dc-99ee-403ca60adca1/6b1d74ca81974.image.png",
-    "imgHiRes": true
-  },
-  {
-    "title": "Miners trounce Panthers",
-    "source": "Telluride Times",
-    "date": "December 18, 2026",
-    "firstSeen": "2026-12-18",
-    "newsTopic": "community",
-    "copy": "Telluride's boys basketball team bounced back from a rough Friday with a 67-41 win over Lake County at the Grand Mesa Classic in Collbran. Senior Gage Wilson led with 14 points and 14 rebounds, while 11 different Miners scored. Reserves outscored Lake County's bench 18-0.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/sports/article_af1cbe6b-0c8a-4f85-a748-23e413a02234.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/9/3c/93c5cdce-6397-4d32-bde6-0b8b66abe132/6b205a690f197.image.jpg",
-    "imgHiRes": true
-  },
-  {
-    "title": "Better living this winter with second languages and games",
-    "source": "Telluride Times",
-    "date": "December 18, 2026",
-    "firstSeen": "2026-12-18",
-    "newsTopic": "community",
-    "copy": "Lone Cone Library is adding several new programs this winter: a weekly Mexican Spanish class for adults meets Sundays 3–4:30 p.m., led by bilingual educator Kristina Stellhorn (no sign-up required, donate what you can). Free ASL classes start Jan. 13, Wednesdays 6:30–7:30 p.m. for five weeks. Table Top Game Night also launches in January, opening up the library's D&D resources to all ages.",
-    "claudeSummary": true,
-    "href": "https://www.telluridenews.com/norwood_post/article_41de4762-dd76-45f8-9613-af36106b4c6b.html",
-    "img": "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/09/f09644d9-3322-4baf-bc43-f30c9fa10e8c/6b1fe6e1bf091.image.jpg",
-    "imgHiRes": true
-  },
-  {
     "title": "'Raised on snow,' a ski instructor’s endless winter",
     "source": "Telluride Times",
     "date": "December 28, 2026",
@@ -803,7 +756,7 @@
   {
     "title": "Notice of Public Hearing for Town of Ridgway Wastewater Treatment Plant Renovation Project - January 13, 2027 (Notice dated December 2, 2026)",
     "source": "Town of Ridgway",
-    "date": "December 31, 2026",
+    "date": "January 1, 2027",
     "firstSeen": "2026-12-22",
     "newsTopic": "infrastructure",
     "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -814,7 +767,7 @@
   {
     "title": "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     "source": "Town of Ridgway",
-    "date": "December 31, 2026",
+    "date": "January 1, 2027",
     "firstSeen": "2026-12-09",
     "newsTopic": "housing",
     "copy": "Press release from the Town of Ridgway. Click to view the full PDF.",

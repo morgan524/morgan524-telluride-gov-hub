@@ -1,18 +1,5 @@
 [
   {
-    "title": "Ridgway Bids & Requests for Proposals",
-    "entity": "Town of Ridgway",
-    "entityClass": "ent-ridgway",
-    "entityLogo": "ridgway",
-    "icon": "📋",
-    "iconClass": "type-rfp",
-    "type": "Bids / RFP",
-    "filterTag": "public-entity",
-    "summary": "The Town of Ridgway posts active bids and requests for proposals on their website. Check the link for currently open solicitations. Town Hall: 201 N. Railroad St., Ridgway, CO 81432 · (970) 626-5308.",
-    "expires": "2026-12-31",
-    "url": "https://townofridgway.colorado.gov/resources/requests-for-proposals/bids"
-  },
-  {
     "title": "Request for Proposal -- San Miguel County Housing Action Plan",
     "entity": "San Miguel County",
     "entityClass": "ent-county",
@@ -138,46 +125,6 @@
     "noticeKey": "ord-1647"
   },
   {
-    "title": "RFP -- Slash Pile Burning, Community Scale Shaded Fuel Break Project (Town of Mountain Village)",
-    "entity": "Town of Mountain Village",
-    "entityClass": "ent-county",
-    "entityLogo": "county",
-    "icon": "🏛️",
-    "iconClass": "type-rfp",
-    "type": "Public Notice",
-    "filterTag": "public-entity",
-    "summary": "The Town of Mountain Village is soliciting proposals for burning slash piles during the 2027 winter season in the Community Scale Shaded Fuel Break Project area, with operations scheduled between January and April 2027 and potentially fall 2027. A mandatory site walk is required on December 21, 2026, at 9:00 a.m.; only attendees may submit proposals. Proposals are due by December 31, 2026, at 11:59 p.m.; contact Town Forester Rodney Walters for the RFP packet.",
-    "deadline": "December 31, 2026 at 11:59 PM",
-    "expires": "2026-12-31",
-    "dates": "12/3",
-    "papers": [
-      "ttimes_1203"
-    ],
-    "url": "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
-    "address": "Town of Mountain Village, Community Scale Shaded Fuel Break Project area, Mountain Village, CO 81435",
-    "noticeKey": "COL-000309-mv-rfp-fuel-break-pile-burn-2027"
-  },
-  {
-    "title": "RFP -- Slash Pile Burning, Village Court Apartments Wildfire Mitigation Project (Town of Mountain Village)",
-    "entity": "Town of Mountain Village",
-    "entityClass": "ent-county",
-    "entityLogo": "county",
-    "icon": "🏛️",
-    "iconClass": "type-rfp",
-    "type": "Public Notice",
-    "filterTag": "public-entity",
-    "summary": "The Town of Mountain Village is soliciting proposals for burning slash piles during the 2027 winter season in the Village Court Apartments Wildfire Mitigation Project area, with operations scheduled between January and April 2027 and potentially fall 2027. This project was supported by the Colorado Natural Disaster Mitigation Enterprise. A mandatory site walk is required on December 22, 2026, at 9:00 a.m., and proposals are due by December 31, 2026, at 11:59 p.m.; contact Town Forester Rodney Walters for the RFP packet.",
-    "deadline": "December 31, 2026 at 11:59 PM",
-    "expires": "2026-12-31",
-    "dates": "12/3",
-    "papers": [
-      "ttimes_1203"
-    ],
-    "url": "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
-    "address": "Town of Mountain Village, Village Court Apartments Wildfire Mitigation Project area, Mountain Village, CO 81435",
-    "noticeKey": "COL-000310-mv-rfp-village-court-pile-burn-2027"
-  },
-  {
     "title": "Certificate of Substantial Completion -- Telluride 2026 Mill & Overlay Project (Oldcastle SW Group dba Telluride Gravel)",
     "entity": "Town of Telluride / Oldcastle SW Group, Inc. dba Telluride Gravel",
     "entityClass": "ent-county",
@@ -196,46 +143,6 @@
     "url": "https://www.telluridenews.com/news/legals/article_053dc204-184f-42aa-9e16-dc13eea0371a.html",
     "address": "Town of Telluride, Colorado (project roadways subject to 2026 Mill & Overlay contract)",
     "noticeKey": "telluride-2026-mill-overlay-substantial-completion"
-  },
-  {
-    "title": "RFP -- Slash Pile Burning, Community Scale Shaded Fuel Break Project (Town of Mountain Village)",
-    "entity": "Town of Mountain Village",
-    "entityClass": "ent-county",
-    "entityLogo": "county",
-    "icon": "🏛️",
-    "iconClass": "type-rfp",
-    "type": "Public Notice",
-    "filterTag": "public-entity",
-    "summary": "The Town of Mountain Village is seeking proposals from contractors to burn slash piles in the Community Scale Shaded Fuel Break Project area during the 2027 winter season (January–April 2027, with possible fall 2027 burning). A mandatory site walk is required on December 21, 2026 at 9:00 AM before a proposal can be submitted. Proposals must be submitted by December 31, 2026 at 11:59 PM; contact Town Forester Rodney Walters at rwalters@mtnvillage.org or 970-369-8603 for the RFP packet.",
-    "deadline": "2026-12-31",
-    "expires": "2026-12-31",
-    "dates": "12/10",
-    "papers": [
-      "ttimes_1210"
-    ],
-    "url": "https://www.telluridenews.com/news/legals/article_c42b55b3-ceba-4b3b-9155-cb94762bf47f.html",
-    "address": "Town of Mountain Village Community Scale Shaded Fuel Break Project area, Mountain Village, CO 81435",
-    "noticeKey": "rfp-mtnvillage-fuel-break-burn-2027"
-  },
-  {
-    "title": "RFP -- Slash Pile Burning, Village Court Apartments Wildfire Mitigation Project (Town of Mountain Village)",
-    "entity": "Town of Mountain Village",
-    "entityClass": "ent-county",
-    "entityLogo": "county",
-    "icon": "🏛️",
-    "iconClass": "type-rfp",
-    "type": "Public Notice",
-    "filterTag": "public-entity",
-    "summary": "The Town of Mountain Village is seeking proposals from contractors to burn slash piles in the Village Court Apartments Wildfire Mitigation Project area during the 2027 winter season (January–April 2027, with possible fall 2027 burning); this project was supported by the Colorado Natural Disaster Mitigation Enterprise. A mandatory site walk is required on December 22, 2026 at 9:00 AM before a proposal can be submitted. Proposals must be submitted by December 31, 2026 at 11:59 PM; contact Town Forester Rodney Walters at rwalters@mtnvillage.org or 970-369-8603 for the RFP packet.",
-    "deadline": "2026-12-31",
-    "expires": "2026-12-31",
-    "dates": "12/10",
-    "papers": [
-      "ttimes_1210"
-    ],
-    "url": "https://www.telluridenews.com/news/legals/article_c42b55b3-ceba-4b3b-9155-cb94762bf47f.html",
-    "address": "Village Court Apartments Wildfire Mitigation Project area, Mountain Village, CO 81435",
-    "noticeKey": "rfp-mtnvillage-village-court-burn-2027"
   },
   {
     "title": "Water Court Application -- Findings of Reasonable Diligence, Skyline Ranch Water Rights (26CW3061)",

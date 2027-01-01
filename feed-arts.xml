@@ -6,48 +6,8 @@
     <atom:link href="https://livabletelluride.org/feed-arts.xml" rel="self" type="application/rss+xml" />
     <description>Concerts, film, theater, gallery openings, and festivals — plus upcoming government meetings and comment deadlines.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:19:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:05:31 GMT</lastBuildDate>
     <ttl>360</ttl>
-    <item>
-      <title>[Thu, Dec 31] Mascolo - NYE DJ Set</title>
-      <link>https://www.alibitelluride.com/calendar#eca-event=mascolo-nye-dj-set</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/mascolo%20nye%20dj%20set%7C2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://1v09t9hszk.ucarecd.net/c5b3912c-a04e-4a42-b283-66695bb266a4/-/crop/2922x1168/0,1910/-/preview/" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 The Alibi
-📍 The Alibi • Telluride, CO
-🕒 8:30 PM
-
-Mascolo, a French-American vocalist, multi-instrumentalist, and producer, takes the decks at The Alibi for a New Year's Eve DJ set. The night offers a live music sendoff to 2026 at one of Telluride's beloved local venues.]]></description>
-      <media:content url="https://1v09t9hszk.ucarecd.net/c5b3912c-a04e-4a42-b283-66695bb266a4/-/crop/2922x1168/0,1910/-/preview/" medium="image" />
-      <category>Community Event</category>
-      <category>The Alibi</category>
-    </item>
-    <item>
-      <title>[Thu, Dec 31] Neal&amp;#039;s New Years Eve Blowout Sale Party</title>
-      <link>https://www.telluride.com/event/neals-final-winter-blowout-sale-party/</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/neal%20and%20039%20s%7C2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://www.telluride.com/site/assets/files/65072/download_5.800x533.webp" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Telluride.com
-📍 Telluride, CO
-
-Elinoff Gallery is having a blowout party and sale! Come dressed to impress in your best festive outfit and enjoy a big …]]></description>
-      <media:content url="https://www.telluride.com/site/assets/files/65072/download_5.800x533.webp" medium="image" />
-      <category>Community Event</category>
-      <category>Telluride.com</category>
-    </item>
-    <item>
-      <title>[Thu, Dec 31] Yin Yang Yoga with Miriah</title>
-      <link>https://telluridelibrary.libcal.com/event/18155176?hs=a</link>
-      <guid isPermaLink="false">https://livabletelluride.org/event/yin%20yang%20yoga%20with%7C2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_05_08_13_53_35.jpg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 Wilkinson Public Library
-📍 Program Room
-
-9:00 AM – 10:00 AM · Yin Yang yoga is a combination of Vinyasa Flow (yang) incorporating Hatha and Kundalini with Yin Restorative poses. We&#39;ll be warming up with some movement and Vinyasa flow and settle into longer yin restorative poses. Best of both worlds. Bring your own mat if you can; the library has a limited supply. This class is free and open to the public of all skill levels. Donations to the instructor are welcome. Miriah has been local to Telluride area for over ten years and have been teaching yoga for six years. She owns her own herbal business, makes herbal products and co-hosts a weekly podcast. She also is an avid snowboarder, photographer, sticker artist and comedian.]]></description>
-      <media:content url="https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_05_08_13_53_35.jpg" medium="image" />
-      <category>Community Event</category>
-      <category>Wilkinson Public Library</category>
-    </item>
     <item>
       <title>[Fri, Jan 1] Red Mountain Revival</title>
       <link>https://www.alibitelluride.com/calendar#eca-event=red-mountain-revival-1</link>
@@ -115,15 +75,28 @@ Move, breathe, and energize in this dynamic bilingual class, led by Lauren Norto
       <category>KOTO</category>
     </item>
     <item>
-      <title>[Meeting] Ouray City Council Regular Meeting — 2027-01-04</title>
-      <link>https://meetings.boardbook.org/Public/Organization/2503</link>
+      <title>[Meeting] Ouray City Council Work Session — 2027-01-04</title>
+      <link>https://livabletelluride.org/gov-hub.html</link>
+      <guid isPermaLink="false">https://livabletelluride.org/meeting/ouraycity%7C2027-01-04%7COuray%20City%20Council%20Work%20Session</guid>
+      <pubDate>Mon, 04 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[ouraycity • 2027-01-04
+
+Council takes up a work session question that's been quietly sitting since 2022: whether to update how — and whether — members can participate remotely. City Administrator Metteer walks through Resolution No. 14 (Series 2022), the existing remote participation policy, with a structured set of questions for council to work through: whether the policy should extend to the Planning Commission, whether the "extraordinary circumstance" requirement should be dropped, and how the procedural details (notice timelines, participation limits, redundant provisions) should be revised. The session ends with direction to staff on a revised policy draft.]]></description>
+      <category>Meeting</category>
+      <category>ouraycity</category>
+    </item>
+    <item>
+      <title>⚡ [Meeting] Ouray City Council Regular Meeting — 2027-01-04</title>
+      <link>https://livabletelluride.org/gov-hub.html</link>
       <guid isPermaLink="false">https://livabletelluride.org/meeting/ouraycity%7C2027-01-04%7COuray%20City%20Council%20Regular%20Meeting</guid>
       <pubDate>Mon, 04 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[City of Ouray • 2027-01-04
+      <description><![CDATA[ouraycity • 2027-01-04
 
-Regular meeting on the City of Ouray's published schedule. The agenda is usually posted on BoardBook about a week ahead.]]></description>
+The meeting opens with an executive session on wastewater treatment plant issues — legal advice and negotiation strategy, both — before moving to the regular agenda. On the action side, a public hearing and second reading on Ordinance 11 (2026) would add time, place and manner restrictions on natural medicine facilities to the municipal code. First reading of Ordinance No. 1 (2027) takes up definitions for bed-and-breakfast and lodging business uses — the kind of definitional work that tends to matter a lot when enforcement questions arise later. Council also considers a retention agreement with the law firm Nathan Dumm Mayer, P.C. for the wastewater treatment plant expansion project, and sets the official public posting place for 2027. A discussion item on public online access to council meeting and work session recordings rounds out the substantive agenda.
+
+⚡ Why it matters: Public hearing and second reading on natural medicine facility regulations in Ouray.]]></description>
       <category>Meeting</category>
-      <category>City of Ouray</category>
+      <category>ouraycity</category>
     </item>
     <item>
       <title>[Mon, Jan 4] Savvy Seniors</title>
@@ -165,13 +138,42 @@ The Sheridan Arts Foundation is teaming up with Augment Music to present four fr
       <category>Telluride.com</category>
     </item>
     <item>
-      <title>[Meeting] Board of County Commissioners Meeting — 2027-01-06</title>
+      <title>[Tue, Jan 5] Gather and Grieve: Grief Support Group</title>
+      <link>https://koto.org/event/gather-and-grieve-grief-support-group/2027-01-04/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/gather%20and%20grieve%20grief%7C2027-01-05</guid>
+      <pubDate>Tue, 05 Jan 2027 00:30:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/10/gather-and-grieve.png" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
+📍 Wilkinson Public Library, Telluride
+
+This is a closed grief support group that offers a compassionate, welcoming, and confidential space for individuals navigating the many emotions and experiences of grief. In a supportive environment, members can share their stories, honor their losses, and connect with others who understand the complexities of the grieving process without fear of judgment or pressure to move forward before they are ready. Through gentle conversation, shared experiences, and creative outlets such as art, journaling, music, poetry, and other expressive activities, participants are invited to explore their feelings, honor their loved ones, and discover meaningful ways to express what words alone cannot always capture. As a closed group, membership remains consistent throughout the group experience, allowing trust, connection, and a sense of safety to develop over time. Each person is encouraged to participate at their own pace, with the freedom to share, create, listen, or simply be present. …]]></description>
+      <media:content url="https://koto.org/wp-content/uploads/2026/10/gather-and-grieve.png" medium="image" />
+      <category>Community Event</category>
+      <category>KOTO</category>
+    </item>
+    <item>
+      <title>[Wed, Jan 6] Augment Music Series - Jack Haight</title>
+      <link>https://www.alibitelluride.com/calendar#eca-event=augment-music-series-robin-lemmerz-2</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/augment%20music%20series%20jack%7C2027-01-06</guid>
+      <pubDate>Wed, 06 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://1v09t9hszk.ucarecd.net/ef5a0663-b7c7-4368-8de1-8bf421c7d75d/" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 The Alibi
+📍 The Alibi • Telluride, CO
+🕒 7:00 PM
+
+A recurring local music series at The Alibi, Augment Music Series features Jack Haight in a free Wednesday night performance. The show is part of The Alibi's ongoing collaboration with Augment to spotlight live music in Telluride.]]></description>
+      <media:content url="https://1v09t9hszk.ucarecd.net/ef5a0663-b7c7-4368-8de1-8bf421c7d75d/" medium="image" />
+      <category>Community Event</category>
+      <category>The Alibi</category>
+    </item>
+    <item>
+      <title>⚡ [Meeting] Board of County Commissioners Meeting — 2027-01-06</title>
       <link>https://livabletelluride.org/gov-hub.html</link>
       <guid isPermaLink="false">https://livabletelluride.org/meeting/county%7C2027-01-06%7CBoard%20of%20County%20Commissioners%20Meeting</guid>
       <pubDate>Wed, 06 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[San Miguel County • 2027-01-06
 
-The January 6 agenda hasn't been posted yet.]]></description>
+The biggest item is a public hearing on a Land Use Code amendment to the Employee Housing Impact Fee and Mitigation requirements — a code change that sets the terms under which development must offset its pressure on the local workforce housing supply. Directly tied to that is a companion resolution on an alternative employee-generation calculation for a new single-family home on Lot 3, Ski Ranches, which will determine how much that particular project owes under the fee structure. The board also takes up whether to reinstate an appeal of an employee housing impact fee decision for Lot 3, Saddlehorn Lane — an appeal the Acting Planning Director had dismissed. Beyond housing matters, administrative business includes proclamations for outgoing Commissioner Lance Waring and Sheriff Dan Covault, an opioid settlement fund distribution agreement with the Southwestern Colorado Opioid Regional Council (SWCORC), and two executive sessions covering new and pending litigation.
+
+⚡ Why it matters: Public hearing on workforce housing impact fee code change — development rules at stake.]]></description>
       <category>Meeting</category>
       <category>San Miguel County</category>
     </item>
@@ -184,7 +186,7 @@ The January 6 agenda hasn't been posted yet.]]></description>
 
 The main business is 2027 grant allocations — the Commission works through its averaged scoring sheets in a closed work session, then votes on final dollar amounts for each applicant. Several organizations face additional funding agreement requirements tied to outstanding compliance documents: W9s, IRS 990s and Certificates of Good Standing are still missing for Ah Haa School, Telluride Balloon Rally, Telluride Choral Society, Grace Reins Equine Therapy, Karma Tutors, Rainbow Preschool, San Miguel Watershed, Ski for All, Telluride Lizard Head Hockey Club and True North Youth Program. Those allocations, once approved, go to Town Council for review on February 2, 2027. The Commission also elects its 2027 Chairperson, Vice-Chairperson and a regular member to serve on the Ethics Commission.
 
-⚡ Why it matters: Commission votes final 2027 grant dollars; compliance gaps may cost some orgs funding.]]></description>
+⚡ Why it matters: Commission votes on final 2027 grant dollar amounts for local arts and community orgs.]]></description>
       <category>Meeting</category>
       <category>Town of Telluride</category>
     </item>
@@ -200,17 +202,51 @@ The January 6 Telluride Housing Authority Subcommittee agenda hasn't been posted
       <category>Town of Telluride</category>
     </item>
     <item>
-      <title>⚡ [Meeting] Ecology Commission - Jan 06 2027 — 2027-01-06</title>
+      <title>[Meeting] Ecology Commission - Jan 06 2027 — 2027-01-06</title>
       <link>https://livabletelluride.org/gov-hub.html</link>
       <guid isPermaLink="false">https://livabletelluride.org/meeting/telluride%7C2027-01-06%7CEcology%20Commission%20-%20Jan%2006%202027</guid>
       <pubDate>Wed, 06 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[Town of Telluride • 2027-01-06
 
-The Ecology Commission meets to review recommended updates to the town's 2022 Climate Action Plan (CAP), working toward a 2027 revision. The draft documents circulated before the meeting propose changes across six focus areas — municipal operations, buildings and energy, transportation and land use, materials and consumption, natural systems and water, and community resilience — with a goal of carbon neutrality by 2040. The commission will also select a new chair and vice chair for the coming year.
-
-⚡ Why it matters: Proposed Climate Action Plan updates across six areas open for review before 2027 revision.]]></description>
+The Ecology Commission meets to review recommended updates to the town's 2022 Climate Action Plan (CAP), working toward a 2027 revision. The draft documents circulated before the meeting propose changes across six focus areas — municipal operations, buildings and energy, transportation and land use, materials and consumption, natural systems and water, and community resilience — with a goal of carbon neutrality by 2040. The commission will also select a new chair and vice chair for the coming year.]]></description>
       <category>Meeting</category>
       <category>Town of Telluride</category>
+    </item>
+    <item>
+      <title>[Wed, Jan 6] Bardic Trails Online Poetry Night</title>
+      <link>https://koto.org/event/bardic-trails-online-poetry-night/</link>
+      <guid isPermaLink="false">https://livabletelluride.org/event/bardic%20trails%20online%20poetry%7C2027-01-06</guid>
+      <pubDate>Wed, 06 Jan 2027 02:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://koto.org/wp-content/uploads/2026/12/StuddardSitting26.jpeg" alt="" width="600" style="max-width:600px;width:100%;height:auto;display:block;margin-bottom:8px;" />🎫 KOTO
+
+Poet and librettist Melissa Studdard of Texas, Aspen and around the country stars at Bardic Trails online Jan. 5 th at 7 pm MT. “I got to see Siddartha She , an opera of grace and pageantry in a feminist recasting of Hesse’s novel that Melissa and composer Christopher Theofandis premiered for the Aspen Music Festival a couple years ago,” said Talking Gourds director Art Goodtimes. “We are honored to have her as our first Bardic Trails featured poet of the year.” A 2020 Fischer Prize finalist, Studdard writes poetry, song cycles, and libretti. She’s currently working on Covering My Father’s Face, a collection of poems about grief, love, and the strange ways we continue to communicate with those we've lost . …]]></description>
+      <media:content url="https://koto.org/wp-content/uploads/2026/12/StuddardSitting26.jpeg" medium="image" />
+      <category>Community Event</category>
+      <category>KOTO</category>
+    </item>
+    <item>
+      <title>⚡ [Meeting] Design Review Board — 2027-01-07</title>
+      <link>https://livabletelluride.org/gov-hub.html</link>
+      <guid isPermaLink="false">https://livabletelluride.org/meeting/mv%7C2027-01-07%7CDesign%20Review%20Board</guid>
+      <pubDate>Thu, 07 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[Mountain Village • 2027-01-07
+
+The one item of broad consequence here is a proposed amendment to the Mountain Village Community Development Code (CDC) Section 17.5.16 — the Ridgeline Lot regulations. The Design Review Board (DRB) will review the text changes and forward a recommendation to Town Council. Ridgeline lot rules govern some of the most visible development terrain in the region, so any code shift is worth watching. The rest of the agenda is single-family residential — height variances, vested property rights, and initial architecture reviews for two lots — which falls outside the scope of matters with broad public consequence.
+
+⚡ Why it matters: DRB reviews proposed code changes to Ridgeline Lot rules — high-visibility development terrain.]]></description>
+      <category>Meeting</category>
+      <category>Mountain Village</category>
+    </item>
+    <item>
+      <title>[Meeting] Lodging Tax Panel Meeting — 2027-01-07</title>
+      <link>https://livabletelluride.org/gov-hub.html</link>
+      <guid isPermaLink="false">https://livabletelluride.org/meeting/county%7C2027-01-07%7CLodging%20Tax%20Panel%20Meeting</guid>
+      <pubDate>Thu, 07 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[San Miguel County • 2027-01-07
+
+The agenda for this Lodging Tax Panel meeting hasn't been posted yet.]]></description>
+      <category>Meeting</category>
+      <category>San Miguel County</category>
     </item>
   </channel>
 </rss>

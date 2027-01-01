@@ -873,6 +873,19 @@
     "type": "Talks & Classes"
   },
   {
+    "title": "Tuesday Aprés with The Stews",
+    "href": "https://townofmountainvillage.com/explore/events/all-events/tuesday-apres-with-the-stews/",
+    "date": "2027-01-05",
+    "time": "",
+    "location": "Mountain Village, CO",
+    "town": "Mountain Village",
+    "img": "https://townofmountainvillage.com/site/assets/files/50523/tmv-stewsbanner.jpg",
+    "category": "Community Event",
+    "source": "Mountain Village",
+    "desc": "Tuesday Après featuring The Stews is a live music event in Mountain Village, part of TMVOA's winter concert series. The show offers a special bonus performance to kick off the après-ski season on a Tuesday afternoon.",
+    "type": "Music"
+  },
+  {
     "title": "Floating Sound Bath",
     "href": "https://events.ourayridgwayevents.com/event/floating-sound-bath",
     "date": "2027-01-06",
@@ -1230,6 +1243,19 @@
     "type": "Talks & Classes"
   },
   {
+    "title": "Telluride Choral Society \"Listen Up\" Auditions",
+    "href": "https://koto.org/event/telluride-choral-society-listen-up-auditions/",
+    "date": "2027-01-08",
+    "time": "5:15 PM",
+    "location": "Telluride Middle/High School, TELLURIDE",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-7.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Auditions for the new teen group \"Listen Up\" begin Jan. 8th from 5:15-7:00 p.m. This group is aimed towards grades 8-12 but auditions open to 6th grade and up. Go to telluridechoralsociety.org for more info. and to register.",
+    "type": "Community"
+  },
+  {
     "title": "Mountainfilm in Rico!",
     "href": "https://koto.org/event/mountainfilm-in-rico/",
     "date": "2027-01-08",
@@ -1414,6 +1440,19 @@
     "type": "Wellness"
   },
   {
+    "title": "Telluride Choral Society Adult Choir SpringSing Rehearsal",
+    "href": "https://koto.org/event/telluride-choral-society-adult-choir-springsing-rehearsal/",
+    "date": "2027-01-10",
+    "time": "4:30 PM",
+    "location": "Christ Church Telluride, TELLURIDE",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-2.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Come sing with the Telluride Choral Society as they begin SpringSing rehearsals for the adult choirs on Sunday, January 10th, from 4:30-7:00 p.m. at Christ Church. Go to telluridechoralsociety.org for more info. and to register.",
+    "type": "Community"
+  },
+  {
     "title": "Mind Blown Telluride",
     "href": "https://koto.org/event/mind-blown-telluride-2/2027-01-10/",
     "date": "2027-01-10",
@@ -1438,6 +1477,20 @@
     "source": "KOTO Community Calendar",
     "desc": "Join us every Monday for \"Savvy Seniors,\" an exciting and interactive class designed for senior citizens who are curious about the world around them! This unique program goes beyond basic tech lessons to explore a wide range of engaging…",
     "type": "Talks & Classes"
+  },
+  {
+    "title": "Ouray Grappling & Striking Club (O.G.S.C.)",
+    "href": "https://events.ourayridgwayevents.com/event/ouray-grappling-striking-club-ogsc",
+    "date": "2027-01-11",
+    "time": "4:00 PM",
+    "location": "The Massard Room",
+    "town": "Ouray",
+    "img": "https://localist-images.azureedge.net/photos/54933007925390/huge/67bbcc47450eb99c36d7449c4f4aa6713c6884f2.jpg",
+    "category": "Community Event",
+    "source": "Ouray Ridgway Calendar",
+    "desc": "Build confidence and learn the fundamentals of martial arts with the Striking & Grappling Club! This program introduces elementary-age students to a blend of grappling and striking disciplines, including wrestling, jiu-jitsu, judo, sambo,…",
+    "type": "Community",
+    "endDate": "2027-03-01"
   },
   {
     "title": "Gather and Grieve: Grief Support Group",
@@ -1861,19 +1914,6 @@
     "source": "Beacon",
     "desc": "Good coffee, games, and local community gathering. Held at The Coffee Cowboy (Dec 12) and The Well (Jan 15, Jan 29).",
     "type": "Community"
-  },
-  {
-    "title": "Yoga for All w/Jane & Jay",
-    "href": "https://koto.org/event/yoga-for-all-w-jane-jay/2027-01-15/",
-    "date": "2027-01-15",
-    "time": "8:30 AM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/wellness-lineup-19.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv…",
-    "type": "Wellness"
   },
   {
     "title": "An Evening with Emotional Rescue – A Rolling Stones Tribute Band",

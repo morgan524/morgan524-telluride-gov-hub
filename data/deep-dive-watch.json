@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:19:10.104Z",
+ "generated": "2027-01-01T06:05:23.867Z",
  "topics": {
   "carhenge": {
    "label": "Carhenge / Shandoka",
@@ -37,6 +37,18 @@
    "label": "Code Changes & Accelerated Review",
    "lastUpdated": "2026-07-19",
    "upcoming": [
+    {
+     "source": "county",
+     "sourceLabel": "San Miguel County",
+     "title": "Board of County Commissioners Meeting",
+     "date": "2027-01-06",
+     "time": "9:30 AM",
+     "location": "333 West Colorado Ave, 3rd floor, Telluride, CO 81435",
+     "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1122/files/agenda/2126",
+     "link": "https://sanmiguelcoco.portal.civicclerk.com/event/1122/files/agenda/2126",
+     "zoomLink": "https://us02web.zoom.us/meeting/register/u8TZb6hdRzKdQnhWGbQpzA",
+     "livestream": "https://www.youtube.com/@sanmiguelcountyco/streams"
+    },
     {
      "source": "county",
      "sourceLabel": "San Miguel County",
