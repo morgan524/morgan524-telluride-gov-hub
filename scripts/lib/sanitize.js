@@ -14,6 +14,15 @@ const { titleCaseEventTitle } = require('./clean-text.js');
 function sanitizeRecords(arr, varName) {
   if (!Array.isArray(arr)) return arr;
   const isEventArray = /_EVENTS$/.test(String(varName || ''));
+  const isArticleArray = /_ARTICLES$/.test(String(varName || ''));
+  // Start-time signature for the same-day duplicate rule: the clock part of an
+  // ISO date-time plus any separate `time` field. '' = no time published.
+  const timeSig = (o) => {
+    const d = String(o.date || o.startDate || '');
+    const clock = (d.match(/T(\d{2}:\d{2})/) || [])[1] || '';
+    return clock + '|' + String(o.time || '').toLowerCase().replace(/\s+/g, '');
+  };
+  const sameTimeSeen = new Set();
   const tokenKey = (t) => String(t).toLowerCase()
     .replace(/&[a-z]+;|&#\d+;/g, ' ').replace(/[^a-z0-9]+/g, ' ')
     .trim().split(' ').filter(Boolean).sort().join(' ');
@@ -80,6 +89,25 @@ function sanitizeRecords(arr, varName) {
       const exactK = dk + '|' + norm(o.title) + '|' + link;
       if (exactSeen.has(exactK)) continue;
       exactSeen.add(exactK);
+
+      // (3a-2) "Possible duplicate" — same title + same day, DIFFERENT link
+      //      (Morgan 2027-01-01: remove these instead of flagging them).
+      //      Events: dropped when the start time is also the same or unknown
+      //      (KOTO mints "…/1/" and "…/2/" URLs for one 5:30 PM listing). Two
+      //      listings at DIFFERENT times are real separate sessions and stay.
+      //      Articles: the same headline twice on one day is one story under
+      //      two URLs; short or generic "Letter…" headlines are left alone.
+      if (isEventArray || isArticleArray) {
+        const sameDayK = dk + '|' + norm(o.title);
+        if (isEventArray) {
+          const tk = sameDayK + '|' + timeSig(o);
+          if (sameTimeSeen.has(tk)) continue;
+          sameTimeSeen.add(tk);
+        } else if (dk && norm(o.title).length >= 25 && !/^letters?\b/.test(norm(o.title))) {
+          if (sameTimeSeen.has(sameDayK)) continue;
+          sameTimeSeen.add(sameDayK);
+        }
+      }
 
       // (3b) Same-date title REORDERING — CivicWeb lists a joint meeting once
       //      per body ("HARC and P&Z" vs "P&Z and HARC") with different agenda

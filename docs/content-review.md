@@ -6,10 +6,10 @@ Complements, does not replace: `weekly-review.yml` (infra/security/liveness) and
 `maintenance.js` (cleanup + link sampling).
 
 - **Script:** `scripts/content-review.js`
-- **Workflow:** `.github/workflows/content-review.yml` — **4×/day at
-  01/07/13/19 UTC**, i.e. 1 hour after each 6-hour content-refresh
-  (00/06/12/18 UTC), so every refresh's output is reviewed. Plus
-  `workflow_dispatch`.
+- **Workflow:** `.github/workflows/content-review.yml` — **once a day at
+  12:30 UTC** (6:30 AM MDT / 5:30 AM MST), 30 minutes after the 12:00
+  content-refresh. Once a day is the agreed cadence (Morgan, 2026-10-06 and
+  again 2027-01-01). Plus `workflow_dispatch`.
 - **Output:**
   - one auto-managed GitHub issue titled **🧭 Daily content review findings**
     — refreshed every run, auto-closed on a clean run (same pattern as
@@ -58,8 +58,9 @@ Deterministic (no API):
   reads it. See **Source health** below.
 - **Duplicate events** — *within* an array, same title + date + **link** →
   `High` (true redundancy). Same title + date but **different link/time** →
-  `Medium` "possible duplicate" (often legitimate multi-session events, e.g.
-  KOTO `…/2026-06-24/1/` and `/2/` — flagged for a human, never auto-removed).
+  removed by the refresh when the start time is the same or unknown (see
+  **Source checks** below); different start times are separate sessions and
+  are not reported.
 - **Cross-source same-date events** → one rolled-up `Low` spot-check (normal for
   an aggregator; the render-time dedup should merge them — verify none shows
   twice on the live Events tab).
@@ -85,6 +86,51 @@ AI semantic pass (optional, needs `ANTHROPIC_API_KEY`; model
 - Fuzzy near-duplicates, dates that contradict the title, mislabeled/garbled
   items, internal inconsistencies. Conservative prompt; failures are swallowed
   (`Low` "AI pass error") so they never break the deterministic run.
+
+## Source checks (added 2027-01-01)
+
+`scripts/lib/source-verify.js`, called from `content-review.js`. The checks
+above compare the data with itself; these go back to the source once a day.
+Needs `ANTHROPIC_API_KEY` (skipped without it) and `RSS_PROXY_URL` for hosts
+that block GitHub runners. `SOURCE_CHECK=0` turns all three off.
+
+- **Events** (`checkEventSources`) — every event in `data/events-index.json`
+  in the next 14 days that links to a page. Pages are grouped by link (a series
+  page is opened once), up to 110 pages a run, soonest first. Claude Haiku
+  compares our date, start time and venue with the page. Date differs or
+  cancelled → `High`; time or venue differs → `Medium`; page no longer shows
+  the event → `Low`.
+- **Gov Hub meetings** (`checkMeetingSources`) — every meeting in
+  `data/week-meetings.json` in the next 14 days, one call per body, against the
+  body's own calendar page or API (the `probe` URL in
+  `scripts/source-coverage-expect.json`). Date, time or cancelled → `High`;
+  location → `Medium`; a meeting on the body's calendar that we lack →
+  `Medium`. **Agenda posted at the source but `hasAgenda` false on Gov Hub →
+  `High`**: that is an ingest miss, and the fix is the source's agenda lookup,
+  after which the refresh writes the summary and shows the agenda button.
+  A body with no probe URL, or a packet-only one (airport), is listed as not
+  checked.
+- **Deep dives** (`checkDeepDives`) — for each topic, meeting summaries,
+  recaps, logged developments and news that match its keywords and are dated
+  after its `lastUpdated` (30 days at most). Claude Sonnet is given the page
+  and those items and lists material facts the page lacks or contradicts →
+  `Medium` "Deep dive needs an update". Bumping `lastUpdated` clears them.
+
+**Two guards against a model misreading a page.** Every mismatch must carry a
+quote copied from the page, and `quoteFound()` checks it is really there; a
+mismatch without a real quote is reported `Low` as unconfirmed (and dropped
+entirely for "missing meeting" and deep-dive rows). A page that could not be
+read is "not checked", never "wrong".
+
+Cost is roughly $0.50–$1 a day at current volumes (about 110 event pages on
+Haiku, 15 bodies and up to 8 topics on Sonnet).
+
+**Possible duplicates are now removed, not flagged** (Morgan, 2027-01-01).
+`sanitizeRecords()` rule 3a-2: in `*_EVENTS` arrays, the same title on the same
+day under two links is one event when the start time is the same or not
+published; two different start times are separate sessions and both stay. In
+`*_ARTICLES` arrays, the same headline twice on one day is one story (headlines
+under 25 characters and "Letter…" headlines are left alone).
 
 ## Design decisions
 

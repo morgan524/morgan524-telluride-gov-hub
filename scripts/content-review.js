@@ -270,11 +270,16 @@ function checkDuplicates(ctx) {
         (lines.length ? ` Near lines ${lines.join(', ')}.` : ''),
         { array: r.array, autofixClass: 'exact-dup' });
     } else {
-      // Different links/times → usually legitimate (multi-session events, or two
-      // distinct articles sharing a headline). Advisory only, not an action email.
+      // Different links. sanitizeRecords (rule 3a-2) now REMOVES these at the
+      // next rewrite of the array when the start time is the same or unknown
+      // (Morgan 2027-01-01). Two listings at different start times are real
+      // separate sessions, so they are not reported at all.
+      const clock = (g) => ((String(g.obj.date || '').match(/T(\d{2}:\d{2})/) || [])[1] || '') + '|' +
+        String(g.obj.time || '').toLowerCase().replace(/\s+/g, '');
+      if (r.kind === 'event' && new Set(group.map(clock)).size === group.length) continue;
       add('Low', 'Possible duplicate event',
         `${group.length}× "${r.title}" in ${r.array} on ${iso}`,
-        `${group.length} entries share a title + date in ${r.array} but have different links/times — likely separate sessions of one event. Verify only if it looks wrong.` +
+        `${group.length} entries share a title + date in ${r.array} but have different links. The refresh removes the extra copy the next time it rewrites this array (same start time or none published); nothing to do unless it is still here tomorrow.` +
         (lines.length ? ` Near lines ${lines.join(', ')}.` : ''));
     }
   }
@@ -700,6 +705,14 @@ async function checkAI(ctx) {
 // source whose item count collapsed — a High finding, so it flows into the
 // exception email. See scripts/source-health.js + docs/content-review.md.
 const sourceHealth = require('./source-health.js');
+// Source verification (2027-01-01): events and Gov Hub meetings against the
+// organizers' own pages, plus the deep-dive "is the page still current" pass.
+// See scripts/lib/source-verify.js. SOURCE_CHECK=0 turns all three off.
+const sourceVerify = require('./lib/source-verify.js');
+const sourceChecksOn = process.env.SOURCE_CHECK !== '0';
+async function checkEventSources(ctx) { if (sourceChecksOn) await sourceVerify.checkEventSources(ctx, add); }
+async function checkMeetingSources(ctx) { if (sourceChecksOn) await sourceVerify.checkMeetingSources(ctx, add); }
+async function checkDeepDives(ctx) { if (sourceChecksOn) await sourceVerify.checkDeepDives(ctx, add); }
 function checkSourceHealth(ctx) {
   let baseline;
   try { baseline = sourceHealth.readBaseline(REPO_ROOT); } catch { return; }
@@ -741,7 +754,10 @@ const CHECKS = [
   checkMojibake,
   checkBadSummaries,
   checkLinks,      // async
-  checkAI          // async
+  checkAI,         // async
+  checkEventSources,    // async — each event against its own page
+  checkMeetingSources,  // async — Gov Hub meetings against each body's calendar
+  checkDeepDives        // async — new reporting vs. each deep-dive page
 ];
 
 function renderLog() {
@@ -782,6 +798,7 @@ async function main() {
 
   const ctx = {
     arrays, captured, records, localDate, isBadSummary,
+    repoRoot: REPO_ROOT, today: TODAY,
     dataSrc: fs.readFileSync(GOV_DATA_JS, 'utf8'),
     helpersSrc: fs.readFileSync(GOV_HELPERS_JS, 'utf8')
   };

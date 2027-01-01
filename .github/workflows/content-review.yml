@@ -3,6 +3,11 @@ name: Daily Content Review
 # Content-correctness review of the live data (events, meetings, news, notices,
 # housing): duplicate events, wrong/past/conflicting dates, broken/malformed
 # links, garbled text, low-quality summaries, plus an optional AI semantic pass.
+# Since 2027-01-01 it also goes back to the SOURCE once a day: each upcoming
+# event against its own page, each Gov Hub meeting against the body's own
+# calendar (date, time, and whether an agenda is posted that we are not
+# showing), and each deep dive against what has been reported since its last
+# edit. See scripts/lib/source-verify.js.
 #
 # REPORT-ONLY — never edits site content (content-refresh.js rewrites
 # js/gov-helpers.js every 6h, so fixes belong at the source). Findings are
@@ -43,6 +48,9 @@ jobs:
           # for meeting summaries. If absent, the deterministic checks still run
           # and the AI pass is skipped.
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Source checks open organizers' pages; KOTO and a few others block
+          # GitHub runner IPs and are read through the site's Worker proxy.
+          RSS_PROXY_URL: ${{ secrets.RSS_PROXY_URL }}
         run: |
           set -o pipefail
           node scripts/content-review.js 2>&1 | tee /tmp/content-review.log

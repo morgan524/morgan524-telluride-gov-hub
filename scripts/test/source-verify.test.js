@@ -1,0 +1,96 @@
+'use strict';
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const sv = require('../lib/source-verify.js');
+const { sanitizeRecords } = require('../lib/sanitize.js');
+
+test('quoteFound: only a real quote from the page counts', () => {
+  const page = 'Doors at 6:30 PM.  Show starts  at 7:00 PM — Sheridan Opera House';
+  assert.equal(sv.quoteFound('show starts at 7:00 pm', page), true);   // case + spacing ignored
+  assert.equal(sv.quoteFound('Show starts at 8:00 PM', page), false);  // invented
+  assert.equal(sv.quoteFound('7 PM', page), false);                    // too short to prove anything
+  assert.equal(sv.quoteFound('', page), false);
+});
+
+test('groupEventsByPage: window, grouping by link, soonest first, cap', () => {
+  const ev = [
+    { title: 'Later', href: 'https://a.org/later', date: '2027-01-10', time: '7:00 PM' },
+    { title: 'Series', href: 'https://a.org/series', date: '2027-01-08' },
+    { title: 'Series', href: 'https://a.org/series', date: '2027-01-03' },
+    { title: 'Past', href: 'https://a.org/past', date: '2026-12-30' },
+    { title: 'Far', href: 'https://a.org/far', date: '2027-03-01' },
+    { title: 'NoLink', href: '', date: '2027-01-04' },
+    { title: 'Pdf', href: 'https://a.org/flyer.pdf', date: '2027-01-04' },
+  ];
+  const { groups, skipped } = sv.groupEventsByPage(ev, '2027-01-01', 14, 10);
+  assert.deepEqual(groups.map(g => g.title), ['Series', 'Later']);
+  assert.deepEqual(groups[0].listings.map(l => l.date), ['2027-01-03', '2027-01-08']);
+  assert.equal(skipped, 0);
+  assert.equal(sv.groupEventsByPage(ev, '2027-01-01', 14, 1).skipped, 1);
+});
+
+test('reduceApiList keeps names and dates, drops the rest', () => {
+  const rows = sv.reduceApiList({ value: [
+    { id: 1, eventName: 'BOCC', startDateTime: '2027-01-07T13:00:00Z', mediaFileSize: 0,
+      eventLocation: { address1: 'x' }, publishedFiles: [] },
+  ] });
+  assert.deepEqual(rows, [{ eventName: 'BOCC', startDateTime: '2027-01-07T13:00:00Z' }]);
+  assert.equal(sv.reduceApiList({ value: [{ eventName: 'BOCC', publishedFiles: [{ type: 'Agenda', name: 'Jan 7 Agenda', fileId: 9 }] }] })[0].publishedFiles,
+    'Agenda: Jan 7 Agenda');
+  assert.deepEqual(sv.reduceApiList([{ Name: 'P&Z', MeetingDateTime: '2027-01-28 17:30' }]),
+    [{ Name: 'P&Z', MeetingDateTime: '2027-01-28 17:30' }]);
+  assert.deepEqual(sv.reduceApiList({ nope: 1 }), []);
+});
+
+test('fillProbeUrl fills today, +30 days and the year', () => {
+  assert.equal(sv.fillProbeUrl('x?from={today}&to={plus30}&y={year}', '2027-01-01'),
+    'x?from=2027-01-01&to=2027-01-31&y=2027');
+});
+
+test('pageDigest puts schema.org event data first and skips a long menu', () => {
+  const html = '<script type="application/ld+json">{"@type":"Event","startDate":"2027-01-07T18:00:00-07:00"}</script>' +
+    '<nav>' + 'Menu item '.repeat(400) + '</nav><h1>Reel Talk: Sustainable Seafood</h1><p>January 7 at 6 PM</p>';
+  const d = sv.pageDigest(html, 3000, 'Reel Talk: Sustainable Seafood');
+  assert.match(d, /^STRUCTURED DATA: .*startDate/);
+  assert.match(d, /January 7 at 6 PM/);
+});
+
+test('deepDiveItems: only items newer than the last edit, and on topic', () => {
+  const regexes = { carhenge: [/carhenge/i] };
+  const matchTopics = (rx, text) => Object.keys(rx).filter(k => rx[k].some(r => r.test(text)));
+  const ctx = {
+    localDate: (s) => new Date(s),
+    captured: { MEETING_RECAPS: [
+      { sourceKey: 'telluride', date: '2026-12-28', title: 'HARC', recap: 'Carhenge continued to February.' },
+      { sourceKey: 'telluride', date: '2026-12-10', title: 'Old', recap: 'Carhenge discussed.' },       // before last edit
+      { sourceKey: 'telluride', date: '2026-12-29', title: 'Other', recap: 'Nothing relevant.' },
+    ] },
+    arrays: {},
+  };
+  const items = sv.deepDiveItems('carhenge', { lastUpdated: '2026-12-22', recent: [], developments: [] },
+    ctx, regexes, matchTopics, '2027-01-01');
+  assert.deepEqual(items.map(i => i.title), ['HARC']);
+});
+
+test('sanitize: same-day event at the same time under two links is one event', () => {
+  const out = sanitizeRecords([
+    { title: 'Mind Blown Telluride', date: '2027-01-02T17:30:00-07:00', link: 'https://koto.org/e/1/' },
+    { title: 'Mind Blown Telluride', date: '2027-01-02T17:30:00-07:00', link: 'https://koto.org/e/2/' },  // dropped
+    { title: 'Matinee', date: '2027-01-03', time: '2:00 PM', link: 'https://a.org/1' },
+    { title: 'Matinee', date: '2027-01-03', time: '7:00 PM', link: 'https://a.org/2' },                   // real second session
+  ], 'KOTO_COMMUNITY_EVENTS');
+  assert.equal(out.filter(o => o.title === 'Mind Blown Telluride').length, 1);
+  assert.equal(out.filter(o => o.title === 'Matinee').length, 2);
+});
+
+test('sanitize: one story under two URLs is dropped; letters and other arrays are left alone', () => {
+  const dup = [
+    { title: "'Raised on snow,' a ski instructor's endless winter", date: 'December 28, 2026', href: 'https://t.com/a' },
+    { title: "'Raised on snow,' a ski instructor's endless winter", date: 'December 28, 2026', href: 'https://t.com/b' },
+    { title: 'Letter to the editor: on parking in town', date: 'December 28, 2026', href: 'https://t.com/c' },
+    { title: 'Letter to the editor: on parking in town', date: 'December 28, 2026', href: 'https://t.com/d' },
+  ];
+  const out = sanitizeRecords(dup, 'TELLURIDE_TIMES_ARTICLES');
+  assert.equal(out.length, 3);
+  assert.equal(sanitizeRecords(dup, 'SOME_CACHED_DATA').length, 4);
+});

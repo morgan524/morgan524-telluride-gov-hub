@@ -157,6 +157,32 @@ jobs:
               Then `git checkout -- scripts/source-baselines.json` (bot-owned).
             - Do NOT git commit, push, or open a PR — a later step does that.
 
+            SOURCE-CHECK FINDINGS (categories starting "Source check" or "Deep
+            dive needs an update") come from scripts/lib/source-verify.js, which
+            compared our data with the organizer's own page. They are all PHASE 2.
+            - Open the page named in the finding yourself (curl) and confirm it
+              before changing anything. If the page does not say what the
+              finding claims, it is a false positive: tighten the prompt or the
+              guard in source-verify.js and say so.
+            - Event date/time/venue/cancelled: fix the scraper, or add a
+              data/content-corrections.json row (event-date, drop-event).
+            - Meeting date/time: fix the getter or cached row for that source in
+              scripts/content-refresh.js. Real published times only.
+            - "agenda is posted but not on Gov Hub": an ingest miss. Fix that
+              source's agenda lookup so the next content refresh finds the
+              agenda, writes the meeting summary from it and shows the agenda
+              button. You MAY also set the agenda URL on today's cached row and
+              write the MANUAL_SUMMARIES entry from the agenda text you read
+              (100 words or fewer; code changes, then land use, then other), but
+              only with the ingest fix alongside it, and never link a URL you
+              have not opened and confirmed is that meeting's agenda.
+            - "Deep dive needs an update": edit that topic in js/gov-data.js,
+              bump its lastUpdated to today, run node scripts/mirror-json.js.
+              Write only facts you confirmed in the cited source.
+            - The re-check `ANTHROPIC_API_KEY= node scripts/content-review.js`
+              skips the source checks (they need the key), so these findings
+              cannot be re-verified that way; say what you confirmed by hand.
+
             WORK IN TWO PHASES so the human PR stays as small as possible.
 
             PHASE 1 — EASY fixes only (these go live without a human). A fix is
