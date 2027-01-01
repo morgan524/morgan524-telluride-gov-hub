@@ -59,6 +59,40 @@ function addDays(iso, n) {
   return new Date(Date.parse(iso + 'T00:00:00Z') + n * 86400000).toISOString().slice(0, 10);
 }
 
+// "7:30 PM", "7pm", "19:30" → minutes after midnight; anything else → null.
+function clockMinutes(str) {
+  const m = String(str || '').trim().toLowerCase().match(/^(\d{1,2})(?::(\d{2}))?\s*([ap])?\.?m?\.?$/);
+  if (!m) return null;
+  let h = Number(m[1]);
+  const min = Number(m[2] || 0);
+  if (h > 23 || min > 59) return null;
+  if (m[3] === 'p' && h < 12) h += 12;
+  if (m[3] === 'a' && h === 12) h = 0;
+  return h * 60 + min;
+}
+
+// The model's verdict is only a lead. These deterministic rules decide whether
+// a date or time "mismatch" is real (first run, 2027-01-01: most were not —
+// a date range that included our date, a start time that matched ours, or a
+// page time where we publish none).
+//   date: real only if the page's own start/end dates exclude every date we list.
+//   time: real only if we publish a time AND it differs from the page's by 15+ minutes.
+function confirmMismatch(verdict, answer, listings, when) {
+  if (verdict === 'date') {
+    const start = String(answer.pageStartDate || '').slice(0, 10);
+    const end = String(answer.pageEndDate || '').slice(0, 10) || start;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(start)) return false;               // page date not pinned down
+    return !listings.some(l => l.date >= start && l.date <= end);
+  }
+  if (verdict === 'time') {
+    const ours = clockMinutes((listings.find(l => l.date === when) || listings[0]).time);
+    const theirs = clockMinutes(answer.pageStartTime);
+    if (ours == null || theirs == null) return false;                     // we list no time, or theirs is unclear
+    return Math.abs(ours - theirs) >= 15;
+  }
+  return true;
+}
+
 // schema.org Event markup states the date outright, so keep it in front of the
 // page text (htmlToText drops <script> blocks).
 function jsonLdText(html) {
@@ -96,6 +130,7 @@ function groupEventsByPage(events, today, windowDays, cap) {
     const d = daysBetween(today, date);
     if (d < 0 || d > windowDays) continue;
     if (/\.pdf($|\?)/i.test(href)) continue;
+    if (href.includes('#')) continue;   // a #fragment into a script-built calendar (The Alibi): the fetched HTML never holds the event
     if (!byHref.has(href)) byHref.set(href, { href, title: e.title, source: e.source, listings: [] });
     byHref.get(href).listings.push({ date, time: e.time || '', location: e.location || '', town: e.town || '' });
   }
@@ -164,11 +199,15 @@ function eventPrompt(today, batch) {
     `"page" is the text of the organizer's page the listing links to.\n\n` +
     `Decide one verdict per item:\n` +
     `- "ok": the page agrees with the listing, or does not contradict it. A recurring event ("every Tuesday"), ` +
-    `a date range, or a multi-date run that includes our date is "ok". A page that gives no time or venue is "ok" for that field.\n` +
+    `a date range, or a multi-date run that includes our date is "ok". An exhibit or ongoing run that opened before our date ` +
+    `is "ok" unless the page says it ended before our date. A page that gives no time or venue is "ok" for that field. ` +
+    `If our listing has no time, never answer "time".\n` +
     `- "date": the page gives a different date for this same event and does not include ours.\n` +
     `- "time": same date, but the page gives a different START time (ignore end times; a difference under 10 minutes is "ok"; ` +
     `doors vs. show time is "ok").\n` +
-    `- "venue": the page names a different venue or town.\n` +
+    `- "venue": the page places the event at a DIFFERENT venue or in a different town. The same venue written with more or ` +
+    `less detail (a street address added, "The" dropped) is "ok". If our venue is only a town name, answer "venue" only when ` +
+    `the page puts the event in another town.\n` +
     `- "cancelled": the page says this event is cancelled, postponed or sold out and closed.\n` +
     `- "not_found": the page is about something else, is an error page, or no longer mentions this event.\n` +
     `- "unclear": the page text is too thin to tell.\n\n` +
@@ -178,7 +217,10 @@ function eventPrompt(today, batch) {
     `from the page (under 120 characters) that shows the difference. For "not_found" copy any phrase that shows what the page is.\n\n` +
     `Return a JSON array, one object per item: ` +
     `{"id":<id>,"verdict":"...","date":"<which of our dates is affected, YYYY-MM-DD, or \\"\\">",` +
-    `"pageSays":"<what the page says, plain words>","evidence":"<verbatim quote or \\"\\">"}\n\n` +
+    `"pageSays":"<what the page says, plain words>","evidence":"<verbatim quote or \\"\\">",` +
+    `"pageStartDate":"<for \\"date\\": first date the page gives for this event, YYYY-MM-DD>",` +
+    `"pageEndDate":"<for \\"date\\": last date of the run, YYYY-MM-DD, or \\"\\">",` +
+    `"pageStartTime":"<for \\"time\\": the page's start time on our date, like 7:30 PM>"}\n\n` +
     `ITEMS:\n` + JSON.stringify(batch.map(b => ({ id: b.id, listing: b.listing, page: b.page })));
 }
 
@@ -208,6 +250,7 @@ async function checkEventSources(ctx, add, opts = {}) {
   });
 
   const counts = { ok: 0, flagged: 0, unclear: 0 };
+  const soft = [];
   const batches = [];
   for (let i = 0; i < readable.length; i += EVENT_BATCH) batches.push(readable.slice(i, i + EVENT_BATCH));
   const answers = await pool(batches, 3, (batch) =>
@@ -226,6 +269,12 @@ async function checkEventSources(ctx, add, opts = {}) {
       const g = item.group;
       const proven = quoteFound(a.evidence, item.page);
       const when = a.date || g.listings[0].date;
+      if (!confirmMismatch(v, a, g.listings, when)) { counts.ok++; continue; }
+      // Unproven, or the page simply no longer shows it: one rolled-up line, not a finding each.
+      if (!proven || v === 'not_found') {
+        soft.push(`"${g.title}" on ${when} — ${v === 'not_found' ? 'page no longer shows it' : v + ' may differ (no quote found)'}: ${g.href}`);
+        continue;
+      }
       const ours = g.listings.find(l => l.date === when) || g.listings[0];
       const label = { date: 'Date differs from source', time: 'Start time differs from source',
         venue: 'Venue differs from source', cancelled: 'Source says cancelled or postponed',
@@ -246,12 +295,16 @@ async function checkEventSources(ctx, add, opts = {}) {
   });
 
   console.log(`  source check (events): ${readable.length} page(s) read, ${counts.ok} agree, ${counts.flagged} flagged, ` +
-    `${counts.unclear} unclear, ${unreadable.length} unreadable, ${skipped} over the cap`);
+    `${soft.length} unconfirmed, ${counts.unclear} unclear, ${unreadable.length} unreadable, ${skipped} over the cap`);
   const notes = [];
   if (unreadable.length) notes.push(`${unreadable.length} page(s) could not be read (blocked, empty or script-only):\n     • ` +
     unreadable.slice(0, 10).join('\n     • ') + (unreadable.length > 10 ? `\n     • …and ${unreadable.length - 10} more` : ''));
   if (skipped) notes.push(`${skipped} page(s) beyond the ${opts.cap || EVENT_PAGE_CAP}-page cap were not opened (soonest events go first).`);
   if (failedBatches) notes.push(`${failedBatches} batch(es) got no usable answer from the model.`);
+  if (soft.length) add('Low', 'Source check (event): worth a look',
+    `${soft.length} event(s) the source page may no longer match`,
+    'Not confirmed, so nothing was flagged as an error:\n     • ' + soft.slice(0, 15).join('\n     • ') +
+    (soft.length > 15 ? `\n     • …and ${soft.length - 15} more` : ''));
   if (notes.length) add('Low', 'Source check (event): not checked',
     `${unreadable.length + skipped} event page(s) not verified this run`, notes.join('\n   '));
 }
@@ -414,7 +467,9 @@ function deepDivePrompt(today, label, lastUpdated, page, items) {
   return `Today is ${today}. Deep dive: "${label}", last edited ${lastUpdated || 'unknown'}.\n\n` +
     `List each MATERIAL new fact in the items that the page does not reflect or now contradicts: a vote or decision, ` +
     `a new or changed date or deadline, a cost or funding figure, a filing or ruling, a change of status, a new party. ` +
-    `Skip anything the page already says, anything that merely repeats background, and anything you cannot tie to a specific item.\n\n` +
+    `Skip anything the page already says, anything that merely repeats background, and anything you cannot tie to a specific item. ` +
+    `The fact must be about THIS topic itself. Skip news about the same agency, board or town that does not change what this page ` +
+    `tells a reader (a staff hire, an unrelated vote, a neighboring project).\n\n` +
     `"evidence" MUST be a phrase copied character-for-character from the item (under 160 characters).\n\n` +
     `Return a JSON array (empty if the page is current): ` +
     `[{"fact":"<one plain sentence>","item":<item number>,"section":"<page field to edit, e.g. statusCopy, timeline, nextStep, metrics>",` +
@@ -518,5 +573,5 @@ async function checkDeepDives(ctx, add, opts = {}) {
 module.exports = {
   checkEventSources, checkMeetingSources, checkDeepDives,
   // pure helpers, exported for tests
-  quoteFound, groupEventsByPage, reduceApiList, fillProbeUrl, jsonLdText, pageDigest, deepDiveItems, deepDivePageText,
+  quoteFound, clockMinutes, confirmMismatch, groupEventsByPage, reduceApiList, fillProbeUrl, jsonLdText, pageDigest, deepDiveItems, deepDivePageText,
 };

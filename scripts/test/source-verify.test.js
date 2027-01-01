@@ -21,6 +21,7 @@ test('groupEventsByPage: window, grouping by link, soonest first, cap', () => {
     { title: 'Far', href: 'https://a.org/far', date: '2027-03-01' },
     { title: 'NoLink', href: '', date: '2027-01-04' },
     { title: 'Pdf', href: 'https://a.org/flyer.pdf', date: '2027-01-04' },
+    { title: 'Frag', href: 'https://a.org/calendar#eca-event=x', date: '2027-01-04' },
   ];
   const { groups, skipped } = sv.groupEventsByPage(ev, '2027-01-01', 14, 10);
   assert.deepEqual(groups.map(g => g.title), ['Series', 'Later']);
@@ -93,4 +94,25 @@ test('sanitize: one story under two URLs is dropped; letters and other arrays ar
   const out = sanitizeRecords(dup, 'TELLURIDE_TIMES_ARTICLES');
   assert.equal(out.length, 3);
   assert.equal(sanitizeRecords(dup, 'SOME_CACHED_DATA').length, 4);
+});
+
+test('clockMinutes reads the common time spellings', () => {
+  assert.equal(sv.clockMinutes('7:30 PM'), 19 * 60 + 30);
+  assert.equal(sv.clockMinutes('4pm'), 16 * 60);
+  assert.equal(sv.clockMinutes('12:00 AM'), 0);
+  assert.equal(sv.clockMinutes('3 - 6pm'), null);
+  assert.equal(sv.clockMinutes(''), null);
+});
+
+test('confirmMismatch: a model "mismatch" must survive the arithmetic', () => {
+  const L = [{ date: '2027-01-02', time: '5:00 PM' }];
+  // a date range that includes our date is not a date error
+  assert.equal(sv.confirmMismatch('date', { pageStartDate: '2027-01-02', pageEndDate: '2027-01-03' }, L, '2027-01-02'), false);
+  assert.equal(sv.confirmMismatch('date', { pageStartDate: '2026-08-04', pageEndDate: '2026-08-25' }, L, '2027-01-02'), true);
+  assert.equal(sv.confirmMismatch('date', { pageStartDate: '' }, L, '2027-01-02'), false);
+  // same start time, or no time on our side, is not a time error
+  assert.equal(sv.confirmMismatch('time', { pageStartTime: '5:00 PM' }, L, '2027-01-02'), false);
+  assert.equal(sv.confirmMismatch('time', { pageStartTime: '3:00 PM' }, L, '2027-01-02'), true);
+  assert.equal(sv.confirmMismatch('time', { pageStartTime: '7:30 PM' }, [{ date: '2027-01-02', time: '' }], '2027-01-02'), false);
+  assert.equal(sv.confirmMismatch('venue', {}, L, '2027-01-02'), true);
 });
