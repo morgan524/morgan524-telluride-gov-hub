@@ -172,12 +172,14 @@ const is empty.
 ## Wilkinson Public Library — events on the Events tab
 
 Same pattern as KOTO. Source: telluridelibrary.libcal.com (LibCal
-platform), api_events.php endpoint with `cid=19928&days=7`.
+platform), api_events.php endpoint with `cid=19928&m=month&l=200` (the coming
+month, up to 200 events). Do not use `days=N`: LibCal ignores it and returns
+today only, which is all the site had until 2027-01-01.
 
 `scripts/content-refresh.js` Task 9 (`syncWilkinsonEvents`) parses
 the HTML response (LibCal returns table-formatted HTML, not JSON),
 fetches each event's detail page for the `og:image`, and writes
-`WILKINSON_EVENTS` into `js/gov-helpers.js`. Filtered to next 7 days.
+`WILKINSON_EVENTS` into `js/gov-helpers.js`. Filtered to next 30 days.
 Schema same as KOTO above but with `source: 'wilkinson'`.
 
 The HTML parser splits on `<table class="...s-lc-ea-tb...">` and

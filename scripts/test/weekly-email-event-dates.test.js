@@ -74,3 +74,10 @@ test('parseMVWhenText: a weekly series without season wording is unchanged in wi
   const out = parseMVWhenText('November 26, 2026 to April 4, 2027; 4-7 p.m. most Thursdays-Saturdays; all winter', ms(2026, 12, 5), ms(2026, 12, 20));
   assert.deepEqual(days(out), ['2026-12-10', '2026-12-17']);
 });
+
+test('parseMVWhenText: a weekly series scoped to a named month stays in that month', () => {
+  assert.deepEqual(days(parseMVWhenText('Tuesdays in August', ms(2027, 1, 1), ms(2027, 1, 31))), []);
+  assert.deepEqual(days(parseMVWhenText('Tuesdays in August', ms(2026, 7, 28), ms(2026, 8, 12))), ['2026-08-04', '2026-08-11']);
+  assert.deepEqual(days(parseMVWhenText('Fridays in November through January', ms(2026, 12, 30), ms(2027, 2, 6))),
+    ['2027-01-01', '2027-01-08', '2027-01-15', '2027-01-22', '2027-01-29']);
+});

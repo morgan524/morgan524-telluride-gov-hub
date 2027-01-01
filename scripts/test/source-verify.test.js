@@ -122,3 +122,27 @@ test('confirmMismatch: a model "mismatch" must survive the arithmetic', () => {
   assert.equal(sv.confirmMismatch('venue', {}, V, '2027-01-06', 'Held at the Sheridan Opera House'), true);
   assert.equal(sv.confirmMismatch('venue', {}, [{ date: '2027-01-06', location: 'Mountain Village, CO' }], '2027-01-06', 'SHOW Bar'), false);
 });
+
+test('a recurring page whose structured data holds our date agrees with us', () => {
+  const ev = (d) => ({ '@type': 'Event', name: 'Winter Break', description: 'x'.repeat(400), startDate: d, endDate: d.slice(0, 10) });
+  const html = '<script type="application/ld+json">' + JSON.stringify(
+    ['2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24', '2027-01-01', '2027-01-12T16:00:00-07:00'].map(ev)) + '</script>';
+  const occ = sv.jsonLdOccurrences(html);
+  assert.equal(occ.length, 6);
+  assert.match(sv.pageDigest(html, 8000, ''), /ALL DATES IN STRUCTURED DATA: .*2027-01-01/);
+  const cut = { pageStartDate: '2026-12-21', pageEndDate: '2026-12-24' };
+  assert.equal(sv.confirmMismatch('date', cut, [{ date: '2027-01-01' }], '2027-01-01', '', occ), false);
+  assert.equal(sv.confirmMismatch('date', cut, [{ date: '2027-01-03' }], '2027-01-03', '', occ), true);
+  // standing text says 6 p.m.; the calendar entry for our date says 4 p.m.
+  const L = [{ date: '2027-01-12', time: '4:00 PM' }];
+  assert.equal(sv.confirmMismatch('time', { pageStartTime: '6:00 PM' }, L, '2027-01-12', '', occ), false);
+  assert.equal(sv.confirmMismatch('time', { pageStartTime: '6:00 PM' }, [{ date: '2027-01-12', time: '5:00 PM' }], '2027-01-12', '', occ), true);
+});
+
+test('doors vs. show time is not a time error', () => {
+  const evidence = 'Bar Opens 6pm, Live Music 7-8:30pm';
+  assert.deepEqual(sv.quotedStartTimes(evidence), [18 * 60, 19 * 60]);
+  const at = (time) => sv.confirmMismatch('time', { pageStartTime: '6:00 PM', evidence }, [{ date: '2027-01-05', time }], '2027-01-05');
+  assert.equal(at('7:00 PM'), false);
+  assert.equal(at('5:00 PM'), true);
+});

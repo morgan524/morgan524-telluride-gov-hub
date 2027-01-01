@@ -122,6 +122,10 @@ mismatch without a real quote is reported `Low` as unconfirmed (and dropped
 entirely for "missing meeting" and deep-dive rows). A page that could not be
 read is "not checked", never "wrong".
 
+The page's own schema.org dates also overrule the model (`jsonLdOccurrences()`):
+if they list our date, or our date at our start time, there is no finding. A
+quote that gives both a doors/bar time and our show time is not a mismatch.
+
 Cost is roughly $0.50–$1 a day at current volumes (about 110 event pages on
 Haiku, 15 bodies and up to 8 topics on Sonnet).
 

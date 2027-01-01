@@ -77,8 +77,11 @@ function clockMinutes(str) {
 // page time where we publish none).
 //   date: real only if the page's own start/end dates exclude every date we list.
 //   time: real only if we publish a time AND it differs from the page's by 15+ minutes.
-function confirmMismatch(verdict, answer, listings, when, pageText) {
+//   `occurrences` are the page's own schema.org dates (jsonLdOccurrences): when
+//   they include our date, or our date at our start time, the page agrees with us.
+function confirmMismatch(verdict, answer, listings, when, pageText, occurrences = []) {
   if (verdict === 'date') {
+    if (listings.some(l => occurrences.some(o => l.date >= o.date && l.date <= o.end))) return false;
     const start = String(answer.pageStartDate || '').slice(0, 10);
     const end = String(answer.pageEndDate || '').slice(0, 10) || start;
     if (!/^\d{4}-\d{2}-\d{2}$/.test(start)) return false;               // page date not pinned down
@@ -92,6 +95,11 @@ function confirmMismatch(verdict, answer, listings, when, pageText) {
     const ours = clockMinutes((listings.find(l => l.date === when) || listings[0]).time);
     const theirs = clockMinutes(answer.pageStartTime);
     if (ours == null || theirs == null) return false;                     // we list no time, or theirs is unclear
+    // The calendar's entry for our date gives our start time; a different hour
+    // elsewhere on the page is standing text ("meets first Tuesdays at 6 p.m.").
+    if (occurrences.some(o => o.date === when && o.minutes === ours)) return false;
+    // "Bar Opens 6pm, Live Music 7-8:30pm": we list the show, not the doors.
+    if (/\b(doors?|bar|opens?)\b/i.test(answer.evidence || '') && quotedStartTimes(answer.evidence).includes(ours)) return false;
     return Math.abs(ours - theirs) >= 15;
   }
   if (verdict === 'venue') {
@@ -106,6 +114,40 @@ function confirmMismatch(verdict, answer, listings, when, pageText) {
     return !words.some(w => page.includes(w));
   }
   return true;
+}
+
+// Start times in a short quote, as minutes after midnight. In "7-8:30pm" the
+// first hour borrows its am/pm from the end of the range.
+function quotedStartTimes(quote) {
+  const re = /(\d{1,2}(?::\d{2})?)\s*([ap])?\.?(?:m\b\.?)?(?:\s*(?:-|–|—|to)\s*\d{1,2}(?::\d{2})?\s*([ap])\.?m\b\.?)?/gi;
+  const out = [];
+  for (const m of String(quote || '').matchAll(re)) {
+    const half = m[2] || m[3];
+    if (half) out.push(clockMinutes(`${m[1]} ${half}m`));
+  }
+  return out.filter(t => t != null);
+}
+
+// Every date the page's schema.org markup gives. A recurring Localist event
+// lists one Event object per date, far past the excerpt jsonLdText() keeps:
+// the 2027-01-01 "Winter Break ended Dec 24" finding was that cut-off.
+function jsonLdOccurrences(html) {
+  const out = [];
+  const walk = (node) => {
+    if (Array.isArray(node)) { node.forEach(walk); return; }
+    if (!node || typeof node !== 'object') return;
+    if (node['@graph']) walk(node['@graph']);
+    const m = /^(\d{4}-\d{2}-\d{2})(?:T(\d{2}):(\d{2})(?::\d{2}(?:\.\d+)?)?(Z)?)?/.exec(String(node.startDate || ''));
+    if (!m || m[4]) return;   // a UTC instant is not a local date; leave it to the model
+    const end = String(node.endDate || '').slice(0, 10);
+    out.push({ date: m[1], end: /^\d{4}-\d{2}-\d{2}$/.test(end) && end > m[1] ? end : m[1],
+      minutes: m[2] ? Number(m[2]) * 60 + Number(m[3]) : null });
+  };
+  const re = /<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
+  for (const m of String(html).matchAll(re)) {
+    try { walk(JSON.parse(m[1])); } catch (_) { /* malformed markup: no structured dates */ }
+  }
+  return out;
 }
 
 // schema.org Event markup states the date outright, so keep it in front of the
@@ -125,13 +167,15 @@ function jsonLdText(html) {
 // title first appears deep in the text, the excerpt begins just before it.
 function pageDigest(html, maxChars, title) {
   const ld = jsonLdText(html);
+  const dates = [...new Set(jsonLdOccurrences(html).map(o => o.date))];
   let text = htmlToText(html);
   const needle = squash(title).slice(0, 24);
   if (needle.length >= 8) {
     const at = text.toLowerCase().replace(/[‘’]/g, "'").indexOf(needle);
     if (at > 1500) text = text.slice(at - 600);
   }
-  return ((ld ? 'STRUCTURED DATA: ' + ld + '\n\n' : '') + text).slice(0, maxChars);
+  return ((ld ? 'STRUCTURED DATA: ' + ld + '\n\n' : '') +
+    (dates.length > 1 ? 'ALL DATES IN STRUCTURED DATA: ' + dates.slice(0, 60).join(', ') + '\n\n' : '') + text).slice(0, maxChars);
 }
 
 // Upcoming events grouped by the page they link to. A series page listed on
@@ -251,14 +295,14 @@ async function checkEventSources(ctx, add, opts = {}) {
     if (res.status !== 200) return { unreadable: `HTTP ${res.status}` };
     const page = pageDigest(res.text, EVENT_PAGE_CHARS, g.title);
     if (page.length < MIN_PAGE_CHARS) return { unreadable: 'page has almost no text' };
-    return { page };
+    return { page, occurrences: jsonLdOccurrences(res.text) };
   });
 
   const readable = [];
   const unreadable = [];
   groups.forEach((g, i) => {
     const f = fetched[i] || {};
-    if (f.page) readable.push({ id: readable.length, group: g, page: f.page,
+    if (f.page) readable.push({ id: readable.length, group: g, page: f.page, occurrences: f.occurrences,
       listing: { title: g.title, dates: g.listings.map(l => l.date), time: g.listings[0].time,
                  venue: g.listings[0].location, town: g.listings[0].town } });
     else unreadable.push(`${g.title} — ${f.unreadable || f.error || 'fetch failed'}`);
@@ -284,7 +328,7 @@ async function checkEventSources(ctx, add, opts = {}) {
       const g = item.group;
       const proven = quoteFound(a.evidence, item.page);
       const when = a.date || g.listings[0].date;
-      const real = confirmMismatch(v, a, g.listings, when, item.page);
+      const real = confirmMismatch(v, a, g.listings, when, item.page, item.occurrences);
       if (!real) { counts.ok++; continue; }
       // Unproven, or the page simply no longer shows it: one rolled-up line, not a finding each.
       if (!proven || v === 'not_found' || real === 'soft') {
@@ -589,5 +633,5 @@ async function checkDeepDives(ctx, add, opts = {}) {
 module.exports = {
   checkEventSources, checkMeetingSources, checkDeepDives,
   // pure helpers, exported for tests
-  quoteFound, clockMinutes, confirmMismatch, groupEventsByPage, reduceApiList, fillProbeUrl, jsonLdText, pageDigest, deepDiveItems, deepDivePageText,
+  quoteFound, clockMinutes, confirmMismatch, quotedStartTimes, jsonLdOccurrences, groupEventsByPage, reduceApiList, fillProbeUrl, jsonLdText, pageDigest, deepDiveItems, deepDivePageText,
 };
