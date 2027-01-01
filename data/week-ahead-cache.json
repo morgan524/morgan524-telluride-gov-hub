@@ -1,22 +1,22 @@
 {
-  "hash": "fdecd94b421388b29ae230291b9e1a3435df1b67",
-  "lede": "The County Commissioners meet Tuesday with a public hearing on a Land Use Code amendment to the Employee Housing Impact Fee and Mitigation requirements — one of the more direct levers local government has over whether new development actually offsets its pressure on workforce housing, so this one's worth watching. The same day, the Town's arts commission votes on 2027 grant allocations, and Mountain Village's Design Review Board takes up proposed changes to Ridgeline Lot regulations on Wednesday. Ouray's council also wraps up an ordinance on natural medicine facilities and takes on a new one in its regular Sunday meeting.",
+  "hash": "8758fadd06af1304a29c3aef92072bddb367b34c",
+  "lede": "The biggest thing this week is the San Miguel County Commissioners' public hearing Tuesday on a Land Use Code amendment to Employee Housing Impact Fee and Mitigation requirements — a code change that directly shapes how much new development must do to offset pressure on workforce housing. Also Tuesday, the Town's arts grant commission votes on final 2027 dollar amounts for community organizations. Mountain Village's Design Review Board takes up proposed changes to Ridgeline Lot regulations Wednesday, and Ouray holds a public hearing on ordinances covering natural medicine facilities and other code updates Sunday.",
   "notable": [
     {
       "id": 2,
       "stake": "Public hearing on code change governing how development must offset workforce housing pressure."
     },
     {
-      "id": 1,
-      "stake": "Public hearing and second reading on ordinance regulating natural medicine facilities in city limits."
+      "id": 3,
+      "stake": "Commission votes on final 2027 grant dollar amounts for community arts and nonprofits."
     },
     {
-      "id": 3,
-      "stake": "Commission votes final 2027 grant dollar amounts for community arts and events organizations."
+      "id": 1,
+      "stake": "Public hearing on ordinance adding restrictions on natural medicine facilities to municipal code."
     },
     {
       "id": 6,
-      "stake": "DRB forwards recommendation on Ridgeline Lot code changes affecting high-visibility development terrain."
+      "stake": "DRB reviews proposed changes to Ridgeline Lot rules affecting high-visibility development terrain."
     }
   ]
 }

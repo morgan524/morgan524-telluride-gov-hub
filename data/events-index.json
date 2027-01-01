@@ -11,7 +11,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "Explore Our Story: Historic Tours at the Beaumont Hotel Step into a world of elegance and intrigue with our guided historic tours. Built in 1886, the Beaumont Hotel has stood witness to the colorful history of Ouray, Colorado. Our tours…",
     "type": "Community",
-    "endDate": "2027-02-27"
+    "endDate": "2027-03-02"
   },
   {
     "title": "Ski and Board Days",
@@ -52,19 +52,6 @@
     "desc": "Join us at Space to Create Art Gallery for UNDERCURRENTS, featuring the work of Carmella Wilson and Ron Hoeksema. Exploring the relationship between nature, movement, and perception, this exhibition brings two artists connected by an…",
     "type": "Arts & Film",
     "endDate": "2027-01-21"
-  },
-  {
-    "title": "Yoga for All w/Jane & Jay",
-    "href": "https://koto.org/event/yoga-for-all-w-jane-jay/2027-01-01/",
-    "date": "2027-01-01",
-    "time": "8:30 AM",
-    "location": "Wilkinson Public Library, Telluride",
-    "town": "Telluride",
-    "img": "https://koto.org/wp-content/uploads/2026/12/wellness-lineup-19.png",
-    "category": "Community Event",
-    "source": "KOTO Community Calendar",
-    "desc": "Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv…",
-    "type": "Wellness"
   },
   {
     "title": "Red Mountain Revival",
@@ -475,7 +462,7 @@
     "source": "Ouray Ridgway Calendar",
     "desc": "A supportive skill-building community for new and expecting moms to connect, share, and grow in breastfeeding confidence, physical recovery, and emotional wellbeing throughout the prenatal and postpartum journey. Gathering in person and…",
     "type": "Community",
-    "endDate": "2027-02-02"
+    "endDate": "2027-03-02"
   },
   {
     "title": "Humanities for Humans-Lunch and Learn",
@@ -2198,6 +2185,19 @@
     "source": "Mountain Village",
     "desc": "SHOW Bar and San Miguel Resource Center present DRY JANUARY! Join us at the Sheridan Opera House SHOW Bar for a series of FREE Sober Socials to celebrate Dry",
     "type": "Music"
+  },
+  {
+    "title": "You & Me / Tu Y Yo",
+    "href": "https://telluridelibrary.libcal.com/event/17874707?hs=a",
+    "date": "2027-01-15",
+    "time": "10:30 AM",
+    "location": "Kids Area",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_30_13_07_23.png",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "10:30 AM – 11:00 AM · Join us every Friday for a fun and engaging parent-child program designed for preschoolers! Each week, we explore a new theme through hands-on activities that spark creativity. Acomp enos todos los viernes en un…",
+    "type": "Community"
   },
   {
     "title": "Ski and Board Days",
