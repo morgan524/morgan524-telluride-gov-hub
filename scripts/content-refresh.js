@@ -4427,14 +4427,17 @@ async function syncWilkinsonEvents() {
     return null;
   }
   const parsed = parseWilkinsonHtml(resp.text);
-  console.log(`  LibCal returned ${parsed.length} event(s) within 30-day window`);
+  console.log(`  LibCal returned ${parsed.length} event(s) for the coming month`);
   const now = Date.now();
-  const horizon = now + 30 * 86400000;
+  // 14 days, not 30 (Morgan 2027-01-01): a month of library programs was 114
+  // events, a third of the Events page.
+  const WILKINSON_WINDOW_DAYS = 14;
+  const horizon = now + WILKINSON_WINDOW_DAYS * 86400000;
   const events = [];
   for (const p of parsed) {
     const t = p.fromDate.getTime();
     if (isNaN(t) || t < now - 86400000) continue;  // skip already-past
-    if (t > horizon) continue;                      // skip beyond 30 days
+    if (t > horizon) continue;                      // skip beyond the window
     // Fetch the event detail page for og:image (rate-limited by sequential await)
     const imageUrl = await fetchWilkinsonEventImage(p.link);
     // Build a clean description: location + time + (extracted desc if any)
@@ -4454,7 +4457,7 @@ async function syncWilkinsonEvents() {
     });
   }
   events.sort((a, b) => new Date(a.pubDate) - new Date(b.pubDate));
-  console.log(`  Kept ${events.length} event(s) within 30 days (with images fetched)`);
+  console.log(`  Kept ${events.length} event(s) within ${WILKINSON_WINDOW_DAYS} days (with images fetched)`);
   return events;
 }
 

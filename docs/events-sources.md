@@ -179,7 +179,7 @@ today only, which is all the site had until 2027-01-01.
 `scripts/content-refresh.js` Task 9 (`syncWilkinsonEvents`) parses
 the HTML response (LibCal returns table-formatted HTML, not JSON),
 fetches each event's detail page for the `og:image`, and writes
-`WILKINSON_EVENTS` into `js/gov-helpers.js`. Filtered to next 30 days.
+`WILKINSON_EVENTS` into `js/gov-helpers.js`. Filtered to the next 14 days (`WILKINSON_WINDOW_DAYS`; cut from 30 on 2027-01-01 because a month of library programs was a third of the Events page).
 Schema same as KOTO above but with `source: 'wilkinson'`.
 
 The HTML parser splits on `<table class="...s-lc-ea-tb...">` and
