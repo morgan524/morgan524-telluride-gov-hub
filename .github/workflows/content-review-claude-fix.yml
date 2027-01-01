@@ -225,6 +225,24 @@ jobs:
       # Split Claude's work: phase 1 (easy) goes straight to main if a
       # mechanical gate agrees — the bot never self-certifies — and only the
       # remainder becomes a PR, so the PR carries just what needs judgment.
+      # Keep what Claude did even if a later step fails. On 2027-01-01 the apply
+      # step died on a `git add` pathspec after a 20-minute Claude run and the
+      # whole result was lost with the runner.
+      - name: Save Claude's work
+        if: always() && steps.gate.outputs.run == 'true'
+        run: |
+          mkdir -p /tmp/claude-work
+          git diff --binary -- . ':!review-logs' > /tmp/claude-work/full.patch || true
+          cp /tmp/claude-easy.patch /tmp/claude-easy-summary.md /tmp/claude-fix-summary.md /tmp/claude-unresolved.log /tmp/claude-work/ 2>/dev/null || true
+      - name: Upload Claude's work
+        if: always() && steps.gate.outputs.run == 'true'
+        uses: actions/upload-artifact@v6
+        with:
+          name: claude-fix-work-${{ github.run_id }}
+          path: /tmp/claude-work
+          retention-days: 14
+          if-no-files-found: ignore
+
       - name: Apply easy fixes to main, PR the rest
         id: apply
         if: steps.gate.outputs.run == 'true'
@@ -237,7 +255,7 @@ jobs:
           git config user.email "bot@livabletelluride.org"
           git checkout -- scripts/source-baselines.json 2>/dev/null || true
           rm -f content-review-findings.log content-review-findings.json content-review-actionable.log
-          git add -A -- . ':!review-logs' ':!scripts/node_modules'
+          git add -A -- . ':!review-logs'
           if git diff --cached --quiet; then echo "Claude made no changes."; exit 0; fi
           BASE=$(git rev-parse HEAD)
           git commit -q -m "tmp: everything Claude changed"
@@ -267,7 +285,7 @@ jobs:
           EASY_SHA=""; SPLIT="$BASE"
           if [ -s /tmp/claude-easy.patch ] && git apply --exclude=scripts/source-baselines.json /tmp/claude-easy.patch 2>/dev/null; then
             if easy_gate; then
-              git add -A -- . ':!review-logs' ':!scripts/node_modules'
+              git add -A -- . ':!review-logs'
               git commit -q -m "Content review easy fixes $(date -u +%F) (Claude, auto-applied)" -m "$(cat /tmp/claude-easy-summary.md 2>/dev/null || echo 'No summary written.')"
               SPLIT=$(git rev-parse HEAD)
               git pull -q --rebase origin main
@@ -292,7 +310,7 @@ jobs:
           BRANCH="claude/content-review-fix-$(date -u +%Y%m%d-%H%M)"
           git checkout -q -b "$BRANCH"
           git apply --3way /tmp/claude-review.patch
-          git add -A -- . ':!review-logs' ':!scripts/node_modules'
+          git add -A -- . ':!review-logs'
           git commit -m "Content review fixes $(date -u +%F) (Claude)" -m "$(cat /tmp/claude-fix-summary.md 2>/dev/null || echo 'See PR body.')"
           git push -u origin "$BRANCH"
           {
