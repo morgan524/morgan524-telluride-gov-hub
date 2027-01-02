@@ -493,5 +493,27 @@
     "category": "Community Event",
     "location": "Naturita Community Library",
     "imageUrl": ""
+  },
+  {
+    "title": "Yoga for All w/Jane & Jay",
+    "link": "https://koto.org/event/yoga-for-all-w-jane-jay/2027-01-15/",
+    "description": "Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv Light. Donations are accepted. All bodies welcome.",
+    "pubDate": "2027-01-15T08:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Wilkinson Public Library, Telluride",
+    "imageUrl": "https://koto.org/wp-content/uploads/2026/12/wellness-lineup-19.png"
+  },
+  {
+    "title": "Telluride Choral Society Student Choir \"Singing Sensation\" Rehearsals",
+    "link": "https://koto.org/event/telluride-choral-society-student-choir-singing-sensation-rehearsals/",
+    "description": "Come sing with the Telluride Choral Society, as they begin SpringSing rehearsals for the student choir \"Singing Sensation\" on Friday, Jan.15th. in the Telluride middle/high school music room, after school until 5:00 pm. Go to telluridechoralsociety.org for more info. and to register.",
+    "pubDate": "2027-01-15T15:30:00-07:00",
+    "source": "koto",
+    "sourceLabel": "KOTO",
+    "category": "Community Event",
+    "location": "Telluride Middle/High School, TELLURIDE",
+    "imageUrl": ""
   }
 ]

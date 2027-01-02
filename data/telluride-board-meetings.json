@@ -1,5 +1,15 @@
 [
   {
+    "date": "January 4, 2027",
+    "title": "Open Space Commission",
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8453",
+    "hasAgenda": true,
+    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+    "time": "4:00 PM",
+    "civicwebId": 8453,
+    "packetUrl": "https://telluride-co.civicweb.net/document/451187/"
+  },
+  {
     "date": "January 6, 2027",
     "title": "Ecology Commission",
     "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8452",

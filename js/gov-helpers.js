@@ -146,12 +146,6 @@ function resolveEventImage(e, opts) {
 // stays current automatically; the static config is the fallback for
 // sources without a PDF agenda.
 const MEETING_AGENDA_META = {
-  "telluride|2026-12-02|Commission for Community Assistance, Arts & Special Events - Dec 02 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8069","sv":4,"zoomUrl":"https://us06web.zoom.us/meeting/register/tZ0pc-ChqDwsGNFpPigfqqLQptmoMmpJdiOx"},
-
-  "telluride|2026-12-02|Telluride Housing Authority Subcommittee - Dec 02 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8166","sv":4,"zoomUrl":"https://us06web.zoom.us/j/83022451705?pwd=Lj8jkLF9GQny7CWBqvP8IYkQhviQBb.1","meetingId":"830 2245 1705","passcode":"229528.","phone":"719) 359-4580"},
-
   "mv|2026-12-03|Design Review Board":
     {"sv":4,"agendaUrl":"https://townofmountainvillage.com/site/assets/files/50308/december_3-_2026_design_review_board_meeting_agenda.pdf","zoomUrl":"https://us06web.zoom.us/j/86575861027?pwd=jB2Z1X9A7Tt4LTgZpv6aUoxjCJQb0i.1","meetingId":"865 7586 1027"},
 
@@ -269,9 +263,6 @@ const MEETING_AGENDA_META = {
   "med|2026-12-24|Regular Board Meeting":
     {"sv":4,"ph":"b858cb282617fb09"},
 
-  "telluride|2026-12-02|Ecology Commission - Dec 02 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8369","zoomUrl":"https://us06web.zoom.us/j/84372531870?pwd=Dzpb3SzCKOLJejMu5DGalEWqJghGlM.1","phone":"970-728-2496","sv":4},
-
   "county|2026-12-03|Board of County Commissioner meeting -Special":
     {"agendaUrl":"https://sanmiguelcoco.portal.civicclerk.com/event/1120/files/agenda/2084","zoomUrl":"https://us02web.zoom.us/meeting/register/ZX_PyCyTS0Oj4fzOTO9w2g","meetingId":"886 4762 0336","passcode":"118664","phone":"719-359-4580","sv":4},
 
@@ -283,9 +274,6 @@ const MEETING_AGENDA_META = {
 
   "smart|2026-12-21|SMART Gondola Advisory Committee":
     {"sv":4,"ph":"b858cb282617fb09"},
-
-  "telluride|2026-12-02|Resident Advisory Committee - Dec 02 2026":
-    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8418","sv":4,"ph":"0b754db400b912f5"},
 
   "ouray|2026-12-08|Board of County Commissioners":
     {"agendaUrl":"https://ouraycoco.portal.civicclerk.com/event/1071/files/agenda/7613","zoomUrl":"https://us06web.zoom.us/j/87606375697?pwd=F4epE8XNbLwY5HjLUYeETbwoQsL0ps.1","meetingId":"876 0637 5697","passcode":"946299","phone":"346-248-7799","sv":4},
@@ -450,7 +438,10 @@ const MEETING_AGENDA_META = {
     {"agendaUrl":"https://meetings.boardbook.org/Public/Agenda/2503?meeting=784326","sv":4},
 
   "ouraycity|2027-01-04|Ouray City Council Regular Meeting":
-    {"agendaUrl":"https://meetings.boardbook.org/Public/Agenda/2503?meeting=783563","sv":4}
+    {"agendaUrl":"https://meetings.boardbook.org/Public/Agenda/2503?meeting=783563","sv":4},
+
+  "telluride|2027-01-04|Open Space Commission - Jan 04 2027":
+    {"agendaUrl":"https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8453","zoomUrl":"https://us06web.zoom.us/meeting/register/ePrh_CzmTLKqp0syEbUesw","meetingId":"894 7506 0147","passcode":"314276.","phone":"719) 359-4580","sv":4}
 };
 
 // Deep-dive auto-updates written by scripts/deep-dive-refresh.js (Haiku
@@ -777,7 +768,10 @@ const MEETING_PREVIEWS = {
     "Council is expected to discuss updating its remote participation policy, including whether to allow remote attendance, extend the policy to the Planning Commission, eliminate the extraordinary circumstance requirement, and revise specific procedural provisions. Staff will seek direction on finalizing the updated policy framework.",
 
   "ouraycity|2027-01-04|Ouray City Council Regular Meeting":
-    "Council is expected to hold an executive session on wastewater treatment plant issues, including legal advice and negotiation strategy. Public business includes a hearing on regulations for natural medicine facilities, a liquor license renewal for Cassidy's Cafe & Antiques, and approval of recent meeting minutes."
+    "Council is expected to hold an executive session on wastewater treatment plant issues, including legal advice and negotiation strategy. Public business includes a hearing on regulations for natural medicine facilities, a liquor license renewal for Cassidy's Cafe & Antiques, and approval of recent meeting minutes.",
+
+  "telluride|2027-01-04|Open Space Commission - Jan 04 2027":
+    "The Open Space Commission will review the status of its 2026 workplan and discuss priorities for 2027. The commission will also appoint one member to serve on the Ethics Commission. Members of the public may provide comment during the meeting, held in hybrid format."
 };        // pre-meeting agenda previews (Claude)
 const REGIONAL_NEWS_ARTICLES = [
   {
@@ -817,7 +811,7 @@ const REGIONAL_NEWS_ARTICLES = [
     date: "December 31, 2026",
     newsTopic: "community",
     copy: "The New Year s edition of the Plaindealer has traditionally served as a way for us to look back on the most significant local stories we ve covered in the past year. In some ways, it s a top 10 list none of us wished for, considering the year we had. You ll find this year s selection is heavily affe",
-    href: "https://www.ouraynews.com/2026/12/30/weve-doubled-local-news-help-us-keep-going-150th-year/?ta_paidstory",
+    href: "https://www.ouraynews.com/2026/12/30/weve-doubled-local-news-help-us-keep-going-150th-year/",
     img: ""
   },
   {
@@ -867,7 +861,7 @@ const REGIONAL_NEWS_ARTICLES = [
     date: "December 31, 2026",
     newsTopic: "arts-culture",
     copy: "Editor s note: The Ouray County Plaindealer is continuing its tradition of featuring nonprofit organizations based in Ouray County, serving Ouray County in a series of profiles called Season of Sharing. The purpose is to highlight the meaningful work these organizations perform and let the community",
-    href: "https://www.ouraynews.com/2026/12/30/sherbino-theater-ridgway-chautauqua-20261231-0211-024112/?ta_paidstory",
+    href: "https://www.ouraynews.com/2026/12/30/sherbino-theater-ridgway-chautauqua-20261231-0211-024112/",
     img: ""
   },
   {
@@ -934,16 +928,10 @@ const ENGAGE_MEETINGS = [
     dateUrl: "https://engagetelluride.org/wayfinding-project/widgets/79287/key_dates#43459"
   }
 ];         // Engage Telluride project key dates
-const MANUAL_SUMMARIES_CACHE_DATE = '2027-01-01';
+const MANUAL_SUMMARIES_CACHE_DATE = '2027-01-02';
 const LEGAL_NOTICES_CACHE_DATE = '2027-01-01';
 
 const MANUAL_SUMMARIES = {
-  "telluride|2026-12-02|Commission for Community Assistance, Arts & Special Events - Dec 02 2026":
-    "The December 2 CCAASE meeting is largely a calendar and banner housekeeping session for 2026-2027 events, with one item that carries a bit more weight. The commission holds a public hearing on a street closure request from AB Legacy (Telluride Sleighs and Wagons) for the 2027 Telluride Skijoring and Winter Celebration — an expanded footprint compared to the one-year-only approval granted for 2026. The 2027 request adds closure of South Pine St., both sides of Fir St., and extends the closure window from Thursday, March 11 through Monday, March 15. That dates overlap with the Spring Break Festival (March 11–13) is flagged in the staff memo. Beyond skijoring, the board takes up calendar and banner requests from Telluride Arts (Noel Night), Telluride AIDS Benefit (Fashion Week date shift to Feb 18–March 1), and Telluride Youth Lacrosse (May 22–23 tournament), plus a full slate of 2027 single, double, and triple banner hang approvals. The commission also considers adopting its 2027 Special Event Policies — a document that was workshopped in November and returns here for formal action.",
-
-  "telluride|2026-12-02|Telluride Housing Authority Subcommittee - Dec 02 2026":
-    "The December 2 Telluride Housing Authority Subcommittee meeting has one substantive action item: a request from Lela and Jon Martin for an exception to the permitted capital improvement limits under their deed restriction, covering a proposed $160,000 roof replacement at 950 E. Colorado Avenue, Gold Run, Unit 3B. That figure is 57% of their original purchase price of $279,200 — well beyond the 30% absolute cap written into their older deed restriction. Staff recommends approval, conditioned on the Martins executing a new deed restriction under the current Guidelines, which replaced the hard cap with a more flexible exception process. If approved, the unit's maximum sale price would climb significantly, raising affordability-tier questions the subcommittee will need to weigh. The board also takes up minutes from the October 7 and November 18 meetings.",
-
   "mv|2026-12-03|Design Review Board":
     "The December 3 Mountain Village Design Review Board agenda contains only a single-family home design review — a continued final architecture review for a new residence at Lot 224-B on Snowdrift Lane, carried over from October 1. Nothing of broad public consequence is on the agenda.",
 
@@ -1061,9 +1049,6 @@ const MANUAL_SUMMARIES = {
   "med|2026-12-24|Regular Board Meeting":
     "The December 24, 2026 Regular Board Meeting agenda hasn't been posted yet.",
 
-  "telluride|2026-12-02|Ecology Commission - Dec 02 2026":
-    "The Ecology Commission takes up a proposed ordinance that would phase out combustion-powered lawn and garden equipment townwide — first for leaf blowers by January 1, 2028, then for all other covered equipment (mowers, trimmers, edgers, and the like) by January 1, 2030. The draft ordinance would also immediately bar the Town from purchasing any new gas-powered lawn equipment. Snow removal gear, chainsaws, portable generators, and wildfire/defensible-space work are carved out. Enforcement would run complaint-based, with a written warning on a first offense; commercial operators can be cited both individually and as a business entity. Colorado's HB23-1161 point-of-sale discount and San Miguel Power Association rebates together could offset roughly half the cost of replacement equipment. This is a work session — no vote is on the table yet — with the path forward likely running through a Town Council agenda item after today's discussion.",
-
   "county|2026-12-03|Board of County Commissioner meeting -Special":
     "A special BOCC session with two distinct parts. First, budget adjustments for 2027: the board will work through potential amendments including clarifying the wildfire mitigation budget, a $50,000 seed-money request from the Chamber of Commerce, and an additional cost contribution tied to a Youth Hangout project. The consent agenda covers routine items — a planning commission reappointment, surplus declaration for three aging Road and Bridge trucks, the annual HUTF mileage sheet, an amended deed restriction in Two Rivers Subdivision, and a Proposition 123 MOU with the City of Montrose. Then, starting around 11:05, the commissioners move into closed executive sessions for personnel reviews of the County Manager and County Attorney, both of whom requested the closed meetings.",
 
@@ -1075,9 +1060,6 @@ const MANUAL_SUMMARIES = {
 
   "smart|2026-12-21|SMART Gondola Advisory Committee":
     "The December 21 SMART Gondola Advisory Committee agenda hasn't been posted yet.",
-
-  "telluride|2026-12-02|Resident Advisory Committee - Dec 02 2026":
-    "The December 2, 2026 Resident Advisory Committee agenda hasn't been posted yet.",
 
   "ouray|2026-12-08|Board of County Commissioners":
     "Two public hearings anchor this December 8 meeting. The first is the adoption of the 2027 Ouray County budget — five resolutions covering cost allocations, appropriations, and the property tax levy, plus the dissolution of Loghill Improvement District 5A. The second is a termination-for-cause appeal hearing for county employee Joseph Bunn, where the BOCC will act as the deciding body. Before those hearings, the board works through contract renewals: the 2027 VALE victim assistance grant, a shared-services IGA with San Miguel County covering a veterans service officer, noxious weeds, and WIC, the county engineer contract with KLJ, the public health medical officer contract, and a cooperative road agreement with the Forest Service through December 2027. The board also sits as the Local Licensing Authority on a liquor license renewal for the Red Mountain Alpine Lodge.",
@@ -1242,7 +1224,10 @@ const MANUAL_SUMMARIES = {
     "Council takes up a work session question that's been quietly sitting since 2022: whether to update how — and whether — members can participate remotely. City Administrator Metteer walks through Resolution No. 14 (Series 2022), the existing remote participation policy, with a structured set of questions for council to work through: whether the policy should extend to the Planning Commission, whether the \"extraordinary circumstance\" requirement should be dropped, and how the procedural details (notice timelines, participation limits, redundant provisions) should be revised. The session ends with direction to staff on a revised policy draft.",
 
   "ouraycity|2027-01-04|Ouray City Council Regular Meeting":
-    "The meeting opens with an executive session on wastewater treatment plant issues — legal advice and negotiation strategy, both — before moving to the regular agenda. On the action side, a public hearing and second reading on Ordinance 11 (2026) would add time, place and manner restrictions on natural medicine facilities to the municipal code. First reading of Ordinance No. 1 (2027) takes up definitions for bed-and-breakfast and lodging business uses — the kind of definitional work that tends to matter a lot when enforcement questions arise later. Council also considers a retention agreement with the law firm Nathan Dumm Mayer, P.C. for the wastewater treatment plant expansion project, and sets the official public posting place for 2027. A discussion item on public online access to council meeting and work session recordings rounds out the substantive agenda."
+    "The meeting opens with an executive session on wastewater treatment plant issues — legal advice and negotiation strategy, both — before moving to the regular agenda. On the action side, a public hearing and second reading on Ordinance 11 (2026) would add time, place and manner restrictions on natural medicine facilities to the municipal code. First reading of Ordinance No. 1 (2027) takes up definitions for bed-and-breakfast and lodging business uses — the kind of definitional work that tends to matter a lot when enforcement questions arise later. Council also considers a retention agreement with the law firm Nathan Dumm Mayer, P.C. for the wastewater treatment plant expansion project, and sets the official public posting place for 2027. A discussion item on public online access to council meeting and work session recordings rounds out the substantive agenda.",
+
+  "telluride|2027-01-04|Open Space Commission - Jan 04 2027":
+    "The Open Space Commission opens its 2027 calendar with a work session reviewing what got done — and what didn't — on the 2026 workplan, then turns to a housekeeping appointment: selecting one commission member to serve on the Ethics Commission as required under the municipal code."
 };
 
 /* ── Post-meeting "Rick" recaps ───────────────────────────────────────
@@ -2852,6 +2837,18 @@ const MEETING_RECAPS = [
 
 const TELLURIDE_TIMES_ARTICLES = [
   {
+    title: "Ready to resume: THS sports ramping up after holidays",
+    source: "Telluride Times",
+    date: "January 1, 2027",
+    firstSeen: "2027-01-02",
+    newsTopic: "community",
+    copy: "Telluride High's boys and girls basketball teams (each 2–3) return from the holiday break with a Jan. 7 home opener against Ouray. Cross-country senior Ruby Cieciuch earned Honorable Mention All-2A after placing 47th at the state championships in Colorado Springs.",
+    claudeSummary: true,
+    href: "https://www.telluridenews.com/sports/article_00e64852-cecf-4e05-94ce-f68fe761fff5.html",
+    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/c/83/c834d14f-921e-45dc-97b1-06b1ef6d4d11/6b32d71518a66.image.jpg",
+    imgHiRes: true
+  },
+  {
     title: "The first Water Table dinner took place this month",
     source: "Telluride Times",
     date: "January 1, 2027",
@@ -3544,42 +3541,6 @@ const TELLURIDE_TIMES_ARTICLES = [
     imgHiRes: true
   },
   {
-    title: "Telluride Town Council considers chamber of commerce seed funding",
-    source: "Telluride Times",
-    date: "December 19, 2026",
-    firstSeen: "2026-12-20",
-    newsTopic: "government",
-    copy: "After back-to-back rough seasons — a ski resort closure, low snow, and summer wildfires — local leaders and businesses are exploring a chamber of commerce to build economic resilience. Mountain Village and San Miguel County each pledged $50K, contingent on Telluride matching. Council expressed cautious openness but wants more structural detail before committing funds.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_fbdaad65-51b3-403e-9bfc-e0b12a742c08.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/f/8f/f8f0b752-6ca1-4b02-a036-ab8ca87da993/6b240db185826.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Telluride Town Council 'presses pause' on wayfinding signs",
-    source: "Telluride Times",
-    date: "December 19, 2026",
-    firstSeen: "2026-12-19",
-    newsTopic: "government",
-    copy: "Town Council unanimously agreed to pause Telluride's new wayfinding sign project after residents and council members alike said the installed signs are too large, too bright, and out of scale with the historic downtown. The $2.3 million, five-year project — partly grant-funded — aimed to direct visitors to parking but drew sharp criticism once signs went up. Council acknowledged the approval process fell short.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_745ff5b0-9bd7-42e8-a7c2-b88a9a2b92c7.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/1/d4/1d415027-6931-479f-b092-ab23ef78b891/6b248faf2ddb2.image.jpg",
-    imgHiRes: true
-  },
-  {
-    title: "Telluride Rewind",
-    source: "Telluride Times",
-    date: "December 19, 2026",
-    firstSeen: "2026-12-19",
-    newsTopic: "community",
-    copy: "The Roma Bar & Café marked its 100th year of operation in 1997, then home to an 1860 Brunswick bar and fireside dining — that bar still anchors the downstairs at Wood Ear today. And in December 2001, Prospect Bowl finally opened after 30-plus years in the making, drawing nearly the whole mountain to its fresh runs on day one.",
-    claudeSummary: true,
-    href: "https://www.telluridenews.com/news/article_81e0caef-b250-4bef-9b96-e7345905f15e.html",
-    img: "https://bloximages.chicago2.vip.townnews.com/telluridenews.com/content/tncms/assets/v3/editorial/5/47/547a9efb-c471-4519-9c94-d67cb59093ac/6b256bec1b1f9.image.jpg",
-    imgHiRes: true
-  },
-  {
     title: "Christmas Tree Recycling",
     source: "San Miguel County",
     date: "December 29, 2026",
@@ -3620,7 +3581,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Notice of Public Hearing for Town of Ridgway Wastewater Treatment Plant Renovation Project - January 13, 2027 (Notice dated December 2, 2026)",
     source: "Town of Ridgway",
-    date: "January 1, 2027",
+    date: "January 2, 2027",
     firstSeen: "2026-12-22",
     newsTopic: "infrastructure",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3631,7 +3592,7 @@ const TELLURIDE_TIMES_ARTICLES = [
   {
     title: "Town of Ridgway, City of Ouray, and Ouray County Establish New Three-Year Affordable Housing Goals",
     source: "Town of Ridgway",
-    date: "January 1, 2027",
+    date: "January 2, 2027",
     firstSeen: "2026-12-09",
     newsTopic: "housing",
     copy: "Press release from the Town of Ridgway. Click to view the full PDF.",
@@ -3692,14 +3653,6 @@ const KOTO_NEWSCASTS = [
     newsTopic: "public-safety",
     copy: "Telluride Fire Investigates Mountain Village House Fire; Solstice Invites to Standstill; A Look Back: Skijoring Takes Main Street by Storm",
     href: "https://koto.org/news/newscast-12-21-26/"
-  },
-  {
-    title: "Newscast 12-18-26",
-    source: "KOTO Community Radio",
-    date: "December 19, 2026",
-    newsTopic: "government",
-    copy: "Hospital District Terminates Potential Partnership with CommonSpirit; County Commissioner Lance Waring Bids Farewell; Telluride School District Searches for New Superintendent",
-    href: "https://koto.org/news/newscast-12-18-26/"
   }
 ];
 
@@ -4904,6 +4857,28 @@ const KOTO_COMMUNITY_EVENTS = [
     category: "Community Event",
     location: "Naturita Community Library",
     imageUrl: ""
+  },
+  {
+    title: "Yoga for All w/Jane & Jay",
+    link: "https://koto.org/event/yoga-for-all-w-jane-jay/2027-01-15/",
+    description: "Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv Light. Donations are accepted. All bodies welcome.",
+    pubDate: "2027-01-15T08:30:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Wilkinson Public Library, Telluride",
+    imageUrl: "https://koto.org/wp-content/uploads/2026/12/wellness-lineup-19.png"
+  },
+  {
+    title: "Telluride Choral Society Student Choir \"Singing Sensation\" Rehearsals",
+    link: "https://koto.org/event/telluride-choral-society-student-choir-singing-sensation-rehearsals/",
+    description: "Come sing with the Telluride Choral Society, as they begin SpringSing rehearsals for the student choir \"Singing Sensation\" on Friday, Jan.15th. in the Telluride middle/high school music room, after school until 5:00 pm. Go to telluridechoralsociety.org for more info. and to register.",
+    pubDate: "2027-01-15T15:30:00-07:00",
+    source: "koto",
+    sourceLabel: "KOTO",
+    category: "Community Event",
+    location: "Telluride Middle/High School, TELLURIDE",
+    imageUrl: ""
   }
 ];
 
@@ -5567,6 +5542,28 @@ const WILKINSON_EVENTS = [
     category: "Library Event",
     location: "Kids Area",
     imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_09_30_13_07_23.png"
+  },
+  {
+    title: "Fridays Creativos",
+    link: "https://telluridelibrary.libcal.com/event/18305623?hs=a",
+    description: "3:30 PM – 5:30 PM · Esta clase est&aacute; dise&ntilde;ada para introducir a los artistas al mundo de los medios 2D y 3D. Se utiliza una amplia gama de materiales de arte, como pasteles al &oacute;leo, materiales reciclados, pintura acr&iacute;lica y mucho m&aacute;s. Los estudiantes aprender&aacute;n siguiendo a la profesora con un m&eacute;todo paso a paso que les va a permitir ver c&oacute;mo sus proyectos toman forma de principio a fin. Para inscripciones, contactese con Domi 970.728.4519 Ext: 112 Edades: K-4to grado (5-10 a&ntilde;os)   This class is designed to introduce artists to the world of both 2D and 3D media. Using a wide range of art supplies such as recycled materials, oil pastels, acrylic paint, and so much more. Students will learn by following the teacher in a step-by-step method that allows the child to see projects take shape from beginning to end. Ages: K-4th grade (5-10years old)",
+    pubDate: "2027-01-15T22:30:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Ahh Haa School of Arts",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_20_14_20_09.png"
+  },
+  {
+    title: "Read It/Watch It: Fahrenheit 451",
+    link: "https://telluridelibrary.libcal.com/event/18251350?hs=a",
+    description: "5:00 PM – 7:00 PM · Join us for Read It/Watch It: Sci Fi Edition!  This month we&#39;ll talk about the book Fahrenheit 451  at 5:00 and fire up the movie around 5:30. The library will provide popcorn and seltzers.   The first four people who sign up geta free copy of the book to keep! You can come even if you don&#39;t sign up here for one of our free give-away copies of the book (while supplies last). You can check out a copy of the book, download it on Libby or Hoopla (reading or listening!), buy your own copy at Between the Covers, or just come watch the movie! Come nerd out with us at our next Sci-Fi Read It/Watch It on March 19th.  Book and movie TBD and you can help influence the choice by showing up at this event!",
+    pubDate: "2027-01-16T00:00:00.000Z",
+    source: "wilkinson",
+    sourceLabel: "Wilkinson Public Library",
+    category: "Library Event",
+    location: "Program Room",
+    imageUrl: "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_27_15_03_09.jpg"
   }
 ];
 
@@ -5588,7 +5585,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Dog • Collie, Border / Cattle Dog, Australian (Red Heeler) • Female",
     firstSeen: "2026-12-22",
     revealDate: "2026-12-27",
-    lastSeen: "2027-01-01"
+    lastSeen: "2027-01-02"
   },
   {
     id: "TEL-A-222",
@@ -5602,7 +5599,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Puppy • Retriever, Black Labrador • Unknown",
     firstSeen: "2026-12-28",
     revealDate: "2026-12-28",
-    lastSeen: "2027-01-01"
+    lastSeen: "2027-01-02"
   },
   {
     id: "TEL-A-223",
@@ -5616,7 +5613,7 @@ const HUMANE_SOCIETY_ANIMALS = [
     summary: "Young Dog • Shepherd, Australian • Male",
     firstSeen: "2026-12-28",
     revealDate: "2026-12-30",
-    lastSeen: "2027-01-01"
+    lastSeen: "2027-01-02"
   }
 ];
 
@@ -7911,102 +7908,6 @@ const TELLURIDE_COM_EVENTS = [
     time: "10:00 AM"
   },
   {
-    title: "New Year&#039;s Eve Torchlight Parade & Fireworks",
-    link: "https://www.telluride.com/event/new-years-eve-torchlight-parade-fireworks/",
-    description: "Watch as Telluride Ski and Snowboard School instructors meander down the mountain with torches to light up the …",
-    pubDate: "2026-12-31",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/43841/torch2-2100x1400-0321debd-b521-4a85-89e7-ae7e6aba206f.800x533.webp",
-    time: "6:30 PM"
-  },
-  {
-    title: "Neal&#039;s New Years Eve Blowout Sale Party",
-    link: "https://www.telluride.com/event/neals-final-winter-blowout-sale-party/",
-    description: "Elinoff Gallery is having a blowout party and sale! Come dressed to impress in your best festive outfit and enjoy a big …",
-    pubDate: "2026-12-31",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Elinoff Gallery, Telluride",
-    imageUrl: "https://www.telluride.com/site/assets/files/65072/download_5.800x533.webp",
-    time: "4:00 PM"
-  },
-  {
-    title: "New Year&#039;s Eve Party",
-    link: "https://www.telluride.com/event/new-year-van-atta/",
-    description: "Head to Van Atta for a New Year's Eve party with YAK and Dynamic. Tickets are $50 in advance and include one …",
-    pubDate: "2026-12-31",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Van Atta, Telluride",
-    imageUrl: "https://www.telluride.com/site/assets/files/65123/screenshot_2026-12-29_at_4_11_38_pm.800x533.webp",
-    time: "10:00 PM"
-  },
-  {
-    title: "Countdown to 2027",
-    link: "https://www.telluride.com/event/countdown-to-2027/",
-    description: "The Town of Telluride invites residents and visitors to celebrate New Year's Eve with a community-wide celebration on …",
-    pubDate: "2026-12-31",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Telluride, CO",
-    imageUrl: "https://www.telluride.com/site/assets/files/51024/elisha-terada-_b4ppn1ssgw-unsplash.800x533.webp",
-    time: "11:15 PM"
-  },
-  {
-    title: "New Year&#039;s Eve at the Last Dollar Saloon",
-    link: "https://www.telluride.com/event/new-years-eve-at-the-last-dollar-saloon/",
-    description: "Celebrate New Year's Eve at the Last Dollar Saloon with DJ Ryan Smith! Tickets are on sale now at the bar and are $40. …",
-    pubDate: "2026-12-31",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Last Dollar Saloon, Telluride",
-    imageUrl: "https://www.telluride.com/site/assets/files/51182/screenshot_2026-12-29_at_4_14_55_pm.800x533.webp",
-    time: "9:00 PM"
-  },
-  {
-    title: "New Year&#039;s Eve Launchpad Dinner",
-    link: "https://www.telluride.com/event/new-years-eve-launchpad-dinner/",
-    description: "Ah Haa’s 2026 NYE Launchpad Dinner features the talented Mavis-Jay Sanders, a James Beard Award-winning chef and …",
-    pubDate: "2026-12-31",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Ah Haa School for the Arts, Telluride",
-    imageUrl: "https://www.telluride.com/site/assets/files/56695/fa8558877cba52b45751543daf53864f.800x533.webp",
-    time: "6:15 PM"
-  },
-  {
-    title: "Mascolo",
-    link: "https://www.telluride.com/event/mascolo/",
-    description: "Mascolo is a French-American vocalist, multi-instrumentalist, and producer.\n\nHis signature sound is crafted from a mix …",
-    pubDate: "2026-12-31",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "The Alibi, Telluride",
-    imageUrl: "https://www.telluride.com/site/assets/files/64422/screenshot_2026-11-19_at_2_59_01_pm.800x533.webp",
-    time: "8:30 PM"
-  },
-  {
-    title: "Sixtiesmania",
-    link: "https://www.telluride.com/event/sixtiesmania/",
-    description: "Rewind to the ’60s! Break out the mod dresses, go-go boots, velvet sport coats and big hair.\n\nRing in 2027 at a …",
-    pubDate: "2026-12-31",
-    source: "telluride-com",
-    sourceLabel: "Telluride.com",
-    category: "Community Event",
-    location: "Historic Sheridan Opera House, Telluride",
-    imageUrl: "https://www.telluride.com/site/assets/files/63699/soh_photo_1.800x533.webp",
-    time: "10:30 PM"
-  },
-  {
     title: "Falco & Book Play Jerry Garcia",
     link: "https://www.telluride.com/event/falco-book-play-jerry-garcia/",
     description: "Rewind to the ’60s! Break out the mod dresses, go-go boots, velvet sport coats and big hair.\n\nRing in 2027 at a …",
@@ -10296,6 +10197,16 @@ function getTownAgendaLink(title, eventDate) {
 // MeetingsService (HARC stays in TELLURIDE_CACHED_DATA above). Empty until the
 // next content-refresh run. Each entry: {date,title,agendaUrl,hasAgenda,location,time}.
 const TELLURIDE_BOARD_MEETINGS = [
+  {
+    date: "January 4, 2027",
+    title: "Open Space Commission",
+    agendaUrl: "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8453",
+    hasAgenda: true,
+    location: "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+    time: "4:00 PM",
+    civicwebId: 8453,
+    packetUrl: "https://telluride-co.civicweb.net/document/451187/"
+  },
   {
     date: "January 6, 2027",
     title: "Ecology Commission",

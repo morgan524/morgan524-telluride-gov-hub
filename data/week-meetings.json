@@ -20,6 +20,26 @@
     "hook": ""
   },
   {
+    "source": "telluride",
+    "sourceLabel": "Town of Telluride",
+    "title": "Open Space Commission",
+    "date": "2027-01-04",
+    "time": "4:00 PM",
+    "location": "Hybrid/Rebekah Hall, 113 W Columbia Ave",
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8453",
+    "packetUrl": "https://telluride-co.civicweb.net/document/451187/",
+    "link": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8453",
+    "hasAgenda": true,
+    "summary": "The Open Space Commission opens its 2027 calendar with a work session reviewing what got done — and what didn't — on the 2026 workplan, then turns to a housekeeping appointment: selecting one commission member to serve on the Ethics Commission as required under the municipal code.",
+    "zoomLink": "https://us06web.zoom.us/meeting/register/ePrh_CzmTLKqp0syEbUesw",
+    "zoomMeetingId": "894 7506 0147",
+    "zoomPasscode": "314276.",
+    "zoomPhone": "719) 359-4580",
+    "livestream": "https://www.youtube.com/@townoftelluridecolorado8739/streams",
+    "commentEmail": "townclerk@telluride.gov",
+    "hook": ""
+  },
+  {
     "source": "ouraycity",
     "sourceLabel": "City of Ouray",
     "title": "Ouray City Council Regular Meeting",
@@ -797,6 +817,26 @@
     "zoomPhone": "",
     "livestream": "",
     "commentEmail": "",
+    "hook": ""
+  },
+  {
+    "source": "ouraycity",
+    "sourceLabel": "City of Ouray",
+    "title": "Ouray City Council Regular Meeting",
+    "date": "2027-02-01",
+    "time": "6:00 PM",
+    "location": "Ouray Community Center, 320 6th Ave, Ouray, CO 81427",
+    "agendaUrl": "",
+    "packetUrl": "",
+    "link": "https://meetings.boardbook.org/Public/Organization/2503",
+    "hasAgenda": false,
+    "summary": "",
+    "zoomLink": "https://zoom.us/j/9349389230",
+    "zoomMeetingId": "934 938 9230",
+    "zoomPasscode": "491878",
+    "zoomPhone": "408-638-0968",
+    "livestream": "",
+    "commentEmail": "clerk@cityofouray.com",
     "hook": ""
   }
 ]

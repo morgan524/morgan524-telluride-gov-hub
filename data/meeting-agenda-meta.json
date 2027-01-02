@@ -1,17 +1,4 @@
 {
-  "telluride|2026-12-02|Commission for Community Assistance, Arts & Special Events - Dec 02 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8069",
-    "sv": 4,
-    "zoomUrl": "https://us06web.zoom.us/meeting/register/tZ0pc-ChqDwsGNFpPigfqqLQptmoMmpJdiOx"
-  },
-  "telluride|2026-12-02|Telluride Housing Authority Subcommittee - Dec 02 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8166",
-    "sv": 4,
-    "zoomUrl": "https://us06web.zoom.us/j/83022451705?pwd=Lj8jkLF9GQny7CWBqvP8IYkQhviQBb.1",
-    "meetingId": "830 2245 1705",
-    "passcode": "229528.",
-    "phone": "719) 359-4580"
-  },
   "mv|2026-12-03|Design Review Board": {
     "sv": 4,
     "agendaUrl": "https://townofmountainvillage.com/site/assets/files/50308/december_3-_2026_design_review_board_meeting_agenda.pdf",
@@ -246,12 +233,6 @@
     "sv": 4,
     "ph": "b858cb282617fb09"
   },
-  "telluride|2026-12-02|Ecology Commission - Dec 02 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8369",
-    "zoomUrl": "https://us06web.zoom.us/j/84372531870?pwd=Dzpb3SzCKOLJejMu5DGalEWqJghGlM.1",
-    "phone": "970-728-2496",
-    "sv": 4
-  },
   "county|2026-12-03|Board of County Commissioner meeting -Special": {
     "agendaUrl": "https://sanmiguelcoco.portal.civicclerk.com/event/1120/files/agenda/2084",
     "zoomUrl": "https://us02web.zoom.us/meeting/register/ZX_PyCyTS0Oj4fzOTO9w2g",
@@ -275,11 +256,6 @@
   "smart|2026-12-21|SMART Gondola Advisory Committee": {
     "sv": 4,
     "ph": "b858cb282617fb09"
-  },
-  "telluride|2026-12-02|Resident Advisory Committee - Dec 02 2026": {
-    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8418",
-    "sv": 4,
-    "ph": "0b754db400b912f5"
   },
   "ouray|2026-12-08|Board of County Commissioners": {
     "agendaUrl": "https://ouraycoco.portal.civicclerk.com/event/1071/files/agenda/7613",
@@ -551,6 +527,14 @@
   },
   "ouraycity|2027-01-04|Ouray City Council Regular Meeting": {
     "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/2503?meeting=783563",
+    "sv": 4
+  },
+  "telluride|2027-01-04|Open Space Commission - Jan 04 2027": {
+    "agendaUrl": "https://telluride-co.civicweb.net/Portal/MeetingInformation.aspx?Id=8453",
+    "zoomUrl": "https://us06web.zoom.us/meeting/register/ePrh_CzmTLKqp0syEbUesw",
+    "meetingId": "894 7506 0147",
+    "passcode": "314276.",
+    "phone": "719) 359-4580",
     "sv": 4
   }
 }

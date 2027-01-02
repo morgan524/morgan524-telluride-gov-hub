@@ -1,22 +1,26 @@
 {
-  "hash": "8758fadd06af1304a29c3aef92072bddb367b34c",
-  "lede": "The biggest thing this week is the San Miguel County Commissioners' public hearing Tuesday on a Land Use Code amendment to Employee Housing Impact Fee and Mitigation requirements — a code change that directly shapes how much new development must do to offset pressure on workforce housing. Also Tuesday, the Town's arts grant commission votes on final 2027 dollar amounts for community organizations. Mountain Village's Design Review Board takes up proposed changes to Ridgeline Lot regulations Wednesday, and Ouray holds a public hearing on ordinances covering natural medicine facilities and other code updates Sunday.",
+  "hash": "7ac508d37b442d103cb9f9d50771e5dd774de0f4",
+  "lede": "The week's most consequential item is Tuesday's San Miguel County Commissioners meeting, where a public hearing on a Land Use Code amendment to Employee Housing Impact Fee and Mitigation requirements goes to a vote — a code change that directly shapes how much new development must do to offset pressure on workforce housing. Alongside that, the County's arts grant commission votes Wednesday on final 2027 dollar amounts for local organizations, and Mountain Village's Design Review Board takes up proposed changes to Ridgeline Lot regulations that could influence how the valley's most visible terrain gets built out.",
   "notable": [
     {
-      "id": 2,
-      "stake": "Public hearing on code change governing how development must offset workforce housing pressure."
+      "id": 1,
+      "stake": "Public hearing and second reading on ordinance restricting natural medicine facilities."
     },
     {
       "id": 3,
-      "stake": "Commission votes on final 2027 grant dollar amounts for community arts and nonprofits."
+      "stake": "Public hearing and vote on workforce housing impact fee and mitigation code changes."
     },
     {
-      "id": 1,
-      "stake": "Public hearing on ordinance adding restrictions on natural medicine facilities to municipal code."
+      "id": 4,
+      "stake": "Commission votes on final 2027 grant allocations for local arts and community organizations."
     },
     {
       "id": 6,
-      "stake": "DRB reviews proposed changes to Ridgeline Lot rules affecting high-visibility development terrain."
+      "stake": "Recommended updates to town's Climate Action Plan reviewed before 2027 revision."
+    },
+    {
+      "id": 7,
+      "stake": "DRB forwards recommendation on Ridgeline Lot code changes affecting high-visibility development."
     }
   ]
 }

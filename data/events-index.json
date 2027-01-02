@@ -2227,6 +2227,32 @@
     "endDate": "2027-03-26"
   },
   {
+    "title": "Telluride Choral Society Student Choir \"Singing Sensation\" Rehearsals",
+    "href": "https://koto.org/event/telluride-choral-society-student-choir-singing-sensation-rehearsals/",
+    "date": "2027-01-15",
+    "time": "3:30 PM",
+    "location": "Telluride Middle/High School, TELLURIDE",
+    "town": "Telluride",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/community-9.jpg",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Come sing with the Telluride Choral Society, as they begin SpringSing rehearsals for the student choir \"Singing Sensation\" on Friday, Jan.15th. in the Telluride middle/high school music room, after school until 5:00 pm. Go to…",
+    "type": "Community"
+  },
+  {
+    "title": "Fridays Creativos",
+    "href": "https://telluridelibrary.libcal.com/event/18305623?hs=a",
+    "date": "2027-01-15",
+    "time": "3:30 PM",
+    "location": "Ahh Haa School of Arts",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_20_14_20_09.png",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "3:30 PM – 5:30 PM · Esta clase est dise ada para introducir a los artistas al mundo de los medios 2D y 3D. Se utiliza una amplia gama de materiales de arte, como pasteles al leo, materiales reciclados, pintura acr lica y mucho m s. Los…",
+    "type": "Community"
+  },
+  {
     "title": "Jack Haight",
     "href": "https://events.ourayridgwayevents.com/event/jack-haight-9373",
     "date": "2027-01-15",
@@ -2240,6 +2266,19 @@
     "type": "Music"
   },
   {
+    "title": "Read It/Watch It: Fahrenheit 451",
+    "href": "https://telluridelibrary.libcal.com/event/18251350?hs=a",
+    "date": "2027-01-15",
+    "time": "5:00 PM",
+    "location": "Program Room",
+    "town": "Telluride",
+    "img": "https://d68g328n4ug0e.cloudfront.net/misc/6460/events/19928/2026_12_27_15_03_09.jpg",
+    "category": "Library Event",
+    "source": "Wilkinson Public Library",
+    "desc": "5:00 PM – 7:00 PM · Join us for Read It/Watch It: Sci Fi Edition! This month we ll talk about the book Fahrenheit 451 at 5:00 and fire up the movie around 5:30. The library will provide popcorn and seltzers. The first four people who sign…",
+    "type": "Arts & Film"
+  },
+  {
     "title": "Coffeehouse Nights",
     "href": "https://www.beacontelluride.com/upcoming-events",
     "date": "2027-01-15",
@@ -2251,6 +2290,19 @@
     "source": "Beacon",
     "desc": "Good coffee, games, and local community gathering. Held at The Coffee Cowboy (Dec 12) and The Well (Jan 15, Jan 29).",
     "type": "Community"
+  },
+  {
+    "title": "Yoga for All w/Jane & Jay",
+    "href": "https://koto.org/event/yoga-for-all-w-jane-jay/2027-01-15/",
+    "date": "2027-01-15",
+    "time": "8:30 AM",
+    "location": "Wilkinson Public Library, Telluride",
+    "town": "Telluride",
+    "img": "https://koto.org/wp-content/uploads/2026/12/wellness-lineup-19.png",
+    "category": "Community Event",
+    "source": "KOTO Community Calendar",
+    "desc": "Join local instructors Jane del Piero and Jay Holt for a weekly class centered on deep breath work, gentle flow, and energizing chakral movement. Jane and Jay are the owners of local acupuncture, massage, and sound healing practice Luv…",
+    "type": "Wellness"
   },
   {
     "title": "Yoga for ALL with Jane & Jay",
@@ -3760,5 +3812,18 @@
     "source": "The Alibi",
     "desc": "“We don’t play country music, but we’re good ole boys from the country.” Down ...",
     "type": "Arts & Film"
+  },
+  {
+    "title": "Telluride Rotary Club Meeting",
+    "href": "https://portal.clubrunner.ca/3291",
+    "date": "2027-03-03",
+    "time": "6:00 PM (social at 5:30)",
+    "location": "Mountain Lodge, 457 Mountain Village Blvd, Mountain Village",
+    "town": "Mountain Village",
+    "img": "https://livabletelluride.org/assets/digest/fallbacks/mountainvillage.jpg",
+    "category": "",
+    "source": "Telluride Rotary",
+    "desc": "Telluride Rotary Club meets the 1st & 3rd Wednesdays at 6:00 PM (gathering at 5:30) — 1st Wednesday at Mountain Lodge in Mountain Village, 3rd Wednesday at an announced Telluride location. A service club supporting scholarships, Youth…",
+    "type": "Family & Kids"
   }
 ]
